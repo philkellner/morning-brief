@@ -1,0 +1,1664 @@
+{
+  "edition": "2026-11-29",
+  "generatedAt": "2026-11-29T12:56:30.274Z",
+  "stories": [
+    {
+      "rank": 1,
+      "id": "2026-11-29-1vtlm7v",
+      "topic": "world",
+      "title": "Eisenkot, Netanyahu hold talks as coalition deadline nears",
+      "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government.",
+      "headlineSource": "The Straits Times",
+      "sourceCount": 14,
+      "score": 23.81,
+      "scoreComponents": {
+        "breadth": 11.72,
+        "diversity": 6.4,
+        "wire": 3.2,
+        "freshness": 2.49,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 14,
+        "specialistOutlets": 1,
+        "specialistShare": 0.07,
+        "votes": {
+          "tech": 0,
+          "business": 1,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "npr",
+          "outlet": "npr",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
+          "description": "Netanyahu said Saturday night that he was willing to have Eisenkot become prime minister first in a rotation arrangement under a possible unity deal.",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+          "published": "2026-11-29T11:46:08.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "dw",
+          "outlet": "dw",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Israel: Netanyahu, Eisenkot to meet for coalition talks after rotating premiership offer",
+          "description": "Gadi Eisenkot, an Israeli prime minister hopeful, invited Benjamin Netanyahu to coalition talks after Netanyahu offered him a deal for a rotating premiership.",
+          "link": "https://www.dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-11-28T20:39:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "🔴 Israel's Eisenkot ends Netanyahu talks without deal, leaves door open for Likud to join govt",
+          "description": "",
+          "link": "https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks",
+          "published": "2026-11-29T12:47:31.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
+          "description": "Israel's Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot met to discuss forming a unity government on Sunday morning — three weeks to the day after Israel's president tasked Eisenkot with trying to form a government for the deeply divided country after inconclusive national elections.",
+          "link": "https://www.france24.com/en/israel-s-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+          "published": "2026-11-29T12:27:26.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Israel's Netanyahu proposes rival Eisenkot serve as first PM in rotating premiership",
+          "description": "Israeli caretaker Prime Minister Benjamin Netanyahu on Saturday offered to make way for opposition leader Gadi Eisenkot, saying his rival could take office first if the two agree to alternate as prime minister. Netanyahu said threats to the country's very existence justified dropping the custom that the biggest party leads the government.",
+          "link": "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal",
+          "published": "2026-11-28T16:52:58.000Z",
+          "categories": [
+            "Middle East"
+          ]
+        },
+        {
+          "sourceId": "skynews",
+          "outlet": "skynews",
+          "lean": "center",
+          "wire": false,
+          "topicHint": null,
+          "title": "Netanyahu holds talks with rival after offer to relinquish power temporarily",
+          "description": "Israeli Prime Minister Benjamin Netanyahu has held talks with his rival Gadi Eisenkot after offering to temporarily relinquish power in a unity government.",
+          "link": "https://news.sky.com/story/netanyahu-offers-to-step-down-and-let-eisenkot-rule-first-13617758",
+          "published": "2026-11-28T18:11:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "nbc",
+          "outlet": "nbc",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Israel’s Netanyahu and Eisenkot hold talks in push for a unity government to break deadlock",
+          "description": "Israeli political rivals Benjamin Netanyahu and Gadi Eisenkot held talks Sunday on the possibility of forming a national unity government, in an effort to break a deadlock from last month’s elections.",
+          "link": "https://www.nbcnews.com/world/israel/israels-netanyahu-eisenkot-hold-talks-push-unity-government-break-dead-rcna611753",
+          "published": "2026-11-29T11:34:05.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "guardian",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
+          "description": "Likud leader Netanyahu, who is fighting for political survival, has offered to rotate top job with main rival Gadi Eisenkot has met Benjamin Netanyahu, who is fighting for his political survival, to discuss a potential Israeli unity government with a rotation deal for the job of prime minister. Talks took place on Sunday morning, nearly three weeks after the president, Isaac Herzog, tasked Eisenko",
+          "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+          "published": "2026-11-29T12:23:02.000Z",
+          "categories": [
+            "Benjamin Netanyahu",
+            "Israel",
+            "Middle East and north Africa",
+            "World news",
+            "Palestine",
+            "Mahmoud Abbas"
+          ]
+        },
+        {
+          "sourceId": "nytimes",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
+          "description": "Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him, a first turn as prime minister if they formed a government together.",
+          "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
+          "published": "2026-11-28T23:27:14.000Z",
+          "categories": [
+            "Israel",
+            "Elections",
+            "Politics and Government",
+            "Eisenkot, Gadi",
+            "Netanyahu, Benjamin",
+            "Abbas, Mansour",
+            "Hamas",
+            "Likud Party (Israel)",
+            "Raam Party (Israel)"
+          ]
+        },
+        {
+          "sourceId": "foxnews",
+          "outlet": "foxnews",
+          "lean": "right",
+          "wire": false,
+          "topicHint": null,
+          "title": "Netanyahu offers to temporarily relinquish power in proposed unity government deal",
+          "description": "Benjamin Netanyahu offers to let rival Gadi Eisenkot lead first in a rotating unity government as the Likud leader fights for power amid coalition talks.",
+          "link": "https://www.foxnews.com/world/netanyahu-offers-power-sharing-unity-government-eisenkot",
+          "published": "2026-11-29T07:19:21.000Z",
+          "categories": [
+            "9073b005-d348-5f1f-a1c7-73de1a5762cc",
+            "fnc",
+            "Fox News",
+            "fox-news/world",
+            "fox-news/person/benjamin-netanyahu",
+            "fox-news/politics",
+            "fox-news/world/world-regions/israel",
+            "fox-news/world/world-regions/middle-east",
+            "fox-news/world",
+            "article"
+          ]
+        },
+        {
+          "sourceId": "straitstimes",
+          "outlet": "straitstimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Eisenkot, Netanyahu hold talks as coalition deadline nears",
+          "description": "A unity deal faces resistance as Gadi Eisenkot races to secure a majority before his deadline.",
+          "link": "https://www.straitstimes.com/world/middle-east/eisenkot-netanyahu-hold-talks-as-coalition-deadline-nears",
+          "published": "2026-11-29T12:35:43.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "euronews",
+          "outlet": "euronews",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Netanyahu and Eisenkot agree to meet for coalition talks on Sunday",
+          "description": "The proposed power-sharing deal comes as Israel struggles to form a new government following October’s inconclusive election, with coalition negotiations approaching a crucial deadline.",
+          "link": "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government",
+          "published": "2026-11-28T18:02:22.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "toi",
+          "outlet": "toi",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Netanyahu, Eisenkot to meet at IDF HQ amid dispute over power-sharing terms",
+          "description": "",
+          "link": "https://timesofindia.indiatimes.com/world/middle-east/netanyahu-eisenkot-to-meet-at-idf-hq-amid-dispute-over-power-sharing-terms/articleshow/136262570.cms",
+          "published": "2026-11-29T08:04:15.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "bloomberg",
+          "outlet": "bloomberg",
+          "lean": "center",
+          "wire": false,
+          "topicHint": "business",
+          "title": "Eisenkot and Netanyahu Hold Talks as Coalition Deadline Nears",
+          "description": "Benjamin Netanyahu and Gadi Eisenkot met Sunday to discuss a possible unity deal in which Netanyahu would agree to forgo the role of prime minister and serve under Eisenkot, in a final effort by Israeli’s long-time leader to avoid being left out of the next ruling coalition.",
+          "link": "https://www.bloomberg.com/news/articles/2026-11-29/eisenkot-and-netanyahu-hold-talks-as-coalition-deadline-nears",
+          "published": "2026-11-29T11:24:45.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
+          "description": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government.",
+          "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo",
+          "published": "2026-11-29T12:51:56.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "independent",
+          "outlet": "independent",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Israel’s Netanyahu offers rival rotating premiership to break election deadlock",
+          "description": "Caretaker prime minister willing to let Gadi Eisenkot lead national unity government first",
+          "link": "https://www.independent.co.uk/news/world/middle-east/israel-netanyahu-eisenkot-rotating-premiership-election-deal-b3093367.html",
+          "published": "2026-11-29T07:12:25.000Z",
+          "categories": []
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "2026-11-29-1f87ujt",
+      "topic": "world",
+      "title": "Spain kicks off a year of EU elections with far right advancing",
+      "summary": "Voters across Spain are heading to the polls to decide future of PM Sanchez's government.",
+      "headlineSource": "The Japan Times",
+      "sourceCount": 12,
+      "score": 23.15,
+      "scoreComponents": {
+        "breadth": 11.1,
+        "diversity": 6.4,
+        "wire": 3.2,
+        "freshness": 2.45,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 12,
+        "specialistOutlets": 0,
+        "specialistShare": 0,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "npr",
+          "outlet": "npr",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Spaniards vote in contentious election that could see far-right gains",
+          "description": "Embattled left-wing Prime Minister Pedro Sánchez is fighting for his political survival.",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+          "published": "2026-11-29T09:38:16.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Spaniards vote in general election with PM Sanchez in tight race",
+          "description": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws.",
+          "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do",
+          "published": "2026-11-29T08:04:28.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Why Spain's election is so important",
+          "description": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
+          "link": "https://www.bbc.co.uk/news/videos/cke8905v712no",
+          "published": "2026-11-29T08:41:47.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "🔴 Polls open in election that could see Spain's far right enter government",
+          "description": "",
+          "link": "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers",
+          "published": "2026-11-29T08:16:20.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "cbs",
+          "outlet": "cbs",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Spain's election could bring the far-right to power for 1st time in decades",
+          "description": "For decades, Spain was relatively resistant to the rise of far-right populism seen elsewhere in Europe.",
+          "link": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/",
+          "published": "2026-11-29T08:52:19.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "foxnews",
+          "outlet": "foxnews",
+          "lean": "right",
+          "wire": false,
+          "topicHint": null,
+          "title": "Spain's right eyes election victory to end Socialist PM Sánchez's eight-year rule",
+          "description": "Spain's election could end Pedro Sánchez's eight years of Socialist rule as polls show the People's Party and Vox nearing the 176-seat majority mark.",
+          "link": "https://www.foxnews.com/world/spains-right-eyes-election-victory-end-socialist-pm-sanchezs-eight-year-rule",
+          "published": "2026-11-29T11:11:54.000Z",
+          "categories": [
+            "138bb48d-e74a-58b1-81ac-ff34bc6cc71e",
+            "fnc",
+            "Fox News",
+            "fox-news/world/world-regions/spain",
+            "fox-news/politics/elections",
+            "fox-news/topic/the-european-union",
+            "fox-news/us/immigration",
+            "fox-news/world",
+            "article"
+          ]
+        },
+        {
+          "sourceId": "aljazeera",
+          "outlet": "aljazeera",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Spain elections live: Sanchez, Feijoo in PM race; far right Vox eyes gains",
+          "description": "Voters across Spain are heading to the polls to decide future of PM Sanchez's government.",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election?traffic_source=rss",
+          "published": "2026-11-29T09:40:55.000Z",
+          "categories": [
+            "News"
+          ]
+        },
+        {
+          "sourceId": "dw",
+          "outlet": "dw",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Spain goes to the polls as right-wing bloc eyes victory",
+          "description": "Spaniards are heading to the polls after housing protests and rail disasters have put the EU's fourth-largest economy in focus. The results could bring an end to Pedro Sanchez's center-left leadership.",
+          "link": "https://www.dw.com/en/spain-goes-to-the-polls-as-right-wing-bloc-eyes-victory/live-80088854?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-11-29T07:59:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Spain goes to polls as Sanchez urges high turnout against far right",
+          "description": "Spaniards began voting Sunday in a closely watched election that looks likely to bring a coalition of conservatives and the country's rising far right to power. But Socialist Prime Minister Pedro Sanchez has said his party's internal polling still gives it a clear pathway to forming government.",
+          "link": "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers",
+          "published": "2026-11-29T06:14:36.000Z",
+          "categories": [
+            "Europe"
+          ]
+        },
+        {
+          "sourceId": "guardian",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Spain voting in election that could put far right in power for first time since Franco",
+          "description": "Socialist PM Pedro Sánchez’s high-stakes gamble could end in defeat to a coalition including the far-right Vox Spaniards are voting in a high-stakes snap general election that could put a far-right party in government for the first time since the country’s return to democracy after the death of Gen Francisco Franco in 1975. Although the next election was not due until summer next year, Spain’s soc",
+          "link": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
+          "published": "2026-11-29T10:34:59.000Z",
+          "categories": [
+            "Spain",
+            "Pedro Sánchez",
+            "The far right",
+            "Europe",
+            "World news"
+          ]
+        },
+        {
+          "sourceId": "nytimes",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
+          "description": "After eight years in power, Pedro Sánchez, Spain’s left-wing prime minister, faces a strong challenge from a conservative and far-right bloc.",
+          "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
+          "published": "2026-11-29T10:30:36.000Z",
+          "categories": [
+            "Spain",
+            "Europe",
+            "Abascal, Santiago",
+            "Feijoo, Alberto Nunez",
+            "Sanchez Perez-Castejon, Pedro (1972-)",
+            "Vox (Spanish Political Party)",
+            "Legislatures and Parliaments",
+            "Elections"
+          ]
+        },
+        {
+          "sourceId": "nytimes",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad",
+          "description": "Prime Minister Pedro Sánchez, a staunch critic of President Trump, faces an uphill task to overcome a right-wing challenge in the national election on Sunday.",
+          "link": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
+          "published": "2026-11-28T05:01:10.000Z",
+          "categories": [
+            "Spain",
+            "Elections",
+            "Politics and Government",
+            "Sanchez Perez-Castejon, Pedro (1972-)",
+            "Abascal, Santiago",
+            "Feijoo, Alberto Nunez",
+            "Europe",
+            "Nationalism (Theory and Philosophy)",
+            "Polls and Public Opinion",
+            "Vox (Spanish Political Party)",
+            "Popular Party (Spain)",
+            "Socialist Party (France)",
+            "Together for Catalonia (Spanish Political Party)"
+          ]
+        },
+        {
+          "sourceId": "cnbc",
+          "outlet": "cnbc",
+          "lean": "center",
+          "wire": false,
+          "topicHint": null,
+          "title": "Voting underway in Spain’s election that could pull Madrid closer to Trump’s Washington",
+          "description": "Spanish voters head to the polls on Sunday for a snap election that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
+          "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+          "published": "2026-11-29T09:49:53.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "aljazeera",
+          "outlet": "aljazeera",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Spain votes in snap election dominated by housing and immigration issues",
+          "description": "Polls open in high-stakes general election that could bring the far right into the national government.",
+          "link": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss",
+          "published": "2026-11-29T08:01:46.000Z",
+          "categories": [
+            "News"
+          ]
+        },
+        {
+          "sourceId": "dw",
+          "outlet": "dw",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "As Spain votes, what could change for Europe?",
+          "description": "Spain votes on Sunday. A loss for Pedro Sanchez and a shift to the right in Madrid could affect how one of the EU's largest countries approaches migration, defense and the war in Gaza.",
+          "link": "https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-11-28T11:24:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Spain votes in snap election: PM Sanchez fights to stay in power",
+          "description": "Antonia Kerringan is live from Madrid.",
+          "link": "https://www.france24.com/en/spain-votes-in-snap-election-pm-sanchez-fights-to-stay-in-power",
+          "published": "2026-11-29T12:21:58.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "straitstimes",
+          "outlet": "straitstimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Spain heads to polls with far right in sight of power",
+          "description": "A possible defeat for Sanchez could bring a far-right party into national government.",
+          "link": "https://www.straitstimes.com/world/europe/spain-heads-to-polls-with-far-right-in-sight-of-power",
+          "published": "2026-11-29T00:07:20.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "japantimes",
+          "outlet": "japantimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Spain kicks off a year of EU elections with far right advancing",
+          "description": "In Madrid, polls show the conservative People's Party is on track to oust the Socialist government of Pedro Sanchez.",
+          "link": "https://www.japantimes.co.jp/news/2026/11/29/world/politics/spain-eu-elections-far-right/",
+          "published": "2026-11-29T09:00:00.000Z",
+          "categories": [
+            "WORLD"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "2026-11-29-1ygzw57",
+      "topic": "world",
+      "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Middle East news",
+      "summary": "The Nov 27 night strike came despite a ceasefire in the war-shattered Palestinian territory.",
+      "headlineSource": "PBS NewsHour",
+      "sourceCount": 8,
+      "score": 19.01,
+      "scoreComponents": {
+        "breadth": 9.51,
+        "diversity": 3.9,
+        "wire": 3.2,
+        "freshness": 2.4,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 8,
+        "specialistOutlets": 0,
+        "specialistShare": 0,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+          "description": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+          "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o",
+          "published": "2026-11-28T10:34:58.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Two staff killed in Israeli attacks in Gaza: MSF demands accountability",
+          "description": "Isabelle Defourny, President of MSF France, is live from Paris.",
+          "link": "https://www.france24.com/en/two-staff-killed-in-israeli-attacks-in-gaza-msf-demands-accountability",
+          "published": "2026-11-29T11:54:58.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Gaza strike kills two Doctors Without Borders staff Israel links to Hamas",
+          "description": "Doctors Without Borders (MSF) voiced outrage on Saturday after an Israeli strike killed two staff members at a clinic in Gaza, while the Israeli military said the pair were Hamas \"terrorists\". The Friday night strike in Gaza City drew swift condemnation from the head of the UN's World Health Organization and came despite a ceasefire in the war-shattered Palestinian territory.",
+          "link": "https://www.france24.com/en/gaza-strike-kills-two-doctors-without-borders-staff-israel-links-to-hamas",
+          "published": "2026-11-28T14:31:26.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "cbs",
+          "outlet": "cbs",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Gaza strike kills 2 MSF guards whom Israel says were Hamas fighters",
+          "description": "The IDF accused the two men killed of being terrorists posing as humanitarian workers.",
+          "link": "https://www.cbsnews.com/news/israel-gaza-msf-doctors-without-borders-strike/",
+          "published": "2026-11-28T20:57:30.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "guardian",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
+          "description": "MSF and head of WHO denounce attack on Gaza City clinic as Israel claims security guards were members of Hamas Israeli forces have bombed a clinic run by Médecins Sans Frontières in Gaza City, killing two of its staff members, the organisation has said. MSF said Israel had directly struck the clinic, despite the fact that its location was known to the Israeli military and that it was well marked w",
+          "link": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
+          "published": "2026-11-28T12:14:49.000Z",
+          "categories": [
+            "Gaza",
+            "Médecins Sans Frontières",
+            "Israel-Gaza war",
+            "Israel",
+            "Middle East and north Africa",
+            "World Health Organization",
+            "Palestine",
+            "World news"
+          ]
+        },
+        {
+          "sourceId": "nytimes",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
+          "description": "The aid group condemned the attack on a medical facility, which Israel said was a targeted strike that killed security guards it called Hamas operatives.",
+          "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
+          "published": "2026-11-28T17:58:43.000Z",
+          "categories": [
+            "Defense and Military Forces",
+            "Israel-Gaza War (2023-)",
+            "Deaths (Fatalities)",
+            "War Crimes, Genocide and Crimes Against Humanity",
+            "Humanitarian Aid",
+            "Doctors Without Borders",
+            "Hamas",
+            "Board of Peace",
+            "Netanyahu, Benjamin",
+            "Gaza Strip",
+            "Israel",
+            "Palestinians"
+          ]
+        },
+        {
+          "sourceId": "straitstimes",
+          "outlet": "straitstimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "UN chief condemns Israeli killing of two Doctors Without Borders staff",
+          "description": "The Nov 27 night strike came despite a ceasefire in the war-shattered Palestinian territory.",
+          "link": "https://www.straitstimes.com/world/middle-east/un-chief-condemns-israeli-killing-of-two-doctors-without-borders-staff",
+          "published": "2026-11-29T04:24:03.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "pbs",
+          "outlet": "pbs",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Middle East news",
+          "description": "An airstrike in the Yemeni capital Sanaa early Saturday wounded at least 15 people, according to the Iran-backed Houthis, and another strike in a Red Sea port city ignited a fire at a power plant.",
+          "link": "https://www.pbs.org/newshour/world/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-and-other-middle-east-news",
+          "published": "2026-11-28T15:53:36.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "independent",
+          "outlet": "independent",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Israeli strike kills two Doctors Without Borders staff at Gaza clinic sparking outrage",
+          "description": "The Israeli military stated on Saturday, without offering evidence, that it had killed two Hamas militants in Gaza City who were working as security guards at an MSF-operated clinic",
+          "link": "https://www.independent.co.uk/news/world/middle-east/doctors-without-borders-gaza-israel-b3093320.html",
+          "published": "2026-11-28T21:43:36.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "independent",
+          "outlet": "independent",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "MSF ‘outraged’ over Israeli strike on Gaza clinic that killed two",
+          "description": "Medical charity says its ‘premises were clearly marked with MSF logos and their location had been communicated to and was known by Israeli military’",
+          "link": "https://www.independent.co.uk/news/world/middle-east/israel-strike-msf-doctors-without-borders-clinic-gaza-b3093134.html",
+          "published": "2026-11-28T13:39:15.000Z",
+          "categories": []
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "2026-11-29-1p4fl3m",
+      "topic": "world",
+      "title": "UK pensions department confirms cyberattack",
+      "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
+      "headlineSource": "Deutsche Welle",
+      "sourceCount": 5,
+      "score": 18.1,
+      "scoreComponents": {
+        "breadth": 7.75,
+        "diversity": 6.4,
+        "wire": 1.6,
+        "freshness": 2.34,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 5,
+        "specialistOutlets": 2,
+        "specialistShare": 0.4,
+        "votes": {
+          "tech": 2,
+          "business": 1,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "dw",
+          "outlet": "dw",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "UK pensions department confirms cyberattack",
+          "description": "The UK has confirmed a cyberattack on its welfare and pension systems, forcing several online services offline. Payments continue as normal, with no evidence so far that personal data was compromised.",
+          "link": "https://www.dw.com/en/uk-pensions-department-confirms-cyberattack/a-80087224?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-11-28T19:16:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "foxnews",
+          "outlet": "foxnews",
+          "lean": "right",
+          "wire": false,
+          "topicHint": null,
+          "title": "British government confirms cyberattack on welfare department, systems pulled offline as precaution",
+          "description": "The Department for Work and Pensions pulled systems offline after a cyberattack, saying there's no evidence personal information was compromised.",
+          "link": "https://www.foxnews.com/world/british-government-confirms-cyberattack-welfare-department-systems-pulled-offline-precaution",
+          "published": "2026-11-29T02:56:12.000Z",
+          "categories": [
+            "251e7821-a5fa-5181-bff6-94b4167c956e",
+            "fnc",
+            "Fox News",
+            "fox-news/tech/topics/cybercrime",
+            "fox-news/tech/topics/security",
+            "fox-news/tech/topics/hackers",
+            "fox-news/world/world-regions/united-kingdom",
+            "fox-news/tech/technologies",
+            "fox-news/world",
+            "fox-news/world",
+            "article"
+          ]
+        },
+        {
+          "sourceId": "cbs",
+          "outlet": "cbs",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Cyberattack hits U.K. work and pensions department, officials say",
+          "description": "The Department for Work and Pensions, the biggest-spending government department, said in a statement it had experienced \"an attempt to gain unauthorized access to our systems.\"",
+          "link": "https://www.cbsnews.com/news/cyberattack-hits-uk-work-and-pensions-department/",
+          "published": "2026-11-28T18:40:16.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "bbc_tech",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": "tech",
+          "title": "Pensions and benefits services still down after 'cyber incident'",
+          "description": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
+          "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o",
+          "published": "2026-11-28T16:01:09.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "guardian",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
+          "description": "Lucy Powell refuses to speculate on whether Russia may be behind attack as millions remain unable to access services Department for Work and Pensions confirms cyber-attack on its systems UK politics live – latest updates Cyber-attacks on UK government departments could become more frequent, a cabinet minister has said, as millions of people remain unable to access online pensions and benefits serv",
+          "link": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
+          "published": "2026-11-29T11:15:05.000Z",
+          "categories": [
+            "Cybercrime",
+            "Data and computer security",
+            "Technology",
+            "Hacking",
+            "UK news",
+            "Labour",
+            "Lucy Powell",
+            "Russia",
+            "Welfare",
+            "Pensions",
+            "Benefits",
+            "Politics",
+            "Society"
+          ]
+        },
+        {
+          "sourceId": "guardian_tech",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": "tech",
+          "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
+          "description": "Lucy Powell refuses to speculate on whether Russia may be behind attack as millions remain unable to access services Department for Work and Pensions confirms cyber-attack on its systems UK politics live – latest updates Cyber-attacks on UK government departments could become more frequent, a cabinet minister has said, as millions of people remain unable to access online pensions and benefits serv",
+          "link": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
+          "published": "2026-11-29T11:15:05.000Z",
+          "categories": [
+            "Cybercrime",
+            "Data and computer security",
+            "Technology",
+            "Hacking",
+            "UK news",
+            "Labour",
+            "Lucy Powell",
+            "Russia",
+            "Welfare",
+            "Pensions",
+            "Benefits",
+            "Politics",
+            "Society"
+          ]
+        },
+        {
+          "sourceId": "guardian_biz",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": "business",
+          "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
+          "description": "Lucy Powell refuses to speculate on whether Russia may be behind attack as millions remain unable to access services Department for Work and Pensions confirms cyber-attack on its systems UK politics live – latest updates Cyber-attacks on UK government departments could become more frequent, a cabinet minister has said, as millions of people remain unable to access online pensions and benefits serv",
+          "link": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
+          "published": "2026-11-29T11:15:05.000Z",
+          "categories": [
+            "Cybercrime",
+            "Data and computer security",
+            "Technology",
+            "Hacking",
+            "UK news",
+            "Labour",
+            "Lucy Powell",
+            "Russia",
+            "Welfare",
+            "Pensions",
+            "Benefits",
+            "Politics",
+            "Society"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "2026-11-29-1l3iea8",
+      "topic": "world",
+      "title": "Pakistan will send troops, support Saudi Arabia after Houthi attacks",
+      "summary": "Announcement comes as Houthi media report Saudi attack on Yemen's Ras Isa port.",
+      "headlineSource": "South China Morning Post",
+      "sourceCount": 10,
+      "score": 17.94,
+      "scoreComponents": {
+        "breadth": 10.38,
+        "diversity": 1.95,
+        "wire": 3.2,
+        "freshness": 2.41,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 10,
+        "specialistOutlets": 0,
+        "specialistShare": 0,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "npr",
+          "outlet": "npr",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+          "description": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels.",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+          "published": "2026-11-29T11:29:44.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "aljazeera",
+          "outlet": "aljazeera",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+          "description": "Announcement comes as Houthi media report Saudi attack on Yemen's Ras Isa port.",
+          "link": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
+          "published": "2026-11-29T10:19:27.000Z",
+          "categories": [
+            "News"
+          ]
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports",
+          "description": "Pakistan deployed troops to allied Saudi Arabia on Saturday, the country's military said in a statement Sunday, as Yemen's Houthis threatened to strike Red Sea ports in response to what they said was Riyadh's attack on a port under their control.",
+          "link": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports",
+          "published": "2026-11-29T10:27:14.000Z",
+          "categories": [
+            "Middle East"
+          ]
+        },
+        {
+          "sourceId": "abc",
+          "outlet": "abc",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+          "description": "Saudi Arabia has been facing mounting pressure after the Iran war erupted.",
+          "link": "https://abcnews.com/International/wireStory/pakistan-send-troops-saudi-arabia-bolster-defenses-houthi-138510541",
+          "published": "2026-11-29T11:16:44.000Z",
+          "categories": [
+            "International"
+          ]
+        },
+        {
+          "sourceId": "nytimes",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
+          "description": "The kingdom has sought support from several allies in its intensifying renewed fight with the Yemeni militia, which Iran backs.",
+          "link": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
+          "published": "2026-11-29T12:02:03.000Z",
+          "categories": [
+            "War and Armed Conflicts",
+            "Houthis",
+            "Pakistan",
+            "Saudi Arabia",
+            "International Relations",
+            "Politics and Government",
+            "Defense and Military Forces",
+            "Treaties",
+            "Yemen"
+          ]
+        },
+        {
+          "sourceId": "straitstimes",
+          "outlet": "straitstimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Pakistan sends troops to bolster Saudi defences as Houthi attacks intensify",
+          "description": "There were no details on how many soldiers will be deployed and how long they will be in Saudi Arabia.",
+          "link": "https://www.straitstimes.com/world/middle-east/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defences-following-houthi-attacks",
+          "published": "2026-11-29T09:48:36.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "straitstimes",
+          "outlet": "straitstimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites",
+          "description": "Nov 28 - Saudi Arabia's air defences intercepted several projectiles fired towards the kingdom on Saturday, including a cruise missile aimed at Riyadh overnight and further attacks targeting the south, the Saudi-led coalition said, as the Iran-aligned Houthis claimed attacks on Riyadh's King Khalid International Airport and energy infrastructure elsewhere.",
+          "link": "https://www.straitstimes.com/world/middle-east/saudi-arabia-intercepts-missiles-as-houthis-claim-attacks-on-riyadh-airport-energy-sites",
+          "published": "2026-11-28T22:47:05.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "euronews",
+          "outlet": "euronews",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Pakistan sends its troops to help defend Saudi Arabia as Houthis ramp up attacks",
+          "description": "Pakistan decides to send its troops to defend Saudi Arabia in a major evolution of the regional security architecture, as Houthis increase pressure on Riyadh with multiple attacks on its key sites.",
+          "link": "https://www.euronews.com/2026/11/29/pakistan-sends-its-troops-to-help-defend-saudi-arabia-as-houthis-ramp-up-attacks",
+          "published": "2026-11-29T11:34:50.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "scmp",
+          "outlet": "scmp",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Pakistan will send troops, support Saudi Arabia after Houthi attacks",
+          "description": "Pakistan’s military announced on Sunday that it will send troops to help strengthen Saudi Arabia’s defences following attacks by Yemen’s Iran-backed Houthi rebels. In a statement, it said the troops would carry out their duties within Saudi territory under existing defence cooperation arrangements. The military did not disclose the number of soldiers, their specific assignments, the duration of th",
+          "link": "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks",
+          "published": "2026-11-29T08:29:19.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "toi",
+          "outlet": "toi",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "After months of holding back, Pakistan moves to honour Saudi defence pact",
+          "description": "",
+          "link": "https://timesofindia.indiatimes.com/world/pakistan/after-months-of-inaction-pakistan-finally-moves-to-honour-saudi-defence-pact/articleshow/136262024.cms",
+          "published": "2026-11-29T07:27:34.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "independent",
+          "outlet": "independent",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Pakistan deploys troops to Saudi Arabia as Houthi attacks escalate",
+          "description": "Islamabad doesn’t disclose number of troops, their specific assignments or duration of deployment",
+          "link": "https://www.independent.co.uk/news/world/middle-east/pakistan-saudi-arabia-defence-pact-houthi-attack-b3093393.html",
+          "published": "2026-11-29T10:53:14.000Z",
+          "categories": []
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "2026-11-29-cotcu7",
+      "topic": "world",
+      "title": "Magnitude 5.0 earthquake, multiple aftershocks rattle Los Angeles",
+      "summary": "Footage circulating on social media showed the quake forced a Delta Airlines plane to abort landing just as it approached the airport.",
+      "headlineSource": "France 24",
+      "sourceCount": 7,
+      "score": 17.74,
+      "scoreComponents": {
+        "breadth": 9,
+        "diversity": 3.9,
+        "wire": 2.4,
+        "freshness": 2.44,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 7,
+        "specialistOutlets": 0,
+        "specialistShare": 0,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Magnitude 5.0 earthquake, multiple aftershocks rattle Los Angeles",
+          "description": "A magnitude 5.0 earthquake struck off the southern California coast on Saturday, rattling windows in the Los Angeles area and forcing an airliner to abort landing at the city's airport.The quake was centered off the coast of Manhattan Beach, a city near Los Angeles, the US Geological Survey reported, and was followed by a series of aftershocks.",
+          "link": "https://www.france24.com/en/magnitude-5-0-earthquake-multiple-aftershocks-rattle-los-angeles",
+          "published": "2026-11-29T12:15:56.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "abc",
+          "outlet": "abc",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "2 earthquakes, aftershocks shake Los Angeles",
+          "description": "Magnitude 5 and 4.6 earthquakes were reported near Manhattan Beach, California, on Saturday.",
+          "link": "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975",
+          "published": "2026-11-29T04:47:42.000Z",
+          "categories": [
+            "US"
+          ]
+        },
+        {
+          "sourceId": "cbs",
+          "outlet": "cbs",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "11/28: CBS Weekend News",
+          "description": "Los Angeles hit by magnitude 5 earthquake; Macy's Thanksgiving Day Parade held after delay.",
+          "link": "https://www.cbsnews.com/video/112826-cbs-weekend-news/",
+          "published": "2026-11-28T23:30:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "guardian",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks",
+          "description": "Fire department goes into earthquake mode and deploys teams from 106 stations to examine buildings for damage A magnitude 5 earthquake hit the area of Manhattan Beach, California, on Saturday morning, according to the United States Geological Survey (USGS), triggering more than 40 aftershocks. The Los Angeles fire department went into earthquake mode, deploying personnel from 106 neighborhood fire",
+          "link": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
+          "published": "2026-11-29T00:12:00.000Z",
+          "categories": [
+            "California",
+            "Earthquakes",
+            "Los Angeles",
+            "West Coast",
+            "US news"
+          ]
+        },
+        {
+          "sourceId": "straitstimes",
+          "outlet": "straitstimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Earthquake, multiple aftershocks rattle Los Angeles",
+          "description": "Footage circulating on social media showed the quake forced a Delta Airlines plane to abort landing just as it approached the airport.",
+          "link": "https://www.straitstimes.com/world/united-states/earthquake-multiple-aftershocks-rattle-los-angeles",
+          "published": "2026-11-28T21:46:25.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "japantimes",
+          "outlet": "japantimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Earthquake and multiple aftershocks rattle Los Angeles",
+          "description": "The quake triggered car alarms, shattered windows at the airport and sent smoke billowing from a refinery as automated safety procedures activated.",
+          "link": "https://www.japantimes.co.jp/news/2026/11/29/world/earthquake-aftershocks-los-angeles/",
+          "published": "2026-11-28T23:18:00.000Z",
+          "categories": [
+            "WORLD"
+          ]
+        },
+        {
+          "sourceId": "independent",
+          "outlet": "independent",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Los Angeles shaken by a 4.7-magnitude earthquake",
+          "description": "The quake lasted for around 30 seconds",
+          "link": "https://www.independent.co.uk/news/world/americas/earthquake-los-angeles-manhattan-beach-b3093275.html",
+          "published": "2026-11-28T23:08:18.000Z",
+          "categories": []
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "2026-11-29-vtm92d",
+      "topic": "world",
+      "title": "Beach Boys co-founder Mike Love dies",
+      "summary": "The forever voice and face of the Beach Boys, Mike Love, died at 85.",
+      "headlineSource": "NPR",
+      "sourceCount": 6,
+      "score": 16.05,
+      "scoreComponents": {
+        "breadth": 8.42,
+        "diversity": 1.95,
+        "wire": 3.2,
+        "freshness": 2.48,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 6,
+        "specialistOutlets": 0,
+        "specialistShare": 0,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "npr",
+          "outlet": "npr",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Beach Boys co-founder Mike Love dies",
+          "description": "Love sang lead vocals on songs like \"Surfin' U.S.A.\" and \"California Girls\" for the Beach Boys. He was 85.",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit",
+          "published": "2026-11-29T06:29:30.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "dw",
+          "outlet": "dw",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Mike Love, Beach Boys co-founder, has died aged 85",
+          "description": "The Beach Boys were known for hits such as \"Surfin' USA\" and \"California Girls,\" among many others. Love had called off several shows this year.",
+          "link": "https://www.dw.com/en/mike-love-beach-boys-co-founder-has-died-aged-85/a-80089029?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-11-29T06:06:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Beach Boys frontman and co-founder Mike Love dies at 85",
+          "description": "Longtime Beach Boys frontman Mike Love died on Saturday at the age of 85, his publicist said in a statement. No cause of death has yet been given.",
+          "link": "https://www.france24.com/en/americas/20261129-beach-boy-frontman-and-co-founder-mike-love-dies-at-85",
+          "published": "2026-11-29T06:55:54.000Z",
+          "categories": [
+            "Americas"
+          ]
+        },
+        {
+          "sourceId": "abc",
+          "outlet": "abc",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Mike Love, founding member of The Beach Boys, dies at 85",
+          "description": "Mike Love, who co-founded The Beach Boys in 1961, helping define an iconic 60s California pop sound and writing some of the group's most iconic hits, has died.",
+          "link": "https://abcnews.com/GMA/Culture/mike-love-founding-member-beach-boys-dies-85/story?id=137717877",
+          "published": "2026-11-29T12:45:43.000Z",
+          "categories": [
+            "GMA"
+          ]
+        },
+        {
+          "sourceId": "euronews",
+          "outlet": "euronews",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Beach Boys co-founder and lead singer on 'Surfin USA' and other hits, Mike Love dies at 85",
+          "description": "The forever voice and face of the Beach Boys, Mike Love, died at 85.",
+          "link": "https://www.euronews.com/2026/11/29/beach-boys-co-founder-and-lead-singer-on-surfin-usa-mike-love-dies-at-85",
+          "published": "2026-11-29T08:10:55.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "scmp",
+          "outlet": "scmp",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "US musician and Beach Boys co-founder Mike Love dies at 85",
+          "description": "Mike Love, a founding member of the Beach Boys who co-wrote and sang lead on such classics as “Surfin’ USA” and “California Girls” and was the group’s long-time frontman on stage, has died. He was 85. Love, who had called off numerous Beach Boys shows this year, died on Saturday, his publicist Katie Altman said in a statement. No cause of death was given. “With great respect, I share that Mike Lov",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3376173/us-musician-and-beach-boys-co-founder-mike-love-dies-85",
+          "published": "2026-11-29T07:07:32.000Z",
+          "categories": []
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "2026-11-29-wz9n5r",
+      "topic": "world",
+      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+      "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
+      "headlineSource": "BBC News",
+      "sourceCount": 5,
+      "score": 15.75,
+      "scoreComponents": {
+        "breadth": 7.75,
+        "diversity": 3.9,
+        "wire": 2.4,
+        "freshness": 1.69,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 5,
+        "specialistOutlets": 0,
+        "specialistShare": 0,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+          "description": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
+          "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo",
+          "published": "2026-11-29T02:17:31.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "guardian",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": null,
+          "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
+          "description": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing Taiwan’s ruling party secured its best result in a decade in Saturday’s local elections, doubling the number of constituencies it controls, in an outcome expected to anger Beijing. The Democratic Progressive party (DPP) won 10 of Taiwan’s 22 mayoral and county magistrate races, up from five in its disas",
+          "link": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+          "published": "2026-11-29T01:41:18.000Z",
+          "categories": [
+            "Taiwan",
+            "World news",
+            "Asia Pacific",
+            "China"
+          ]
+        },
+        {
+          "sourceId": "nytimes",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
+          "description": "The result in the capital was part of broader local elections and will probably bring a sigh of relief in China, which claims the island as its territory.",
+          "link": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
+          "published": "2026-11-28T15:39:19.000Z",
+          "categories": [
+            "Taiwan",
+            "Taipei (Taiwan)",
+            "Chinese Nationalist Party (Taiwan)",
+            "Democratic Progressive Party (Taiwan)",
+            "China",
+            "Elections"
+          ]
+        },
+        {
+          "sourceId": "scmp",
+          "outlet": "scmp",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Taiwan’s local election results won’t change cross-strait course, Beijing says",
+          "description": "Shifts in Taiwan’s political landscape will not alter the trajectory of cross-strait relations or stop the trend towards reunification, Beijing said in response to the island’s local elections. In the races on Saturday, the mainland-friendly Kuomintang (KMT) lost four city and county seats from its pre-election tally, winning just 11, while the independence-leaning Democratic Progressive Party gai",
+          "link": "https://www.scmp.com/news/china/politics/article/3376162/taiwans-local-election-results-wont-change-cross-strait-course-beijing-says",
+          "published": "2026-11-29T02:48:20.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "scmp",
+          "outlet": "scmp",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Will the KMT’s setbacks in Taiwan’s local elections affect its chances in 2028?",
+          "description": "Despite its high-profile win in Taipei, the KMT’s setbacks in Taiwan’s local elections – including an unexpected defeat in the central bellwether of Taichung – have sounded alarms throughout the opposition camp, raising fresh questions about its momentum heading into 2028’s leadership contest, according to analysts. The Kuomintang won just 11 of Taiwan’s 22 city and county races on Saturday – down",
+          "link": "https://www.scmp.com/news/china/politics/article/3376160/will-kmts-setbacks-taiwans-local-elections-affect-its-chances-2028",
+          "published": "2026-11-29T01:08:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "pbs",
+          "outlet": "pbs",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Taiwan's opposition keeps control of Taipei in local elections closely watched by China",
+          "description": "The capital has traditionally been a stronghold of the opposition Nationalist Party, also known as the Kuomintang or KMT, which favors closer ties with China, whose government claims Taiwan as its territory and has not ruled out force to annex it.",
+          "link": "https://www.pbs.org/newshour/world/taiwans-opposition-keeps-control-of-taipei-in-local-elections-closely-watched-by-china",
+          "published": "2026-11-28T18:47:18.000Z",
+          "categories": []
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "2026-11-28-2o48f8",
+      "topic": "world",
+      "title": "Argentina's bid to stop Falklands oil drilling rejected",
+      "summary": "Argentina vowed to continue its efforts to stop the British-Israeli oil project off the coast of the Falkland Islands after an international court rejected its request for a temporary block.",
+      "headlineSource": "BBC News",
+      "sourceCount": 6,
+      "score": 15.13,
+      "scoreComponents": {
+        "breadth": 8.42,
+        "diversity": 3.9,
+        "wire": 1.6,
+        "freshness": 1.21,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 6,
+        "specialistOutlets": 1,
+        "specialistShare": 0.17,
+        "votes": {
+          "tech": 0,
+          "business": 1,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Argentina's bid to stop Falklands oil drilling rejected",
+          "description": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+          "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno",
+          "published": "2026-11-28T18:01:05.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "dw",
+          "outlet": "dw",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Argentina loses bid to stop Falklands oil project, vows to continue",
+          "description": "Argentina vowed to continue its efforts to stop the British-Israeli oil project off the coast of the Falkland Islands after an international court rejected its request for a temporary block.",
+          "link": "https://www.dw.com/en/argentina-loses-bid-to-stop-falklands-oil-project-vows-to-continue/a-80086936?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-11-28T17:28:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "cbs",
+          "outlet": "cbs",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Argentina's bid to halt oil drilling off Falkland Islands rejected",
+          "description": "The International Tribunal for the Law of the Sea voted against Argentina's request to halt drilling at an offshore oil project in Falkland Islands waters.",
+          "link": "https://www.cbsnews.com/news/argentina-united-kingdom-falkland-islands-oil-drilling-international-court/",
+          "published": "2026-11-28T16:26:17.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "guardian",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Argentina fails to block oil drilling off Falkland Islands",
+          "description": "UK government calls on Buenos Aires to end ‘economic pressure’ on islands after international tribunal’s ruling The UK has called on Argentina to stop its economic warfare on the Falkland islands after Buenos Aires failed in a legal attempt to terminate an offshore oil project vital to the future of the British overseas territory. An application by the South American country for suspension of the ",
+          "link": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
+          "published": "2026-11-28T13:22:10.000Z",
+          "categories": [
+            "Falkland Islands",
+            "Argentina",
+            "Americas",
+            "Oil and gas companies",
+            "World news",
+            "Oil",
+            "Law",
+            "Foreign policy",
+            "Ed Miliband",
+            "UK news",
+            "Politics"
+          ]
+        },
+        {
+          "sourceId": "nytimes",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Argentina Ramps Up Its Claim to the Falklands. Here’s What to Know.",
+          "description": "President Javier Milei of Argentina has taken aim at an oil project planned near the British territory. President Trump has said he is reviewing U.S. neutrality on the dispute.",
+          "link": "https://www.nytimes.com/article/falkland-islands-trump-uk-argentina-malvinas.html",
+          "published": "2026-11-28T15:45:00.000Z",
+          "categories": [
+            "Falkland Islands",
+            "Politics and Government",
+            "International Relations",
+            "United States International Relations",
+            "Argentina",
+            "Great Britain",
+            "Trump, Donald J",
+            "Milei, Javier",
+            "Territorial Disputes",
+            "internal-eafs"
+          ]
+        },
+        {
+          "sourceId": "independent",
+          "outlet": "independent",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Argentina fails in bid to block UK-led oil drilling off Falkland Islands",
+          "description": "UK says Argentina has ‘failed in its attempt’ to stop islanders making their own decisions",
+          "link": "https://www.independent.co.uk/news/world/americas/falkland-islands-oil-drilling-argentina-b3093182.html",
+          "published": "2026-11-28T16:03:13.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "guardian_biz",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": "business",
+          "title": "Argentina fails to block oil drilling off Falkland Islands",
+          "description": "UK government calls on Buenos Aires to end ‘economic pressure’ on islands after international tribunal’s ruling The UK has called on Argentina to stop its economic warfare on the Falkland islands after Buenos Aires failed in a legal attempt to terminate an offshore oil project vital to the future of the British overseas territory. An application by the South American country for suspension of the ",
+          "link": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
+          "published": "2026-11-28T13:22:10.000Z",
+          "categories": [
+            "Falkland Islands",
+            "Argentina",
+            "Americas",
+            "Oil and gas companies",
+            "World news",
+            "Oil",
+            "Law",
+            "Foreign policy",
+            "Ed Miliband",
+            "UK news",
+            "Politics"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "2026-11-29-kiojgl",
+      "topic": "business",
+      "title": "Ukraine's expertise comes in handy for international drone alliances",
+      "summary": "Ukrainian expertise merged with Europe's financial and industrial clout: Germany and other countries are expanding drone partnerships with Ukraine and reshaping Europe's defense industry in the process.",
+      "headlineSource": "Deutsche Welle",
+      "sourceCount": 4,
+      "score": 14.1,
+      "scoreComponents": {
+        "breadth": 6.97,
+        "diversity": 3.9,
+        "wire": 0.8,
+        "freshness": 2.43,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "business",
+        "coverageTopic": "business",
+        "reconciled": null,
+        "outlets": 4,
+        "specialistOutlets": 2,
+        "specialistShare": 0.5,
+        "votes": {
+          "tech": 0,
+          "business": 2,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "dw",
+          "outlet": "dw",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Ukraine's expertise comes in handy for international drone alliances",
+          "description": "Ukrainian expertise merged with Europe's financial and industrial clout: Germany and other countries are expanding drone partnerships with Ukraine and reshaping Europe's defense industry in the process.",
+          "link": "https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-11-28T12:52:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "cbs",
+          "outlet": "cbs",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "At least 10 killed across Ukraine; Russia downs over 1,200 drones overnight",
+          "description": "Russia said it shot down 1,246 Ukrainian drones overnight — one of the highest numbers reported since the start of the war.",
+          "link": "https://www.cbsnews.com/news/russia-ukraine-war-deaths-drones-near-record/",
+          "published": "2026-11-29T02:07:51.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "guardian_biz",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": "business",
+          "title": "‘You’re constantly on alert’: keeping Ukraine’s trains running under threat of drone attacks",
+          "description": "As crucial infrastructure becomes Russia’s main target, railway staff and passengers get used to constant evacuations Just after midnight, Anastasiia Krasnokutska was hiding in a forest staring up at the sky in horror. Russian Shahed drones were circling over the train that she and hundreds of other passengers had just fled. As she hid behind a tree, the 26-year-old could hear the explosions of an",
+          "link": "https://www.theguardian.com/world/2026/nov/29/keeping-ukraine-trains-running-threat-drone-attacks",
+          "published": "2026-11-29T06:00:04.000Z",
+          "categories": [
+            "Ukraine",
+            "Rail transport",
+            "Europe"
+          ]
+        },
+        {
+          "sourceId": "businessinsider",
+          "outlet": "businessinsider",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": "business",
+          "title": "A key Ukrainian naval drone maker expects navies worldwide to swell with cheap, AI-powered vessels",
+          "description": "Ukraine's naval drones have struck Russian warships, aircraft, and defenses, as NATO allies move toward fleets combining crewed and uncrewed vessels.",
+          "link": "https://www.businessinsider.com/ukraine-naval-drone-maker-predicts-navies-swell-cheap-ai-vessels-2026-11",
+          "published": "2026-11-29T12:13:01.000Z",
+          "categories": []
+        }
+      ]
+    }
+  ]
+}
