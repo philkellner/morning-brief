@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "edition": "2026-11-29",
-  "generatedAt": "2026-11-29T12:56:30.274Z",
+  "edition": "2026-11-30",
+  "generatedAt": "2026-11-30T14:53:56.055Z",
   "timezone": "America/Chicago",
   "storyCount": 10,
   "method": {
@@ -12,162 +12,32 @@
   },
   "feeds": {
     "attempted": 63,
-    "succeeded": 62,
-    "failed": [
-      {
-        "id": "newsweek",
-        "error": "HTTP 404"
-      }
-    ]
+    "succeeded": 63,
+    "failed": []
   },
   "stories": [
     {
       "rank": 1,
-      "id": "2026-11-29-1vtlm7v",
+      "id": "2026-11-30-pdtulr",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Eisenkot, Netanyahu hold talks as coalition deadline nears",
-      "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government.",
-      "url": "https://www.straitstimes.com/world/middle-east/eisenkot-netanyahu-hold-talks-as-coalition-deadline-nears",
-      "headlineSource": "The Straits Times",
-      "summarySource": "BBC News",
-      "publishedAt": "2026-11-29T12:51:56.000Z",
-      "sourceCount": 14,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 7,
-      "score": 23.81,
-      "scoreComponents": {
-        "breadth": 11.72,
-        "diversity": 6.4,
-        "wire": 3.2,
-        "freshness": 2.49,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
-          "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo"
-        },
-        {
-          "source": "Bloomberg",
-          "sourceId": "bloomberg",
-          "lean": "center",
-          "title": "Eisenkot and Netanyahu Hold Talks as Coalition Deadline Nears",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-29/eisenkot-and-netanyahu-hold-talks-as-coalition-deadline-nears"
-        },
-        {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "Israel: Netanyahu, Eisenkot to meet for coalition talks after rotating premiership offer",
-          "url": "https://www.dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "Euronews",
-          "sourceId": "euronews",
-          "lean": "center",
-          "title": "Netanyahu and Eisenkot agree to meet for coalition talks on Sunday",
-          "url": "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government"
-        },
-        {
-          "source": "Fox News",
-          "sourceId": "foxnews",
-          "lean": "right",
-          "title": "Netanyahu offers to temporarily relinquish power in proposed unity government deal",
-          "url": "https://www.foxnews.com/world/netanyahu-offers-power-sharing-unity-government-eisenkot"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "🔴 Israel's Eisenkot ends Netanyahu talks without deal, leaves door open for Likud to join govt",
-          "url": "https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks"
-        },
-        {
-          "source": "NBC News",
-          "sourceId": "nbc",
-          "lean": "center-left",
-          "title": "Israel’s Netanyahu and Eisenkot hold talks in push for a unity government to break deadlock",
-          "url": "https://www.nbcnews.com/world/israel/israels-netanyahu-eisenkot-hold-talks-push-unity-government-break-dead-rcna611753"
-        },
-        {
-          "source": "NPR",
-          "sourceId": "npr",
-          "lean": "center-left",
-          "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
-          "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government"
-        },
-        {
-          "source": "Sky News",
-          "sourceId": "skynews",
-          "lean": "center",
-          "title": "Netanyahu holds talks with rival after offer to relinquish power temporarily",
-          "url": "https://news.sky.com/story/netanyahu-offers-to-step-down-and-let-eisenkot-rule-first-13617758"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
-          "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Israel’s Netanyahu offers rival rotating premiership to break election deadlock",
-          "url": "https://www.independent.co.uk/news/world/middle-east/israel-netanyahu-eisenkot-rotating-premiership-election-deal-b3093367.html"
-        },
-        {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
-          "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "Eisenkot, Netanyahu hold talks as coalition deadline nears",
-          "url": "https://www.straitstimes.com/world/middle-east/eisenkot-netanyahu-hold-talks-as-coalition-deadline-nears"
-        },
-        {
-          "source": "Times of India",
-          "sourceId": "toi",
-          "lean": "center",
-          "title": "Netanyahu, Eisenkot to meet at IDF HQ amid dispute over power-sharing terms",
-          "url": "https://timesofindia.indiatimes.com/world/middle-east/netanyahu-eisenkot-to-meet-at-idf-hq-amid-dispute-over-power-sharing-terms/articleshow/136262570.cms"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "id": "2026-11-29-1f87ujt",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Spain kicks off a year of EU elections with far right advancing",
-      "summary": "Voters across Spain are heading to the polls to decide future of PM Sanchez's government.",
-      "url": "https://www.japantimes.co.jp/news/2026/11/29/world/politics/spain-eu-elections-far-right/",
-      "headlineSource": "The Japan Times",
-      "summarySource": "Al Jazeera",
-      "publishedAt": "2026-11-29T12:21:58.000Z",
+      "title": "Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement",
+      "summary": "The political rivals met for inconclusive talks after incumbent PM Netanyahu offered a power-sharing agreement. It was quickly met with skepticism by Eisenkot's bloc, which is still trying to form a government.",
+      "url": "https://www.pbs.org/newshour/world/israels-netanyahu-and-eisenkot-met-to-discuss-forming-national-unity-government",
+      "headlineSource": "PBS NewsHour",
+      "summarySource": "Deutsche Welle",
+      "publishedAt": "2026-11-30T13:59:17.000Z",
       "sourceCount": 12,
       "leanCount": 4,
       "leanSpread": 1,
       "wireCount": 7,
-      "score": 23.15,
+      "score": 23.12,
       "scoreComponents": {
         "breadth": 11.1,
         "diversity": 6.4,
         "wire": 3.2,
-        "freshness": 2.45,
+        "freshness": 2.41,
         "softPenalty": 0
       },
       "coverage": [
@@ -175,255 +45,588 @@
           "source": "Al Jazeera",
           "sourceId": "aljazeera",
           "lean": "center-left",
-          "title": "Spain elections live: Sanchez, Feijoo in PM race; far right Vox eyes gains",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election?traffic_source=rss"
-        },
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "Spaniards vote in general election with PM Sanchez in tight race",
-          "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do"
+          "title": "How Israel’s rotating PM plan might work, as Netanyahu courts Eisenkot",
+          "url": "https://www.aljazeera.com/news/2026/11/30/how-israels-rotating-pm-plan-might-work-as-netanyahu-courts-eisenkot?traffic_source=rss"
         },
         {
           "source": "CBS News",
           "sourceId": "cbs",
           "lean": "center-left",
-          "title": "Spain's election could bring the far-right to power for 1st time in decades",
-          "url": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/"
-        },
-        {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "Voting underway in Spain’s election that could pull Madrid closer to Trump’s Washington",
-          "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html"
+          "title": "Israel's Netanyahu meets opposition leader to discuss unity government",
+          "url": "https://www.cbsnews.com/news/israel-netanyahu-meets-opposition-leader-discuss-forming-unity-government/"
         },
         {
           "source": "Deutsche Welle",
           "sourceId": "dw",
           "lean": "center",
-          "title": "Spain goes to the polls as right-wing bloc eyes victory",
-          "url": "https://www.dw.com/en/spain-goes-to-the-polls-as-right-wing-bloc-eyes-victory/live-80088854?maca=en-rss-en-all-1573-rdf"
+          "title": "Israel: Eisenkot, Netanyahu hold 'unity government' talks",
+          "url": "https://www.dw.com/en/israel-eisenkot-netanyahu-hold-unity-government-talks/a-80090741?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Netanyahu-Eisenkot meeting ends without deal on formation of new government",
+          "url": "https://www.euronews.com/2026/11/29/netanyahu-eisenkot-meeting-ends-without-deal-on-formation-of-new-government"
         },
         {
           "source": "Fox News",
           "sourceId": "foxnews",
           "lean": "right",
-          "title": "Spain's right eyes election victory to end Socialist PM Sánchez's eight-year rule",
-          "url": "https://www.foxnews.com/world/spains-right-eyes-election-victory-end-socialist-pm-sanchezs-eight-year-rule"
+          "title": "Netanyahu's push for unity government collapses in Israel",
+          "url": "https://www.foxnews.com/world/netanyahu-push-unity-government-collapses-israel"
         },
         {
           "source": "France 24",
           "sourceId": "france24",
           "lean": "center",
-          "title": "🔴 Polls open in election that could see Spain's far right enter government",
-          "url": "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers"
+          "title": "Israel's Eisenkot, Netanyahu find no agreement at coalition talks",
+          "url": "https://www.france24.com/en/video/20261130-israel-s-eisenkot-netanyahu-find-no-agreement-at-coalition-talks"
         },
         {
-          "source": "NPR",
-          "sourceId": "npr",
+          "source": "NBC News",
+          "sourceId": "nbc",
           "lean": "center-left",
-          "title": "Spaniards vote in contentious election that could see far-right gains",
-          "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Spain voting in election that could put far right in power for first time since Franco",
-          "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco"
-        },
-        {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "Spain kicks off a year of EU elections with far right advancing",
-          "url": "https://www.japantimes.co.jp/news/2026/11/29/world/politics/spain-eu-elections-far-right/"
-        },
-        {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
-          "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "Spain heads to polls with far right in sight of power",
-          "url": "https://www.straitstimes.com/world/europe/spain-heads-to-polls-with-far-right-in-sight-of-power"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "id": "2026-11-29-1ygzw57",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Middle East news",
-      "summary": "The Nov 27 night strike came despite a ceasefire in the war-shattered Palestinian territory.",
-      "url": "https://www.pbs.org/newshour/world/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-and-other-middle-east-news",
-      "headlineSource": "PBS NewsHour",
-      "summarySource": "The Straits Times",
-      "publishedAt": "2026-11-29T11:54:58.000Z",
-      "sourceCount": 8,
-      "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 4,
-      "score": 19.01,
-      "scoreComponents": {
-        "breadth": 9.51,
-        "diversity": 3.9,
-        "wire": 3.2,
-        "freshness": 2.4,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-          "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o"
-        },
-        {
-          "source": "CBS News",
-          "sourceId": "cbs",
-          "lean": "center-left",
-          "title": "Gaza strike kills 2 MSF guards whom Israel says were Hamas fighters",
-          "url": "https://www.cbsnews.com/news/israel-gaza-msf-doctors-without-borders-strike/"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "Two staff killed in Israeli attacks in Gaza: MSF demands accountability",
-          "url": "https://www.france24.com/en/two-staff-killed-in-israeli-attacks-in-gaza-msf-demands-accountability"
+          "title": "Israel’s Netanyahu and Eisenkot hold talks on a unity government as postelection deadlock continues",
+          "url": "https://www.nbcnews.com/world/israel/israels-netanyahu-eisenkot-hold-talks-push-unity-government-break-dead-rcna611753"
         },
         {
           "source": "PBS NewsHour",
           "sourceId": "pbs",
           "lean": "center-left",
-          "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Middle East news",
-          "url": "https://www.pbs.org/newshour/world/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-and-other-middle-east-news"
+          "title": "Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement",
+          "url": "https://www.pbs.org/newshour/world/israels-netanyahu-and-eisenkot-met-to-discuss-forming-national-unity-government"
         },
         {
           "source": "The Guardian",
           "sourceId": "guardian",
           "lean": "left",
-          "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
-          "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Israeli strike kills two Doctors Without Borders staff at Gaza clinic sparking outrage",
-          "url": "https://www.independent.co.uk/news/world/middle-east/doctors-without-borders-gaza-israel-b3093320.html"
+          "title": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
+          "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot"
         },
         {
           "source": "The New York Times",
           "sourceId": "nytimes",
           "lean": "center-left",
-          "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
-          "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html"
+          "title": "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
+          "url": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html"
         },
         {
           "source": "The Straits Times",
           "sourceId": "straitstimes",
           "lean": "center",
-          "title": "UN chief condemns Israeli killing of two Doctors Without Borders staff",
-          "url": "https://www.straitstimes.com/world/middle-east/un-chief-condemns-israeli-killing-of-two-doctors-without-borders-staff"
+          "title": "Explainer-Is Israel's Eisenkot close to forming a government?",
+          "url": "https://www.straitstimes.com/world/middle-east/explainer-is-israels-eisenkot-close-to-forming-a-government"
+        },
+        {
+          "source": "Times of India",
+          "sourceId": "toi",
+          "lean": "center",
+          "title": "Israel's post-poll deadlock: Can Eisenkot unite rivals to oust Netanyahu?",
+          "url": "https://timesofindia.indiatimes.com/world/middle-east/israels-post-poll-deadlock-can-eisenkot-unite-rivals-to-oust-netanyahu/articleshow/136296092.cms"
         }
       ]
     },
     {
-      "rank": 4,
-      "id": "2026-11-29-1p4fl3m",
+      "rank": 2,
+      "id": "2026-11-30-ixo3vs",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "UK pensions department confirms cyberattack",
-      "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
-      "url": "https://www.dw.com/en/uk-pensions-department-confirms-cyberattack/a-80087224?maca=en-rss-en-all-1573-rdf",
-      "headlineSource": "Deutsche Welle",
-      "summarySource": "BBC Technology",
-      "publishedAt": "2026-11-29T11:15:05.000Z",
-      "sourceCount": 5,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 2,
-      "score": 18.1,
+      "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
+      "summary": "Alberto Núñez Feijóo will become Spain's next prime minister as long as PP and Vox can agree, as is widely expected, to form a coalition when the new parliament meets next month. The result must be upheld by the new Parliament.",
+      "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
+      "headlineSource": "NPR",
+      "summarySource": "PBS NewsHour",
+      "publishedAt": "2026-11-30T14:00:16.000Z",
+      "sourceCount": 13,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 8,
+      "score": 21.49,
       "scoreComponents": {
-        "breadth": 7.75,
-        "diversity": 6.4,
-        "wire": 1.6,
-        "freshness": 2.34,
+        "breadth": 11.42,
+        "diversity": 4.45,
+        "wire": 3.2,
+        "freshness": 2.42,
         "softPenalty": 0
       },
       "coverage": [
         {
-          "source": "BBC Technology",
-          "sourceId": "bbc_tech",
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Trump to Gaza: How will Spain’s right-wing win change its foreign policy?",
+          "url": "https://www.aljazeera.com/news/2026/11/30/trump-to-gaza-how-will-spains-right-wing-win-change-its-foreign-policy?traffic_source=rss"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
           "lean": "center",
-          "title": "Pensions and benefits services still down after 'cyber incident'",
-          "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o"
+          "title": "Spain's right wing heads for power as Sánchez resigns as Socialist Party leader",
+          "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo"
         },
         {
           "source": "CBS News",
           "sourceId": "cbs",
           "lean": "center-left",
-          "title": "Cyberattack hits U.K. work and pensions department, officials say",
-          "url": "https://www.cbsnews.com/news/cyberattack-hits-uk-work-and-pensions-department/"
+          "title": "Conservatives, far-right victorious in Spain's election",
+          "url": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/"
         },
         {
           "source": "Deutsche Welle",
           "sourceId": "dw",
           "lean": "center",
-          "title": "UK pensions department confirms cyberattack",
-          "url": "https://www.dw.com/en/uk-pensions-department-confirms-cyberattack/a-80087224?maca=en-rss-en-all-1573-rdf"
+          "title": "Spain's far-right Vox sees path into government with the conservative People's Party",
+          "url": "https://www.dw.com/en/spain-s-far-right-vox-sees-path-into-government-with-the-conservative-people-s-party/a-80096730?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Spain's conservatives celebrate election gains in Madrid",
+          "url": "https://www.euronews.com/video/2026/11/30/spains-conservatives-celebrate-election-gains-in-madrid"
         },
         {
           "source": "Fox News",
           "sourceId": "foxnews",
           "lean": "right",
-          "title": "British government confirms cyberattack on welfare department, systems pulled offline as precaution",
-          "url": "https://www.foxnews.com/world/british-government-confirms-cyberattack-welfare-department-systems-pulled-offline-precaution"
+          "title": "Trump celebrates as Spanish voters boot longtime Socialist PM Sanchez: 'He deserves to lose'",
+          "url": "https://www.foxnews.com/world/trump-celebrates-spanish-voters-boot-longtime-socialist-pm-sanchez-he-deserves-lose"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "Spain’s election winner: Feijoo, moderate conservative or far-right ally?",
+          "url": "https://www.france24.com/en/video/20261130-spain-s-election-winner-feijoo-moderate-conservative-or-far-right-ally"
+        },
+        {
+          "source": "NBC News",
+          "sourceId": "nbc",
+          "lean": "center-left",
+          "title": "Spain’s right triumphs, cheering Trump and sending shock waves across Europe",
+          "url": "https://www.nbcnews.com/world/spain/spain-election-win-right-trump-europe-pp-vox-sanchez-rcna611928"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Conservative and far-right parties win Spain's national election, defeating Pedro S&aacute;nchez",
+          "url": "https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Pedro Sánchez quits as party leader after bruising loss in Spanish election with far-right eyeing power",
+          "url": "https://www.independent.co.uk/news/world/europe/spain-election-pedro-sanchez-vox-b3093487.html"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Vox Party Gains as Spain Swings Right, Sending Shocks Through Europe",
+          "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "The left’s defeat in the Spain election offers encouraging lessons for right-wing parties across Europe",
+          "url": "https://www.straitstimes.com/world/the-lefts-defeat-in-the-spain-election-offers-encouraging-lessons-for-right-wing-parties-across"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "2026-11-30-axyu4e",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Duterte on ICC trial over Philippines drug war killings",
+      "summary": "The trial is expected to last for months and extend into 2027, with a verdict unlikely before 2028.",
+      "url": "https://www.euronews.com/2026/11/29/duterte-on-icc-trial-over-philippines-drug-war-killings",
+      "headlineSource": "Euronews",
+      "summarySource": "Al Jazeera",
+      "publishedAt": "2026-11-30T14:05:25.000Z",
+      "sourceCount": 13,
+      "leanCount": 3,
+      "leanSpread": 0.5,
+      "wireCount": 8,
+      "score": 20.95,
+      "scoreComponents": {
+        "breadth": 11.42,
+        "diversity": 3.9,
+        "wire": 3.2,
+        "freshness": 2.42,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Ex-Philippine leader Rodrigo Duterte on ICC trial: What should we expect?",
+          "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-rodrigo-duterte-on-icc-trial-what-should-we-expect?traffic_source=rss"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+          "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "Philippines ex-leader on trial for alleged mass killing of civilians",
+          "url": "https://www.cbsnews.com/news/philippines-rodrigo-duterte-goes-trial-icc-mass-killing/"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Former Philippine President Duterte pleads not guilty at his ICC trial over killings during his war on drugs",
+          "url": "https://www.dw.com/en/former-philippine-president-duterte-pleads-not-guilty-at-his-icc-trial-over-killings-during-his-war-on-drugs/a-80094935?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Duterte on ICC trial over Philippines drug war killings",
+          "url": "https://www.euronews.com/2026/11/29/duterte-on-icc-trial-over-philippines-drug-war-killings"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "Ex-Philippines leader Duterte pleads not guilty at start of ICC trial",
+          "url": "https://www.france24.com/en/video/20261130-ex-philippines-leader-duterte-pleads-not-guilty-at-start-of-icc-trial"
+        },
+        {
+          "source": "Newsweek",
+          "sourceId": "newsweek",
+          "lean": "center",
+          "title": "'The Punisher' Duterte On Trial—Why It Matters For Trump, Xi and Putin",
+          "url": "https://www.newsweek.com/duterte-trial-trump-xi-putin-12778164"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "Can Duterte's 'drug war' trial restore faith in international justice?",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Ex-Philippines President Duterte pleads not guilty to crimes against humanity at ICC",
+          "url": "https://www.pbs.org/newshour/world/ex-philippines-president-duterte-pleads-not-guilty-to-crimes-against-humanity-at-icc"
+        },
+        {
+          "source": "Sky News",
+          "sourceId": "skynews",
+          "lean": "center",
+          "title": "Ex-Philippines president pleads not guilty to crimes against humanity",
+          "url": "https://news.sky.com/story/former-philippines-president-pleads-not-guilty-to-crimes-against-humanity-13618300"
         },
         {
           "source": "The Guardian",
           "sourceId": "guardian",
           "lean": "left",
-          "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
-          "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack"
+          "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
+          "url": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "Ex-Philippines leader Duterte faces blockbuster ICC trial",
+          "url": "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/crime-legal/philippines-duterte-icc-trial/"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Rodrigo Duterte, Former President of Philippines, Pleaded Not Guilty at His I.C.C. Trial. Here’s What to Know.",
+          "url": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "2026-11-30-1q8nh59",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "North Korean leader Kim Jong-un to head to China on state visit",
+      "summary": "North Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping, both countries announced Monday, a trip expected to focus on further expanding their cooperation.",
+      "url": "https://www.euronews.com/2026/11/30/north-korean-leader-kim-jong-un-to-visit-china-on-state-visit",
+      "headlineSource": "Euronews",
+      "summarySource": "NPR",
+      "publishedAt": "2026-11-30T12:22:39.000Z",
+      "sourceCount": 9,
+      "leanCount": 3,
+      "leanSpread": 0.5,
+      "wireCount": 6,
+      "score": 19.33,
+      "scoreComponents": {
+        "breadth": 9.97,
+        "diversity": 3.9,
+        "wire": 3.2,
+        "freshness": 2.27,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Kim Jong Un to visit China, says state media",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
+          "url": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties",
+          "url": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "North Korean leader Kim Jong-un to head to China on state visit",
+          "url": "https://www.euronews.com/2026/11/30/north-korean-leader-kim-jong-un-to-visit-china-on-state-visit"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit"
+        },
+        {
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
+          "lean": "center",
+          "title": "Is North Korean leader Kim Jong-un’s China trip linked to the Xi-Trump summit?",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3376313/north-korean-leader-kim-jong-uns-china-trip-linked-xi-trump-summit"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Xi Jinping invites Kim Jong-un to China for state visit",
+          "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "After shunning Trump, North Korea’s Kim heads to China for Xi meeting",
+          "url": "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/politics/kim-china-trip-xi-meeting/"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "North Korean Leader Kim Jong Un to Visit China",
+          "url": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html"
         }
       ]
     },
     {
       "rank": 5,
-      "id": "2026-11-29-1l3iea8",
+      "id": "2026-11-30-am0u03",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Pakistan will send troops, support Saudi Arabia after Houthi attacks",
-      "summary": "Announcement comes as Houthi media report Saudi attack on Yemen's Ras Isa port.",
-      "url": "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks",
-      "headlineSource": "South China Morning Post",
-      "summarySource": "Al Jazeera",
-      "publishedAt": "2026-11-29T12:02:03.000Z",
-      "sourceCount": 10,
-      "leanCount": 2,
-      "leanSpread": 0.25,
-      "wireCount": 7,
-      "score": 17.94,
+      "title": "Pedro Sanchez quits as Spain’s Socialist Party leader",
+      "summary": "US President Donald Trump welcomed the election setback for Spanish Prime Minister Pedro Sánchez, calling it \"great news\".",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pedro-sanchez-quits-as-spains-socialist-party-leader?traffic_source=rss",
+      "headlineSource": "Al Jazeera",
+      "summarySource": "Euronews",
+      "publishedAt": "2026-11-30T14:49:53.000Z",
+      "sourceCount": 9,
+      "leanCount": 3,
+      "leanSpread": 0.5,
+      "wireCount": 3,
+      "score": 18.76,
       "scoreComponents": {
-        "breadth": 10.38,
-        "diversity": 1.95,
-        "wire": 3.2,
-        "freshness": 2.41,
+        "breadth": 9.97,
+        "diversity": 3.9,
+        "wire": 2.4,
+        "freshness": 2.49,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Pedro Sanchez quits as Spain’s Socialist Party leader",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pedro-sanchez-quits-as-spains-socialist-party-leader?traffic_source=rss"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Sánchez's defeat puts Spain on course for a rightward shift — and a reset with Trump",
+          "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "\"He deserves to lose\": Trump welcomes Sánchez's defeat in Spain",
+          "url": "https://www.euronews.com/2026/11/30/he-deserves-to-lose-trump-welcomes-sanchezs-defeat-in-spain"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "Spanish left ‘utterly distraught’ as far right poised to enter government",
+          "url": "https://www.france24.com/en/video/20261130-spain-s-left-utterly-distraught-as-far-right-set-to-return-to-power"
+        },
+        {
+          "source": "NBC News",
+          "sourceId": "nbc",
+          "lean": "center-left",
+          "title": "Spain’s People Party’s supporters celebrate win over incumbent Socialists",
+          "url": "https://www.nbcnews.com/video/spain-s-people-party-s-supporters-celebrate-win-over-incumbent-socialists-274336837861"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – Europe live",
+          "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news"
+        },
+        {
+          "source": "The Hill",
+          "sourceId": "thehill",
+          "lean": "center",
+          "title": "Trump cheers Pedro Sánchez's loss in Spain national election",
+          "url": "https://thehill.com/policy/international/6247975-donald-trump-pedro-sanchez-spanish-prime-minister-election-loss/"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Trump hails Spain’s swing to the right as he blasts ‘terrible’ Sanchez: ‘He deserved to lose’",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-spain-election-pedro-sanchez-b3093747.html"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Spain’s Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief",
+          "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "2026-11-30-utxvpp",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Powerful Alaska earthquake prompts brief tsunami warning",
+      "summary": "The Bering Sea quake triggered a warning for the Aleutian Islands chain, where several thousand people live.",
+      "url": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o",
+      "headlineSource": "BBC News",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-11-30T14:39:46.000Z",
+      "sourceCount": 5,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 2,
+      "score": 18.23,
+      "scoreComponents": {
+        "breadth": 7.75,
+        "diversity": 6.4,
+        "wire": 1.6,
+        "freshness": 2.48,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Powerful Alaska earthquake prompts brief tsunami warning",
+          "url": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o"
+        },
+        {
+          "source": "New York Post",
+          "sourceId": "nypost",
+          "lean": "right",
+          "title": "Magnitude 7.4 earthquake near Alaska’s Aleutian Islands triggers tsunami warning",
+          "url": "https://nypost.com/2026/11/29/us-news/magnitude-7-5-earthquake-near-alaskas-aleutian-islands-triggers-tsunami-warning/"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Magnitude 7.4 earthquake in Bering Sea prompts tsunami warning in Alaska",
+          "url": "https://www.theguardian.com/us-news/2026/nov/30/alaska-tsunami-warning-earthquake-bering-sea"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Massive 7.4-magnitude earthquake triggers brief tsunami warning near Alaska",
+          "url": "https://www.independent.co.uk/news/world/americas/alaska-earthquake-tsunami-warning-today-latest-news-b3093648.html"
+        },
+        {
+          "source": "Times of India",
+          "sourceId": "toi",
+          "lean": "center",
+          "title": "Watch: Panic spreads as 6.8 magnitude earthquake strikes Mexico",
+          "url": "https://timesofindia.indiatimes.com/world/rest-of-world/watch-panic-spreads-as-6-8-magnitude-earthquake-strikes-mexico/articleshow/136299484.cms"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "2026-11-30-1b4fch4",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Pregnant prisoner captured after escape in New Mexico, officials say",
+      "summary": "Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.",
+      "url": "https://abcnews.com/US/pregnant-prisoner-captured-after-escape-new-mexico-officials/story?id=138525805",
+      "headlineSource": "ABC News",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-11-30T14:39:36.000Z",
+      "sourceCount": 4,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 1,
+      "score": 16.64,
+      "scoreComponents": {
+        "breadth": 6.97,
+        "diversity": 6.4,
+        "wire": 0.8,
+        "freshness": 2.48,
         "softPenalty": 0
       },
       "coverage": [
@@ -431,15 +634,139 @@
           "source": "ABC News",
           "sourceId": "abc",
           "lean": "center-left",
-          "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-          "url": "https://abcnews.com/International/wireStory/pakistan-send-troops-saudi-arabia-bolster-defenses-houthi-138510541"
+          "title": "Pregnant prisoner captured after escape in New Mexico, officials say",
+          "url": "https://abcnews.com/US/pregnant-prisoner-captured-after-escape-new-mexico-officials/story?id=138525805"
         },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo"
+        },
+        {
+          "source": "New York Post",
+          "sourceId": "nypost",
+          "lean": "right",
+          "title": "Pregnant New Mexico fugitive Rebecca Taylor who drove off in corrections vehicle during Whataburger stop arrested after 4 day manhunt",
+          "url": "https://nypost.com/2026/11/30/us-news/pregnant-new-mexico-inmate-rebecca-taylor-who-drove-off-in-corrections-vehicle-during-whataburger-stop-arrested-after-4-day-manhunt/"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Pregnant New Mexico prisoner escaped custody and spent four days on the run before capture",
+          "url": "https://www.theguardian.com/us-news/2026/nov/30/new-mexico-prison-escape"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "2026-11-30-rt1wla",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo",
+      "headlineSource": "BBC News",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-11-30T14:46:35.000Z",
+      "sourceCount": 6,
+      "leanCount": 3,
+      "leanSpread": 0.5,
+      "wireCount": 1,
+      "score": 15.61,
+      "scoreComponents": {
+        "breadth": 8.42,
+        "diversity": 3.9,
+        "wire": 0.8,
+        "freshness": 2.49,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "ABC News",
+          "sourceId": "abc",
+          "lean": "center-left",
+          "title": "House Republican says Trump intervening to get Huang reinstated not appropriate",
+          "url": "https://abcnews.com/Politics/house-republican-trump-intervention-jensen-huang-nvidia-reinstatement/story?id=138512296"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+          "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
+          "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html"
+        },
+        {
+          "source": "Guardian Tech",
+          "sourceId": "guardian_tech",
+          "lean": "left",
+          "title": "Nvidia’s Jensen Huang to face House questioning after affair with alleged Chinese spy",
+          "url": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels"
+        },
+        {
+          "source": "The Hill",
+          "sourceId": "thehill",
+          "lean": "center",
+          "title": "House Republican: Trump's Huang intervention a 'national security risk'",
+          "url": "https://thehill.com/homenews/house/6248055-michael-mccaul-donald-trump-jensen-huang-nvidia-comeback-national-security/"
+        },
+        {
+          "source": "The Verge",
+          "sourceId": "verge",
+          "lean": "center-left",
+          "title": "Six questions Jensen Huang will be grilled on by Congress tomorrow",
+          "url": "https://www.theverge.com/?p=1045815"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "2026-11-30-1gsw4kq",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Pakistan sends its troops to help defend Saudi Arabia as Houthis ramp up attacks",
+      "summary": "Pakistan’s military says it is sending troops to support Saudi Arabia as it continues to be attacked by Yemen’s Houthis.",
+      "url": "https://www.euronews.com/2026/11/29/pakistan-sends-its-troops-to-help-defend-saudi-arabia-as-houthis-ramp-up-attacks",
+      "headlineSource": "Euronews",
+      "summarySource": "Al Jazeera",
+      "publishedAt": "2026-11-30T09:43:01.000Z",
+      "sourceCount": 5,
+      "leanCount": 2,
+      "leanSpread": 0.25,
+      "wireCount": 4,
+      "score": 14.95,
+      "scoreComponents": {
+        "breadth": 7.75,
+        "diversity": 1.95,
+        "wire": 3.2,
+        "freshness": 2.05,
+        "softPenalty": 0
+      },
+      "coverage": [
         {
           "source": "Al Jazeera",
           "sourceId": "aljazeera",
           "lean": "center-left",
-          "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
-          "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss"
+          "title": "Pakistan sends troops to Saudi Arabia to help defend against Houthis",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Pakistan confirms Saudi Arabia troop deployment under defense pact",
+          "url": "https://www.dw.com/en/pakistan-confirms-saudi-arabia-troop-deployment-under-defense-pact/a-80091629?maca=en-rss-en-all-1573-rdf"
         },
         {
           "source": "Euronews",
@@ -449,32 +776,11 @@
           "url": "https://www.euronews.com/2026/11/29/pakistan-sends-its-troops-to-help-defend-saudi-arabia-as-houthis-ramp-up-attacks"
         },
         {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports",
-          "url": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports"
-        },
-        {
-          "source": "NPR",
-          "sourceId": "npr",
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
           "lean": "center-left",
-          "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-          "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks"
-        },
-        {
-          "source": "South China Morning Post",
-          "sourceId": "scmp",
-          "lean": "center",
-          "title": "Pakistan will send troops, support Saudi Arabia after Houthi attacks",
-          "url": "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Pakistan deploys troops to Saudi Arabia as Houthi attacks escalate",
-          "url": "https://www.independent.co.uk/news/world/middle-east/pakistan-saudi-arabia-defence-pact-houthi-attack-b3093393.html"
+          "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks",
+          "url": "https://www.pbs.org/newshour/world/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses-after-houthi-attacks"
         },
         {
           "source": "The New York Times",
@@ -482,351 +788,68 @@
           "lean": "center-left",
           "title": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
           "url": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "Pakistan sends troops to bolster Saudi defences as Houthi attacks intensify",
-          "url": "https://www.straitstimes.com/world/middle-east/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defences-following-houthi-attacks"
-        },
-        {
-          "source": "Times of India",
-          "sourceId": "toi",
-          "lean": "center",
-          "title": "After months of holding back, Pakistan moves to honour Saudi defence pact",
-          "url": "https://timesofindia.indiatimes.com/world/pakistan/after-months-of-inaction-pakistan-finally-moves-to-honour-saudi-defence-pact/articleshow/136262024.cms"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "id": "2026-11-29-cotcu7",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Magnitude 5.0 earthquake, multiple aftershocks rattle Los Angeles",
-      "summary": "Footage circulating on social media showed the quake forced a Delta Airlines plane to abort landing just as it approached the airport.",
-      "url": "https://www.france24.com/en/magnitude-5-0-earthquake-multiple-aftershocks-rattle-los-angeles",
-      "headlineSource": "France 24",
-      "summarySource": "The Straits Times",
-      "publishedAt": "2026-11-29T12:15:56.000Z",
-      "sourceCount": 7,
-      "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 3,
-      "score": 17.74,
-      "scoreComponents": {
-        "breadth": 9,
-        "diversity": 3.9,
-        "wire": 2.4,
-        "freshness": 2.44,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "ABC News",
-          "sourceId": "abc",
-          "lean": "center-left",
-          "title": "2 earthquakes, aftershocks shake Los Angeles",
-          "url": "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975"
-        },
-        {
-          "source": "CBS News",
-          "sourceId": "cbs",
-          "lean": "center-left",
-          "title": "11/28: CBS Weekend News",
-          "url": "https://www.cbsnews.com/video/112826-cbs-weekend-news/"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "Magnitude 5.0 earthquake, multiple aftershocks rattle Los Angeles",
-          "url": "https://www.france24.com/en/magnitude-5-0-earthquake-multiple-aftershocks-rattle-los-angeles"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks",
-          "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Los Angeles shaken by a 4.7-magnitude earthquake",
-          "url": "https://www.independent.co.uk/news/world/americas/earthquake-los-angeles-manhattan-beach-b3093275.html"
-        },
-        {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "Earthquake and multiple aftershocks rattle Los Angeles",
-          "url": "https://www.japantimes.co.jp/news/2026/11/29/world/earthquake-aftershocks-los-angeles/"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "Earthquake, multiple aftershocks rattle Los Angeles",
-          "url": "https://www.straitstimes.com/world/united-states/earthquake-multiple-aftershocks-rattle-los-angeles"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "id": "2026-11-29-vtm92d",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Beach Boys co-founder Mike Love dies",
-      "summary": "The forever voice and face of the Beach Boys, Mike Love, died at 85.",
-      "url": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit",
-      "headlineSource": "NPR",
-      "summarySource": "Euronews",
-      "publishedAt": "2026-11-29T12:45:43.000Z",
-      "sourceCount": 6,
-      "leanCount": 2,
-      "leanSpread": 0.25,
-      "wireCount": 5,
-      "score": 16.05,
-      "scoreComponents": {
-        "breadth": 8.42,
-        "diversity": 1.95,
-        "wire": 3.2,
-        "freshness": 2.48,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "ABC News",
-          "sourceId": "abc",
-          "lean": "center-left",
-          "title": "Mike Love, founding member of The Beach Boys, dies at 85",
-          "url": "https://abcnews.com/GMA/Culture/mike-love-founding-member-beach-boys-dies-85/story?id=137717877"
-        },
-        {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "Mike Love, Beach Boys co-founder, has died aged 85",
-          "url": "https://www.dw.com/en/mike-love-beach-boys-co-founder-has-died-aged-85/a-80089029?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "Euronews",
-          "sourceId": "euronews",
-          "lean": "center",
-          "title": "Beach Boys co-founder and lead singer on 'Surfin USA' and other hits, Mike Love dies at 85",
-          "url": "https://www.euronews.com/2026/11/29/beach-boys-co-founder-and-lead-singer-on-surfin-usa-mike-love-dies-at-85"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "Beach Boys frontman and co-founder Mike Love dies at 85",
-          "url": "https://www.france24.com/en/americas/20261129-beach-boy-frontman-and-co-founder-mike-love-dies-at-85"
-        },
-        {
-          "source": "NPR",
-          "sourceId": "npr",
-          "lean": "center-left",
-          "title": "Beach Boys co-founder Mike Love dies",
-          "url": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit"
-        },
-        {
-          "source": "South China Morning Post",
-          "sourceId": "scmp",
-          "lean": "center",
-          "title": "US musician and Beach Boys co-founder Mike Love dies at 85",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376173/us-musician-and-beach-boys-co-founder-mike-love-dies-85"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "id": "2026-11-29-wz9n5r",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-      "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
-      "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo",
-      "headlineSource": "BBC News",
-      "summarySource": "BBC News",
-      "publishedAt": "2026-11-29T02:48:20.000Z",
-      "sourceCount": 5,
-      "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 3,
-      "score": 15.75,
-      "scoreComponents": {
-        "breadth": 7.75,
-        "diversity": 3.9,
-        "wire": 2.4,
-        "freshness": 1.69,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-          "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "Taiwan's opposition keeps control of Taipei in local elections closely watched by China",
-          "url": "https://www.pbs.org/newshour/world/taiwans-opposition-keeps-control-of-taipei-in-local-elections-closely-watched-by-china"
-        },
-        {
-          "source": "South China Morning Post",
-          "sourceId": "scmp",
-          "lean": "center",
-          "title": "Taiwan’s local election results won’t change cross-strait course, Beijing says",
-          "url": "https://www.scmp.com/news/china/politics/article/3376162/taiwans-local-election-results-wont-change-cross-strait-course-beijing-says"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
-          "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china"
-        },
-        {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
-          "url": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "id": "2026-11-28-2o48f8",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Argentina's bid to stop Falklands oil drilling rejected",
-      "summary": "Argentina vowed to continue its efforts to stop the British-Israeli oil project off the coast of the Falkland Islands after an international court rejected its request for a temporary block.",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno",
-      "headlineSource": "BBC News",
-      "summarySource": "Deutsche Welle",
-      "publishedAt": "2026-11-28T18:01:05.000Z",
-      "sourceCount": 6,
-      "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 2,
-      "score": 15.13,
-      "scoreComponents": {
-        "breadth": 8.42,
-        "diversity": 3.9,
-        "wire": 1.6,
-        "freshness": 1.21,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "Argentina's bid to stop Falklands oil drilling rejected",
-          "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno"
-        },
-        {
-          "source": "CBS News",
-          "sourceId": "cbs",
-          "lean": "center-left",
-          "title": "Argentina's bid to halt oil drilling off Falkland Islands rejected",
-          "url": "https://www.cbsnews.com/news/argentina-united-kingdom-falkland-islands-oil-drilling-international-court/"
-        },
-        {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "Argentina loses bid to stop Falklands oil project, vows to continue",
-          "url": "https://www.dw.com/en/argentina-loses-bid-to-stop-falklands-oil-project-vows-to-continue/a-80086936?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Argentina fails to block oil drilling off Falkland Islands",
-          "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Argentina fails in bid to block UK-led oil drilling off Falkland Islands",
-          "url": "https://www.independent.co.uk/news/world/americas/falkland-islands-oil-drilling-argentina-b3093182.html"
-        },
-        {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "Argentina Ramps Up Its Claim to the Falklands. Here’s What to Know.",
-          "url": "https://www.nytimes.com/article/falkland-islands-trump-uk-argentina-malvinas.html"
         }
       ]
     },
     {
       "rank": 10,
-      "id": "2026-11-29-kiojgl",
-      "topic": "business",
-      "topicLabel": "Business",
-      "topicShort": "BUSINESS",
-      "title": "Ukraine's expertise comes in handy for international drone alliances",
-      "summary": "Ukrainian expertise merged with Europe's financial and industrial clout: Germany and other countries are expanding drone partnerships with Ukraine and reshaping Europe's defense industry in the process.",
-      "url": "https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-all-1573-rdf",
-      "headlineSource": "Deutsche Welle",
-      "summarySource": "Deutsche Welle",
-      "publishedAt": "2026-11-29T12:13:01.000Z",
-      "sourceCount": 4,
-      "leanCount": 3,
-      "leanSpread": 0.5,
+      "id": "2026-11-30-adqh8h",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Israel clears \"initial pilot\" peacekeeping force to enter Gaza",
+      "summary": "Israel insists new force has mandate to disarm Hamas, but experts point to Israel's continued violations of 'ceasefire'.",
+      "url": "https://www.cbsnews.com/news/israel-gaza-trump-peace-deal-initial-pilot-international-peacekeeping-force/",
+      "headlineSource": "CBS News",
+      "summarySource": "Al Jazeera",
+      "publishedAt": "2026-11-30T14:17:37.000Z",
+      "sourceCount": 5,
+      "leanCount": 2,
+      "leanSpread": 0.75,
       "wireCount": 1,
-      "score": 14.1,
+      "score": 14.05,
       "scoreComponents": {
-        "breadth": 6.97,
-        "diversity": 3.9,
+        "breadth": 7.75,
+        "diversity": 3.05,
         "wire": 0.8,
-        "freshness": 2.43,
+        "freshness": 2.44,
         "softPenalty": 0
       },
       "coverage": [
         {
-          "source": "Business Insider",
-          "sourceId": "businessinsider",
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
           "lean": "center-left",
-          "title": "A key Ukrainian naval drone maker expects navies worldwide to swell with cheap, AI-powered vessels",
-          "url": "https://www.businessinsider.com/ukraine-naval-drone-maker-predicts-navies-swell-cheap-ai-vessels-2026-11"
+          "title": "Israel clears ‘stabilisation’ force to enter Gaza: What happens next?",
+          "url": "https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next?traffic_source=rss"
         },
         {
           "source": "CBS News",
           "sourceId": "cbs",
           "lean": "center-left",
-          "title": "At least 10 killed across Ukraine; Russia downs over 1,200 drones overnight",
-          "url": "https://www.cbsnews.com/news/russia-ukraine-war-deaths-drones-near-record/"
+          "title": "Israel clears \"initial pilot\" peacekeeping force to enter Gaza",
+          "url": "https://www.cbsnews.com/news/israel-gaza-trump-peace-deal-initial-pilot-international-peacekeeping-force/"
         },
         {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "Ukraine's expertise comes in handy for international drone alliances",
-          "url": "https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-all-1573-rdf"
+          "source": "Fox News",
+          "sourceId": "foxnews",
+          "lean": "right",
+          "title": "Israel greenlights troop deployment to disarm Hamas in major step for Trump Gaza plan",
+          "url": "https://www.foxnews.com/world/israel-greenlights-troop-deployment-disarm-hamas-major-step-trump-gaza-plan"
         },
         {
-          "source": "Guardian Business",
-          "sourceId": "guardian_biz",
-          "lean": "left",
-          "title": "‘You’re constantly on alert’: keeping Ukraine’s trains running under threat of drone attacks",
-          "url": "https://www.theguardian.com/world/2026/nov/29/keeping-ukraine-trains-running-threat-drone-attacks"
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Hamas urges real ceasefire in Gaza and repeats commitment to disarm, and other Mideast news",
+          "url": "https://www.independent.co.uk/news/world/europe/gaza-israel-hamas-tehran-saudi-arabia-b3093783.html"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Held Back on Gaza Deal, Trump Convenes Board of Peace",
+          "url": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html"
         }
       ]
     }
