@@ -1,0 +1,850 @@
+{
+  "version": 1,
+  "edition": "2026-12-01",
+  "generatedAt": "2026-12-01T22:13:41.663Z",
+  "timezone": "America/Chicago",
+  "storyCount": 10,
+  "method": {
+    "summary": "Stories are ranked by how many independent outlets across the political spectrum covered them, not by any one newsroom's judgement.",
+    "ranking": "breadth (distinct outlets) + diversity (spread of editorial lean) + wire presence + recency",
+    "headlineChoice": "least sensational phrasing among covering outlets, wire desks preferred",
+    "caveat": "Cross-source consensus reduces single-outlet slant. It cannot remove shared blind spots, and it favours widely-covered stories over important but under-reported ones."
+  },
+  "feeds": {
+    "attempted": 63,
+    "succeeded": 63,
+    "failed": []
+  },
+  "stories": [
+    {
+      "rank": 1,
+      "id": "2026-12-01-1ulkop",
+      "topic": "business",
+      "topicLabel": "Business",
+      "topicShort": "BUSINESS",
+      "title": "Jensen Huang faces US Congress over suspected Chinese spy ties, Nvidia chip exports",
+      "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+      "url": "https://www.scmp.com/news/us/economy-trade-business/article/3376482/jensen-huang-faces-congress-over-suspected-chinese-spy-ties-nvidia-chip-exports",
+      "headlineSource": "South China Morning Post",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-01T22:03:00.000Z",
+      "sourceCount": 17,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 7,
+      "score": 24.59,
+      "scoreComponents": {
+        "breadth": 12.51,
+        "diversity": 6.4,
+        "wire": 3.2,
+        "freshness": 2.48,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "ABC News",
+          "sourceId": "abc",
+          "lean": "center-left",
+          "title": "Nvidia CEO Jensen Huang says he did not provide sensitive info to Alice Huang",
+          "url": "https://abcnews.com/Politics/cross-party-bickering-precedes-nvidia-ceo-jensen-huangs/story?id=138536744"
+        },
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Nvidia CEO tells Congress he did nothing wrong",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/nvidia-ceo-tells-congress-he-did-nothing-wrong?traffic_source=rss"
+        },
+        {
+          "source": "Ars Technica",
+          "sourceId": "arstechnica",
+          "lean": "center",
+          "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
+          "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o"
+        },
+        {
+          "source": "Business Insider",
+          "sourceId": "businessinsider",
+          "lean": "center-left",
+          "title": "Nvidia takes Trump's AI rebrand to the stage in Washington as Jensen Huang faces Congress",
+          "url": "https://www.businessinsider.com/nvidia-ian-buck-trump-ai-rebrand-superintelligence-2026-12"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+          "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
+        },
+        {
+          "source": "Daily Mail",
+          "sourceId": "dailymail",
+          "lean": "right",
+          "title": "Jensen Huang denies spilling sensitive secrets to suspected Chinese spy lover and insists he had no idea she was an alleged agent as Nvidia boss faces Capitol Hill grilling",
+          "url": "https://www.dailymail.com/news/article-16335969/Jensen-Huang-grins-arrives-Capitol-Hill-intense-grilling-spy-fears-honeypot-scandal-Trump-keeps-close-eye.html"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Nvidia's Huang: Did not believe affair was with Chinese spy",
+          "url": "https://www.dw.com/en/nvidia-s-huang-did-not-believe-affair-was-with-chinese-spy/a-80108925?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Fox Business",
+          "sourceId": "foxbusiness",
+          "lean": "right",
+          "title": "Trump says he averted 'market collapse' by pressing Nvidia to reinstate Huang",
+          "url": "https://www.foxbusiness.com/politics/trump-says-he-averted-market-collapse-pressing-nvidia-reinstate-huang"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "Nvidia's Huang appears for questioning at US Congress",
+          "url": "https://www.france24.com/en/video/20261201-nvidia-s-huang-appears-for-questioning-at-us-congress"
+        },
+        {
+          "source": "Guardian Tech",
+          "sourceId": "guardian_tech",
+          "lean": "left",
+          "title": "House leaders question Jensen Huang over affair with alleged Chinese spy",
+          "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair"
+        },
+        {
+          "source": "MarketWatch",
+          "sourceId": "marketwatch",
+          "lean": "center",
+          "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
+          "url": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "Nvidia CEO Huang tells Congress he didn't compromise national security",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings"
+        },
+        {
+          "source": "NYT Technology",
+          "sourceId": "nyt_tech",
+          "lean": "center-left",
+          "title": "Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang",
+          "url": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Read Nvidia CEO Jensen Huang's full prepared statement for closed-door session with lawmakers",
+          "url": "https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-statement-for-closed-door-session-with-lawmakers"
+        },
+        {
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
+          "lean": "center",
+          "title": "Jensen Huang faces US Congress over suspected Chinese spy ties, Nvidia chip exports",
+          "url": "https://www.scmp.com/news/us/economy-trade-business/article/3376482/jensen-huang-faces-congress-over-suspected-chinese-spy-ties-nvidia-chip-exports"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Nvidia chief Jensen Huang addresses affair with suspected Chinese spy during Congress hearing",
+          "url": "https://www.independent.co.uk/news/world/americas/nvidia-jensen-huang-hearing-congress-b3094990.html"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "2026-12-01-1rehj42",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Vatican condemns Israeli settler attacks on West Bank churches",
+      "summary": "The attacks came just days after the UK and Australia announced sanctions against eight Israeli companies involved in West Bank settlements.",
+      "url": "https://www.straitstimes.com/world/europe/vatican-condemns-israeli-settler-attacks-on-west-bank-churches",
+      "headlineSource": "The Straits Times",
+      "summarySource": "Euronews",
+      "publishedAt": "2026-12-01T21:03:27.000Z",
+      "sourceCount": 12,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 5,
+      "score": 23.09,
+      "scoreComponents": {
+        "breadth": 11.1,
+        "diversity": 6.4,
+        "wire": 3.2,
+        "freshness": 2.39,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Pastor’s defiant message after Israeli settlers attack his church",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/pastors-defiant-message-after-israeli-settlers-attack-his-church?traffic_source=rss"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+          "url": "https://www.bbc.co.uk/news/articles/cmn907005893o"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "U.S. envoy condemns \"Israeli terrorists\" for church arson attacks",
+          "url": "https://www.cbsnews.com/news/west-bank-church-arson-attack-us-huckabee-condemns-israeli-terrorists/"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Israeli settlers set fire to churches and priest's vehicle in occupied West Bank",
+          "url": "https://www.euronews.com/2026/12/01/israeli-settlers-set-fire-to-churches-and-priests-vehicle-in-occupied-west-bank"
+        },
+        {
+          "source": "Fox News",
+          "sourceId": "foxnews",
+          "lean": "right",
+          "title": "West Bank church attacks before Christmas draw US envoy’s scathing rebuke as Israel vows arrests: ‘Terrorists’",
+          "url": "https://www.foxnews.com/world/west-bank-church-attacks-before-christmas-draw-us-envoys-scathing-rebuke-israel-vows-arrests-terrorists"
+        },
+        {
+          "source": "NBC News",
+          "sourceId": "nbc",
+          "lean": "center-left",
+          "title": "Settlers attack churches in the West Bank as Israeli extremist violence surges",
+          "url": "https://www.nbcnews.com/world/israel/israel-settlers-attack-churches-west-bank-taybeh-monastery-aboud-rcna612145"
+        },
+        {
+          "source": "Newsweek",
+          "sourceId": "newsweek",
+          "lean": "center",
+          "title": "IDF Forms New Force to Protect Churches After 'Israeli Terrorists' Attack",
+          "url": "https://www.newsweek.com/idf-forms-new-force-to-protect-churches-after-israeli-terrorists-attack-12782783"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "2 churches and a monastery attacked in the West Bank as Israeli settler violence surges",
+          "url": "https://www.pbs.org/newshour/world/2-churches-and-a-monastery-attacked-in-the-west-bank-as-israeli-settler-violence-surges"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Israeli militants burn nativity scene in ‘acts of terrorism’ at West Bank churches",
+          "url": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Vatican condemns ‘incomprehensible’ Israeli settler arson attacks on West Bank churches",
+          "url": "https://www.independent.co.uk/news/world/middle-east/israeli-settlers-arson-west-bank-churches-vatican-b3094960.html"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Israeli Extremists Attack 2 Churches in West Bank",
+          "url": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Vatican condemns Israeli settler attacks on West Bank churches",
+          "url": "https://www.straitstimes.com/world/europe/vatican-condemns-israeli-settler-attacks-on-west-bank-churches"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "2026-12-01-1rdlre",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Israel's Gadi Eisenkot agrees coalition deal with key partners, his Yashar party says",
+      "summary": "US President Donald Trump called Israeli opposition leader Gadi Eisenkot for their first conversation.",
+      "url": "https://www.euronews.com/2026/12/01/israels-gadi-eisenkot-agrees-coalition-deal-with-key-partners-his-yashar-party-says",
+      "headlineSource": "Euronews",
+      "summarySource": "Al Jazeera",
+      "publishedAt": "2026-12-01T21:36:08.000Z",
+      "sourceCount": 9,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 3,
+      "score": 21.21,
+      "scoreComponents": {
+        "breadth": 9.97,
+        "diversity": 6.4,
+        "wire": 2.4,
+        "freshness": 2.44,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "‘Very good conversation’: Eisenkot and Trump speak by phone",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/very-good-conversation-eisenkot-and-trump-speak-by-phone-2?traffic_source=rss"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "Israeli opposition leader says deal reached to form new government",
+          "url": "https://www.cbsnews.com/news/gadi-eizenkot-israel-coalition-government-netanyahu/"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Israel's Gadi Eisenkot agrees coalition deal with key partners, his Yashar party says",
+          "url": "https://www.euronews.com/2026/12/01/israels-gadi-eisenkot-agrees-coalition-deal-with-key-partners-his-yashar-party-says"
+        },
+        {
+          "source": "Fox News",
+          "sourceId": "foxnews",
+          "lean": "right",
+          "title": "Battle for Israel’s leadership takes new turn as Netanyahu rival strikes deals, talks with Trump",
+          "url": "https://www.foxnews.com/world/battle-israels-leadership-takes-new-turn-netanyahu-rival-strikes-deals-talks-trump"
+        },
+        {
+          "source": "NBC News",
+          "sourceId": "nbc",
+          "lean": "center-left",
+          "title": "Trump holds first call with Israel’s Eisenkot as ex-general moves closer to ousting Netanyahu",
+          "url": "https://www.nbcnews.com/world/middle-east/trump-israel-eisenkot-call-netanyahu-iran-attack-rcna612141"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Trump says he and Israeli opposition leader Eisenkot are on 'same wavelength' on Iran",
+          "url": "https://www.pbs.org/newshour/world/trump-says-he-and-israeli-opposition-leader-eisenkot-are-on-same-wavelength-on-iran"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Trump hails talks with Eisenkot as Israeli opposition leader closes in on coalition deal",
+          "url": "https://www.theguardian.com/world/2026/dec/01/trump-says-he-and-eisenkot-on-same-wavelength-after-first-direct-talks"
+        },
+        {
+          "source": "The Hill",
+          "sourceId": "thehill",
+          "lean": "center",
+          "title": "Trump, after call, says he's on ‘same wavelength’ on Iran as Israel’s Gadi Eisenkot",
+          "url": "https://thehill.com/policy/international/6252331-eisenkot-israel-government-formation-plans/"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
+          "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "2026-12-01-zmky2i",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "UK ambassador's residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
+      "summary": "Five people were killed in Kyiv and more than 50 injured as Moscow fired ballistic and cruise missiles at Ukraine.",
+      "url": "https://www.pbs.org/newshour/world/uk-ambassadors-residence-in-kyiv-damaged-as-russia-pounds-ukraine-with-drones-and-missiles",
+      "headlineSource": "PBS NewsHour",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-01T21:28:28.000Z",
+      "sourceCount": 7,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 4,
+      "score": 21.03,
+      "scoreComponents": {
+        "breadth": 9,
+        "diversity": 6.4,
+        "wire": 3.2,
+        "freshness": 2.43,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Russia strikes key Ukrainian bridge in major daytime attack",
+          "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo"
+        },
+        {
+          "source": "Daily Mail",
+          "sourceId": "dailymail",
+          "lean": "right",
+          "title": "British ambassador's residence in Kyiv is hit by drone - Andy Burnham slams 'reckless Russian attack'",
+          "url": "https://www.dailymail.com/news/article-16335837/British-ambassadors-residence-Kyiv-hit-drone-fragment-Russian-attack.html"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Russia launches massive missile attack on Ukraine, killing five and hitting key bridge",
+          "url": "https://www.dw.com/en/russia-launches-massive-missile-attack-on-ukraine-killing-five-and-hitting-key-bridge/a-80107531?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Fox News",
+          "sourceId": "foxnews",
+          "lean": "right",
+          "title": "Russia warns diplomats to flee Kyiv as deadly daylight strike damages UK ambassador's home",
+          "url": "https://www.foxnews.com/world/russia-warns-diplomats-flee-kyiv-deadly-strikes-damage-british-ambassadors-home"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "UK ambassador's residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
+          "url": "https://www.pbs.org/newshour/world/uk-ambassadors-residence-in-kyiv-damaged-as-russia-pounds-ukraine-with-drones-and-missiles"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "After 36 years together, Kyiv couple's final journey ends in Russian strike",
+          "url": "https://www.straitstimes.com/world/europe/after-36-years-together-kyiv-couples-final-journey-ends-in-russian-strike"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "2026-12-01-1or852k",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
+      "summary": "Schumer, 76, secures another term as Democrat caucus leader, a role the New York senator has held for nearly a decade.",
+      "url": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
+      "headlineSource": "CNBC",
+      "summarySource": "Al Jazeera",
+      "publishedAt": "2026-12-01T21:46:01.000Z",
+      "sourceCount": 11,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 7,
+      "score": 20.86,
+      "scoreComponents": {
+        "breadth": 10.75,
+        "diversity": 4.45,
+        "wire": 3.2,
+        "freshness": 2.46,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Who is Chuck Schumer, US Senate majority leader?",
+          "url": "https://www.aljazeera.com/news/2026/12/1/who-is-chuck-schumer-us-senate-majority-leader?traffic_source=rss"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
+          "url": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Schumer wins another term as Senate Democratic leader",
+          "url": "https://www.dw.com/en/schumer-wins-another-term-as-senate-democratic-leader/a-80109870?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "Schumer re-elected Senate Democratic leader, vows to stand up to Trump",
+          "url": "https://www.france24.com/en/americas/20261201-schumer-re-elected-senate-democratic-leader-vows-to-stand-up-to-trump"
+        },
+        {
+          "source": "Newsweek",
+          "sourceId": "newsweek",
+          "lean": "center",
+          "title": "Chuck Schumer’s Leadership Win Could Be His Last Easy Victory",
+          "url": "https://www.newsweek.com/chuck-schumers-leadership-win-last-easy-victory-12783863"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "Senate Dems to pick majority leader. And, SCOTUS to weigh gun law case",
+          "url": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Schumer is reelected Democratic leader, defeating an insurgent challenge from Van Hollen",
+          "url": "https://www.pbs.org/newshour/politics/schumer-is-reelected-democratic-leader-defeating-an-insurgent-challenge-from-van-hollen"
+        },
+        {
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
+          "lean": "center",
+          "title": "Schumer fends off leadership challenge to lead new US Senate majority",
+          "url": "https://www.scmp.com/news/us/diplomacy/article/3376485/chuck-schumer-elected-us-senate-majority-leader-role-he-has-held-2017"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Lame-duck Trump butters up new Senate Majority Leader-elect Chuck Schumer: ‘He deserves it’",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/donald-trump-chuck-schumer-senate-leader-election-b3094862.html"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Veteran Chuck Schumer defeats leftist challenge to lead US Senate Democrats",
+          "url": "https://www.straitstimes.com/world/united-states/veteran-chuck-schumer-defeats-leftist-challenge-to-lead-us-senate-democrats"
+        },
+        {
+          "source": "Washington Examiner",
+          "sourceId": "examiner",
+          "lean": "right",
+          "title": "Schumer, fresh off leadership win, faces new challenge of governing under Trump",
+          "url": "https://www.washingtonexaminer.com/news/senate/4819364/schumer-leadership-senate-win-trump/"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "2026-12-01-1tnkaob",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "Anthropic has found a theoretical way to crack advanced encryption",
+      "summary": "Experts say the attack poses no immediate risk to the public. But it reveals a potential vulnerability that some worry could eventually be exploited.",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+      "headlineSource": "NPR Science",
+      "summarySource": "NPR Science",
+      "publishedAt": "2026-12-01T21:07:43.000Z",
+      "sourceCount": 6,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 2,
+      "score": 18.82,
+      "scoreComponents": {
+        "breadth": 8.42,
+        "diversity": 6.4,
+        "wire": 1.6,
+        "freshness": 2.4,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Anthropic says it has found potential flaws in encryption technology",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko"
+        },
+        {
+          "source": "Fox Business",
+          "sourceId": "foxbusiness",
+          "lean": "right",
+          "title": "Anthropic AI tests future encryption limits as experts urge companies not to delay cybersecurity upgrades",
+          "url": "https://www.foxbusiness.com/fox-news-tech/anthropic-ai-tests-future-encryption-limits-experts-urge-companies-delay-cybersecurity-upgrades"
+        },
+        {
+          "source": "Guardian Tech",
+          "sourceId": "guardian_tech",
+          "lean": "left",
+          "title": "Anthropic says it has cracked form of advanced data protection encryption",
+          "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers"
+        },
+        {
+          "source": "NPR Science",
+          "sourceId": "npr_science",
+          "lean": "center-left",
+          "title": "Anthropic has found a theoretical way to crack advanced encryption",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
+        },
+        {
+          "source": "NYT Technology",
+          "sourceId": "nyt_tech",
+          "lean": "center-left",
+          "title": "A.I. Hasn’t Cracked Encryption Yet. But It’s Getting Closer.",
+          "url": "https://www.nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html"
+        },
+        {
+          "source": "The Verge",
+          "sourceId": "verge",
+          "lean": "center-left",
+          "title": "Anthropic seemed poised to end privacy — then its research dropped",
+          "url": "https://www.theverge.com/?p=1048360"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "2026-12-01-16h6hmd",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "FAA chief tells US lawmakers ground stop caused by bad installation",
+      "summary": "Aviation agency's head also says funding is needed for upgrades that are 'an urgent national security priority'.",
+      "url": "https://www.aljazeera.com/news/2026/12/1/faa-chief-tells-us-lawmakers-ground-stop-caused-by-bad-installation?traffic_source=rss",
+      "headlineSource": "Al Jazeera",
+      "summarySource": "Al Jazeera",
+      "publishedAt": "2026-12-01T22:05:29.000Z",
+      "sourceCount": 6,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 1,
+      "score": 16.16,
+      "scoreComponents": {
+        "breadth": 8.42,
+        "diversity": 4.45,
+        "wire": 0.8,
+        "freshness": 2.49,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "FAA chief tells US lawmakers ground stop caused by bad installation",
+          "url": "https://www.aljazeera.com/news/2026/12/1/faa-chief-tells-us-lawmakers-ground-stop-caused-by-bad-installation?traffic_source=rss"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "FAA head links 'bad' router installation, faulty cable to nationwide flight halt last month",
+          "url": "https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html"
+        },
+        {
+          "source": "Daily Mail",
+          "sourceId": "dailymail",
+          "lean": "right",
+          "title": "FAA contractor at center of nationwide airport chaos reveals what triggered mass flight grounding",
+          "url": "https://www.dailymail.com/sciencetech/article-16336047/faa-nationwide-ground-stop-cause.html"
+        },
+        {
+          "source": "Fox Business",
+          "sourceId": "foxbusiness",
+          "lean": "right",
+          "title": "FAA contractor confirms cause of nationwide ground stop",
+          "url": "https://www.foxbusiness.com/technology/faa-contractor-confirms-cause-nationwide-ground-stop"
+        },
+        {
+          "source": "NYT Business",
+          "sourceId": "nyt_business",
+          "lean": "center-left",
+          "title": "Contractor and Configuration Errors Led to Nationwide Ground Stop, F.A.A. Chief Says",
+          "url": "https://www.nytimes.com/2026/12/01/us/faa-nationwide-ground-stop-routers.html"
+        },
+        {
+          "source": "The Hill",
+          "sourceId": "thehill",
+          "lean": "center",
+          "title": "FAA chief faces bipartisan grilling over $50 billion request",
+          "url": "https://thehill.com/homenews/house/6252350-trump-administration-air-traffic-scrutiny/"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "2026-12-01-sdj4s4",
+      "topic": "business",
+      "topicLabel": "Business",
+      "topicShort": "BUSINESS",
+      "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
+      "summary": "The spending boom comes as many Americans continue to struggle with rising costs and growing debt",
+      "url": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
+      "headlineSource": "CNBC",
+      "summarySource": "The Independent",
+      "publishedAt": "2026-12-01T20:49:59.000Z",
+      "sourceCount": 4,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 0,
+      "score": 13.79,
+      "scoreComponents": {
+        "breadth": 6.97,
+        "diversity": 4.45,
+        "wire": 0,
+        "freshness": 2.37,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
+          "url": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html"
+        },
+        {
+          "source": "Fox Business",
+          "sourceId": "foxbusiness",
+          "lean": "right",
+          "title": "Cyber Monday online shopping hits record $15.6B as AI tools reshape how consumers find deals",
+          "url": "https://www.foxbusiness.com/economy/cyber-monday-online-shopping-hits-record-ai-tools-reshape-how-consumers-find-deals"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Cyber Monday blasted past all expectations as shoppers seized on one major thing",
+          "url": "https://www.independent.co.uk/news/world/americas/cyber-monday-sales-electronics-deals-b3094914.html"
+        },
+        {
+          "source": "The Verge",
+          "sourceId": "verge",
+          "lean": "center-left",
+          "title": "Beats’ fitness-focused Powerbeats Pro 2 are still at their Cyber Monday low",
+          "url": "https://www.theverge.com/?p=1048189"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "2026-12-01-1q0fzbe",
+      "topic": "health",
+      "topicLabel": "Health, life science & climate",
+      "topicShort": "HEALTH",
+      "title": "Climate change has made powerful El Niño ‘6.5 times more likely’",
+      "summary": "The “super El Niño” currently underway in the Pacific Ocean has been made stronger and more likely by human-caused climate…",
+      "url": "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely",
+      "headlineSource": "Carbon Brief",
+      "summarySource": "Carbon Brief",
+      "publishedAt": "2026-12-01T15:37:18.000Z",
+      "sourceCount": 3,
+      "leanCount": 3,
+      "leanSpread": 1,
+      "wireCount": 1,
+      "score": 13.74,
+      "scoreComponents": {
+        "breadth": 6,
+        "diversity": 5,
+        "wire": 0.8,
+        "freshness": 1.94,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Carbon Brief",
+          "sourceId": "carbonbrief",
+          "lean": "center",
+          "title": "Climate change has made powerful El Niño ‘6.5 times more likely’",
+          "url": "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely"
+        },
+        {
+          "source": "Daily Mail",
+          "sourceId": "dailymail",
+          "lean": "right",
+          "title": "Scientists blame climate change for Super El Niño: Record-breaking weather event was made 6 TIMES more likely by global warming",
+          "url": "https://www.dailymail.com/sciencetech/article-16335647/Scientists-blame-climate-change-Super-El-Nino.html"
+        },
+        {
+          "source": "Guardian Environment",
+          "sourceId": "guardian_env",
+          "lean": "left",
+          "title": "Global heating makes current El Niño six times more likely and more intense, study finds",
+          "url": "https://www.theguardian.com/environment/2026/dec/02/global-heating-makes-current-el-nino-six-times-more-likely-and-more-intense-study-finds"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "2026-12-01-1ghpedv",
+      "topic": "health",
+      "topicLabel": "Health, life science & climate",
+      "topicShort": "HEALTH",
+      "title": "Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner",
+      "summary": "Sara Brenner has experience at the FDA but shares Kennedy's anti-vaccine views.",
+      "url": "https://www.cnbc.com/2026/12/01/sara-brenner-acting-fda-commissioner-rkf-jr.html",
+      "headlineSource": "CNBC",
+      "summarySource": "Ars Technica",
+      "publishedAt": "2026-12-01T20:28:30.000Z",
+      "sourceCount": 5,
+      "leanCount": 2,
+      "leanSpread": 0.25,
+      "wireCount": 0,
+      "score": 12.04,
+      "scoreComponents": {
+        "breadth": 7.75,
+        "diversity": 1.95,
+        "wire": 0,
+        "freshness": 2.34,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "ABC News",
+          "sourceId": "abc",
+          "lean": "center-left",
+          "title": "What to know about acting FDA Commissioner Dr. Sara Brenner",
+          "url": "https://abcnews.com/Health/acting-fda-commissioner-dr-sara-brenner/story?id=138560962"
+        },
+        {
+          "source": "Ars Technica",
+          "sourceId": "arstechnica",
+          "lean": "center",
+          "title": "RFK Jr. announces MAHA mom will take over at FDA as acting commissioner",
+          "url": "https://arstechnica.com/health/2026/12/maha-mom-and-rfk-jr-ally-named-as-acting-fda-head-after-trumps-pick-flamed-out/"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner",
+          "url": "https://www.cnbc.com/2026/12/01/sara-brenner-acting-fda-commissioner-rkf-jr.html"
+        },
+        {
+          "source": "NYT Business",
+          "sourceId": "nyt_business",
+          "lean": "center-left",
+          "title": "Robert F. Kennedy Jr. Names Dr. Sara Brenner as Acting F.D.A. Commissioner",
+          "url": "https://www.nytimes.com/2026/12/01/health/fda-sara-brenner-rfk-jr.html"
+        },
+        {
+          "source": "STAT News",
+          "sourceId": "statnews",
+          "lean": "center",
+          "title": "STAT+: Pharmalittle: We’re reading about an acting FDA commish, a potential Keytruda rival, and more",
+          "url": "https://www.statnews.com/pharmalot/2026/12/01/acting-fda-commissioner-sara-brenner-potential-keytruda-rival/"
+        }
+      ]
+    }
+  ]
+}
