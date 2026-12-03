@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "edition": "2026-12-02",
-  "generatedAt": "2026-12-02T06:15:51.930Z",
+  "edition": "2026-12-03",
+  "generatedAt": "2026-12-03T08:49:04.693Z",
   "timezone": "America/Chicago",
   "storyCount": 10,
   "method": {
@@ -12,250 +12,67 @@
   },
   "feeds": {
     "attempted": 63,
-    "succeeded": 63,
-    "failed": []
+    "succeeded": 62,
+    "failed": [
+      {
+        "id": "newsweek",
+        "error": "HTTP 404"
+      }
+    ]
   },
   "stories": [
     {
       "rank": 1,
-      "id": "2026-12-02-m4nqz4",
-      "topic": "business",
-      "topicLabel": "Business",
-      "topicShort": "BUSINESS",
-      "title": "Legendary investor Warren Buffett dies",
-      "summary": "US business magnate Warren Buffett was one of the world's most successful investors. \" Buffett died at the age of 96.",
-      "url": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway",
-      "headlineSource": "NPR",
-      "summarySource": "Deutsche Welle",
-      "publishedAt": "2026-12-02T05:53:14.000Z",
-      "sourceCount": 24,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 10,
-      "score": 26,
-      "scoreComponents": {
-        "breadth": 13.93,
-        "diversity": 6.4,
-        "wire": 3.2,
-        "freshness": 2.46,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
-          "lean": "center-left",
-          "title": "US business leaders pay tribute to legendary investor Warren Buffett",
-          "url": "https://www.aljazeera.com/economy/2026/12/2/business-leaders-pay-tribute-to-legendary-investor-warren-buffett?traffic_source=rss"
-        },
-        {
-          "source": "Bloomberg",
-          "sourceId": "bloomberg",
-          "lean": "center",
-          "title": "Investors Reflect on Warren Buffett's Legacy",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-02/the-asia-trade-12-2-2026-video"
-        },
-        {
-          "source": "Business Insider",
-          "sourceId": "businessinsider",
-          "lean": "center-left",
-          "title": "Why I'll never forget Warren Buffett",
-          "url": "https://www.businessinsider.com/warren-buffett-death-legacy-investing-life-advice-wisdom-writing-parenting-2026-12"
-        },
-        {
-          "source": "CBS News",
-          "sourceId": "cbs",
-          "lean": "center-left",
-          "title": "12/1: CBS Evening News",
-          "url": "https://www.cbsnews.com/video/120126-cbs-evening-news/"
-        },
-        {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
-        },
-        {
-          "source": "Daily Mail",
-          "sourceId": "dailymail",
-          "lean": "right",
-          "title": "Warren Buffett, billionaire investor and 'Oracle of Omaha,' dies at 96",
-          "url": "https://www.dailymail.com/news/article-16337567/Warren-Buffett-dead.html"
-        },
-        {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "Warren Buffett: Oracle of Omaha dies",
-          "url": "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "Euronews",
-          "sourceId": "euronews",
-          "lean": "center",
-          "title": "Investing legend and billionaire philantropist Warren Buffett dies at age 96",
-          "url": "https://www.euronews.com/2026/12/02/investing-legend-and-billionaire-philantropist-warren-buffett-dies-at-age-96"
-        },
-        {
-          "source": "Fox Business",
-          "sourceId": "foxbusiness",
-          "lean": "right",
-          "title": "Warren Buffett, billionaire investor who built Berkshire Hathaway, dies at 96",
-          "url": "https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "Warren Buffett, legendary investor and former Berkshire Hathaway CEO, dies at 96",
-          "url": "https://www.france24.com/en/americas/20261201-warren-buffett-legendary-investor-and-former-berkshire-hathaway-ceo-dies-at-96"
-        },
-        {
-          "source": "Guardian Business",
-          "sourceId": "guardian_biz",
-          "lean": "left",
-          "title": "Warren Buffett, famed investor and philanthropist, dies aged 96",
-          "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies"
-        },
-        {
-          "source": "MarketWatch",
-          "sourceId": "marketwatch",
-          "lean": "center",
-          "title": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
-          "url": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories"
-        },
-        {
-          "source": "National Review",
-          "sourceId": "nationalreview",
-          "lean": "right",
-          "title": "Warren Buffett, R.I.P.",
-          "url": "https://www.nationalreview.com/article/warren-buffett-r-i-p"
-        },
-        {
-          "source": "New York Post",
-          "sourceId": "nypost",
-          "lean": "right",
-          "title": "Warren Buffett’s shockingly spicy romances — and the two women who loved him and each other",
-          "url": "https://nypost.com/2026/12/01/us-news/warren-buffetts-shockingly-spicy-romances-and-the-two-women-who-loved-him-and-each-other/"
-        },
-        {
-          "source": "Newsweek",
-          "sourceId": "newsweek",
-          "lean": "center",
-          "title": "What Will Happen to Warren Buffett's Fortune? The Plan He Made 16 Years Ago",
-          "url": "https://www.newsweek.com/what-will-happen-to-warren-buffetts-fortune-the-plan-he-made-16-years-ago-12784807"
-        },
-        {
-          "source": "NPR",
-          "sourceId": "npr",
-          "lean": "center-left",
-          "title": "Legendary investor Warren Buffett dies",
-          "url": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway"
-        },
-        {
-          "source": "NYT Business",
-          "sourceId": "nyt_business",
-          "lean": "center-left",
-          "title": "Warren Buffett Remembered by Bill Gates, Tim Cook and More Business Leaders",
-          "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-death-reaction.html"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "Warren Buffett, billionaire philanthropist and longtime head of Berkshire Hathaway, dies at 96",
-          "url": "https://www.pbs.org/newshour/nation/warren-buffett-billionaire-philanthropist-and-longtime-head-of-berkshire-hathaway-dies-at-96"
-        },
-        {
-          "source": "Sky News",
-          "sourceId": "skynews",
-          "lean": "center",
-          "title": "Legendary US investor and billionaire Warren Buffett dies",
-          "url": "https://news.sky.com/story/legendary-us-investor-and-philanthropist-warren-buffett-dies-aged-96-13619005"
-        },
-        {
-          "source": "South China Morning Post",
-          "sourceId": "scmp",
-          "lean": "center",
-          "title": "Amid market jitters, Warren Buffett’s death prompts outpouring of tributes across China",
-          "url": "https://www.scmp.com/business/money/markets-investing/article/3376503/amid-market-jitters-warren-buffetts-death-prompts-outpouring-tributes-across-china"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Warren Buffett, billionaire and legendary investor, dies at age 96",
-          "url": "https://www.independent.co.uk/news/world/americas/warren-buffett-dies-berkshire-hathaway-b3095023.html"
-        },
-        {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "Warren Buffett, investing titan who appealed to the masses, dies at 96",
-          "url": "https://www.japantimes.co.jp/business/2026/12/02/warren-buffett-obituary/"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "Warren Buffett’s philanthropy set a new bar for the ultrawealthy in life and in death",
-          "url": "https://www.straitstimes.com/world/united-states/warren-buffetts-philanthropy-set-a-new-bar-for-the-ultrawealthy-in-life-and-in-death"
-        },
-        {
-          "source": "Times of India",
-          "sourceId": "toi",
-          "lean": "center",
-          "title": "'The most important investment...': Warren Buffett's most memorable quotes on money and life",
-          "url": "https://timesofindia.indiatimes.com/business/international-business/the-most-important-investment-warren-buffetts-most-memorable-quotes-on-money-and-life/articleshow/136354723.cms"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "id": "2026-12-02-7grads",
+      "id": "2026-12-03-11i8d7g",
       "topic": "tech",
       "topicLabel": "Technology & physical science",
       "topicShort": "TECH",
-      "title": "Nvidia CEO Jensen Huang grilled by US lawmakers over China links",
-      "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-      "url": "https://www.dw.com/en/nvidia-ceo-jensen-huang-grilled-by-us-lawmakers-over-china-links/a-80112862?maca=en-rss-en-all-1573-rdf",
-      "headlineSource": "Deutsche Welle",
-      "summarySource": "BBC News",
-      "publishedAt": "2026-12-02T05:09:11.000Z",
-      "sourceCount": 20,
+      "title": "Nvidia’s Jensen Huang vows to ‘get to the bottom’ of chip diversion",
+      "summary": "Nvidia CEO Jensen Huang considered hiring a woman suspected of being a Chinese spy for a government relations position in China while having an affair with her, a US lawmaker said Wednesday. The revelation emerged during congressional testimony ahead of…",
+      "url": "https://www.straitstimes.com/world/united-states/nvidias-jensen-huang-vows-to-get-to-the-bottom-of-chip-diversion",
+      "headlineSource": "The Straits Times",
+      "summarySource": "France 24",
+      "publishedAt": "2026-12-03T07:27:20.000Z",
+      "sourceCount": 19,
       "leanCount": 4,
       "leanSpread": 1,
-      "wireCount": 9,
-      "score": 25.17,
+      "wireCount": 7,
+      "score": 24.94,
       "scoreComponents": {
-        "breadth": 13.18,
+        "breadth": 12.97,
         "diversity": 6.4,
         "wire": 3.2,
-        "freshness": 2.4,
+        "freshness": 2.37,
         "softPenalty": 0
       },
       "coverage": [
         {
+          "source": "ABC News",
+          "sourceId": "abc",
+          "lean": "center-left",
+          "title": "House lawmakers criticize Nvidia CEO Jensen Huang's testimony after 11-hour interview",
+          "url": "https://abcnews.com/Politics/cross-party-bickering-precedes-nvidia-ceo-jensen-huangs/story?id=138536744"
+        },
+        {
           "source": "Al Jazeera",
           "sourceId": "aljazeera",
           "lean": "center-left",
-          "title": "US lawmakers react to Jensen Huang closed-door testimony",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/us-lawmakers-react-to-jensen-huang-closed-door-testimony?traffic_source=rss"
-        },
-        {
-          "source": "Ars Technica",
-          "sourceId": "arstechnica",
-          "lean": "center",
-          "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
-          "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/"
+          "title": "Nvidia’s top lawyer contradicted CEO Huang in testimony, US lawmakers say",
+          "url": "https://www.aljazeera.com/economy/2026/12/3/nvidias-top-lawyer-contradicted-ceo-huang-in-testimony-us-lawmakers-say?traffic_source=rss"
         },
         {
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o"
+          "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+          "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno"
+        },
+        {
+          "source": "Business Insider",
+          "sourceId": "businessinsider",
+          "lean": "center-left",
+          "title": "Jensen Huang says he didn't 'see clearly' Nvidia's place in geopolitics. Read his statement before his public testimony.",
+          "url": "https://www.businessinsider.com/jensen-huang-banking-committee-public-testimony-prepared-remarks-2026-12"
         },
         {
           "source": "CBS News",
@@ -268,602 +85,249 @@
           "source": "CNBC",
           "sourceId": "cnbc",
           "lean": "center",
-          "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
-          "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
+          "title": "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
+          "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html"
         },
         {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
+          "source": "Euronews",
+          "sourceId": "euronews",
           "lean": "center",
-          "title": "Nvidia CEO Jensen Huang grilled by US lawmakers over China links",
-          "url": "https://www.dw.com/en/nvidia-ceo-jensen-huang-grilled-by-us-lawmakers-over-china-links/a-80112862?maca=en-rss-en-all-1573-rdf"
+          "title": "Nvidia CEO Jensen Huang makes surprise appearance at Washington conference",
+          "url": "https://www.euronews.com/2026/12/02/nvidia-ceo-jensen-huang-makes-surprise-appearance-at-washington-conference"
         },
         {
           "source": "Fox Business",
           "sourceId": "foxbusiness",
           "lean": "right",
-          "title": "Trump says he averted 'market collapse' by pressing Nvidia to reinstate Huang",
-          "url": "https://www.foxbusiness.com/politics/trump-says-he-averted-market-collapse-pressing-nvidia-reinstate-huang"
+          "title": "Nvidia CEO faces fresh questions over chip diversion ahead of Senate testimony",
+          "url": "https://www.foxbusiness.com/business-leaders/nvidia-ceo-faces-fresh-questions-over-chip-diversion-ahead-senate-testimony"
         },
         {
           "source": "France 24",
           "sourceId": "france24",
           "lean": "center",
-          "title": "Nvidia chief accused of 'willful blindness' over US national security risks",
-          "url": "https://www.france24.com/en/technology/20261202-nvidia-chief-accused-willful-blindness-us-national-security-risks"
+          "title": "Nvidia CEO considered hiring suspected Chinese spy for government relations role, US lawmaker says",
+          "url": "https://www.france24.com/en/technology/20261203-nvidia-ceo-considered-hiring-suspected-chinese-spy-for-government-relations-role"
         },
         {
-          "source": "MarketWatch",
-          "sourceId": "marketwatch",
-          "lean": "center",
-          "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
-          "url": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories"
+          "source": "New York Post",
+          "sourceId": "nypost",
+          "lean": "right",
+          "title": "Jensen Huang will double down on belief Nvidia chips weren’t diverted to China at congressional hearing",
+          "url": "https://nypost.com/2026/12/03/us-news/jensen-huang-will-double-down-on-belief-nvidia-chips-werent-diverted-to-china-at-congressional-hearing/"
         },
         {
           "source": "NYT Technology",
           "sourceId": "nyt_tech",
           "lean": "center-left",
-          "title": "Nvidia’s Jensen Huang Tells Congress He Doesn’t Think He Revealed Secrets During Affair",
-          "url": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "Huang tells Congress he didn't believe affair partner was Chinese spy",
-          "url": "https://www.pbs.org/newshour/show/huang-tells-congress-he-didnt-believe-affair-partner-was-chinese-spy"
-        },
-        {
-          "source": "South China Morning Post",
-          "sourceId": "scmp",
-          "lean": "center",
-          "title": "US chip curbs could help China’s Huawei, Nvidia’s Jensen Huang warns in 12-hour hearing",
-          "url": "https://www.scmp.com/tech/tech-war/article/3376502/nvidias-jensen-huang-warns-us-chip-curbs-could-strengthen-chinese-firm-huawei"
+          "title": "Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say",
+          "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html"
         },
         {
           "source": "The Guardian",
           "sourceId": "guardian",
           "lean": "left",
-          "title": "Top Republican accuses Jensen Huang of ‘wilful blindness’ after Nvidia CEO appears before House members",
-          "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair"
+          "title": "Trump’s attorney general calls Nvidia a ‘good corporate citizen’ before Jensen Huang’s public hearing – as it happened",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates"
         },
         {
           "source": "The Hill",
           "sourceId": "thehill",
           "lean": "center",
-          "title": "Huang's long day",
-          "url": "https://thehill.com/newsletters/technology/6252791-huangs-long-day/"
+          "title": "Lawmakers more skeptical of Huang after hearing from Nvidia counsel",
+          "url": "https://thehill.com/policy/technology/6255763-lawmakers-skeptical-huang-nvidia-counsel/"
         },
         {
           "source": "The Independent",
           "sourceId": "independent",
           "lean": "center-left",
-          "title": "Trump claims he ‘saved the stock market’ by getting Jensen Huang back at Nvidia",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-nvidia-jensen-huang-stock-market-b3095013.html"
+          "title": "Trump won’t say what he thinks of Nvidia CEO Jensen Huang’s accused spy mistress",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-nvidia-jensen-huang-senate-b3095611.html"
         },
         {
           "source": "The Japan Times",
           "sourceId": "japantimes",
           "lean": "center",
-          "title": "Nvidia’s Huang says his affair didn’t compromise U.S. security",
-          "url": "https://www.japantimes.co.jp/business/2026/12/02/tech/nvidia-huang-affair-us-security/"
+          "title": "Nvidia CEO back on Capitol Hill as company’s top lawyer is grilled by lawmakers",
+          "url": "https://www.japantimes.co.jp/business/2026/12/03/tech/nvidia-ceo-lawyer-capitol-hill/"
         },
         {
           "source": "The Straits Times",
           "sourceId": "straitstimes",
           "lean": "center",
-          "title": "US lawmakers say Nvidia’s Huang was evasive after denying sharing secrets",
-          "url": "https://www.straitstimes.com/world/united-states/us-lawmakers-say-nvidias-huang-was-evasive-after-denying-sharing-secrets"
+          "title": "Nvidia’s Jensen Huang vows to ‘get to the bottom’ of chip diversion",
+          "url": "https://www.straitstimes.com/world/united-states/nvidias-jensen-huang-vows-to-get-to-the-bottom-of-chip-diversion"
         },
         {
           "source": "The Verge",
           "sourceId": "verge",
           "lean": "center-left",
-          "title": "Jensen Huang’s congressional gauntlet is just getting started",
-          "url": "https://www.theverge.com/?p=1048479"
+          "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
+          "url": "https://www.theverge.com/?p=1049204"
         },
         {
           "source": "Times of India",
           "sourceId": "toi",
           "lean": "center",
-          "title": "Trump links, Vance’s call to Nvidia board: What we know from Huang’s 12-hr grilling",
-          "url": "https://timesofindia.indiatimes.com/world/us/vance-called-nvidia-board-to-reinstate-huang-what-we-know-from-nvidia-ceos-12-hour-congressional-grilling/articleshow/136358542.cms"
+          "title": "Jensen Huang contradicts own statement, now admits Nvidia chips were diverted to China",
+          "url": "https://timesofindia.indiatimes.com/world/us/jensen-huang-contradicts-own-statement-now-admits-nvidia-chips-were-diverted-to-china/articleshow/136397761.cms"
         },
         {
           "source": "Washington Examiner",
           "sourceId": "examiner",
           "lean": "right",
-          "title": "Lawmakers blast Jensen Huang’s 12-hour testimony as CEO eludes questions",
-          "url": "https://www.washingtonexaminer.com/news/4819745/jensen-huang-12-hour-testimony/"
+          "title": "Chip smuggling ‘too complex,’ Megaspeed probe: Inside Jensen Huang’s two opening statements",
+          "url": "https://www.washingtonexaminer.com/news/senate/4821233/jensen-huang-opening-statements-differences/"
         }
       ]
     },
     {
-      "rank": 3,
-      "id": "2026-12-02-15ptceg",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Israeli settler attacks on West Bank churches spark outcry",
-      "summary": "The door of a Greek Catholic Church and an Orthodox monastery, founded around 330 AD, were attacked.",
-      "url": "https://www.japantimes.co.jp/news/2026/12/02/world/israel-west-bank-churches/",
-      "headlineSource": "The Japan Times",
-      "summarySource": "The Straits Times",
-      "publishedAt": "2026-12-02T05:52:42.000Z",
-      "sourceCount": 13,
+      "rank": 2,
+      "id": "2026-12-03-10ntlip",
+      "topic": "business",
+      "topicLabel": "Business",
+      "topicShort": "BUSINESS",
+      "title": "How Warren Buffett made philanthropy the billionaire endgame",
+      "summary": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
+      "url": "https://www.straitstimes.com/world/how-warren-buffett-made-philanthropy-the-billionaire-endgame",
+      "headlineSource": "The Straits Times",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-03T05:12:47.000Z",
+      "sourceCount": 14,
       "leanCount": 4,
       "leanSpread": 1,
-      "wireCount": 7,
-      "score": 23.49,
+      "wireCount": 6,
+      "score": 23.5,
       "scoreComponents": {
-        "breadth": 11.42,
+        "breadth": 11.72,
         "diversity": 6.4,
         "wire": 3.2,
-        "freshness": 2.46,
+        "freshness": 2.18,
         "softPenalty": 0
       },
       "coverage": [
-        {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
-          "lean": "center-left",
-          "title": "Israeli landfill closure fuels environmental crisis in occupied West Bank",
-          "url": "https://www.aljazeera.com/news/2026/12/2/israeli-landfill-closure-fuels-environmental-crisis-in-occupied-west-bank?traffic_source=rss"
-        },
         {
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-          "url": "https://www.bbc.co.uk/news/articles/cmn907005893o"
+          "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+          "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko"
         },
-        {
-          "source": "CBS News",
-          "sourceId": "cbs",
-          "lean": "center-left",
-          "title": "U.S. envoy condemns \"Israeli terrorists\" for church arson attacks",
-          "url": "https://www.cbsnews.com/news/west-bank-church-arson-attack-us-huckabee-condemns-israeli-terrorists/"
-        },
-        {
-          "source": "Christian Science Monitor",
-          "sourceId": "csm",
-          "lean": "center",
-          "title": "West Bank Christians are the latest targets in a surge of Israeli settler violence",
-          "url": "https://www.csmonitor.com/World/Middle-East/2026/1201/israel-palestinian-christian-taybeh-settlers-church?icid=rss"
-        },
-        {
-          "source": "Euronews",
-          "sourceId": "euronews",
-          "lean": "center",
-          "title": "Israeli settlers set fire to churches and priest's vehicle in occupied West Bank",
-          "url": "https://www.euronews.com/2026/12/01/israeli-settlers-set-fire-to-churches-and-priests-vehicle-in-occupied-west-bank"
-        },
-        {
-          "source": "Fox News",
-          "sourceId": "foxnews",
-          "lean": "right",
-          "title": "West Bank church attacks before Christmas draw US envoy’s scathing rebuke as Israel vows arrests: ‘Terrorists’",
-          "url": "https://www.foxnews.com/world/west-bank-church-attacks-before-christmas-draw-us-envoys-scathing-rebuke-israel-vows-arrests-terrorists"
-        },
-        {
-          "source": "NBC News",
-          "sourceId": "nbc",
-          "lean": "center-left",
-          "title": "Settlers attack churches in the West Bank as Israeli extremist violence surges",
-          "url": "https://www.nbcnews.com/world/israel/israel-settlers-attack-churches-west-bank-taybeh-monastery-aboud-rcna612145"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "Israeli opposition leader says bloc ready to form new government",
-          "url": "https://www.pbs.org/newshour/show/israeli-opposition-leader-says-bloc-ready-to-form-new-government"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Israeli militants burn nativity scene in ‘acts of terrorism’ at West Bank churches",
-          "url": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Vatican condemns ‘incomprehensible’ Israeli settler arson attacks on West Bank churches",
-          "url": "https://www.independent.co.uk/news/world/middle-east/israeli-settlers-arson-west-bank-churches-vatican-b3094960.html"
-        },
-        {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "Israeli settler attacks on West Bank churches spark outcry",
-          "url": "https://www.japantimes.co.jp/news/2026/12/02/world/israel-west-bank-churches/"
-        },
-        {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "Israeli Extremists Attack 2 Churches in West Bank",
-          "url": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "Vatican condemns Israeli settler attacks on West Bank churches",
-          "url": "https://www.straitstimes.com/world/middle-east/vatican-condemns-israeli-settler-attacks-on-west-bank-churches"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "id": "2026-12-02-1uw0fba",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "News Wrap: Powerful storm brings flash floods to Southern California",
-      "summary": "The storm could dump heavy rains as far inland as Las Vegas.",
-      "url": "https://www.pbs.org/newshour/show/news-wrap-powerful-storm-brings-flash-floods-to-southern-california",
-      "headlineSource": "PBS NewsHour",
-      "summarySource": "The Straits Times",
-      "publishedAt": "2026-12-02T05:44:45.000Z",
-      "sourceCount": 8,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 5,
-      "score": 21.56,
-      "scoreComponents": {
-        "breadth": 9.51,
-        "diversity": 6.4,
-        "wire": 3.2,
-        "freshness": 2.45,
-        "softPenalty": 0
-      },
-      "coverage": [
         {
           "source": "Business Insider",
           "sourceId": "businessinsider",
           "lean": "center-left",
-          "title": "Waymo’s robotaxi service repeatedly marred by California storms",
-          "url": "https://www.businessinsider.com/waymo-robotaxi-service-paused-california-los-angeles-san-francisco-storms-2026-12"
-        },
-        {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "California storm: At least one person missing, feared dead",
-          "url": "https://www.dw.com/en/california-storm-at-least-one-person-missing-feared-dead/a-80112786?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "California storm prompts emergency rescues as flooding intensifies",
-          "url": "https://www.france24.com/en/americas/20261201-california-storm-prompts-emergency-rescues-flooding-intensifies"
-        },
-        {
-          "source": "New York Post",
-          "sourceId": "nypost",
-          "lean": "right",
-          "title": "Dramatic moment man pulled from raging river as torrential storm batters Southern California",
-          "url": "https://nypost.com/2026/12/02/us-news/man-rescued-from-raging-santa-ana-river-as-firefighters-rappel-beneath-405-freeway/"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "News Wrap: Powerful storm brings flash floods to Southern California",
-          "url": "https://www.pbs.org/newshour/show/news-wrap-powerful-storm-brings-flash-floods-to-southern-california"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Powerful storm pummels southern California with extreme rainfall and flooding– as it happened",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates"
-        },
-        {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "Massive LA storm charged by El Nino threatens deadly floods",
-          "url": "https://www.japantimes.co.jp/news/2026/12/02/world/la-storm-el-nino-floods/"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "Massive Southern California storm unleashes mudslides and widespread flooding",
-          "url": "https://www.straitstimes.com/world/united-states/storm-pounds-southern-california-triggers-widespread-flooding"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "id": "2026-12-02-9ru9gh",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "US House passes bill to force further Epstein file releases",
-      "summary": "The bipartisan Bill was passed in an overwhelming vote of 419-4, with four of Trump’s fellow Republicans in opposition.",
-      "url": "https://www.aljazeera.com/news/2026/12/2/us-house-passes-bill-to-force-further-epstein-file-releases?traffic_source=rss",
-      "headlineSource": "Al Jazeera",
-      "summarySource": "The Straits Times",
-      "publishedAt": "2026-12-02T05:20:00.000Z",
-      "sourceCount": 13,
-      "leanCount": 3,
-      "leanSpread": 0.75,
-      "wireCount": 5,
-      "score": 21.48,
-      "scoreComponents": {
-        "breadth": 11.42,
-        "diversity": 4.45,
-        "wire": 3.2,
-        "freshness": 2.41,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "ABC News",
-          "sourceId": "abc",
-          "lean": "center-left",
-          "title": "House overwhelmingly passes 2nd Epstein files transparency bill",
-          "url": "https://abcnews.com/US/house-vote-2nd-epstein-files-transparency-bill-seeking/story?id=138559138"
-        },
-        {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
-          "lean": "center-left",
-          "title": "US House passes bill to force further Epstein file releases",
-          "url": "https://www.aljazeera.com/news/2026/12/2/us-house-passes-bill-to-force-further-epstein-file-releases?traffic_source=rss"
+          "title": "Inside Warren Buffett's unconventional marriage: How the investor lived with one woman while married to another",
+          "url": "https://www.businessinsider.com/warren-buffett-marriage-wife-2017-10"
         },
         {
           "source": "CNBC",
           "sourceId": "cnbc",
           "lean": "center",
-          "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
-          "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html"
+          "title": "LeBron James and other sports superstars remember the lessons Warren Buffett taught them",
+          "url": "https://www.cnbc.com/2026/12/02/lebron-james-and-alex-rodriguez-remember-warren-buffetts-lessons.html"
         },
         {
-          "source": "Daily Mail",
-          "sourceId": "dailymail",
-          "lean": "right",
-          "title": "House overwhelmingly passes bill to force Justice Department to release more Epstein files",
-          "url": "https://www.dailymail.com/news/article-16337635/House-overwhelmingly-passes-bill-Epstein-files-release.html"
-        },
-        {
-          "source": "New York Post",
-          "sourceId": "nypost",
-          "lean": "right",
-          "title": "House passes second Epstein files bill brought by Rep. Thomas Massie as ‘enforcement mechanism’",
-          "url": "https://nypost.com/2026/12/01/us-news/house-passes-second-epstein-files-bill-brought-by-massie-as-enforcement-mechanism/"
-        },
-        {
-          "source": "Newsweek",
-          "sourceId": "newsweek",
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
           "lean": "center",
-          "title": "Full List of House Republicans Who Voted Against Epstein Files Bill",
-          "url": "https://www.newsweek.com/full-list-of-house-republicans-who-voted-against-epstein-files-bill-12784577"
+          "title": "Warren Buffett: Oracle of Omaha dies",
+          "url": "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-rdf"
         },
         {
-          "source": "NPR",
-          "sourceId": "npr",
-          "lean": "center-left",
-          "title": "Bill allowing Epstein survivors to sue the Justice Department passes in the House",
-          "url": "https://www.npr.org/2026/12/01/nx-s1-6060151/jeffrey-epstein-files-transparency-survivors"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "House overwhelmingly passes bill to compel the release of more Epstein records",
-          "url": "https://www.pbs.org/newshour/politics/house-overwhelmingly-passes-bill-to-compel-the-release-of-more-epstein-records"
-        },
-        {
-          "source": "The Hill",
-          "sourceId": "thehill",
+          "source": "Euronews",
+          "sourceId": "euronews",
           "lean": "center",
-          "title": "House sends BAAJA to Trump's desk",
-          "url": "https://thehill.com/newsletters/energy-environment/6252825-house-sends-baaja-to-trumps-desk/"
-        },
-        {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "New Epstein disclosure bill passes House in rebuke to DOJ",
-          "url": "https://www.japantimes.co.jp/news/2026/12/02/world/politics/epstein-disclosure-house-doj/"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "US House approves Bill to force release of more Epstein files",
-          "url": "https://www.straitstimes.com/world/united-states/us-house-approves-bill-to-force-release-of-more-epstein-files"
-        },
-        {
-          "source": "The Verge",
-          "sourceId": "verge",
-          "lean": "center-left",
-          "title": "Congress passed a giant infrastructure bill",
-          "url": "https://www.theverge.com/?p=1048405"
-        },
-        {
-          "source": "Washington Examiner",
-          "sourceId": "examiner",
-          "lean": "right",
-          "title": "Who voted against the second Epstein files bill?",
-          "url": "https://www.washingtonexaminer.com/news/house/4819680/who-voted-against-second-epstein-files-bill/"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "id": "2026-12-02-1tnkaob",
-      "topic": "tech",
-      "topicLabel": "Technology & physical science",
-      "topicShort": "TECH",
-      "title": "Anthropic has found a theoretical way to crack advanced encryption",
-      "summary": "Experts say the attack poses no immediate risk to the public. But it reveals a potential vulnerability that some worry could eventually be exploited.",
-      "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
-      "headlineSource": "NPR Science",
-      "summarySource": "NPR Science",
-      "publishedAt": "2026-12-02T03:58:00.000Z",
-      "sourceCount": 7,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 3,
-      "score": 20.09,
-      "scoreComponents": {
-        "breadth": 9,
-        "diversity": 6.4,
-        "wire": 2.4,
-        "freshness": 2.29,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "Anthropic says it has found potential flaws in encryption technology",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko"
+          "title": "Investing legend and billionaire philanthropist Warren Buffett dies at age 96",
+          "url": "https://www.euronews.com/2026/12/02/investing-legend-and-billionaire-philantropist-warren-buffett-dies-at-age-96"
         },
         {
           "source": "Fox Business",
           "sourceId": "foxbusiness",
           "lean": "right",
-          "title": "Anthropic AI tests future encryption limits as experts urge companies not to delay cybersecurity upgrades",
-          "url": "https://www.foxbusiness.com/fox-news-tech/anthropic-ai-tests-future-encryption-limits-experts-urge-companies-delay-cybersecurity-upgrades"
+          "title": "Why Warren Buffett recommended a 90/10 rule for everyday investors",
+          "url": "https://www.foxbusiness.com/markets/why-warren-buffett-recommended-90-10-rule-everyday-investors"
         },
         {
-          "source": "Guardian Tech",
-          "sourceId": "guardian_tech",
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "Warren Buffet:The billionaire investor has died at the age of 96",
+          "url": "https://www.france24.com/en/video/20261202-warren-buffet-the-billionaire-investor-has-died-at-the-age-of-96"
+        },
+        {
+          "source": "Guardian Business",
+          "sourceId": "guardian_biz",
           "lean": "left",
-          "title": "Anthropic says it has cracked form of advanced data protection encryption",
-          "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers"
+          "title": "From candy-making to cloth: Warren Buffett’s biggest investment wins – and rare flops",
+          "url": "https://www.theguardian.com/business/2026/dec/02/warren-buffett-biggest-investment-wins-and-flops-apple-tesco-heinz"
         },
         {
-          "source": "NPR Science",
-          "sourceId": "npr_science",
-          "lean": "center-left",
-          "title": "Anthropic has found a theoretical way to crack advanced encryption",
-          "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
+          "source": "MarketWatch",
+          "sourceId": "marketwatch",
+          "lean": "center",
+          "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
+          "url": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories"
         },
         {
-          "source": "NYT Technology",
-          "sourceId": "nyt_tech",
+          "source": "National Review",
+          "sourceId": "nationalreview",
+          "lean": "right",
+          "title": "Warren Buffett, R.I.P.",
+          "url": "https://www.nationalreview.com/article/warren-buffett-r-i-p"
+        },
+        {
+          "source": "New York Post",
+          "sourceId": "nypost",
+          "lean": "right",
+          "title": "Ilhan Omar slammed for questioning if Warren Buffett was an American icon after his death",
+          "url": "https://nypost.com/2026/12/02/media/ilhan-omar-questions-if-warren-buffett-was-an-american-icon-after-his-death/"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
           "lean": "center-left",
-          "title": "A.I. Hasn’t Cracked Encryption Yet. But It’s Getting Closer.",
-          "url": "https://www.nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html"
+          "title": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
+          "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader"
+        },
+        {
+          "source": "NYT Business",
+          "sourceId": "nyt_business",
+          "lean": "center-left",
+          "title": "Warren Buffett Remembered by Bill Gates, Tim Cook and More Business Leaders",
+          "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-death-reaction.html"
         },
         {
           "source": "The Straits Times",
           "sourceId": "straitstimes",
           "lean": "center",
-          "title": "AI has not cracked encryption yet, but it is getting closer",
-          "url": "https://www.straitstimes.com/world/ai-has-not-cracked-encryption-yet-but-it-is-getting-closer"
-        },
-        {
-          "source": "The Verge",
-          "sourceId": "verge",
-          "lean": "center-left",
-          "title": "Anthropic seemed poised to end privacy — then its research dropped",
-          "url": "https://www.theverge.com/?p=1048360"
+          "title": "How Warren Buffett made philanthropy the billionaire endgame",
+          "url": "https://www.straitstimes.com/world/how-warren-buffett-made-philanthropy-the-billionaire-endgame"
         }
       ]
     },
     {
-      "rank": 7,
-      "id": "2026-12-02-1v3al8p",
+      "rank": 3,
+      "id": "2026-12-03-ocifl4",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "British ambassador’s residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
-      "summary": "The attacks killed six and wounded dozens; ambassador's residence not targeted deliberately.",
-      "url": "https://www.straitstimes.com/world/europe/british-ambassadors-residence-in-kyiv-damaged-as-russia-pounds-ukraine-with-drones-and-missiles",
-      "headlineSource": "The Straits Times",
-      "summarySource": "The Straits Times",
-      "publishedAt": "2026-12-02T05:12:50.000Z",
-      "sourceCount": 6,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 3,
-      "score": 19.62,
-      "scoreComponents": {
-        "breadth": 8.42,
-        "diversity": 6.4,
-        "wire": 2.4,
-        "freshness": 2.4,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "Russia strikes key Ukrainian bridge in major daytime attack",
-          "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo"
-        },
-        {
-          "source": "Euronews",
-          "sourceId": "euronews",
-          "lean": "center",
-          "title": "Russia's new budget allocates record military spending for war in Ukraine",
-          "url": "https://www.euronews.com/2026/12/01/russias-new-budget-allocates-record-military-spending-for-war-in-ukraine"
-        },
-        {
-          "source": "Fox News",
-          "sourceId": "foxnews",
-          "lean": "right",
-          "title": "Russia warns diplomats to flee Kyiv as deadly daylight strike damages UK ambassador's home",
-          "url": "https://www.foxnews.com/world/russia-warns-diplomats-flee-kyiv-deadly-strikes-damage-british-ambassadors-home"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Ukraine-Russia war latest: UK summons diplomat after ambassador’s residence hit in major daylight attack on Kyiv",
-          "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-kyiv-attack-putin-zelensky-uk-b3095086.html"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "British ambassador’s residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
-          "url": "https://www.straitstimes.com/world/europe/british-ambassadors-residence-in-kyiv-damaged-as-russia-pounds-ukraine-with-drones-and-missiles"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "id": "2026-12-02-1i1s4kk",
-      "topic": "business",
-      "topicLabel": "Business",
-      "topicShort": "BUSINESS",
-      "title": "Ford to end car production in Germany after more than 100 years",
-      "summary": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable.",
-      "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko",
+      "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+      "summary": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
+      "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo",
       "headlineSource": "BBC News",
       "summarySource": "BBC News",
-      "publishedAt": "2026-12-02T03:40:15.000Z",
-      "sourceCount": 6,
+      "publishedAt": "2026-12-03T08:35:13.000Z",
+      "sourceCount": 10,
       "leanCount": 4,
       "leanSpread": 1,
-      "wireCount": 2,
-      "score": 18.68,
+      "wireCount": 7,
+      "score": 22.46,
       "scoreComponents": {
-        "breadth": 8.42,
+        "breadth": 10.38,
         "diversity": 6.4,
-        "wire": 1.6,
-        "freshness": 2.26,
+        "wire": 3.2,
+        "freshness": 2.48,
         "softPenalty": 0
       },
       "coverage": [
@@ -871,68 +335,193 @@
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "Ford to end car production in Germany after more than 100 years",
-          "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko"
-        },
-        {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
-          "url": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html"
-        },
-        {
-          "source": "Daily Mail",
-          "sourceId": "dailymail",
-          "lean": "right",
-          "title": "Ford ends car making in Germany after a century with swipe at Net Zero rules",
-          "url": "https://www.dailymail.com/money/markets/article-16336977/Ford-ends-car-making-Germany-century-swipe-net-zero-rules.html"
+          "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+          "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo"
         },
         {
           "source": "Deutsche Welle",
           "sourceId": "dw",
           "lean": "center",
-          "title": "Germany: Ford to end Cologne vehicle production",
-          "url": "https://www.dw.com/en/germany-ford-to-end-cologne-vehicle-production/a-80104444?maca=en-rss-en-all-1573-rdf"
+          "title": "Ukraine: Germany summons Russian ambassador over attack near Kyiv embassy",
+          "url": "https://www.dw.com/en/ukraine-germany-summons-russian-ambassador-over-attack-near-kyiv-embassy/live-80126045?maca=en-rss-en-all-1573-rdf"
         },
         {
-          "source": "NYT Technology",
-          "sourceId": "nyt_tech",
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Ukraine: Russian daytime drone attacks kill 10 and injure dozens in Kyiv",
+          "url": "https://www.euronews.com/video/2026/12/03/ukraine-russian-daytime-drone-attacks-kill-10-and-injure-dozens-in-kyiv-meta-description"
+        },
+        {
+          "source": "Fox News",
+          "sourceId": "foxnews",
+          "lean": "right",
+          "title": "'Center of Kyiv burning': Russian jet-powered drone swarms kill 10, damage German Embassy",
+          "url": "https://www.foxnews.com/world/center-kyiv-burning-russian-jet-powered-drones-kill-least-10-damage-german-embassy"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "Russian strikes kill at least two dozen across Ukraine, damage German embassy in Kyiv",
+          "url": "https://www.france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
           "lean": "center-left",
-          "title": "Ford Plans to Stop Making Cars in Germany After Almost a Century",
-          "url": "https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.html"
+          "title": "Russian attacks in the cities of Kyiv and Kharkiv kill a total of 14 people, Ukrainian officials say",
+          "url": "https://www.pbs.org/newshour/world/russian-attacks-in-the-cities-of-kyiv-and-kharkiv-kill-a-total-of-14-people-ukrainian-officials-say"
         },
         {
           "source": "The Guardian",
           "sourceId": "guardian",
           "lean": "left",
-          "title": "Ford to end car production in Germany after nearly a century",
-          "url": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs"
+          "title": "Germany summons Russian ambassador over after damage to embassy in Kyiv – Europe live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Ukraine-Russia war latest: 25 dead in ‘vile’ Russian attacks as opera house and German embassy struck in Kyiv",
+          "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-nato-german-embassy-strikes-b3095859.html"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Russian strike on Kyiv shopping mall kills four, after days of deadly attacks",
+          "url": "https://www.straitstimes.com/world/europe/russian-strike-on-kyiv-shopping-mall-kills-four-after-days-of-deadly-attacks"
+        },
+        {
+          "source": "Times of India",
+          "sourceId": "toi",
+          "lean": "center",
+          "title": "'Deliberate, brazen, vile': German embassy hit in Russian hellfire on Kyiv",
+          "url": "https://timesofindia.indiatimes.com/world/europe/deliberate-brazen-vile-german-embassy-hit-in-russian-hellfire-on-kyiv/articleshow/136400011.cms"
         }
       ]
     },
     {
-      "rank": 9,
-      "id": "2026-12-01-79bcqf",
+      "rank": 4,
+      "id": "2026-12-03-oqr041",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issue rare joint call after NSA warning.",
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no",
+      "headlineSource": "BBC Technology",
+      "summarySource": "Al Jazeera",
+      "publishedAt": "2026-12-03T08:34:51.000Z",
+      "sourceCount": 10,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 4,
+      "score": 22.46,
+      "scoreComponents": {
+        "breadth": 10.38,
+        "diversity": 6.4,
+        "wire": 3.2,
+        "freshness": 2.48,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Tech giants urge shift to post-quantum encryption after US gov’t warning",
+          "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning?traffic_source=rss"
+        },
+        {
+          "source": "BBC Technology",
+          "sourceId": "bbc_tech",
+          "lean": "center",
+          "title": "Tech companies issue urgent call for advanced security over AI threat",
+          "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no"
+        },
+        {
+          "source": "Business Insider",
+          "sourceId": "businessinsider",
+          "lean": "center-left",
+          "title": "Batten the hatches and upgrade your security encryption protocols now, tech leaders and the NSA warn",
+          "url": "https://www.businessinsider.com/cryptography-encryption-upgrade-nsa-ai-anthropic-openai-apple-google-2026-12"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Anthropic gives the encryption industry a scare. What investors need to know",
+          "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html"
+        },
+        {
+          "source": "Fox Business",
+          "sourceId": "foxbusiness",
+          "lean": "right",
+          "title": "Major tech companies urge immediate action following alarming NSA advisory",
+          "url": "https://www.foxbusiness.com/technology/major-tech-companies-urge-immediate-action-following-alarming-nsa-advisory"
+        },
+        {
+          "source": "NBC News",
+          "sourceId": "nbc",
+          "lean": "center-left",
+          "title": "‘Do not ignore this’: Tech giants issue urgent call to upgrade security over AI threat",
+          "url": "https://www.nbcnews.com/tech/tech-news/tech-giants-statement-upgrade-encryption-ai-advances-anthropic-nsa-rcna612556"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+          "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
+        },
+        {
+          "source": "The Hill",
+          "sourceId": "thehill",
+          "lean": "center",
+          "title": "NSA calls for encryption update after AI security risk discoveries",
+          "url": "https://thehill.com/policy/technology/6255787-nsa-urges-pqc-transition/"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "U.S. tech firms urge adoption of advanced encryption ‘as soon as possible’",
+          "url": "https://www.japantimes.co.jp/news/2026/12/03/world/science-health/tech-companies-advanced-encryption-warning/"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "‘Do not ignore this’: Tech giants urge encryption overhaul after AI warning",
+          "url": "https://www.straitstimes.com/world/do-not-ignore-this-tech-giants-urge-encryption-overhaul-after-ai-warning"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "2026-12-03-d3u2te",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Estonia shuts Russia border over Ukraine war, alleged sabotage",
-      "summary": "Estonia has been among the few remaining overland links between Russia and the European Union after Finland shut its 1,340-kilometre border in December 2023.",
-      "url": "https://www.france24.com/en/estonia-shuts-russia-border-over-ukraine-war-alleged-sabotage",
-      "headlineSource": "France 24",
-      "summarySource": "Euronews",
-      "publishedAt": "2026-12-01T22:19:08.000Z",
-      "sourceCount": 6,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 2,
-      "score": 18.26,
+      "title": "Fort Hood gunman Nidal Hasan's execution by firing squad can proceed, US appeals court rules",
+      "summary": "A federal appeals court overturned a ruling that had paused the execution of the former Army major convicted of killing 13 people at Fort Hood in 2009. Hasan has appealed the US Supreme Court for a temporary stay.",
+      "url": "https://www.pbs.org/newshour/nation/fort-hood-gunman-nidal-hasans-execution-by-firing-squad-can-proceed-us-appeals-court-rules",
+      "headlineSource": "PBS NewsHour",
+      "summarySource": "Deutsche Welle",
+      "publishedAt": "2026-12-03T06:48:30.000Z",
+      "sourceCount": 9,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 3,
+      "score": 19.13,
       "scoreComponents": {
-        "breadth": 8.42,
-        "diversity": 6.4,
-        "wire": 1.6,
-        "freshness": 1.84,
+        "breadth": 9.97,
+        "diversity": 4.45,
+        "wire": 2.4,
+        "freshness": 2.31,
         "softPenalty": 0
       },
       "coverage": [
@@ -940,67 +529,88 @@
           "source": "ABC News",
           "sourceId": "abc",
           "lean": "center-left",
-          "title": "Putin's NATO demands 'impossible,' Estonian minister says as Tallinn shuts border",
-          "url": "https://abcnews.com/International/us-nato-push-putin-estonian-foreign-minister-tells/story?id=138514057"
+          "title": "Fort Hood shooter files emergency SCOTUS appeal, asking for stay of execution",
+          "url": "https://abcnews.com/Politics/appeals-court-clears-nidal-hasan-execution/story?id=138615379"
         },
         {
-          "source": "Euronews",
-          "sourceId": "euronews",
-          "lean": "center",
-          "title": "Hundreds of trucks stuck at Russian-Latvian border after Estonia closes crossing",
-          "url": "https://www.euronews.com/2026/12/01/hundreds-of-trucks-stuck-at-russian-latvian-border-after-estonia-closes-crossing"
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "12/2: CBS Evening News",
+          "url": "https://www.cbsnews.com/video/120226-cbs-evening-news/"
         },
         {
-          "source": "Fox News",
-          "sourceId": "foxnews",
+          "source": "Daily Mail",
+          "sourceId": "dailymail",
           "lean": "right",
-          "title": "NATO ally shuts border with Russia, warns other European nations could soon follow suit",
-          "url": "https://www.foxnews.com/world/nato-ally-shuts-border-russia-warns-european-nations-follow-suit"
+          "title": "Fort Hood killer Nidal Hasan files emergency appeal to Supreme Court as he tries to stop his execution by firing squad",
+          "url": "https://www.dailymail.com/news/article-16340611/Fort-Hood-Nidal-Hasan-execution-on.html"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "US court clears way for Nidal Hasan's execution by firing squad",
+          "url": "https://www.dw.com/en/us-court-clears-way-for-nidal-hasan-s-execution-by-firing-squad/a-80125184?maca=en-rss-en-all-1573-rdf"
         },
         {
           "source": "France 24",
           "sourceId": "france24",
           "lean": "center",
-          "title": "Estonia shuts Russia border over Ukraine war, alleged sabotage",
-          "url": "https://www.france24.com/en/estonia-shuts-russia-border-over-ukraine-war-alleged-sabotage"
+          "title": "US Army says it will execute Fort Hood shooter by firing squad Saturday after appeals court ruling",
+          "url": "https://www.france24.com/en/americas/20261203-appeals-court-clears-way-for-fort-hood-shooter-execution-by-firing-squad"
         },
         {
-          "source": "NBC News",
-          "sourceId": "nbc",
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
           "lean": "center-left",
-          "title": "Estonia shuts all border crossings to Russia, dividing families",
-          "url": "https://www.nbcnews.com/now/video/estonia-shuts-all-border-crossings-to-russia-dividing-families-274454597660"
+          "title": "Fort Hood gunman Nidal Hasan's execution by firing squad can proceed, US appeals court rules",
+          "url": "https://www.pbs.org/newshour/nation/fort-hood-gunman-nidal-hasans-execution-by-firing-squad-can-proceed-us-appeals-court-rules"
         },
         {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Fears of hardship in Estonian border city as crossing to Russia closed after spate of attacks",
-          "url": "https://www.theguardian.com/world/2026/dec/01/estonia-border-city-narva-russia-crossing-closed"
+          "source": "Sky News",
+          "sourceId": "skynews",
+          "lean": "center",
+          "title": "Fort Hood mass killer to be executed on Saturday by method not used since Second World War",
+          "url": "https://news.sky.com/story/fort-hood-shooter-nidal-hasan-set-to-be-executed-by-firing-squad-on-saturday-13619420"
+        },
+        {
+          "source": "The Hill",
+          "sourceId": "thehill",
+          "lean": "center",
+          "title": "Appeals court lifts block on Fort Hood shooter's execution",
+          "url": "https://thehill.com/regulation/court-battles/6255561-appeals-court-allows-hasan-execution/"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Hegseth has ex-Fox News staffer ‘running the Pentagon’ and ‘producing’ firing squad execution: report",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/hegseth-fox-news-pentagon-execution-b3095719.html"
         }
       ]
     },
     {
-      "rank": 10,
-      "id": "2026-12-01-15tuysc",
-      "topic": "health",
-      "topicLabel": "Health, life science & climate",
-      "topicShort": "HEALTH",
-      "title": "MAHA ally Sara Brenner named acting FDA chief",
-      "summary": "Sara Brenner has experience at the FDA but shares Kennedy's anti-vaccine views.",
-      "url": "https://thehill.com/newsletters/healthcare/6252756-maha-ally-sara-brenner-named-acting-fda-chief/",
-      "headlineSource": "The Hill",
-      "summarySource": "Ars Technica",
-      "publishedAt": "2026-12-01T23:47:32.000Z",
-      "sourceCount": 5,
-      "leanCount": 2,
-      "leanSpread": 0.25,
-      "wireCount": 0,
-      "score": 11.65,
+      "rank": 6,
+      "id": "2026-12-03-1mmsdje",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "US Supreme Court weighs challenge to bans on AR-15-style rifles",
+      "summary": "The Supreme Court heard arguments Tuesday in a case about whether states can ban AR-15-style weapons.",
+      "url": "https://www.aljazeera.com/news/2026/12/3/us-supreme-court-weighs-challenge-to-bans-on-ar-15-style-rifles?traffic_source=rss",
+      "headlineSource": "Al Jazeera",
+      "summarySource": "NPR",
+      "publishedAt": "2026-12-03T02:18:48.000Z",
+      "sourceCount": 7,
+      "leanCount": 3,
+      "leanSpread": 0.5,
+      "wireCount": 4,
+      "score": 18.05,
       "scoreComponents": {
-        "breadth": 7.75,
-        "diversity": 1.95,
-        "wire": 0,
+        "breadth": 9,
+        "diversity": 3.9,
+        "wire": 3.2,
         "freshness": 1.95,
         "softPenalty": 0
       },
@@ -1009,36 +619,340 @@
           "source": "ABC News",
           "sourceId": "abc",
           "lean": "center-left",
-          "title": "What to know about acting FDA Commissioner Dr. Sara Brenner",
-          "url": "https://abcnews.com/Health/acting-fda-commissioner-dr-sara-brenner/story?id=138560962"
+          "title": "Supreme Court appears likely to strike bans on AR-15 assault-style guns",
+          "url": "https://abcnews.com/Politics/supreme-court-appears-strike-bans-ar-15-assault/story?id=138606992"
         },
         {
-          "source": "Ars Technica",
-          "sourceId": "arstechnica",
-          "lean": "center",
-          "title": "RFK Jr. announces MAHA mom will take over at FDA as acting commissioner",
-          "url": "https://arstechnica.com/health/2026/12/maha-mom-and-rfk-jr-ally-named-as-acting-fda-head-after-trumps-pick-flamed-out/"
-        },
-        {
-          "source": "NYT Business",
-          "sourceId": "nyt_business",
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
           "lean": "center-left",
-          "title": "Robert F. Kennedy Jr. Names Dr. Sara Brenner as Acting F.D.A. Commissioner",
-          "url": "https://www.nytimes.com/2026/12/01/health/fda-sara-brenner-rfk-jr.html"
+          "title": "US Supreme Court weighs challenge to bans on AR-15-style rifles",
+          "url": "https://www.aljazeera.com/news/2026/12/3/us-supreme-court-weighs-challenge-to-bans-on-ar-15-style-rifles?traffic_source=rss"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+          "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "12/2: The Takeout with Major Garrett",
+          "url": "https://www.cbsnews.com/video/120226-the-takeout-with-major-garrett/"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "In Supreme Court gun case arguments, no slam dunk for either side",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "What justices signaled as Supreme Court hears case on AR-15 bans",
+          "url": "https://www.pbs.org/newshour/show/what-justices-signaled-as-supreme-court-hears-case-on-ar-15-bans"
+        },
+        {
+          "source": "Reason",
+          "sourceId": "reason",
+          "lean": "center-right",
+          "title": "Democrats Condemn SCOTUS Ahead of Major Gun Rights Case: 'Blood on Your Hands.'",
+          "url": "https://reason.com/video/2026/12/02/democrats-condemn-scotus-ahead-of-major-gun-rights-case-blood-on-your-hands/"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "2026-12-02-h5bbmx",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Rubio warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO",
+      "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+      "url": "https://www.pbs.org/newshour/world/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato",
+      "headlineSource": "PBS NewsHour",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-02T23:41:16.000Z",
+      "sourceCount": 6,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 4,
+      "score": 17.83,
+      "scoreComponents": {
+        "breadth": 8.42,
+        "diversity": 4.45,
+        "wire": 3.2,
+        "freshness": 1.76,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Rubio warns Ukraine war risks spreading into other countries",
+          "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "Rubio warns Russia's war in Ukraine could \"metastasize\"",
+          "url": "https://www.cbsnews.com/news/russia-ukraine-war-poland-missiles-nato-marco-rubio/"
+        },
+        {
+          "source": "Christian Science Monitor",
+          "sourceId": "csm",
+          "lean": "center",
+          "title": "Russia scans West’s shifting politics for opportunity as Ukraine war grinds on",
+          "url": "https://www.csmonitor.com/World/Europe/2026/1202/russia-ukraine-war-peace-talks-europe-nato?icid=rss"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "NATO: 'No consensus' on shooting down Russian missiles over Ukraine",
+          "url": "https://www.dw.com/en/nato-no-consensus-on-shooting-down-russian-missiles-over-ukraine/live-80113178?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Fox News",
+          "sourceId": "foxnews",
+          "lean": "right",
+          "title": "Russian ‘death squad’ claims put NATO allies on alert as Rubio sounds alarm over Ukraine war",
+          "url": "https://www.foxnews.com/world/russian-death-squad-claims-put-nato-allies-high-alert-rubio-issues-stark-warning"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Rubio warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO",
+          "url": "https://www.pbs.org/newshour/world/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "2026-12-03-16nrr8m",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "US Congress sends bill to force release of more Epstein files to Trump after it's passed in the Senate",
+      "summary": "The bill would allow Epstein's victims, state attorneys general and members of Congress to sue the Justice Department to force the release of files.",
+      "url": "https://www.euronews.com/2026/12/03/us-congress-sends-bill-to-force-release-of-more-epstein-files-to-trump-after-its-passed-in",
+      "headlineSource": "Euronews",
+      "summarySource": "The Japan Times",
+      "publishedAt": "2026-12-03T05:09:00.000Z",
+      "sourceCount": 10,
+      "leanCount": 2,
+      "leanSpread": 0.25,
+      "wireCount": 7,
+      "score": 17.7,
+      "scoreComponents": {
+        "breadth": 10.38,
+        "diversity": 1.95,
+        "wire": 3.2,
+        "freshness": 2.17,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "ABC News",
+          "sourceId": "abc",
+          "lean": "center-left",
+          "title": "Senate passes 2nd Epstein files transparency bill, sends it to Trump",
+          "url": "https://abcnews.com/US/house-vote-2nd-epstein-files-transparency-bill-seeking/story?id=138559138"
+        },
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Congress votes to release more Epstein files",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/congress-votes-to-release-more-epstein-files?traffic_source=rss"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Senate unanimously passes expanded Epstein Transparency Act, sends it to Trump",
+          "url": "https://www.cnbc.com/2026/12/02/senate-epstein-files-bill-trump.html"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "US Congress seeks further 'Epstein files' release",
+          "url": "https://www.dw.com/en/us-congress-seeks-further-epstein-files-release/a-80122636?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "US Congress sends bill to force release of more Epstein files to Trump after it's passed in the Senate",
+          "url": "https://www.euronews.com/2026/12/03/us-congress-sends-bill-to-force-release-of-more-epstein-files-to-trump-after-its-passed-in"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "Bill to release more Epstein files awaits Trump signature after unanimously passing Senate",
+          "url": "https://www.france24.com/en/americas/20261202-us-senate-unanimously-passes-bill-to-release-more-epstein-files-sends-to-trump"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "News Wrap: Congress approves bill to force release of more Epstein records",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-congress-approves-bill-to-force-release-of-more-epstein-records"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Epstein files bill heads to Trump’s desk after passing in the Senate",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/senate-epstein-files-bill-passes-trump-b3095622.html"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "New Epstein disclosure bill passes Senate, goes to Trump",
+          "url": "https://www.japantimes.co.jp/news/2026/12/03/world/politics/epstein-disclosure-bill-senate-trump/"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "2026-12-03-aa52rp",
+      "topic": "health",
+      "topicLabel": "Health, life science & climate",
+      "topicShort": "HEALTH",
+      "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
+      "summary": "The Trump administration proposal calls for cutting sugar levels and boosting protein in student meals.",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
+      "headlineSource": "NPR",
+      "summarySource": "NPR",
+      "publishedAt": "2026-12-03T04:32:36.000Z",
+      "sourceCount": 7,
+      "leanCount": 2,
+      "leanSpread": 0.25,
+      "wireCount": 3,
+      "score": 15.47,
+      "scoreComponents": {
+        "breadth": 9,
+        "diversity": 1.95,
+        "wire": 2.4,
+        "freshness": 2.12,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
+          "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Trump administration proposes new school meal rules and a research definition of ultraprocessed foods",
+          "url": "https://www.dw.com/en/trump-administration-proposes-new-school-meal-rules-and-a-research-definition-of-ultraprocessed-foods/a-80124561?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "WATCH: Rollins and RFK Jr. unveil definition of ultraprocessed food, proposed school lunch rules",
+          "url": "https://www.pbs.org/newshour/health/watch-rollins-and-rfk-jr-unveil-definition-of-ultraprocessed-food-proposed-school-lunch-rules"
         },
         {
           "source": "STAT News",
           "sourceId": "statnews",
           "lean": "center",
-          "title": "STAT+: Pharmalittle: We’re reading about an acting FDA commish, a potential Keytruda rival, and more",
-          "url": "https://www.statnews.com/pharmalot/2026/12/01/acting-fda-commissioner-sara-brenner-potential-keytruda-rival/"
+          "title": "Kennedy’s definition of ultra-processed foods is here at last",
+          "url": "https://www.statnews.com/2026/12/02/ultra-processed-food-definition-maha-movement-rfk-jr/"
         },
         {
           "source": "The Hill",
           "sourceId": "thehill",
           "lean": "center",
-          "title": "MAHA ally Sara Brenner named acting FDA chief",
-          "url": "https://thehill.com/newsletters/healthcare/6252756-maha-ally-sara-brenner-named-acting-fda-chief/"
+          "title": "USDA, HHS unveil ultraprocessed foods definition",
+          "url": "https://thehill.com/newsletters/healthcare/6255629-usda-hhs-unveil-ultraprocessed-foods-definition/"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Trump administration follows Michelle Obama’s efforts to make school lunches healthier",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-rfk-jr-maha-ultra-processed-foods-school-lunch-b3095789.html"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "2026-12-02-qqbm9v",
+      "topic": "business",
+      "topicLabel": "Business",
+      "topicShort": "BUSINESS",
+      "title": "Ford Recalls 700,000 Vehicles Over Carbon Monoxide Safety Defect",
+      "summary": "Ford said it's aware of two deaths that may be linked to a carbon monoxide defect. It's recalling 700,000 SUVs.",
+      "url": "https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html",
+      "headlineSource": "NYT Technology",
+      "summarySource": "Business Insider",
+      "publishedAt": "2026-12-02T21:28:02.000Z",
+      "sourceCount": 3,
+      "leanCount": 2,
+      "leanSpread": 0.25,
+      "wireCount": 1,
+      "score": 10.36,
+      "scoreComponents": {
+        "breadth": 6,
+        "diversity": 1.95,
+        "wire": 0.8,
+        "freshness": 1.61,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Business Insider",
+          "sourceId": "businessinsider",
+          "lean": "center-left",
+          "title": "Ford's carbon monoxide recall affects 700,000 SUVs. Here's how to see if yours is one of them.",
+          "url": "https://www.businessinsider.com/ford-recall-bronco-sport-escape-2026-12"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Ford's long history of car production in Germany comes to an end",
+          "url": "https://www.dw.com/en/ford-s-long-history-of-car-production-in-germany-comes-to-an-end/a-80118866?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "NYT Technology",
+          "sourceId": "nyt_tech",
+          "lean": "center-left",
+          "title": "Ford Recalls 700,000 Vehicles Over Carbon Monoxide Safety Defect",
+          "url": "https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html"
         }
       ]
     }
