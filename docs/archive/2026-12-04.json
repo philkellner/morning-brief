@@ -1,0 +1,836 @@
+{
+  "version": 1,
+  "edition": "2026-12-04",
+  "generatedAt": "2026-12-04T06:40:21.649Z",
+  "timezone": "America/Chicago",
+  "storyCount": 10,
+  "method": {
+    "summary": "Stories are ranked by how many independent outlets across the political spectrum covered them, not by any one newsroom's judgement.",
+    "ranking": "breadth (distinct outlets) + diversity (spread of editorial lean) + wire presence + recency",
+    "headlineChoice": "least sensational phrasing among covering outlets, wire desks preferred",
+    "caveat": "Cross-source consensus reduces single-outlet slant. It cannot remove shared blind spots, and it favours widely-covered stories over important but under-reported ones."
+  },
+  "feeds": {
+    "attempted": 63,
+    "succeeded": 63,
+    "failed": []
+  },
+  "stories": [
+    {
+      "rank": 1,
+      "id": "2026-12-04-1p1i1gb",
+      "topic": "business",
+      "topicLabel": "Business",
+      "topicShort": "BUSINESS",
+      "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+      "summary": "Nvidia CEO Jensen Huang faced a public Senate questioning on Thursday over his affair with an alleged Chinese spy.",
+      "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+      "headlineSource": "NPR",
+      "summarySource": "Al Jazeera",
+      "publishedAt": "2026-12-04T03:41:13.000Z",
+      "sourceCount": 21,
+      "leanCount": 5,
+      "leanSpread": 1,
+      "wireCount": 9,
+      "score": 26.61,
+      "scoreComponents": {
+        "breadth": 13.38,
+        "diversity": 7.8,
+        "wire": 3.2,
+        "freshness": 2.23,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "ABC News",
+          "sourceId": "abc",
+          "lean": "center-left",
+          "title": "Lawmakers say testimony from Nvidia general counsel differed from Jensen Huang's",
+          "url": "https://abcnews.com/US/nvidia-general-counsel-faces-questions-lawmakers-export-controls/story?id=138592889"
+        },
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Nvidia CEO apologises for affair amid Chinese chip-smuggling Senate probe",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-apologises-for-affair-amid-chinese-chip-smuggling-senate-probe?traffic_source=rss"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo"
+        },
+        {
+          "source": "Business Insider",
+          "sourceId": "businessinsider",
+          "lean": "center-left",
+          "title": "Nvidia CEO Jensen Huang's grilling was 'background' noise for some employees",
+          "url": "https://www.businessinsider.com/jensen-huang-senate-hearing-business-nvidia-employees-2026-12"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+          "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
+          "url": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Economist Business",
+          "sourceId": "econ_business",
+          "lean": "center-right",
+          "title": "Jensen Huang’s testimony will not get Congress off his back",
+          "url": "https://www.economist.com/business/2026/12/03/jensen-huangs-testimony-will-not-get-congress-off-his-back"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Nvidia CEO admits chip smuggling overseas during US Senate hearing",
+          "url": "https://www.euronews.com/2026/12/03/nvidia-ceo-admits-chip-smuggling-overseas-during-us-senate-hearing"
+        },
+        {
+          "source": "Fox Business",
+          "sourceId": "foxbusiness",
+          "lean": "right",
+          "title": "Nvidia CEO Jensen Huang’s Senate testimony raises questions about possible legal fallout",
+          "url": "https://www.foxbusiness.com/politics/nvidia-ceo-jensen-huangs-senate-testimony-raises-questions-about-possible-legal-fallout"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "Nvidia CEO Huang's public hearing reveals new details on timeline discrepancies",
+          "url": "https://www.france24.com/en/nvidia-ceo-huang-s-public-hearing-reveals-new-details-on-timeline-discrepancies"
+        },
+        {
+          "source": "Guardian Business",
+          "sourceId": "guardian_biz",
+          "lean": "left",
+          "title": "Jensen Huang accused of having ‘sold out’ US during tense Senate hearing",
+          "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china"
+        },
+        {
+          "source": "MarketWatch",
+          "sourceId": "marketwatch",
+          "lean": "center",
+          "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
+          "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories"
+        },
+        {
+          "source": "New York Post",
+          "sourceId": "nypost",
+          "lean": "right",
+          "title": "Nvidia CEO Jensen Huang’s handwritten notes taken during Senate grilling revealed",
+          "url": "https://nypost.com/2026/12/03/us-news/nvidia-ceo-jensen-huangs-handwritten-notes-taken-during-senate-grilling-revealed/"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+        },
+        {
+          "source": "NYT Business",
+          "sourceId": "nyt_business",
+          "lean": "center-left",
+          "title": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO",
+          "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Nvidia CEO grilled over chip smuggling, alleged spy ties and national security",
+          "url": "https://www.pbs.org/newshour/show/nvidia-ceo-grilled-over-chip-smuggling-alleged-spy-ties-and-national-security"
+        },
+        {
+          "source": "The Hill",
+          "sourceId": "thehill",
+          "lean": "center",
+          "title": "Who were the 8 advisers seated behind Huang in Senate hearing?",
+          "url": "https://thehill.com/homenews/senate/6258612-nvidias-jensen-huang-senate-hearing/"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "‘What was the first clue, Sherlock?’ Stunned senator torches Nvidia’s Jensen Huang over China ‘spy’ affair answers",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/jensen-huang-nvidia-hearing-senate-john-kennedy-b3096420.html"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "‘You want us to believe you're this naive?’: US senators take shots at Nvidia CEO Jensen Huang",
+          "url": "https://www.straitstimes.com/world/united-states/us-senators-take-shots-at-nvidia-ceo-huang"
+        },
+        {
+          "source": "The Verge",
+          "sourceId": "verge",
+          "lean": "center-left",
+          "title": "Silicon Valley, is this your king?",
+          "url": "https://www.theverge.com/?p=1050049"
+        },
+        {
+          "source": "Times of India",
+          "sourceId": "toi",
+          "lean": "center",
+          "title": "'Painful lesson': Jensen Huang's handwritten notes at US Senate hearing go viral",
+          "url": "https://timesofindia.indiatimes.com/world/us/more-careful-painful-lesson-jensen-huangs-handwritten-notes-at-us-senate-hearing-go-viral/articleshow/136437950.cms"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "2026-12-04-nf1p6h",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Rubio warns Ukraine war risks spreading into other countries",
+      "summary": "US President Donald Trump and his Ukraine peace negotiators had asserted that Moscow wants a deal to end the conflict.",
+      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o",
+      "headlineSource": "BBC News",
+      "summarySource": "The Straits Times",
+      "publishedAt": "2026-12-04T05:02:38.000Z",
+      "sourceCount": 9,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 4,
+      "score": 21.91,
+      "scoreComponents": {
+        "breadth": 9.97,
+        "diversity": 6.4,
+        "wire": 3.2,
+        "freshness": 2.35,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Ars Technica",
+          "sourceId": "arstechnica",
+          "lean": "center",
+          "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+          "url": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Rubio warns Ukraine war risks spreading into other countries",
+          "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o"
+        },
+        {
+          "source": "Christian Science Monitor",
+          "sourceId": "csm",
+          "lean": "center",
+          "title": "Russia scans West’s shifting politics for opportunity as Ukraine war grinds on",
+          "url": "https://www.csmonitor.com/World/Europe/2026/1202/russia-ukraine-war-peace-talks-europe-nato?icid=rss"
+        },
+        {
+          "source": "Fox News",
+          "sourceId": "foxnews",
+          "lean": "right",
+          "title": "Russian ‘death squad’ claims put NATO allies on alert as Rubio sounds alarm over Ukraine war",
+          "url": "https://www.foxnews.com/world/russian-death-squad-claims-put-nato-allies-high-alert-rubio-issues-stark-warning"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "'Crude forgery': Russia summons UK, French ambassadors over 'fake' Macron-Burnham call on Ukraine",
+          "url": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Russia summons UK and French ambassadors over dubious ‘transcript’ of supposed plot to extend Ukraine war",
+          "url": "https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Ukraine-Russia war latest: Rubio says Moscow ‘not serious’ about peace deal and warns conflict could spread",
+          "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-nato-peace-deal-map-b3096610.html"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Russia Pushes Widely Dismissed Tale of French-British Plot",
+          "url": "https://www.nytimes.com/2026/12/03/world/europe/russia-france-britain-disinformation.html"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Rubio says Russia not serious about Ukraine peace deal: Sources",
+          "url": "https://www.straitstimes.com/world/united-states/rubio-says-russia-not-serious-about-ukraine-peace-deal-sources-say"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "2026-12-03-curzji",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "4 killed as Kyiv mall takes direct Russian hit in third straight day of strikes",
+      "summary": "At least four people were killed and seven injured in a Russian strike on a shopping mall in Kyiv. CCTV footage captures the explosion shattering windows and damaging a shop.",
+      "url": "https://www.france24.com/en/video/20261203-4-killed-as-kyiv-mall-takes-direct-russian-hit-in-third-straight-day-of-strikes",
+      "headlineSource": "France 24",
+      "summarySource": "Euronews",
+      "publishedAt": "2026-12-03T23:53:49.000Z",
+      "sourceCount": 9,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 5,
+      "score": 21.49,
+      "scoreComponents": {
+        "breadth": 9.97,
+        "diversity": 6.4,
+        "wire": 3.2,
+        "freshness": 1.93,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Zelenskyy pushes for interceptors as Russian attacks intensify",
+          "url": "https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify?traffic_source=rss"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Ukraine: Pistorius warns Putin over 'provocative' strike near embassy",
+          "url": "https://www.dw.com/en/ukraine-pistorius-warns-putin-over-provocative-strike-near-embassy/live-80126045?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Ukraine: CCTV captures moment Russian strike hits Kyiv shopping mall",
+          "url": "https://www.euronews.com/video/2026/12/03/ukraine-cctv-captures-moment-russian-strike-hits-kyiv-shopping-mall"
+        },
+        {
+          "source": "Fox News",
+          "sourceId": "foxnews",
+          "lean": "right",
+          "title": "'Center of Kyiv burning': Russian jet-powered drone swarms kill 10, damage German Embassy",
+          "url": "https://www.foxnews.com/world/center-kyiv-burning-russian-jet-powered-drones-kill-least-10-damage-german-embassy"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "4 killed as Kyiv mall takes direct Russian hit in third straight day of strikes",
+          "url": "https://www.france24.com/en/video/20261203-4-killed-as-kyiv-mall-takes-direct-russian-hit-in-third-straight-day-of-strikes"
+        },
+        {
+          "source": "NBC News",
+          "sourceId": "nbc",
+          "lean": "center-left",
+          "title": "Russia’s deadly new attacks in broad daylight",
+          "url": "https://www.nbcnews.com/nightly-news/video/russia-s-deadly-new-attacks-in-broad-daylight-274622021671"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Russia strikes shopping centre as it bombs Kyiv for third consecutive day",
+          "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+          "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "2026-12-03-rj2ftr",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "Tech companies issue warning on AI threats to encryption and cybersecurity",
+      "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+      "url": "https://www.pbs.org/newshour/show/tech-companies-issue-warning-on-ai-threats-to-encryption-and-cybersecurity",
+      "headlineSource": "PBS NewsHour",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-03T23:40:00.000Z",
+      "sourceCount": 9,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 3,
+      "score": 20.67,
+      "scoreComponents": {
+        "breadth": 9.97,
+        "diversity": 6.4,
+        "wire": 2.4,
+        "freshness": 1.91,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "ABC News",
+          "sourceId": "abc",
+          "lean": "center-left",
+          "title": "Tech and government urge action amid AI cybersecurity and encryption concerns",
+          "url": "https://abcnews.com/Business/ignore-tech-government-urge-action-amid-ai-cybersecurity/story?id=138627949"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Tech companies issue urgent call for advanced security over AI threat",
+          "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Tech companies give markets a scare about encryption. What investors need to know",
+          "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html"
+        },
+        {
+          "source": "Fox Business",
+          "sourceId": "foxbusiness",
+          "lean": "right",
+          "title": "Major tech companies urge immediate action following alarming NSA advisory",
+          "url": "https://www.foxbusiness.com/technology/major-tech-companies-urge-immediate-action-following-alarming-nsa-advisory"
+        },
+        {
+          "source": "Guardian Tech",
+          "sourceId": "guardian_tech",
+          "lean": "left",
+          "title": "What are the concerns about encryption and what secrets are at stake?",
+          "url": "https://www.theguardian.com/technology/2026/dec/03/encryption-ai-artificial-intelligence-secrets-cryptography"
+        },
+        {
+          "source": "NBC News",
+          "sourceId": "nbc",
+          "lean": "center-left",
+          "title": "‘Do not ignore this’: Tech giants issue urgent call to upgrade security over AI threat",
+          "url": "https://www.nbcnews.com/tech/tech-news/tech-giants-statement-upgrade-encryption-ai-advances-anthropic-nsa-rcna612556"
+        },
+        {
+          "source": "NYT Technology",
+          "sourceId": "nyt_tech",
+          "lean": "center-left",
+          "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
+          "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Tech companies issue warning on AI threats to encryption and cybersecurity",
+          "url": "https://www.pbs.org/newshour/show/tech-companies-issue-warning-on-ai-threats-to-encryption-and-cybersecurity"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "U.S. tech firms urge adoption of advanced encryption ‘as soon as possible’",
+          "url": "https://www.japantimes.co.jp/business/2026/12/03/tech/tech-companies-advanced-encryption-warning/"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "2026-12-04-l9xpa4",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Jensen Huang admits sexual affair with Nvidia employee at Senate hearing",
+      "summary": "Nvidia chief executive Jensen Huang acknowledges a sexual relationship with a senior employee during a tense US Senate hearing in Washington.",
+      "url": "https://www.euronews.com/2026/12/03/jensen-huang-admits-sexual-affair-with-nvidia-employee-at-senate-hearing",
+      "headlineSource": "Euronews",
+      "summarySource": "PBS NewsHour",
+      "publishedAt": "2026-12-04T05:01:07.000Z",
+      "sourceCount": 8,
+      "leanCount": 3,
+      "leanSpread": 0.5,
+      "wireCount": 4,
+      "score": 18.96,
+      "scoreComponents": {
+        "breadth": 9.51,
+        "diversity": 3.9,
+        "wire": 3.2,
+        "freshness": 2.35,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
+          "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Jensen Huang admits sexual affair with Nvidia employee at Senate hearing",
+          "url": "https://www.euronews.com/2026/12/03/jensen-huang-admits-sexual-affair-with-nvidia-employee-at-senate-hearing"
+        },
+        {
+          "source": "Guardian Tech",
+          "sourceId": "guardian_tech",
+          "lean": "left",
+          "title": "US lawmakers say Nvidia’s top lawyer ‘absolutely’ contradicted Huang in closed-door testimony",
+          "url": "https://www.theguardian.com/technology/2026/dec/02/nvidia-tim-teter-jenson-huang"
+        },
+        {
+          "source": "NYT Technology",
+          "sourceId": "nyt_tech",
+          "lean": "center-left",
+          "title": "Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say",
+          "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "WATCH: Jensen Huang admits he now believes computers with Nvidia chips are being smuggled",
+          "url": "https://www.pbs.org/newshour/politics/watch-jensen-huang-admits-he-now-believes-computers-with-nvidia-chips-are-being-smuggled"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Nvidia faces challenges despite Huang's return, from congressional scrutiny to lack of successor",
+          "url": "https://www.independent.co.uk/news/world/americas/nvidia-washington-democrats-space-jeff-bezos-b3096615.html"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "Nvidia’s Huang faces ridicule and rebuke from both parties over affair scandal",
+          "url": "https://www.japantimes.co.jp/news/2026/12/04/world/politics/jensen-congress-hearing/"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Jensen Huang’s new revelations on affairs expose security blindspot",
+          "url": "https://www.straitstimes.com/world/united-states/jensen-huangs-new-revelations-on-affairs-expose-security-blindspot"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "2026-12-04-onp69u",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – as it happened",
+      "summary": "Democratic Senator Elizabeth Warren brazenly waved off Nvidia CEO Jensen Huang at the end of a contentious hearing.",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+      "headlineSource": "The Guardian",
+      "summarySource": "Daily Mail",
+      "publishedAt": "2026-12-04T04:26:16.000Z",
+      "sourceCount": 6,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 1,
+      "score": 17.92,
+      "scoreComponents": {
+        "breadth": 8.42,
+        "diversity": 6.4,
+        "wire": 0.8,
+        "freshness": 2.29,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Daily Mail",
+          "sourceId": "dailymail",
+          "lean": "right",
+          "title": "Elizabeth Warren brazenly waves off Nvidia billionaire Jensen Huang while storming out of contentious grilling… as his private notes revealed",
+          "url": "https://www.dailymail.com/news/article-16343477/jensen-huang-elizabeth-warren-storm-out.html"
+        },
+        {
+          "source": "Fox Business",
+          "sourceId": "foxbusiness",
+          "lean": "right",
+          "title": "Huang believes computers with Nvidia chips are being smuggled into China",
+          "url": "https://www.foxbusiness.com/politics/huang-believes-computers-nvidia-chips-being-smuggled-china"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks",
+          "url": "https://www.pbs.org/newshour/show/huang-knew-chips-went-to-china-and-wants-to-sell-more-says-gop-sen-banks"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – as it happened",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates"
+        },
+        {
+          "source": "The Hill",
+          "sourceId": "thehill",
+          "lean": "center",
+          "title": "Warren: Huang's answers in hearing don’t let him 'off the hook'",
+          "url": "https://thehill.com/homenews/senate/6258788-jensen-huang-warren-banking-hearing/"
+        },
+        {
+          "source": "Washington Examiner",
+          "sourceId": "examiner",
+          "lean": "right",
+          "title": "GOP Sen. Jim Banks says ‘good chance’ Jensen Huang lied to Senate",
+          "url": "https://www.washingtonexaminer.com/news/senate/4822828/jim-banks-good-chance-jensen-huang-lied-senate/"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "2026-12-04-bpm3v0",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "summary": "Investors rushed to offload cryptocurrency holdings as trading ramped up on Thursday. This followed warnings from US security agencies and tech giants about the encryption standards that underpin cryptocurrencies.",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no",
+      "headlineSource": "BBC Technology",
+      "summarySource": "Deutsche Welle",
+      "publishedAt": "2026-12-04T05:45:05.000Z",
+      "sourceCount": 4,
+      "leanCount": 3,
+      "leanSpread": 0.5,
+      "wireCount": 2,
+      "score": 14.88,
+      "scoreComponents": {
+        "breadth": 6.97,
+        "diversity": 3.9,
+        "wire": 1.6,
+        "freshness": 2.41,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC Technology",
+          "sourceId": "bbc_tech",
+          "lean": "center",
+          "title": "Bitcoin hits two-year low over AI encryption fears",
+          "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Bitcoin, crypto shares tumble after AI giants' encryption warning",
+          "url": "https://www.dw.com/en/bitcoin-crypto-shares-tumble-after-ai-giants-encryption-warning/a-80129587?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Guardian Business",
+          "sourceId": "guardian_biz",
+          "lean": "left",
+          "title": "Bitcoin dips to lowest level in two years after encryption warnings stoke fear",
+          "url": "https://www.theguardian.com/technology/2026/dec/03/bitcoin-market-value-drops-lowest-level-two-years-encryption-warnings"
+        },
+        {
+          "source": "NYT Business",
+          "sourceId": "nyt_business",
+          "lean": "center-left",
+          "title": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
+          "url": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "2026-12-03-ydoy8v",
+      "topic": "health",
+      "topicLabel": "Health, life science & climate",
+      "topicShort": "HEALTH",
+      "title": "Early flu surge sees record number of patients in hospital for this time of year",
+      "summary": "Flu season has started earlier this year, with 3,800 flu patients taking up a hospital bed every night of last week in England.",
+      "url": "https://www.bbc.co.uk/news/articles/cqj3kv0ym4jgo",
+      "headlineSource": "BBC Health",
+      "summarySource": "BBC Health",
+      "publishedAt": "2026-12-03T22:29:13.000Z",
+      "sourceCount": 3,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 1,
+      "score": 13.07,
+      "scoreComponents": {
+        "breadth": 6,
+        "diversity": 4.45,
+        "wire": 0.8,
+        "freshness": 1.82,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC Health",
+          "sourceId": "bbc_health",
+          "lean": "center",
+          "title": "Early flu surge sees record number of patients in hospital for this time of year",
+          "url": "https://www.bbc.co.uk/news/articles/cqj3kv0ym4jgo"
+        },
+        {
+          "source": "Daily Mail Health",
+          "sourceId": "dailymail_hea",
+          "lean": "right",
+          "title": "Flu cases soar by 36 per cent in a WEEK as hospital admissions surge past last winter's peak - and NHS chief warns of a 'horrible spike' still to come",
+          "url": "https://www.dailymail.com/health/article-16341749/Flu-cases-soar-36-cent-WEEK-record-breaking-season-threatens-overwhelm-NHS.html"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Mask mandates are returning in the US as flu cases surge",
+          "url": "https://www.independent.co.uk/news/health/mask-required-us-flu-hospitals-b3096419.html"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "2026-12-04-1pcu959",
+      "topic": "business",
+      "topicLabel": "Business",
+      "topicShort": "BUSINESS",
+      "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
+      "summary": "A plan to merge SpaceX and Tesla is reportedly moving toward a potential year-end deadline. Any deal is set to face fierce shareholder opposition and regulatory hurdles — and not just in the US.",
+      "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
+      "headlineSource": "CNBC",
+      "summarySource": "Deutsche Welle",
+      "publishedAt": "2026-12-04T00:06:25.000Z",
+      "sourceCount": 5,
+      "leanCount": 2,
+      "leanSpread": 0.25,
+      "wireCount": 1,
+      "score": 12.45,
+      "scoreComponents": {
+        "breadth": 7.75,
+        "diversity": 1.95,
+        "wire": 0.8,
+        "freshness": 1.94,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Business Insider",
+          "sourceId": "businessinsider",
+          "lean": "center-left",
+          "title": "Tesla and SpaceX are 'making progress' on a potential merger, but 'cannot guarantee' agreement will be reached",
+          "url": "https://www.businessinsider.com/tesla-spacex-not-reached-merger-agreement-annual-shareholder-meeting-2026-12"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
+          "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Can a SpaceX-Tesla merger help Elon Musk achieve the impossible?",
+          "url": "https://www.dw.com/en/can-a-spacex-tesla-merger-help-elon-musk-achieve-the-impossible/a-79937088?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "MarketWatch",
+          "sourceId": "marketwatch",
+          "lean": "center",
+          "title": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
+          "url": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories"
+        },
+        {
+          "source": "The Verge",
+          "sourceId": "verge",
+          "lean": "center-left",
+          "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+          "url": "https://www.theverge.com/?p=1049833"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "2026-12-03-zddt98",
+      "topic": "health",
+      "topicLabel": "Health, life science & climate",
+      "topicShort": "HEALTH",
+      "title": "Trump administration announces 1st draft research definition of ultra-processed foods",
+      "summary": "The Trump administration proposal calls for cutting sugar levels and boosting protein in student meals.",
+      "url": "https://abcnews.com/Health/trump-administration-announce-school-meals-guidelines-definition-ultra/story?id=138596434",
+      "headlineSource": "ABC News",
+      "summarySource": "NPR Health",
+      "publishedAt": "2026-12-03T22:11:49.000Z",
+      "sourceCount": 4,
+      "leanCount": 2,
+      "leanSpread": 0.25,
+      "wireCount": 2,
+      "score": 12.32,
+      "scoreComponents": {
+        "breadth": 6.97,
+        "diversity": 1.95,
+        "wire": 1.6,
+        "freshness": 1.8,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "ABC News",
+          "sourceId": "abc",
+          "lean": "center-left",
+          "title": "Trump administration announces 1st draft research definition of ultra-processed foods",
+          "url": "https://abcnews.com/Health/trump-administration-announce-school-meals-guidelines-definition-ultra/story?id=138596434"
+        },
+        {
+          "source": "NPR Health",
+          "sourceId": "npr_health",
+          "lean": "center-left",
+          "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "3 things to know about ultraprocessed food",
+          "url": "https://www.pbs.org/newshour/health/3-things-to-know-about-ultraprocessed-food"
+        },
+        {
+          "source": "STAT News",
+          "sourceId": "statnews",
+          "lean": "center",
+          "title": "Opinion: It’s too early to declare victory against the Trump administration’s war on science",
+          "url": "https://www.statnews.com/2026/12/03/war-on-science-biomedical-research-budgets-politics/"
+        }
+      ]
+    }
+  ]
+}
