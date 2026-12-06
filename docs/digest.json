@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "edition": "2026-12-05",
-  "generatedAt": "2026-12-05T12:55:37.848Z",
+  "edition": "2026-12-06",
+  "generatedAt": "2026-12-06T12:52:53.720Z",
   "timezone": "America/Chicago",
   "storyCount": 10,
   "method": {
@@ -18,26 +18,234 @@
   "stories": [
     {
       "rank": 1,
-      "id": "2026-12-05-khw7ph",
+      "id": "2026-12-06-v6ei0",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Trump names U.N. Ambassador Mike Waltz as White House press secretary",
-      "summary": "Waltz is expected to start on January 1 as the third White House press secretary of Trump’s second term.",
-      "url": "https://www.japantimes.co.jp/news/2026/12/05/world/politics/trump-mike-waltz-white-house-press-secretary/",
-      "headlineSource": "The Japan Times",
-      "summarySource": "Al Jazeera",
-      "publishedAt": "2026-12-05T12:01:15.000Z",
-      "sourceCount": 16,
+      "title": "Israel's Eisenkot races to form government as Sunday deadline looms",
+      "summary": "He faces a Sunday night deadline to announce he has managed to form a new government or request another two weeks to try to do so.",
+      "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu",
+      "headlineSource": "France 24",
+      "summarySource": "The Straits Times",
+      "publishedAt": "2026-12-06T12:39:16.000Z",
+      "sourceCount": 11,
       "leanCount": 4,
       "leanSpread": 1,
-      "wireCount": 9,
-      "score": 24.28,
+      "wireCount": 5,
+      "score": 22.83,
       "scoreComponents": {
-        "breadth": 12.26,
+        "breadth": 10.75,
         "diversity": 6.4,
         "wire": 3.2,
-        "freshness": 2.41,
+        "freshness": 2.48,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
+          "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss"
+        },
+        {
+          "source": "Fox News",
+          "sourceId": "foxnews",
+          "lean": "right",
+          "title": "Netanyahu rival looks to secure leadership in final hours before deadline",
+          "url": "https://www.foxnews.com/world/netanyahu-rival-looks-secure-leadership-final-hours-before-deadline"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "Israel's Eisenkot races to form government as Sunday deadline looms",
+          "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu"
+        },
+        {
+          "source": "NBC News",
+          "sourceId": "nbc",
+          "lean": "center-left",
+          "title": "Israel says it killed latest Hamas leader as deadline looms for push to oust Netanyahu",
+          "url": "https://www.nbcnews.com/world/israel/israel-hamas-leader-gaza-deadline-looms-netanyahu-rcna613056"
+        },
+        {
+          "source": "Sky News",
+          "sourceId": "skynews",
+          "lean": "center",
+          "title": "Deadline looms for Israeli political leader trying to form government to oust Netanyahu",
+          "url": "https://news.sky.com/story/can-netanyahu-be-ousted-rival-faces-crucial-deadline-to-form-government-13620674"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Israeli ultra-Orthodox leaders discuss joining Eisenkot coalition as deadline looms",
+          "url": "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Is this the end for Netanyahu? Eisenkot in race against time to form government before deadline",
+          "url": "https://www.independent.co.uk/news/world/middle-east/netanyahu-israel-election-eisenkot-deadline-b3097331.html"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "Israel’s Eisenkot faces deadline in bid to end Netanyahu era",
+          "url": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/israel-eisenkot-deadline-netanyahu-era/"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Israel’s Eisenkot Makes Last Push to Form a Government as Deadline Looms",
+          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Israel’s Gadi Eisenkot faces deadline in bid to end Netanyahu era",
+          "url": "https://www.straitstimes.com/world/middle-east/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era"
+        },
+        {
+          "source": "Times of India",
+          "sourceId": "toi",
+          "lean": "center",
+          "title": "Race to replace Netanyahu: Eisenkot faces today's deadline to form Israel govt",
+          "url": "https://timesofindia.indiatimes.com/world/middle-east/race-to-replace-netanyahu-eisenkot-faces-sunday-night-deadline-to-form-israel-government/articleshow/136496916.cms"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "2026-12-06-1whw0rn",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Attack on Canadian-operated mining project in Pakistan kills five",
+      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "url": "https://www.euronews.com/2026/12/05/attack-on-canadian-operated-mining-project-in-pakistan-kills-five",
+      "headlineSource": "Euronews",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-06T09:52:02.000Z",
+      "sourceCount": 11,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 6,
+      "score": 22.58,
+      "scoreComponents": {
+        "breadth": 10.75,
+        "diversity": 6.4,
+        "wire": 3.2,
+        "freshness": 2.23,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "Pakistan says 7 gunmen, 8 hostages are dead in mining camp attack",
+          "url": "https://www.cbsnews.com/news/pakistan-balochistan-mine-attack-hostages/"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
+          "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Attack on Canadian-operated mining project in Pakistan kills five",
+          "url": "https://www.euronews.com/2026/12/05/attack-on-canadian-operated-mining-project-in-pakistan-kills-five"
+        },
+        {
+          "source": "Fox News",
+          "sourceId": "foxnews",
+          "lean": "right",
+          "title": "Deadly attack on Canadian-operated gold mine in Pakistan leaves dozens held hostage",
+          "url": "https://www.foxnews.com/world/deadly-attack-canadian-operated-gold-mine-pakistan-leaves-dozens-held-hostage"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "Pakistan says all attackers are dead following a mining camp attack",
+          "url": "https://www.france24.com/en/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8"
+        },
+        {
+          "source": "Sky News",
+          "sourceId": "skynews",
+          "lean": "center",
+          "title": "Eight hostages among 16 killed after gold mine attack",
+          "url": "https://news.sky.com/story/five-killed-and-foreign-nationals-held-hostage-in-pakistan-mine-attack-13620214"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+          "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html"
+        },
+        {
+          "source": "Times of India",
+          "sourceId": "toi",
+          "lean": "center",
+          "title": "Pakistan's Reko Diq attack: What happened during the deadly hostage crisis",
+          "url": "https://timesofindia.indiatimes.com/world/pakistan/pakistans-reko-diq-attack-what-happened-during-the-deadly-hostage-crisis/articleshow/136496730.cms"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "2026-12-06-13a6w7j",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Trump names Mike Waltz as new White House press secretary",
+      "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+      "url": "https://www.euronews.com/2026/12/05/trump-names-mike-waltz-as-new-white-house-press-secretary",
+      "headlineSource": "Euronews",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-06T08:08:14.000Z",
+      "sourceCount": 12,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 7,
+      "score": 20.83,
+      "scoreComponents": {
+        "breadth": 11.1,
+        "diversity": 4.45,
+        "wire": 3.2,
+        "freshness": 2.08,
         "softPenalty": 0
       },
       "coverage": [
@@ -52,8 +260,8 @@
           "source": "Al Jazeera",
           "sourceId": "aljazeera",
           "lean": "center-left",
-          "title": "Trump names UN envoy Mike Waltz as White House press secretary",
-          "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss"
+          "title": "Mike Waltz says he’ll be a ‘blocker, tackler, fighter’ as White House press",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/mike-waltz-says-hell-be-a-blocker-tackler-fighter-as-white-house-press?traffic_source=rss"
         },
         {
           "source": "BBC News",
@@ -84,99 +292,71 @@
           "url": "https://www.euronews.com/2026/12/05/trump-names-mike-waltz-as-new-white-house-press-secretary"
         },
         {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "Trump appoints UN Ambassador Mike Waltz as White House press secretary",
-          "url": "https://www.france24.com/en/americas/20261205-trump-appoints-un-ambassador-mike-waltz-as-white-house-press-secretary"
-        },
-        {
           "source": "New York Post",
           "sourceId": "nypost",
           "lean": "right",
-          "title": "Trump names UN Ambassador Mike Waltz as White House press secretary after teasing major shakeup",
-          "url": "https://nypost.com/2026/12/04/us-news/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary-after-teasing-major-shakeup/"
+          "title": "Mike Waltz vows to be a ‘fighter’ for Trump as next White House press secretary",
+          "url": "https://nypost.com/2026/12/06/us-news/mike-waltz-vows-to-be-a-fighter-for-trump-as-next-white-house-press-secretary/"
         },
         {
           "source": "NPR",
           "sourceId": "npr",
           "lean": "center-left",
+          "title": "What you need to know about new White House press secretary Mike Waltz",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
           "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
-          "url": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary"
-        },
-        {
-          "source": "Sky News",
-          "sourceId": "skynews",
-          "lean": "center",
-          "title": "Trump names Mike Waltz as White House press secretary",
-          "url": "https://news.sky.com/story/donald-trump-names-mike-waltz-as-white-house-press-secretary-13620169"
-        },
-        {
-          "source": "South China Morning Post",
-          "sourceId": "scmp",
-          "lean": "center",
-          "title": "Trump picks UN envoy Mike Waltz as his new White House press secretary",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376961/trump-picks-un-envoy-mike-waltz-his-new-white-house-press-secretary"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Trump picks Mike Waltz as next White House press secretary",
-          "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary"
+          "url": "https://www.pbs.org/newshour/politics/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary"
         },
         {
           "source": "The Hill",
           "sourceId": "thehill",
           "lean": "center",
-          "title": "Trump names Waltz as new White House press secretary",
-          "url": "https://thehill.com/homenews/administration/6261025-trump-names-waltz-press-secretary/"
+          "title": "Who is Mike Waltz, ousted national security adviser turned press secretary?",
+          "url": "https://thehill.com/homenews/administration/6261425-who-mike-waltz-new-press-secretary/"
         },
         {
           "source": "The Independent",
           "sourceId": "independent",
           "lean": "center-left",
-          "title": "Trump names UN ambassador Mike Waltz as next White House press secretary",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-mike-waltz-white-house-press-secretary-b3097235.html"
-        },
-        {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "Trump names U.N. Ambassador Mike Waltz as White House press secretary",
-          "url": "https://www.japantimes.co.jp/news/2026/12/05/world/politics/trump-mike-waltz-white-house-press-secretary/"
+          "title": "Katie Zacharia reacts to Trump naming Mike Waltz press sec while critics dredge up Signalgate",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-press-secretary-mike-waltz-katie-zacharia-b3097312.html"
         },
         {
           "source": "The Straits Times",
           "sourceId": "straitstimes",
           "lean": "center",
-          "title": "Trump picks UN Ambassador Mike Waltz as press secretary",
-          "url": "https://www.straitstimes.com/world/united-states/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary"
+          "title": "Mike Waltz vows to be a fighter for Trump as the next press secretary",
+          "url": "https://www.straitstimes.com/world/united-states/mike-waltz-vows-to-be-a-fighter-for-trump-as-the-next-press-secretary"
         }
       ]
     },
     {
-      "rank": 2,
-      "id": "2026-12-05-eeg9n3",
-      "topic": "tech",
-      "topicLabel": "Technology & physical science",
-      "topicShort": "TECH",
-      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-      "summary": "U.S. House lawmakers released a 253-page transcript from Jensen Huang's nearly 12 hours of closed-door testimony earlier this week before his blistering Senate hearing.",
-      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno",
-      "headlineSource": "BBC News",
-      "summarySource": "NPR",
-      "publishedAt": "2026-12-05T08:22:37.000Z",
-      "sourceCount": 17,
+      "rank": 4,
+      "id": "2026-12-06-1h836ln",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "U.S. Senate Democratic leader Chuck Schumer to retire in 2028, he tells NYT",
+      "summary": "His departure opens races for his New York Senate seat and the leadership of the Senate’s Democrats.",
+      "url": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/chuck-schumer-to-retire/",
+      "headlineSource": "The Japan Times",
+      "summarySource": "The Straits Times",
+      "publishedAt": "2026-12-06T12:43:25.000Z",
+      "sourceCount": 8,
       "leanCount": 4,
       "leanSpread": 1,
-      "wireCount": 5,
-      "score": 24.21,
+      "wireCount": 3,
+      "score": 20.79,
       "scoreComponents": {
-        "breadth": 12.51,
+        "breadth": 9.51,
         "diversity": 6.4,
-        "wire": 3.2,
-        "freshness": 2.1,
+        "wire": 2.4,
+        "freshness": 2.48,
         "softPenalty": 0
       },
       "coverage": [
@@ -184,43 +364,195 @@
           "source": "ABC News",
           "sourceId": "abc",
           "lean": "center-left",
-          "title": "'Do you have a memory disorder?': Inside Jensen Huang's closed-door testimony",
-          "url": "https://abcnews.com/Politics/transcript-nvidia-ceo-jensen-huangs-closed-door-testimony/story?id=138681086"
+          "title": "Sen. Chuck Schumer won't stand for reelection in 2028, his office says",
+          "url": "https://abcnews.com/Politics/sen-chuck-schumer-stand-reelection-2028-office/story?id=138700307"
         },
         {
-          "source": "Ars Technica",
-          "sourceId": "arstechnica",
+          "source": "New York Post",
+          "sourceId": "nypost",
+          "lean": "right",
+          "title": "New York Sen. Chuck Schumer to retire in 2028: ‘It’s time to pass the torch’",
+          "url": "https://nypost.com/2026/12/06/us-news/new-york-sen-chuck-schumer-to-retire-in-2028-its-time-to-pass-the-torch/"
+        },
+        {
+          "source": "Newsweek",
+          "sourceId": "newsweek",
           "lean": "center",
-          "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
-          "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/"
+          "title": "Chuck Schumer's Retirement Sets Up Senate Leadership Battle",
+          "url": "https://www.newsweek.com/chuck-schumer-retirement-chances-next-senate-leader-election-odds-12797973"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Chuck Schumer to step aside in 2028 after bid to oust him as Senate Democratic leader",
+          "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader"
+        },
+        {
+          "source": "The Hill",
+          "sourceId": "thehill",
+          "lean": "center",
+          "title": "Schumer to retire in 2028: 'It’s time to pass the torch'",
+          "url": "https://thehill.com/homenews/senate/6261878-chuck-schumer-announces-retirement/"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "U.S. Senate Democratic leader Chuck Schumer to retire in 2028, he tells NYT",
+          "url": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/chuck-schumer-to-retire/"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "US Senate Democratic leader Chuck Schumer to retire in 2028 after surviving leadership challenge",
+          "url": "https://www.straitstimes.com/world/united-states/us-senate-democratic-leader-chuck-schumer-to-retire-in-2028-after-surviving-leadership-challenge"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "2026-12-06-1x7vfep",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "US Army firing squad executes Fort Hood shooter Nidal Hasan",
+      "summary": "Nidal Hasan killed 13 people and injured over 30 more in a 2009 shooting. His execution, which he had repeatedly appealed, marked the first time the US military has carried out a death sentence in over 60 years.",
+      "url": "https://www.france24.com/en/video/20261205-us-army-firing-squad-executes-fort-hood-shooter-nidal-hasan",
+      "headlineSource": "France 24",
+      "summarySource": "Deutsche Welle",
+      "publishedAt": "2026-12-06T11:37:16.000Z",
+      "sourceCount": 11,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 7,
+      "score": 20.79,
+      "scoreComponents": {
+        "breadth": 10.75,
+        "diversity": 4.45,
+        "wire": 3.2,
+        "freshness": 2.38,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Witnesses describe ‘surreal’ near-silent execution of Fort Hood gunman",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/witnesses-describe-surreal-near-silent-execution-of-fort-hood-gunman?traffic_source=rss"
         },
         {
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-          "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno"
-        },
-        {
-          "source": "Business Insider",
-          "sourceId": "businessinsider",
-          "lean": "center-left",
-          "title": "Read Jensen Huang's full 11-hour closed-door testimony, where he said he didn't 'recall' over 130 times",
-          "url": "https://www.businessinsider.com/jensen-huang-full-transcript-congress-testimony-2026-12"
+          "title": "US military executes Fort Hood attacker by firing squad",
+          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo"
         },
         {
           "source": "CNBC",
           "sourceId": "cnbc",
           "lean": "center",
-          "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
-          "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html"
+          "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+          "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "US military executes Fort Hood shooter by firing squad",
+          "url": "https://www.dw.com/en/us-military-executes-fort-hood-shooter-by-firing-squad/a-80151053?maca=en-rss-en-all-1573-rdf"
         },
         {
           "source": "Euronews",
           "sourceId": "euronews",
           "lean": "center",
-          "title": "Trump says he does not want to 'lose' Nvidia CEO Jensen Huang",
-          "url": "https://www.euronews.com/2026/12/04/trump-says-he-does-not-want-to-lose-nvidia-ceo-jensen-huang"
+          "title": "US military carries out execution of Fort Hood attacker by firing squad",
+          "url": "https://www.euronews.com/2026/12/06/us-military-carries-out-execution-of-fort-hood-attacker-by-firing-squad"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "US Army firing squad executes Fort Hood shooter Nidal Hasan",
+          "url": "https://www.france24.com/en/video/20261205-us-army-firing-squad-executes-fort-hood-shooter-nidal-hasan"
+        },
+        {
+          "source": "New York Post",
+          "sourceId": "nypost",
+          "lean": "right",
+          "title": "Fort Hood terrorist Nidal Hasan declined final meal — but US granted dying request to comply with Islamic beliefs",
+          "url": "https://nypost.com/2026/12/05/us-news/fort-hood-terrorist-nidal-hasan-refused-last-minute-accomodations-before-execution/"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people",
+          "url": "https://www.pbs.org/newshour/nation/army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood"
+        },
+        {
+          "source": "The Hill",
+          "sourceId": "thehill",
+          "lean": "center",
+          "title": "Fort Hood shooter's attorney calls execution a 'barbaric and politicized spectacle'",
+          "url": "https://thehill.com/homenews/administration/6261761-fort-hood-attorney-barbaric/"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "‘I witnessed Nidal Hasan’s execution. Nothing could have prepared me for what I saw’",
+          "url": "https://www.independent.co.uk/news/world/americas/crime/nidal-hasan-execution-fort-hood-witness-b3097506.html"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "The execution of Nidal Hasan: a Reuters eyewitness account",
+          "url": "https://www.straitstimes.com/world/united-states/the-execution-of-nidal-hasan-a-reuters-eyewitness-account"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "2026-12-06-1u42i5o",
+      "topic": "business",
+      "topicLabel": "Business",
+      "topicShort": "BUSINESS",
+      "title": "Lawyers suing Nvidia seize ‘gold mine’ in Jensen Huang’s Senate testimony",
+      "summary": "Lawyers are lining up clients to sue the embattled chipmaker for securities fraud.",
+      "url": "https://www.straitstimes.com/world/united-states/lawyers-suing-nvidia-seize-gold-mine-in-jensen-huangs-senate-testimony",
+      "headlineSource": "The Straits Times",
+      "summarySource": "The Straits Times",
+      "publishedAt": "2026-12-06T12:30:00.000Z",
+      "sourceCount": 8,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 2,
+      "score": 19.97,
+      "scoreComponents": {
+        "breadth": 9.51,
+        "diversity": 6.4,
+        "wire": 1.6,
+        "freshness": 2.46,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+          "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html"
         },
         {
           "source": "Fox Business",
@@ -240,29 +572,22 @@
           "source": "MarketWatch",
           "sourceId": "marketwatch",
           "lean": "center",
-          "title": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony",
-          "url": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories"
+          "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+          "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories"
         },
         {
-          "source": "New York Post",
-          "sourceId": "nypost",
-          "lean": "right",
-          "title": "Nvidia CEO Jensen Huang was asked if he had a ‘memory disorder’ during congressional hearing where he responded ‘I don’t know’ or ‘I do not recall’ 260 times",
-          "url": "https://nypost.com/2026/12/05/us-news/nvidia-ceo-jensen-huang-was-asked-if-he-had-a-memory-disorder-during-congressional-hearing-where-he-responded-i-dont-know-or-i-do-not-recall-260-times/"
-        },
-        {
-          "source": "NPR",
-          "sourceId": "npr",
+          "source": "NYT Technology",
+          "sourceId": "nyt_tech",
           "lean": "center-left",
-          "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
-          "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony"
+          "title": "Nvidia’s Future Is One of Unrelenting Scrutiny",
+          "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html"
         },
         {
-          "source": "NYT Business",
-          "sourceId": "nyt_business",
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
           "lean": "center-left",
-          "title": "Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony",
-          "url": "https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html"
+          "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
+          "url": "https://www.pbs.org/newshour/politics/nvidia-ceo-huang-said-he-did-not-know-or-could-not-recall-more-than-200-times-in-private-interview"
         },
         {
           "source": "Sky News",
@@ -272,703 +597,231 @@
           "url": "https://news.sky.com/story/jensen-huang-said-i-dont-know-more-than-100-times-in-closed-door-us-government-interview-13620164"
         },
         {
-          "source": "The Hill",
-          "sourceId": "thehill",
-          "lean": "center",
-          "title": "Read: Huang's over 250-page testimony from his closed-door House hearing",
-          "url": "https://thehill.com/homenews/house/6260900-read-huangs-over-250-page-testimony-from-his-closed-door-house-hearing/"
-        },
-        {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "Nvidia chief offers new details of affair in closed hearing",
-          "url": "https://www.japantimes.co.jp/business/2026/12/05/tech/nvidia-chief-affair-closed-hearing/"
-        },
-        {
           "source": "The Straits Times",
           "sourceId": "straitstimes",
           "lean": "center",
-          "title": "Jensen Huang said ‘I do not recall’ 138 times and ‘I don’t know’ 122 times during testimony",
-          "url": "https://www.straitstimes.com/world/united-states/jensen-huang-said-i-do-not-recall-138-times-and-i-dont-know-122-times-during-testimony"
-        },
-        {
-          "source": "The Verge",
-          "sourceId": "verge",
-          "lean": "center-left",
-          "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-          "url": "https://www.theverge.com/?p=1050553"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "id": "2026-12-05-bhylhd",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
-      "headlineSource": "BBC News",
-      "summarySource": "BBC News",
-      "publishedAt": "2026-12-05T12:28:39.000Z",
-      "sourceCount": 13,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 8,
-      "score": 23.48,
-      "scoreComponents": {
-        "breadth": 11.42,
-        "diversity": 6.4,
-        "wire": 3.2,
-        "freshness": 2.46,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
-          "lean": "center-left",
-          "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
-          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss"
-        },
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o"
-        },
-        {
-          "source": "CBS News",
-          "sourceId": "cbs",
-          "lean": "center-left",
-          "title": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
-        },
-        {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "US F-16 fighter jet goes down near Strait of Hormuz",
-          "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "Euronews",
-          "sourceId": "euronews",
-          "lean": "center",
-          "title": "Drone boat rescues pilot after F-16 goes down near Iran",
-          "url": "https://www.euronews.com/2026/12/05/drone-boat-rescues-pilot-after-f-16-goes-down-near-iran"
-        },
-        {
-          "source": "Fox News",
-          "sourceId": "foxnews",
-          "lean": "right",
-          "title": "US F-16 fighter jet goes down near the Strait of Hormuz; pilot rescued by drone boat",
-          "url": "https://www.foxnews.com/world/us-f16-fighter-jet-goes-strait-hormuz-pilot-rescued-drone-boat"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "🔴 US fighter jet downed over the Strait of Hormuz, uncertainty around cause",
-          "url": "https://france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz"
-        },
-        {
-          "source": "NBC News",
-          "sourceId": "nbc",
-          "lean": "center-left",
-          "title": "F-16 goes down over Strait of Hormuz, pilot rescued by U.S. drone boat",
-          "url": "https://www.nbcnews.com/news/us-news/f-16-goes-strait-hormuz-pilot-rescued-us-drone-boat-rcna612916"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "F-16 goes down over Strait of Hormuz and drone boat helps rescue pilot, U.S. says",
-          "url": "https://www.pbs.org/newshour/world/f-16-goes-down-over-strait-of-hormuz-and-drone-boat-helps-rescue-pilot-u-s-says"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "US F-16 fighter jet pilot rescued after crashing near strait of Hormuz",
-          "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Pilot rescued using sea drones after US F-16 fighter jet ‘shot down’ in Strait of Hormuz",
-          "url": "https://www.independent.co.uk/news/world/middle-east/f16-pilot-rescue-strait-of-hormuz-b3097228.html"
-        },
-        {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "Trump says pilot rescued after F-16 lost near Iran",
-          "url": "https://www.japantimes.co.jp/news/2026/12/05/world/us-f-16-fighter-jet-down-iran/"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet",
-          "url": "https://www.straitstimes.com/world/middle-east/irans-military-blames-friendly-fire-for-us-f-16-crash-mehr-retracts-claim-iran-downed-jet"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "id": "2026-12-05-9ko96q",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Supreme Court won't halt firing squad execution of Fort Hood shooter Nidal Hasan",
-      "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
-      "url": "https://www.pbs.org/newshour/nation/supreme-court-wont-halt-firing-squad-execution-of-fort-hood-shooter",
-      "headlineSource": "PBS NewsHour",
-      "summarySource": "BBC News",
-      "publishedAt": "2026-12-05T12:07:15.000Z",
-      "sourceCount": 10,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 6,
-      "score": 22.4,
-      "scoreComponents": {
-        "breadth": 10.38,
-        "diversity": 6.4,
-        "wire": 3.2,
-        "freshness": 2.42,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-          "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o"
-        },
-        {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "US Supreme Court refuses to halt Nidal Hasan's firing squad execution",
-          "url": "https://www.dw.com/en/us-supreme-court-refuses-to-halt-nidal-hasan-s-firing-squad-execution/a-80125184?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "Euronews",
-          "sourceId": "euronews",
-          "lean": "center",
-          "title": "US Supreme Court refuses to halt execution of military base shooter",
-          "url": "https://www.euronews.com/2026/12/04/us-supreme-court-refuses-to-halt-execution-of-military-base-shooter"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "US army set for first execution since 1961 over 2009 Fort Hood killings",
-          "url": "https://www.france24.com/en/us-army-set-for-first-execution-since-1961-over-2009-fort-hood-killings"
-        },
-        {
-          "source": "New York Post",
-          "sourceId": "nypost",
-          "lean": "right",
-          "title": "Fort Hood terrorist set to be executed by firing squad for killing 13 in Texas massacre",
-          "url": "https://nypost.com/2026/12/05/us-news/fort-hood-terrorist-nidal-hasan-set-to-be-executed-by-firing-squad-for-2009-texas-massacre/"
-        },
-        {
-          "source": "Newsweek",
-          "sourceId": "newsweek",
-          "lean": "center",
-          "title": "Judge Rejects Nidal Hasan's Last-Ditch Attempt To Delay Execution Today",
-          "url": "https://www.newsweek.com/judge-rejects-nidal-hasans-last-ditch-attempt-to-delay-execution-today-12796667"
-        },
-        {
-          "source": "NPR",
-          "sourceId": "npr",
-          "lean": "center-left",
-          "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
-          "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "Supreme Court won't halt firing squad execution of Fort Hood shooter Nidal Hasan",
-          "url": "https://www.pbs.org/newshour/nation/supreme-court-wont-halt-firing-squad-execution-of-fort-hood-shooter"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "US to execute Fort Hood shooter by military firing squad",
-          "url": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution"
-        },
-        {
-          "source": "Washington Examiner",
-          "sourceId": "examiner",
-          "lean": "right",
-          "title": "Seventeen years is not speedy",
-          "url": "https://www.washingtonexaminer.com/op-eds/4823322/nidal-hasan-execution-delay-military-death-penalty-reform/"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "id": "2026-12-05-xf1aqs",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Small plane drops leaflets over Havana calling for free elections in Cuba",
-      "summary": "The pamphlets, entitled \"The Declaration of Independence of the Cuban People,\" called for freedom of expression, religious freedom and a free press. Shortly after, a military jet flew over Havana.",
-      "url": "https://www.pbs.org/newshour/world/small-plane-drops-leaflets-over-havana-calling-for-free-elections-in-cuba",
-      "headlineSource": "PBS NewsHour",
-      "summarySource": "Deutsche Welle",
-      "publishedAt": "2026-12-05T06:33:58.000Z",
-      "sourceCount": 9,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 4,
-      "score": 21.52,
-      "scoreComponents": {
-        "breadth": 9.97,
-        "diversity": 6.4,
-        "wire": 3.2,
-        "freshness": 1.96,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-          "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o"
-        },
-        {
-          "source": "CBS News",
-          "sourceId": "cbs",
-          "lean": "center-left",
-          "title": "Leaflets demanding free elections dropped over Cuba, angering Havana",
-          "url": "https://www.cbsnews.com/news/cuba-havana-plane-leaflets-free-elections/"
-        },
-        {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "Cuba: Plane drops 'independence' leaflets over Havana",
-          "url": "https://www.dw.com/en/cuba-plane-drops-independence-leaflets-over-havana/a-80145361?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "Fox News",
-          "sourceId": "foxnews",
-          "lean": "right",
-          "title": "Jet flies low over Havana in 'provocation' denounced by Cuban government",
-          "url": "https://www.foxnews.com/world/jet-flies-low-havana-provocation-denounced-cuban-government"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "Plane drops mashed potatoes and 'independence' leaflets over Havana",
-          "url": "https://www.france24.com/en/americas/20261204-plane-drops-mashed-potatoes-and-independence-leaflets-over-havana"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "Small plane drops leaflets over Havana calling for free elections in Cuba",
-          "url": "https://www.pbs.org/newshour/world/small-plane-drops-leaflets-over-havana-calling-for-free-elections-in-cuba"
-        },
-        {
-          "source": "Sky News",
-          "sourceId": "skynews",
-          "lean": "center",
-          "title": "Trump claims Cuba will soon be 'free' - as plane drops leaflets over Havana",
-          "url": "https://news.sky.com/story/trump-claims-cuba-will-soon-be-free-as-plane-drops-leaflets-over-havana-13620153"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
-          "url": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot"
-        },
-        {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
-          "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "id": "2026-12-05-1whw0rn",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Attack on Canadian-operated mining project in Pakistan kills five",
-      "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
-      "url": "https://www.euronews.com/2026/12/05/attack-on-canadian-operated-mining-project-in-pakistan-kills-five",
-      "headlineSource": "Euronews",
-      "summarySource": "BBC News",
-      "publishedAt": "2026-12-05T11:55:42.000Z",
-      "sourceCount": 11,
-      "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 7,
-      "score": 20.26,
-      "scoreComponents": {
-        "breadth": 10.75,
-        "diversity": 3.9,
-        "wire": 3.2,
-        "freshness": 2.41,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
-          "lean": "center-left",
-          "title": "Reko Diq attack: Can Pakistan protect its biggest mining bet?",
-          "url": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss"
-        },
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o"
-        },
-        {
-          "source": "CBS News",
-          "sourceId": "cbs",
-          "lean": "center-left",
-          "title": "At least 5 reportedly killed, dozens held hostage in Pakistan mining camp",
-          "url": "https://www.cbsnews.com/news/pakistan-balochistan-mine-attack-hostages/"
-        },
-        {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "Pakistan: Militants storm mining project and take foreign hostages",
-          "url": "https://www.dw.com/en/pakistan-militants-storm-mining-project-and-take-foreign-hostages/a-80147501?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "Euronews",
-          "sourceId": "euronews",
-          "lean": "center",
-          "title": "Attack on Canadian-operated mining project in Pakistan kills five",
-          "url": "https://www.euronews.com/2026/12/05/attack-on-canadian-operated-mining-project-in-pakistan-kills-five"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "Dozens taken hostage in Pakistan after gunmen attack Canadian gold mine",
-          "url": "https://www.france24.com/en/dozens-taken-hostage-in-pakistan-after-gunmen-attack-canadian-gold-mine"
-        },
-        {
-          "source": "NPR",
-          "sourceId": "npr",
-          "lean": "center-left",
-          "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-          "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"
-        },
-        {
-          "source": "Sky News",
-          "sourceId": "skynews",
-          "lean": "center",
-          "title": "Five killed and foreign nationals held hostage in Pakistan mine attack",
-          "url": "https://news.sky.com/story/five-killed-and-foreign-nationals-held-hostage-in-pakistan-mine-attack-13620214"
-        },
-        {
-          "source": "South China Morning Post",
-          "sourceId": "scmp",
-          "lean": "center",
-          "title": "8 dead in Pakistan, 14 injured as militants seize hostages at mining camp",
-          "url": "https://www.scmp.com/news/asia/south-asia/article/3376945/militants-take-hostages-pakistan-mining-camp-raid-including-foreigners"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "At least two Australians among miners taken hostage in Pakistan",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb"
-        },
-        {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
-          "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html"
+          "title": "Lawyers suing Nvidia seize ‘gold mine’ in Jensen Huang’s Senate testimony",
+          "url": "https://www.straitstimes.com/world/united-states/lawyers-suing-nvidia-seize-gold-mine-in-jensen-huangs-senate-testimony"
         }
       ]
     },
     {
       "rank": 7,
-      "id": "2026-12-05-gowaxa",
-      "topic": "business",
-      "topicLabel": "Business",
-      "topicShort": "BUSINESS",
-      "title": "The Mixed Legacy of Warren Buffett",
-      "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
-      "url": "https://www.nationalreview.com/article/the-mixed-legacy-of-warren-buffett",
-      "headlineSource": "National Review",
-      "summarySource": "BBC News",
-      "publishedAt": "2026-12-05T11:00:30.000Z",
-      "sourceCount": 8,
-      "leanCount": 3,
-      "leanSpread": 0.75,
-      "wireCount": 1,
-      "score": 17.08,
+      "id": "2026-12-06-1oi56d8",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "Anthropic and OpenAI find cryptography ‘weaknesses’ but rule out immediate threat",
+      "summary": "The announcement comes after the companies said they had discovered weaknesses in existing systems.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/06/tech/anthropic-openai-cryptography-weakness/",
+      "headlineSource": "The Japan Times",
+      "summarySource": "Al Jazeera",
+      "publishedAt": "2026-12-06T10:24:14.000Z",
+      "sourceCount": 6,
+      "leanCount": 2,
+      "leanSpread": 0.25,
+      "wireCount": 3,
+      "score": 15.04,
       "scoreComponents": {
-        "breadth": 9.51,
-        "diversity": 4.45,
-        "wire": 0.8,
-        "freshness": 2.32,
+        "breadth": 8.42,
+        "diversity": 1.95,
+        "wire": 2.4,
+        "freshness": 2.27,
         "softPenalty": 0
       },
       "coverage": [
         {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
-          "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o"
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "OpenAI, Anthropic say speeding up efforts to upgrade encryption systems",
+          "url": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems?traffic_source=rss"
         },
         {
-          "source": "Bloomberg",
-          "sourceId": "bloomberg",
+          "source": "BBC Technology",
+          "sourceId": "bbc_tech",
           "lean": "center",
-          "title": "Buffett: The Investor who Poured Billions into Big Banks, Furniture Stores and Everything in Between",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-05/bofa-ceo-moynihan-on-dealmaking-with-warren-buffett-video"
+          "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+          "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo"
         },
         {
           "source": "Business Insider",
           "sourceId": "businessinsider",
           "lean": "center-left",
-          "title": "The Warren Buffett guide to estate planning",
-          "url": "https://www.businessinsider.com/warren-buffett-death-estate-planning-guide-wealth-philanthropy-foundations-inheritance-2026-12"
+          "title": "Anthropic and OpenAI say they worked together to alert the government to cryptographic threats",
+          "url": "https://www.businessinsider.com/anthropic-openai-nsa-disclosure-cryptography-2026-12"
         },
         {
           "source": "CNBC",
           "sourceId": "cnbc",
           "lean": "center",
-          "title": "Warren Buffett said buying his home was one of his best investments—but not because of how much money it made him",
-          "url": "https://www.cnbc.com/make-it/2026/12/04/warren-buffet-rent-buy-home.html"
+          "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+          "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html"
         },
         {
-          "source": "Daily Mail",
-          "sourceId": "dailymail",
-          "lean": "right",
-          "title": "How the world's greatest investor Warren Buffett, known for his folksy image, shared his life with two women who adored him - and each other",
-          "url": "https://www.dailymail.com/news/article-16343917/worlds-greatest-investor-Warren-Buffett-folksy-image-shared-life-two-women-adored.html"
-        },
-        {
-          "source": "MarketWatch",
-          "sourceId": "marketwatch",
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
           "lean": "center",
-          "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
-          "url": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories"
-        },
-        {
-          "source": "National Review",
-          "sourceId": "nationalreview",
-          "lean": "right",
-          "title": "The Mixed Legacy of Warren Buffett",
-          "url": "https://www.nationalreview.com/article/the-mixed-legacy-of-warren-buffett"
-        },
-        {
-          "source": "Washington Examiner",
-          "sourceId": "examiner",
-          "lean": "right",
-          "title": "Buffett legacy hangs over coming Trump-Democratic tax clashes",
-          "url": "https://www.washingtonexaminer.com/premium/4819853/warren-buffett-legacy-hangs-over-trump-democratic-tax-clashes/"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "id": "2026-12-04-kupxic",
-      "topic": "tech",
-      "topicLabel": "Technology & physical science",
-      "topicShort": "TECH",
-      "title": "Trump Visits TSMC Chip-Making Plant in Phoenix",
-      "summary": "President Trump traveled to Arizona to attend the groundbreaking of a computer chip manufacturing facility outside of Phoenix. The visit comes after a week of scrutiny of Nvidia CEO Jensen Huang, who admitted to an affair with a suspected Chinese spy and…",
-      "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
-      "headlineSource": "NYT Technology",
-      "summarySource": "PBS NewsHour",
-      "publishedAt": "2026-12-04T23:45:03.000Z",
-      "sourceCount": 5,
-      "leanCount": 3,
-      "leanSpread": 0.75,
-      "wireCount": 1,
-      "score": 14.51,
-      "scoreComponents": {
-        "breadth": 7.75,
-        "diversity": 4.45,
-        "wire": 0.8,
-        "freshness": 1.51,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
-          "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
-        },
-        {
-          "source": "Fox Business",
-          "sourceId": "foxbusiness",
-          "lean": "right",
-          "title": "Chip giant TSMC announces surprise $100B US investment as Trump visits massive Arizona construction site",
-          "url": "https://www.foxbusiness.com/politics/chip-giant-tsmc-announces-surprise-100b-us-investment-trump-visits-massive-arizona-construction-site"
-        },
-        {
-          "source": "NYT Technology",
-          "sourceId": "nyt_tech",
-          "lean": "center-left",
-          "title": "Trump Visits TSMC Chip-Making Plant in Phoenix",
-          "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "Why the U.S. wants to keep advanced AI chips out of China's hands",
-          "url": "https://www.pbs.org/newshour/show/why-the-u-s-wants-to-keep-advanced-ai-chips-out-of-chinas-hands"
+          "title": "Anthropic and OpenAI find cryptography ‘weaknesses’ but rule out immediate threat",
+          "url": "https://www.japantimes.co.jp/business/2026/12/06/tech/anthropic-openai-cryptography-weakness/"
         },
         {
           "source": "The Verge",
           "sourceId": "verge",
           "lean": "center-left",
-          "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-          "url": "https://www.theverge.com/?p=1050784"
+          "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+          "url": "https://www.theverge.com/?p=1050928"
         }
       ]
     },
     {
-      "rank": 9,
-      "id": "2026-12-04-5uw2lk",
-      "topic": "business",
-      "topicLabel": "Business",
-      "topicShort": "BUSINESS",
-      "title": "America Lost 6,000 Jobs in November. Why Is Unemployment Falling?",
-      "summary": "As baby boomers retire and the Trump administration restricts immigration, a shrinking workforce is masking deeper problems in the American economy.",
-      "url": "https://reason.com/2026/12/04/america-lost-6000-jobs-in-november-why-is-unemployment-falling/",
-      "headlineSource": "Reason",
-      "summarySource": "Reason",
-      "publishedAt": "2026-12-04T22:01:05.000Z",
-      "sourceCount": 4,
-      "leanCount": 4,
-      "leanSpread": 0.75,
-      "wireCount": 0,
-      "score": 14.22,
-      "scoreComponents": {
-        "breadth": 6.97,
-        "diversity": 5.85,
-        "wire": 0,
-        "freshness": 1.41,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "10-year Treasury yield slides after unexpected November decline in jobs",
-          "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html"
-        },
-        {
-          "source": "Fox Business",
-          "sourceId": "foxbusiness",
-          "lean": "right",
-          "title": "US economy unexpectedly shed 6,000 jobs in November",
-          "url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026"
-        },
-        {
-          "source": "NYT Business",
-          "sourceId": "nyt_business",
-          "lean": "center-left",
-          "title": "How a Falling Unemployment Rate Squares With a Drop in Hiring",
-          "url": "https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html"
-        },
-        {
-          "source": "Reason",
-          "sourceId": "reason",
-          "lean": "center-right",
-          "title": "America Lost 6,000 Jobs in November. Why Is Unemployment Falling?",
-          "url": "https://reason.com/2026/12/04/america-lost-6000-jobs-in-november-why-is-unemployment-falling/"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "id": "2026-12-04-1hd93sx",
+      "rank": 8,
+      "id": "2026-12-06-1j3hx7s",
       "topic": "health",
       "topicLabel": "Health, life science & climate",
       "topicShort": "HEALTH",
-      "title": "Are ‘zero-sugar’ foods actually healthier? What nutrition experts say",
-      "summary": "The Food and Drug Administration has proposed the first-ever federal definition of ultra-processed foods, which could include healthy favorites like yogurt and sparkling water.",
-      "url": "https://www.cnbc.com/make-it/2026/12/04/allulose-sugar-free-sweetener-health.html",
-      "headlineSource": "CNBC",
-      "summarySource": "Daily Mail Health",
-      "publishedAt": "2026-12-04T21:01:36.000Z",
-      "sourceCount": 5,
+      "title": "Christmas with chronic illnesses - how we enjoy the festive period",
+      "summary": "Three people with long-term health conditions tell us how they cope with the demands of the festive period.",
+      "url": "https://www.bbc.co.uk/news/articles/cj752vkykpexo",
+      "headlineSource": "BBC Health",
+      "summarySource": "BBC Health",
+      "publishedAt": "2026-12-06T12:35:26.000Z",
+      "sourceCount": 3,
       "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 0,
-      "score": 13.01,
+      "leanSpread": 1,
+      "wireCount": 1,
+      "score": 14.27,
       "scoreComponents": {
-        "breadth": 7.75,
-        "diversity": 3.9,
-        "wire": 0,
-        "freshness": 1.36,
+        "breadth": 6,
+        "diversity": 5,
+        "wire": 0.8,
+        "freshness": 2.47,
         "softPenalty": 0
       },
       "coverage": [
         {
-          "source": "CNBC",
-          "sourceId": "cnbc",
+          "source": "BBC Health",
+          "sourceId": "bbc_health",
           "lean": "center",
-          "title": "Are ‘zero-sugar’ foods actually healthier? What nutrition experts say",
-          "url": "https://www.cnbc.com/make-it/2026/12/04/allulose-sugar-free-sweetener-health.html"
+          "title": "Christmas with chronic illnesses - how we enjoy the festive period",
+          "url": "https://www.bbc.co.uk/news/articles/cj752vkykpexo"
         },
         {
           "source": "Daily Mail Health",
           "sourceId": "dailymail_hea",
           "lean": "right",
-          "title": "The surprising 'healthy' foods that could soon be classified alongside junk food... from zero-sugar yogurts to protein shakes",
-          "url": "https://www.dailymail.com/health/article-16345575/fda-ultra-processed-food-definition.html"
+          "title": "Give them a HEALTHY Christmas: From robot legs that help you run faster to a cult serum that cures baldness and the world's most hi-tech toothbrush",
+          "url": "https://www.dailymail.com/health/article-16345277/Give-HEALTHY-Christmas-robot-legs-help-you-run-faster-cult-serum-cures-baldness-worlds-hi-tech-toothbrush.html"
         },
         {
-          "source": "Economist Science",
-          "sourceId": "econ_scitech",
-          "lean": "center-right",
-          "title": "Can ultra-processed foods be healthy?",
-          "url": "https://www.economist.com/science-and-technology/2026/12/04/can-ultra-processed-foods-be-healthy"
-        },
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
+          "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "2026-12-06-1k1r6ht",
+      "topic": "business",
+      "topicLabel": "Business",
+      "topicShort": "BUSINESS",
+      "title": "NSE trading rules change: What stock market investors and F&O traders need to know",
+      "summary": "The National Stock Exchange is making significant modifications to its trading schedules, set to take effect on December 7, 2026. The closing auction session will now be reduced to just 10 minutes instead of 20.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/nse-trading-rules-change-from-december-7-what-stock-market-investors-and-fo-traders-need-to-know/articleshow/136497921.cms",
+      "headlineSource": "Times of India",
+      "summarySource": "Times of India",
+      "publishedAt": "2026-12-06T10:40:16.000Z",
+      "sourceCount": 4,
+      "leanCount": 2,
+      "leanSpread": 0.25,
+      "wireCount": 2,
+      "score": 12.81,
+      "scoreComponents": {
+        "breadth": 6.97,
+        "diversity": 1.95,
+        "wire": 1.6,
+        "freshness": 2.3,
+        "softPenalty": 0
+      },
+      "coverage": [
         {
-          "source": "Reason",
-          "sourceId": "reason",
-          "lean": "center-right",
-          "title": "RFK Jr. Finally Defined 'Ultra-Processed' Foods. The Feds Admit They're Not Necessarily Unhealthy.",
-          "url": "https://reason.com/2026/12/04/rfk-jr-finally-defined-ultra-processed-foods-the-feds-admit-theyre-not-necessarily-unhealthy/"
-        },
-        {
-          "source": "STAT News",
-          "sourceId": "statnews",
+          "source": "Bloomberg",
+          "sourceId": "bloomberg",
           "lean": "center",
-          "title": "STAT+: Why food policy experts are side-eying Kennedy’s big ultra-processed foods announcement",
-          "url": "https://www.statnews.com/2026/12/04/school-lunch-rules-upf-definition-analysis-new-regulations-impact/"
+          "title": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "You can now trade stocks almost around the clock, 5 days a week. Not many are happy",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it"
+        },
+        {
+          "source": "NYT Business",
+          "sourceId": "nyt_business",
+          "lean": "center-left",
+          "title": "Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading",
+          "url": "https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html"
+        },
+        {
+          "source": "Times of India",
+          "sourceId": "toi",
+          "lean": "center",
+          "title": "NSE trading rules change: What stock market investors and F&O traders need to know",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/nse-trading-rules-change-from-december-7-what-stock-market-investors-and-fo-traders-need-to-know/articleshow/136497921.cms"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "2026-12-06-14g2m8b",
+      "topic": "health",
+      "topicLabel": "Health, life science & climate",
+      "topicShort": "HEALTH",
+      "title": "Missouri police chief dies of mysterious tick-borne red meat allergy just hours after eating a cheesesteak",
+      "summary": "A Missouri police chief was identified as the man who suffered the second-ever confirmed deadly food allergy linked to a tick-borne disease, hours after having a cheesesteak dinner with his family.",
+      "url": "https://www.dailymail.com/health/article-16345453/missouri-man-tick-meat-allergy-death.html",
+      "headlineSource": "Daily Mail Health",
+      "summarySource": "New York Post",
+      "publishedAt": "2026-12-06T07:19:46.000Z",
+      "sourceCount": 3,
+      "leanCount": 2,
+      "leanSpread": 0.75,
+      "wireCount": 0,
+      "score": 11.07,
+      "scoreComponents": {
+        "breadth": 6,
+        "diversity": 3.05,
+        "wire": 0,
+        "freshness": 2.02,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Daily Mail Health",
+          "sourceId": "dailymail_hea",
+          "lean": "right",
+          "title": "Missouri police chief dies of mysterious tick-borne red meat allergy just hours after eating a cheesesteak",
+          "url": "https://www.dailymail.com/health/article-16345453/missouri-man-tick-meat-allergy-death.html"
+        },
+        {
+          "source": "New York Post",
+          "sourceId": "nypost",
+          "lean": "right",
+          "title": "Missouri police chief ID’d as man who died from disease after eating cheesesteak, second confirmed fatal case",
+          "url": "https://nypost.com/2026/12/06/health/missouri-police-chief-tyler-beasley-second-confirmed-death-to-alpha-gal-syndrome-reaction/"
+        },
+        {
+          "source": "NYT Health",
+          "sourceId": "nyt_health",
+          "lean": "center-left",
+          "title": "He Died After Eating a Cheesesteak, but a Tick Was Likely to Blame",
+          "url": "https://www.nytimes.com/2026/12/05/health/missouri-death-alpha-gal-syndrome.html"
         }
       ]
     }
