@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "edition": "2026-12-06",
-  "generatedAt": "2026-12-06T12:52:53.720Z",
+  "edition": "2026-12-07",
+  "generatedAt": "2026-12-07T14:40:47.662Z",
   "timezone": "America/Chicago",
   "storyCount": 10,
   "method": {
@@ -18,23 +18,23 @@
   "stories": [
     {
       "rank": 1,
-      "id": "2026-12-06-v6ei0",
+      "id": "2026-12-07-j7abld",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Israel's Eisenkot races to form government as Sunday deadline looms",
-      "summary": "He faces a Sunday night deadline to announce he has managed to form a new government or request another two weeks to try to do so.",
-      "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu",
-      "headlineSource": "France 24",
-      "summarySource": "The Straits Times",
-      "publishedAt": "2026-12-06T12:39:16.000Z",
-      "sourceCount": 11,
+      "title": "Israel’s Eisenkot announces ‘emergency government’ to oust Netanyahu",
+      "summary": "Details of Gadi Eisenkot's minority coalition remain under wraps as he seeks to widen support before a Knesset vote.",
+      "url": "https://www.csmonitor.com/World/Middle-East/2026/1206/eisenkot-israel-netanyahu-coalition-elections-arab-parties?icid=rss",
+      "headlineSource": "Christian Science Monitor",
+      "summarySource": "Al Jazeera",
+      "publishedAt": "2026-12-07T14:27:55.000Z",
+      "sourceCount": 16,
       "leanCount": 4,
       "leanSpread": 1,
-      "wireCount": 5,
-      "score": 22.83,
+      "wireCount": 10,
+      "score": 24.34,
       "scoreComponents": {
-        "breadth": 10.75,
+        "breadth": 12.26,
         "diversity": 6.4,
         "wire": 3.2,
         "freshness": 2.48,
@@ -45,207 +45,138 @@
           "source": "Al Jazeera",
           "sourceId": "aljazeera",
           "lean": "center-left",
-          "title": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
-          "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss"
+          "title": "Why has Israel’s Eisenkot not named members of his government?",
+          "url": "https://www.aljazeera.com/news/2026/12/7/why-has-israels-eisenkot-not-named-members-of-his-government?traffic_source=rss"
         },
-        {
-          "source": "Fox News",
-          "sourceId": "foxnews",
-          "lean": "right",
-          "title": "Netanyahu rival looks to secure leadership in final hours before deadline",
-          "url": "https://www.foxnews.com/world/netanyahu-rival-looks-secure-leadership-final-hours-before-deadline"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "Israel's Eisenkot races to form government as Sunday deadline looms",
-          "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu"
-        },
-        {
-          "source": "NBC News",
-          "sourceId": "nbc",
-          "lean": "center-left",
-          "title": "Israel says it killed latest Hamas leader as deadline looms for push to oust Netanyahu",
-          "url": "https://www.nbcnews.com/world/israel/israel-hamas-leader-gaza-deadline-looms-netanyahu-rcna613056"
-        },
-        {
-          "source": "Sky News",
-          "sourceId": "skynews",
-          "lean": "center",
-          "title": "Deadline looms for Israeli political leader trying to form government to oust Netanyahu",
-          "url": "https://news.sky.com/story/can-netanyahu-be-ousted-rival-faces-crucial-deadline-to-form-government-13620674"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Israeli ultra-Orthodox leaders discuss joining Eisenkot coalition as deadline looms",
-          "url": "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Is this the end for Netanyahu? Eisenkot in race against time to form government before deadline",
-          "url": "https://www.independent.co.uk/news/world/middle-east/netanyahu-israel-election-eisenkot-deadline-b3097331.html"
-        },
-        {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "Israel’s Eisenkot faces deadline in bid to end Netanyahu era",
-          "url": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/israel-eisenkot-deadline-netanyahu-era/"
-        },
-        {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "Israel’s Eisenkot Makes Last Push to Form a Government as Deadline Looms",
-          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "Israel’s Gadi Eisenkot faces deadline in bid to end Netanyahu era",
-          "url": "https://www.straitstimes.com/world/middle-east/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era"
-        },
-        {
-          "source": "Times of India",
-          "sourceId": "toi",
-          "lean": "center",
-          "title": "Race to replace Netanyahu: Eisenkot faces today's deadline to form Israel govt",
-          "url": "https://timesofindia.indiatimes.com/world/middle-east/race-to-replace-netanyahu-eisenkot-faces-sunday-night-deadline-to-form-israel-government/articleshow/136496916.cms"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "id": "2026-12-06-1whw0rn",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Attack on Canadian-operated mining project in Pakistan kills five",
-      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "url": "https://www.euronews.com/2026/12/05/attack-on-canadian-operated-mining-project-in-pakistan-kills-five",
-      "headlineSource": "Euronews",
-      "summarySource": "BBC News",
-      "publishedAt": "2026-12-06T09:52:02.000Z",
-      "sourceCount": 11,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 6,
-      "score": 22.58,
-      "scoreComponents": {
-        "breadth": 10.75,
-        "diversity": 6.4,
-        "wire": 3.2,
-        "freshness": 2.23,
-        "softPenalty": 0
-      },
-      "coverage": [
         {
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o"
+          "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+          "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o"
         },
         {
           "source": "CBS News",
           "sourceId": "cbs",
           "lean": "center-left",
-          "title": "Pakistan says 7 gunmen, 8 hostages are dead in mining camp attack",
-          "url": "https://www.cbsnews.com/news/pakistan-balochistan-mine-attack-hostages/"
+          "title": "Israeli opposition leader says he has formed a new government",
+          "url": "https://www.cbsnews.com/news/israel-gadi-eisenkot-new-government-netanyahu/"
+        },
+        {
+          "source": "Christian Science Monitor",
+          "sourceId": "csm",
+          "lean": "center",
+          "title": "Israel’s Eisenkot announces ‘emergency government’ to oust Netanyahu",
+          "url": "https://www.csmonitor.com/World/Middle-East/2026/1206/eisenkot-israel-netanyahu-coalition-elections-arab-parties?icid=rss"
         },
         {
           "source": "Deutsche Welle",
           "sourceId": "dw",
           "lean": "center",
-          "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
-          "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-rdf"
+          "title": "Gadi Eisenkot: A former IDF general and Israel's next prime minister",
+          "url": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-next-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf"
         },
         {
           "source": "Euronews",
           "sourceId": "euronews",
           "lean": "center",
-          "title": "Attack on Canadian-operated mining project in Pakistan kills five",
-          "url": "https://www.euronews.com/2026/12/05/attack-on-canadian-operated-mining-project-in-pakistan-kills-five"
+          "title": "Israel's Gadi Eisenkot looks to broaden coalition after announcing minority government",
+          "url": "https://www.euronews.com/2026/12/07/israels-gadi-eisenkot-looks-to-broaden-coalition-after-announcing-minority-government"
         },
         {
           "source": "Fox News",
           "sourceId": "foxnews",
           "lean": "right",
-          "title": "Deadly attack on Canadian-operated gold mine in Pakistan leaves dozens held hostage",
-          "url": "https://www.foxnews.com/world/deadly-attack-canadian-operated-gold-mine-pakistan-leaves-dozens-held-hostage"
+          "title": "Netanyahu’s grip on power set to end as former Israeli military chief forms coalition",
+          "url": "https://www.foxnews.com/world/netanyahus-grip-power-set-end-former-israeli-military-chief-forms-coalition"
         },
         {
           "source": "France 24",
           "sourceId": "france24",
           "lean": "center",
-          "title": "Pakistan says all attackers are dead following a mining camp attack",
-          "url": "https://www.france24.com/en/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack"
+          "title": "Israel's Eisenkot a 'beleaguered, embattled leader going in'",
+          "url": "https://www.france24.com/en/video/20261207-israel-s-eisenkot-a-beleaguered-embattled-leader-going-in"
         },
         {
           "source": "NPR",
           "sourceId": "npr",
           "lean": "center-left",
-          "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
-          "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8"
+          "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+          "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Israeli opposition leader Eisenkot says he has formed a new government for parliament approval",
+          "url": "https://www.pbs.org/newshour/world/israeli-opposition-leader-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval"
         },
         {
           "source": "Sky News",
           "sourceId": "skynews",
           "lean": "center",
-          "title": "Eight hostages among 16 killed after gold mine attack",
-          "url": "https://news.sky.com/story/five-killed-and-foreign-nationals-held-hostage-in-pakistan-mine-attack-13620214"
+          "title": "Eisenkot says he has reached deal to become Israel's next prime minister",
+          "url": "https://news.sky.com/story/netanyahus-rival-gadi-eisenkot-says-hes-ready-to-form-emergency-government-in-israel-13621025"
         },
         {
           "source": "The Guardian",
           "sourceId": "guardian",
           "lean": "left",
-          "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack"
+          "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "What is next for Israel after Gadi Eisenkot assembles coalition to replace Netanyahu?",
+          "url": "https://www.independent.co.uk/news/world/middle-east/israel-election-gadi-isenkot-benjamin-netanyahu-what-next-b3097920.html"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "Eisenkot says he’s clinched a coalition to topple Netanyahu",
+          "url": "https://www.japantimes.co.jp/news/2026/12/07/world/politics/israel-eisenkot-coalition-netanyahu/"
         },
         {
           "source": "The New York Times",
           "sourceId": "nytimes",
           "lean": "center-left",
-          "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-          "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html"
+          "title": "Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu",
+          "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html"
         },
         {
-          "source": "Times of India",
-          "sourceId": "toi",
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
           "lean": "center",
-          "title": "Pakistan's Reko Diq attack: What happened during the deadly hostage crisis",
-          "url": "https://timesofindia.indiatimes.com/world/pakistan/pakistans-reko-diq-attack-what-happened-during-the-deadly-hostage-crisis/articleshow/136496730.cms"
+          "title": "Israel's Eisenkot seeks to expand support after announcing new government",
+          "url": "https://www.straitstimes.com/world/middle-east/israels-eisenkot-seeks-to-expand-support-after-announcing-new-government"
         }
       ]
     },
     {
-      "rank": 3,
-      "id": "2026-12-06-13a6w7j",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Trump names Mike Waltz as new White House press secretary",
-      "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
-      "url": "https://www.euronews.com/2026/12/05/trump-names-mike-waltz-as-new-white-house-press-secretary",
-      "headlineSource": "Euronews",
+      "rank": 2,
+      "id": "2026-12-07-1yewncy",
+      "topic": "business",
+      "topicLabel": "Business",
+      "topicShort": "BUSINESS",
+      "title": "SpaceX, Tesla end merger talks in major setback for Elon Musk",
+      "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
+      "url": "https://timesofindia.indiatimes.com/business/international-business/no-deal-on-terms-valuation-spacex-tesla-end-merger-talks-in-major-setback-for-elon-musk/articleshow/136528332.cms",
+      "headlineSource": "Times of India",
       "summarySource": "BBC News",
-      "publishedAt": "2026-12-06T08:08:14.000Z",
+      "publishedAt": "2026-12-07T14:35:54.000Z",
       "sourceCount": 12,
-      "leanCount": 3,
-      "leanSpread": 0.75,
-      "wireCount": 7,
-      "score": 20.83,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 2,
+      "score": 21.59,
       "scoreComponents": {
         "breadth": 11.1,
-        "diversity": 4.45,
-        "wire": 3.2,
-        "freshness": 2.08,
+        "diversity": 6.4,
+        "wire": 1.6,
+        "freshness": 2.49,
         "softPenalty": 0
       },
       "coverage": [
@@ -253,430 +184,575 @@
           "source": "ABC News",
           "sourceId": "abc",
           "lean": "center-left",
-          "title": "Trump says he's naming Mike Waltz as new White House press secretary",
-          "url": "https://abcnews.com/Politics/trump-naming-mike-waltz-new-white-house-press/story?id=138684343"
+          "title": "SpaceX, Tesla end merger talks after failing to agree on valuation",
+          "url": "https://abcnews.com/Business/spacex-tesla-end-merger-discussions-sec-filing/story?id=138718160"
         },
         {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
-          "lean": "center-left",
-          "title": "Mike Waltz says he’ll be a ‘blocker, tackler, fighter’ as White House press",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/mike-waltz-says-hell-be-a-blocker-tackler-fighter-as-white-house-press?traffic_source=rss"
+          "source": "Ars Technica",
+          "sourceId": "arstechnica",
+          "lean": "center",
+          "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
+          "url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/"
         },
         {
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-          "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o"
+          "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+          "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o"
+        },
+        {
+          "source": "Business Insider",
+          "sourceId": "businessinsider",
+          "lean": "center-left",
+          "title": "Tesla and SpaceX's blockbuster merger is off",
+          "url": "https://www.businessinsider.com/tesla-spacex-merger-off-elon-musk-talks-over-valuation-fail-2026-12"
         },
         {
           "source": "CNBC",
           "sourceId": "cnbc",
           "lean": "center",
-          "title": "Trump names Michael Waltz as White House press secretary",
-          "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html"
+          "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+          "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
         },
         {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary",
-          "url": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "Euronews",
-          "sourceId": "euronews",
-          "lean": "center",
-          "title": "Trump names Mike Waltz as new White House press secretary",
-          "url": "https://www.euronews.com/2026/12/05/trump-names-mike-waltz-as-new-white-house-press-secretary"
-        },
-        {
-          "source": "New York Post",
-          "sourceId": "nypost",
+          "source": "Fox Business",
+          "sourceId": "foxbusiness",
           "lean": "right",
-          "title": "Mike Waltz vows to be a ‘fighter’ for Trump as next White House press secretary",
-          "url": "https://nypost.com/2026/12/06/us-news/mike-waltz-vows-to-be-a-fighter-for-trump-as-next-white-house-press-secretary/"
+          "title": "Tesla, SpaceX end talks to combine companies over core disagreement",
+          "url": "https://www.foxbusiness.com/markets/tesla-spacex-end-talks-combine-companies-over-core-disagreement"
         },
         {
-          "source": "NPR",
-          "sourceId": "npr",
-          "lean": "center-left",
-          "title": "What you need to know about new White House press secretary Mike Waltz",
-          "url": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz"
+          "source": "MarketWatch",
+          "sourceId": "marketwatch",
+          "lean": "center",
+          "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
+          "url": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories"
         },
         {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
+          "source": "NYT Technology",
+          "sourceId": "nyt_tech",
           "lean": "center-left",
-          "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
-          "url": "https://www.pbs.org/newshour/politics/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary"
+          "title": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
+          "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Elon Musk’s Tesla and SpaceX end merger talks",
+          "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks"
         },
         {
           "source": "The Hill",
           "sourceId": "thehill",
           "lean": "center",
-          "title": "Who is Mike Waltz, ousted national security adviser turned press secretary?",
-          "url": "https://thehill.com/homenews/administration/6261425-who-mike-waltz-new-press-secretary/"
+          "title": "Tesla, SpaceX ending merger talks",
+          "url": "https://thehill.com/policy/technology/6262976-tesla-spacex-merger-talks-end/"
         },
         {
-          "source": "The Independent",
-          "sourceId": "independent",
+          "source": "The Verge",
+          "sourceId": "verge",
           "lean": "center-left",
-          "title": "Katie Zacharia reacts to Trump naming Mike Waltz press sec while critics dredge up Signalgate",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-press-secretary-mike-waltz-katie-zacharia-b3097312.html"
+          "title": "Tesla and SpaceX give up on their mega merger",
+          "url": "https://www.theverge.com/?p=1051133"
         },
         {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
+          "source": "Times of India",
+          "sourceId": "toi",
           "lean": "center",
-          "title": "Mike Waltz vows to be a fighter for Trump as the next press secretary",
-          "url": "https://www.straitstimes.com/world/united-states/mike-waltz-vows-to-be-a-fighter-for-trump-as-the-next-press-secretary"
+          "title": "SpaceX, Tesla end merger talks in major setback for Elon Musk",
+          "url": "https://timesofindia.indiatimes.com/business/international-business/no-deal-on-terms-valuation-spacex-tesla-end-merger-talks-in-major-setback-for-elon-musk/articleshow/136528332.cms"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "2026-12-07-1uruujd",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Fighter jet downed near Hormuz was 'incorrectly targeted' by own side, US military says",
+      "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "url": "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says",
+      "headlineSource": "Euronews",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-07T14:05:55.000Z",
+      "sourceCount": 8,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 4,
+      "score": 21.55,
+      "scoreComponents": {
+        "breadth": 9.51,
+        "diversity": 6.4,
+        "wire": 3.2,
+        "freshness": 2.44,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "Downing of U.S. F-16 fighter jet confirmed as friendly fire",
+          "url": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "US F-16 downed near Iran mistakenly targeted by own side, US says",
+          "url": "https://www.dw.com/en/us-f-16-downed-near-iran-mistakenly-targeted-by-own-side-us-says/a-80154172?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Fighter jet downed near Hormuz was 'incorrectly targeted' by own side, US military says",
+          "url": "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says"
+        },
+        {
+          "source": "Fox News",
+          "sourceId": "foxnews",
+          "lean": "right",
+          "title": "Iran warns civilian planes could be mistaken for military aircraft as new missile debuts",
+          "url": "https://www.foxnews.com/world/iran-warns-civilian-planes-could-mistaken-military-aircraft-new-missile-debuts"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "F-16 crashed near Strait of Hormuz after 'incorrect targeting' by another U.S. aircraft, military says",
+          "url": "https://www.pbs.org/newshour/world/f-16-crashed-near-strait-of-hormuz-after-incorrect-targeting-by-another-u-s-aircraft-military-says"
+        },
+        {
+          "source": "Sky News",
+          "sourceId": "skynews",
+          "lean": "center",
+          "title": "F-16 went down after 'incorrect targeting' by another US aircraft",
+          "url": "https://news.sky.com/story/f-16-went-down-near-strait-of-hormuz-after-incorrect-targeting-by-another-us-aircraft-13620992"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
+          "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting"
         }
       ]
     },
     {
       "rank": 4,
-      "id": "2026-12-06-1h836ln",
+      "id": "2026-12-07-ioa10y",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "U.S. Senate Democratic leader Chuck Schumer to retire in 2028, he tells NYT",
-      "summary": "His departure opens races for his New York Senate seat and the leadership of the Senate’s Democrats.",
-      "url": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/chuck-schumer-to-retire/",
-      "headlineSource": "The Japan Times",
-      "summarySource": "The Straits Times",
-      "publishedAt": "2026-12-06T12:43:25.000Z",
-      "sourceCount": 8,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 3,
-      "score": 20.79,
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "summary": "The death of 42-year-old Chinese chef Jacky Liang following a subway assault in New York has prompted rallies and candlelight vigils across the US. China has urged Washington to take action against discriminatory violence, as three teenagers face charges in…",
+      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o",
+      "headlineSource": "BBC News",
+      "summarySource": "Euronews",
+      "publishedAt": "2026-12-07T14:23:56.000Z",
+      "sourceCount": 9,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 4,
+      "score": 20.09,
       "scoreComponents": {
-        "breadth": 9.51,
-        "diversity": 6.4,
+        "breadth": 9.97,
+        "diversity": 4.45,
+        "wire": 3.2,
+        "freshness": 2.47,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "ABC News",
+          "sourceId": "abc",
+          "lean": "center-left",
+          "title": "Thousands march demanding justice for chef killed in New York City subway attack",
+          "url": "https://abcnews.com/US/thousands-march-demanding-justice-chef-killed-new-york/story?id=138718878"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+          "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o"
+        },
+        {
+          "source": "Daily Mail",
+          "sourceId": "dailymail",
+          "lean": "right",
+          "title": "Thousands of protesters fill the streets of New York after immigrant chef is beaten to death on subway",
+          "url": "https://www.dailymail.com/news/article-16349419/thousands-protesters-streets-New-York-immigrant-chef-beaten-death-subway.html"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "\"Justice for Jacky\": Protests after Chinese chef dies in New York subway attack",
+          "url": "https://www.euronews.com/2026/12/07/justice-for-jacky-protests-after-chinese-chef-dies-in-new-york-subway-attack"
+        },
+        {
+          "source": "NBC News",
+          "sourceId": "nbc",
+          "lean": "center-left",
+          "title": "Chinese immigrant’s killing in NYC draws sorrow in his home village and across China",
+          "url": "https://www.nbcnews.com/world/asia/liang-jie-cai-china-immigrant-killing-new-york-subway-anger-protests-rcna613232"
+        },
+        {
+          "source": "New York Post",
+          "sourceId": "nypost",
+          "lean": "right",
+          "title": "Trump agrees to grant visas to family of Chinese immigrant killed in NYC subway attack, Mamdani says",
+          "url": "https://nypost.com/2026/12/07/us-news/trump-agrees-to-grant-visas-to-family-of-chinese-immigrant-jia-cai-liang-killed-in-nyc-subway-attack-mamdani-says/"
+        },
+        {
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
+          "lean": "center",
+          "title": "Beijing urges US to ‘severely’ punish killers of Chinese chef Jacky Liang",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3377144/beijing-urges-us-severely-punish-killers-chinese-chef-jacky-liang"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "New York reports second measles-linked child death in current outbreak",
+          "url": "https://www.straitstimes.com/world/united-states/new-york-reports-second-measles-linked-child-death-in-current-outbreak"
+        },
+        {
+          "source": "Washington Examiner",
+          "sourceId": "examiner",
+          "lean": "right",
+          "title": "Trump grants visas to families of New Yorkers after Mamdani call",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4824620/trump-grants-visas-families-new-yorkers-mamdani-call/"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "2026-12-07-b2cy8q",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "US Senate Democratic leader Chuck Schumer to step down in 2028",
+      "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+      "url": "https://www.france24.com/en/video/20261207-us-senate-democratic-leader-chuck-schumer-to-step-down-in-2028",
+      "headlineSource": "France 24",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-07T13:18:33.000Z",
+      "sourceCount": 9,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 3,
+      "score": 19.19,
+      "scoreComponents": {
+        "breadth": 9.97,
+        "diversity": 4.45,
+        "wire": 2.4,
+        "freshness": 2.37,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "ABC News",
+          "sourceId": "abc",
+          "lean": "center-left",
+          "title": "Sen. Chuck Schumer says he won't run for reelection in 2028",
+          "url": "https://abcnews.com/Politics/sen-chuck-schumer-stand-reelection-2028-office/story?id=138700307"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "12/6: CBS Weekend News",
+          "url": "https://www.cbsnews.com/video/120626-cbs-weekend-news/"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
+          "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "US Senate Democratic leader Chuck Schumer to step down in 2028",
+          "url": "https://www.france24.com/en/video/20261207-us-senate-democratic-leader-chuck-schumer-to-step-down-in-2028"
+        },
+        {
+          "source": "National Review",
+          "sourceId": "nationalreview",
+          "lean": "right",
+          "title": "Chuck Schumer Sees the Writing on the Wall",
+          "url": "https://www.nationalreview.com/article/chuck-schumer-sees-the-writing-on-the-wall"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "WATCH: Senate Democratic leader Chuck Schumer says he won't seek reelection in 2028",
+          "url": "https://www.pbs.org/newshour/politics/senate-democratic-leader-chuck-schumer-wont-seek-reelection-in-2028"
+        },
+        {
+          "source": "Politico",
+          "sourceId": "politico",
+          "lean": "center-left",
+          "title": "‘Senator AOC’: Chuck Schumer's retirement avoids a brewing 2028 challenge",
+          "url": "https://www.politico.com/news/2026/12/06/aoc-senate-2028-01195068"
+        },
+        {
+          "source": "The Hill",
+          "sourceId": "thehill",
+          "lean": "center",
+          "title": "Schumer's 2028 retirement puts spotlight on Ocasio-Cortez",
+          "url": "https://thehill.com/newsletters/morning-report/6262882-chuck-schumer-2028-retirement-alexandria-ocasio-cortez-trump-administration-nvidia-doj/"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "2026-12-07-1elhxtd",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Malaysia confirms MH370 search has resumed",
+      "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+      "url": "https://www.dw.com/en/malaysia-confirms-mh370-search-has-resumed/a-80155166?maca=en-rss-en-all-1573-rdf",
+      "headlineSource": "Deutsche Welle",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-07T12:35:26.000Z",
+      "sourceCount": 7,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 4,
+      "score": 18.96,
+      "scoreComponents": {
+        "breadth": 9,
+        "diversity": 4.45,
+        "wire": 3.2,
+        "freshness": 2.31,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+          "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "Search for MH370 resumes more than 12 years after disappearance",
+          "url": "https://www.cbsnews.com/news/malaysia-airlines-mh370-search-continues/"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Malaysia confirms MH370 search has resumed",
+          "url": "https://www.dw.com/en/malaysia-confirms-mh370-search-has-resumed/a-80155166?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Malaysia says search for missing flight MH370 that went down with 239 on board has resumed",
+          "url": "https://www.euronews.com/2026/12/07/malaysia-says-search-for-missing-flight-mh370-that-went-down-with-239-on-board-has-resumed"
+        },
+        {
+          "source": "Fox News",
+          "sourceId": "foxnews",
+          "lean": "right",
+          "title": "Search for Malaysia Airlines jet restarts 12 years after airliner disappeared with 239 on board",
+          "url": "https://www.foxnews.com/world/search-malaysia-airlines-jet-restarts-12-years-after-airliner-disappeared-239-board"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "Malaysia resumes search for MH370 airliner missing for 12 years",
+          "url": "https://www.france24.com/en/video/20261207-malaysia-resumes-search-for-mh370-airliner-missing-for-12-years"
+        },
+        {
+          "source": "Sky News",
+          "sourceId": "skynews",
+          "lean": "center",
+          "title": "Search for Malaysia Airlines flight MH370 resumes 12 years after disappearance",
+          "url": "https://news.sky.com/story/search-for-malaysia-airlines-flight-mh370-resumes-12-years-after-disappearance-13621082"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "2026-12-07-cezjv2",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Malaysia begins deporting 1,450 Myanmar nationals",
+      "summary": "Malaysia's home ministry said the move aims to address overcrowding in detention centers and reduce costs. The United Nations and rights groups have criticized the decision, citing safety concerns in Myanmar.",
+      "url": "https://www.dw.com/en/malaysia-begins-deporting-1-450-myanmar-nationals/a-80155639?maca=en-rss-en-all-1573-rdf",
+      "headlineSource": "Deutsche Welle",
+      "summarySource": "NPR",
+      "publishedAt": "2026-12-07T14:35:00.000Z",
+      "sourceCount": 6,
+      "leanCount": 3,
+      "leanSpread": 0.5,
+      "wireCount": 5,
+      "score": 18.01,
+      "scoreComponents": {
+        "breadth": 8.42,
+        "diversity": 3.9,
+        "wire": 3.2,
+        "freshness": 2.49,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Malaysia begins deporting 1,450 Myanmar nationals",
+          "url": "https://www.dw.com/en/malaysia-begins-deporting-1-450-myanmar-nationals/a-80155639?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Malaysia begins repatriating Myanmar migrants aboard naval vessels",
+          "url": "https://www.euronews.com/2026/12/07/malaysia-begins-repatriating-myanmar-migrants-aboard-naval-vessels"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
+          "url": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears"
+        },
+        {
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
+          "lean": "center",
+          "title": "Malaysia’s latest deportation of Myanmar nationals spurs rights concerns",
+          "url": "https://www.scmp.com/week-asia/politics/article/3377145/malaysias-latest-deportation-myanmar-nationals-spurs-rights-concerns"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling",
+          "url": "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Myanmar must break ‘cycle of impunity’ after genocide ruling: UN rights chief",
+          "url": "https://www.straitstimes.com/world/myanmar-must-break-cycle-of-impunity-after-genocide-ruling-un-rights-chief"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "2026-12-07-1xedgjz",
+      "topic": "business",
+      "topicLabel": "Business",
+      "topicShort": "BUSINESS",
+      "title": "Tech stocks dominate trading as Wall Street’s 23-hour day begins",
+      "summary": "Shares of Nvidia were the most active by trading value, followed by Micron Technology, Sandisk and Anthropic.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/07/markets/tech-stocks-wall-street-23hour/",
+      "headlineSource": "The Japan Times",
+      "summarySource": "The Japan Times",
+      "publishedAt": "2026-12-07T14:27:55.000Z",
+      "sourceCount": 7,
+      "leanCount": 2,
+      "leanSpread": 0.25,
+      "wireCount": 3,
+      "score": 15.83,
+      "scoreComponents": {
+        "breadth": 9,
+        "diversity": 1.95,
         "wire": 2.4,
         "freshness": 2.48,
         "softPenalty": 0
       },
       "coverage": [
         {
-          "source": "ABC News",
-          "sourceId": "abc",
-          "lean": "center-left",
-          "title": "Sen. Chuck Schumer won't stand for reelection in 2028, his office says",
-          "url": "https://abcnews.com/Politics/sen-chuck-schumer-stand-reelection-2028-office/story?id=138700307"
-        },
-        {
-          "source": "New York Post",
-          "sourceId": "nypost",
-          "lean": "right",
-          "title": "New York Sen. Chuck Schumer to retire in 2028: ‘It’s time to pass the torch’",
-          "url": "https://nypost.com/2026/12/06/us-news/new-york-sen-chuck-schumer-to-retire-in-2028-its-time-to-pass-the-torch/"
-        },
-        {
-          "source": "Newsweek",
-          "sourceId": "newsweek",
-          "lean": "center",
-          "title": "Chuck Schumer's Retirement Sets Up Senate Leadership Battle",
-          "url": "https://www.newsweek.com/chuck-schumer-retirement-chances-next-senate-leader-election-odds-12797973"
-        },
-        {
-          "source": "NPR",
-          "sourceId": "npr",
-          "lean": "center-left",
-          "title": "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028",
-          "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Chuck Schumer to step aside in 2028 after bid to oust him as Senate Democratic leader",
-          "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader"
-        },
-        {
-          "source": "The Hill",
-          "sourceId": "thehill",
-          "lean": "center",
-          "title": "Schumer to retire in 2028: 'It’s time to pass the torch'",
-          "url": "https://thehill.com/homenews/senate/6261878-chuck-schumer-announces-retirement/"
-        },
-        {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "U.S. Senate Democratic leader Chuck Schumer to retire in 2028, he tells NYT",
-          "url": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/chuck-schumer-to-retire/"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "US Senate Democratic leader Chuck Schumer to retire in 2028 after surviving leadership challenge",
-          "url": "https://www.straitstimes.com/world/united-states/us-senate-democratic-leader-chuck-schumer-to-retire-in-2028-after-surviving-leadership-challenge"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "id": "2026-12-06-1x7vfep",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "US Army firing squad executes Fort Hood shooter Nidal Hasan",
-      "summary": "Nidal Hasan killed 13 people and injured over 30 more in a 2009 shooting. His execution, which he had repeatedly appealed, marked the first time the US military has carried out a death sentence in over 60 years.",
-      "url": "https://www.france24.com/en/video/20261205-us-army-firing-squad-executes-fort-hood-shooter-nidal-hasan",
-      "headlineSource": "France 24",
-      "summarySource": "Deutsche Welle",
-      "publishedAt": "2026-12-06T11:37:16.000Z",
-      "sourceCount": 11,
-      "leanCount": 3,
-      "leanSpread": 0.75,
-      "wireCount": 7,
-      "score": 20.79,
-      "scoreComponents": {
-        "breadth": 10.75,
-        "diversity": 4.45,
-        "wire": 3.2,
-        "freshness": 2.38,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
-          "lean": "center-left",
-          "title": "Witnesses describe ‘surreal’ near-silent execution of Fort Hood gunman",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/witnesses-describe-surreal-near-silent-execution-of-fort-hood-gunman?traffic_source=rss"
-        },
-        {
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "US military executes Fort Hood attacker by firing squad",
-          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo"
+          "title": "New 23-hour-a-day Wall Street trading kicks off",
+          "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o"
+        },
+        {
+          "source": "Bloomberg",
+          "sourceId": "bloomberg",
+          "lean": "center",
+          "title": "Tech Stocks Dominate Trading as Wall Street’s 23-Hour Day Begins",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia"
         },
         {
           "source": "CNBC",
           "sourceId": "cnbc",
           "lean": "center",
-          "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
-          "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html"
-        },
-        {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "US military executes Fort Hood shooter by firing squad",
-          "url": "https://www.dw.com/en/us-military-executes-fort-hood-shooter-by-firing-squad/a-80151053?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "Euronews",
-          "sourceId": "euronews",
-          "lean": "center",
-          "title": "US military carries out execution of Fort Hood attacker by firing squad",
-          "url": "https://www.euronews.com/2026/12/06/us-military-carries-out-execution-of-fort-hood-attacker-by-firing-squad"
+          "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
+          "url": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html"
         },
         {
           "source": "France 24",
           "sourceId": "france24",
           "lean": "center",
-          "title": "US Army firing squad executes Fort Hood shooter Nidal Hasan",
-          "url": "https://www.france24.com/en/video/20261205-us-army-firing-squad-executes-fort-hood-shooter-nidal-hasan"
+          "title": "23-hour trading kicks off on five US stock exchanges, including tech-heavy Nasdaq",
+          "url": "https://www.france24.com/en/tv-shows/business/20261207-23-hour-trading-kicks-off-on-five-us-stock-exchanges-including-tech-heavy-nasdaq"
         },
         {
-          "source": "New York Post",
-          "sourceId": "nypost",
-          "lean": "right",
-          "title": "Fort Hood terrorist Nidal Hasan declined final meal — but US granted dying request to comply with Islamic beliefs",
-          "url": "https://nypost.com/2026/12/05/us-news/fort-hood-terrorist-nidal-hasan-refused-last-minute-accomodations-before-execution/"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
+          "source": "NYT Business",
+          "sourceId": "nyt_business",
           "lean": "center-left",
-          "title": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people",
-          "url": "https://www.pbs.org/newshour/nation/army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood"
-        },
-        {
-          "source": "The Hill",
-          "sourceId": "thehill",
-          "lean": "center",
-          "title": "Fort Hood shooter's attorney calls execution a 'barbaric and politicized spectacle'",
-          "url": "https://thehill.com/homenews/administration/6261761-fort-hood-attorney-barbaric/"
+          "title": "Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading",
+          "url": "https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html"
         },
         {
           "source": "The Independent",
           "sourceId": "independent",
           "lean": "center-left",
-          "title": "‘I witnessed Nidal Hasan’s execution. Nothing could have prepared me for what I saw’",
-          "url": "https://www.independent.co.uk/news/world/americas/crime/nidal-hasan-execution-fort-hood-witness-b3097506.html"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "The execution of Nidal Hasan: a Reuters eyewitness account",
-          "url": "https://www.straitstimes.com/world/united-states/the-execution-of-nidal-hasan-a-reuters-eyewitness-account"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "id": "2026-12-06-1u42i5o",
-      "topic": "business",
-      "topicLabel": "Business",
-      "topicShort": "BUSINESS",
-      "title": "Lawyers suing Nvidia seize ‘gold mine’ in Jensen Huang’s Senate testimony",
-      "summary": "Lawyers are lining up clients to sue the embattled chipmaker for securities fraud.",
-      "url": "https://www.straitstimes.com/world/united-states/lawyers-suing-nvidia-seize-gold-mine-in-jensen-huangs-senate-testimony",
-      "headlineSource": "The Straits Times",
-      "summarySource": "The Straits Times",
-      "publishedAt": "2026-12-06T12:30:00.000Z",
-      "sourceCount": 8,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 2,
-      "score": 19.97,
-      "scoreComponents": {
-        "breadth": 9.51,
-        "diversity": 6.4,
-        "wire": 1.6,
-        "freshness": 2.46,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
-          "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html"
-        },
-        {
-          "source": "Fox Business",
-          "sourceId": "foxbusiness",
-          "lean": "right",
-          "title": "House panels release Jensen Huang transcript after committees cite 138 'do not recall' remarks",
-          "url": "https://www.foxbusiness.com/politics/house-panels-release-jensen-huang-transcript-committees-cite-138-do-not-recall-remarks"
-        },
-        {
-          "source": "Guardian Tech",
-          "sourceId": "guardian_tech",
-          "lean": "left",
-          "title": "Jensen Huang said ‘I don’t recall’ 138 times during closed-door testimony, transcript shows",
-          "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released"
-        },
-        {
-          "source": "MarketWatch",
-          "sourceId": "marketwatch",
-          "lean": "center",
-          "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-          "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories"
-        },
-        {
-          "source": "NYT Technology",
-          "sourceId": "nyt_tech",
-          "lean": "center-left",
-          "title": "Nvidia’s Future Is One of Unrelenting Scrutiny",
-          "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
-          "url": "https://www.pbs.org/newshour/politics/nvidia-ceo-huang-said-he-did-not-know-or-could-not-recall-more-than-200-times-in-private-interview"
-        },
-        {
-          "source": "Sky News",
-          "sourceId": "skynews",
-          "lean": "center",
-          "title": "Jensen Huang said 'I don't know' more than 100 times in closed-door testimony",
-          "url": "https://news.sky.com/story/jensen-huang-said-i-dont-know-more-than-100-times-in-closed-door-us-government-interview-13620164"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "Lawyers suing Nvidia seize ‘gold mine’ in Jensen Huang’s Senate testimony",
-          "url": "https://www.straitstimes.com/world/united-states/lawyers-suing-nvidia-seize-gold-mine-in-jensen-huangs-senate-testimony"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "id": "2026-12-06-1oi56d8",
-      "topic": "tech",
-      "topicLabel": "Technology & physical science",
-      "topicShort": "TECH",
-      "title": "Anthropic and OpenAI find cryptography ‘weaknesses’ but rule out immediate threat",
-      "summary": "The announcement comes after the companies said they had discovered weaknesses in existing systems.",
-      "url": "https://www.japantimes.co.jp/business/2026/12/06/tech/anthropic-openai-cryptography-weakness/",
-      "headlineSource": "The Japan Times",
-      "summarySource": "Al Jazeera",
-      "publishedAt": "2026-12-06T10:24:14.000Z",
-      "sourceCount": 6,
-      "leanCount": 2,
-      "leanSpread": 0.25,
-      "wireCount": 3,
-      "score": 15.04,
-      "scoreComponents": {
-        "breadth": 8.42,
-        "diversity": 1.95,
-        "wire": 2.4,
-        "freshness": 2.27,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
-          "lean": "center-left",
-          "title": "OpenAI, Anthropic say speeding up efforts to upgrade encryption systems",
-          "url": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems?traffic_source=rss"
-        },
-        {
-          "source": "BBC Technology",
-          "sourceId": "bbc_tech",
-          "lean": "center",
-          "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-          "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo"
-        },
-        {
-          "source": "Business Insider",
-          "sourceId": "businessinsider",
-          "lean": "center-left",
-          "title": "Anthropic and OpenAI say they worked together to alert the government to cryptographic threats",
-          "url": "https://www.businessinsider.com/anthropic-openai-nsa-disclosure-cryptography-2026-12"
-        },
-        {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
-          "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html"
+          "title": "Wall Street opens 23-hour trading to give Asian investors greater access to US stocks",
+          "url": "https://www.independent.co.uk/news/world/asia/wall-street-asian-investors-us-stocks-nasdaq-b3097800.html"
         },
         {
           "source": "The Japan Times",
           "sourceId": "japantimes",
           "lean": "center",
-          "title": "Anthropic and OpenAI find cryptography ‘weaknesses’ but rule out immediate threat",
-          "url": "https://www.japantimes.co.jp/business/2026/12/06/tech/anthropic-openai-cryptography-weakness/"
-        },
-        {
-          "source": "The Verge",
-          "sourceId": "verge",
-          "lean": "center-left",
-          "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-          "url": "https://www.theverge.com/?p=1050928"
+          "title": "Tech stocks dominate trading as Wall Street’s 23-hour day begins",
+          "url": "https://www.japantimes.co.jp/business/2026/12/07/markets/tech-stocks-wall-street-23hour/"
         }
       ]
     },
     {
-      "rank": 8,
-      "id": "2026-12-06-1j3hx7s",
+      "rank": 9,
+      "id": "2026-12-07-1j3hx7s",
       "topic": "health",
       "topicLabel": "Health, life science & climate",
       "topicShort": "HEALTH",
@@ -685,17 +761,17 @@
       "url": "https://www.bbc.co.uk/news/articles/cj752vkykpexo",
       "headlineSource": "BBC Health",
       "summarySource": "BBC Health",
-      "publishedAt": "2026-12-06T12:35:26.000Z",
-      "sourceCount": 3,
+      "publishedAt": "2026-12-07T06:00:17.000Z",
+      "sourceCount": 4,
       "leanCount": 3,
       "leanSpread": 1,
       "wireCount": 1,
-      "score": 14.27,
+      "score": 14.56,
       "scoreComponents": {
-        "breadth": 6,
+        "breadth": 6.97,
         "diversity": 5,
         "wire": 0.8,
-        "freshness": 2.47,
+        "freshness": 1.79,
         "softPenalty": 0
       },
       "coverage": [
@@ -714,6 +790,13 @@
           "url": "https://www.dailymail.com/health/article-16345277/Give-HEALTHY-Christmas-robot-legs-help-you-run-faster-cult-serum-cures-baldness-worlds-hi-tech-toothbrush.html"
         },
         {
+          "source": "New York Post",
+          "sourceId": "nypost",
+          "lean": "right",
+          "title": "In-N-Out Burger’s ugly Christmas sweater is unveiled: ‘Double-double dare me to buy this’",
+          "url": "https://nypost.com/2026/12/06/us-news/in-n-out-burgers-ugly-christmas-sweater-is-unveiled/"
+        },
+        {
           "source": "The Guardian",
           "sourceId": "guardian",
           "lean": "left",
@@ -723,105 +806,57 @@
       ]
     },
     {
-      "rank": 9,
-      "id": "2026-12-06-1k1r6ht",
-      "topic": "business",
-      "topicLabel": "Business",
-      "topicShort": "BUSINESS",
-      "title": "NSE trading rules change: What stock market investors and F&O traders need to know",
-      "summary": "The National Stock Exchange is making significant modifications to its trading schedules, set to take effect on December 7, 2026. The closing auction session will now be reduced to just 10 minutes instead of 20.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/nse-trading-rules-change-from-december-7-what-stock-market-investors-and-fo-traders-need-to-know/articleshow/136497921.cms",
-      "headlineSource": "Times of India",
-      "summarySource": "Times of India",
-      "publishedAt": "2026-12-06T10:40:16.000Z",
+      "rank": 10,
+      "id": "2026-12-07-yicnx4",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+      "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero",
+      "headlineSource": "BBC News",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-07T10:47:52.000Z",
       "sourceCount": 4,
       "leanCount": 2,
-      "leanSpread": 0.25,
+      "leanSpread": 0.5,
       "wireCount": 2,
-      "score": 12.81,
+      "score": 13.22,
       "scoreComponents": {
         "breadth": 6.97,
-        "diversity": 1.95,
+        "diversity": 2.5,
         "wire": 1.6,
-        "freshness": 2.3,
+        "freshness": 2.15,
         "softPenalty": 0
       },
       "coverage": [
         {
-          "source": "Bloomberg",
-          "sourceId": "bloomberg",
+          "source": "BBC News",
+          "sourceId": "bbc",
           "lean": "center",
-          "title": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know"
+          "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+          "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero"
         },
         {
-          "source": "NPR",
-          "sourceId": "npr",
-          "lean": "center-left",
-          "title": "You can now trade stocks almost around the clock, 5 days a week. Not many are happy",
-          "url": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it"
-        },
-        {
-          "source": "NYT Business",
-          "sourceId": "nyt_business",
-          "lean": "center-left",
-          "title": "Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading",
-          "url": "https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html"
-        },
-        {
-          "source": "Times of India",
-          "sourceId": "toi",
+          "source": "CNBC",
+          "sourceId": "cnbc",
           "lean": "center",
-          "title": "NSE trading rules change: What stock market investors and F&O traders need to know",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/nse-trading-rules-change-from-december-7-what-stock-market-investors-and-fo-traders-need-to-know/articleshow/136497921.cms"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "id": "2026-12-06-14g2m8b",
-      "topic": "health",
-      "topicLabel": "Health, life science & climate",
-      "topicShort": "HEALTH",
-      "title": "Missouri police chief dies of mysterious tick-borne red meat allergy just hours after eating a cheesesteak",
-      "summary": "A Missouri police chief was identified as the man who suffered the second-ever confirmed deadly food allergy linked to a tick-borne disease, hours after having a cheesesteak dinner with his family.",
-      "url": "https://www.dailymail.com/health/article-16345453/missouri-man-tick-meat-allergy-death.html",
-      "headlineSource": "Daily Mail Health",
-      "summarySource": "New York Post",
-      "publishedAt": "2026-12-06T07:19:46.000Z",
-      "sourceCount": 3,
-      "leanCount": 2,
-      "leanSpread": 0.75,
-      "wireCount": 0,
-      "score": 11.07,
-      "scoreComponents": {
-        "breadth": 6,
-        "diversity": 3.05,
-        "wire": 0,
-        "freshness": 2.02,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "Daily Mail Health",
-          "sourceId": "dailymail_hea",
-          "lean": "right",
-          "title": "Missouri police chief dies of mysterious tick-borne red meat allergy just hours after eating a cheesesteak",
-          "url": "https://www.dailymail.com/health/article-16345453/missouri-man-tick-meat-allergy-death.html"
+          "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+          "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html"
         },
         {
-          "source": "New York Post",
-          "sourceId": "nypost",
+          "source": "Fox Business",
+          "sourceId": "foxbusiness",
           "lean": "right",
-          "title": "Missouri police chief ID’d as man who died from disease after eating cheesesteak, second confirmed fatal case",
-          "url": "https://nypost.com/2026/12/06/health/missouri-police-chief-tyler-beasley-second-confirmed-death-to-alpha-gal-syndrome-reaction/"
+          "title": "OpenAI, Anthropic accelerate encryption overhaul to 2027 after AI models uncover security flaws",
+          "url": "https://www.foxbusiness.com/fox-news-tech/openai-anthropic-accelerate-encryption-overhaul-2027-ai-models-uncover-security-flaws"
         },
         {
-          "source": "NYT Health",
-          "sourceId": "nyt_health",
-          "lean": "center-left",
-          "title": "He Died After Eating a Cheesesteak, but a Tick Was Likely to Blame",
-          "url": "https://www.nytimes.com/2026/12/05/health/missouri-death-alpha-gal-syndrome.html"
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "NSA weighing restrictions on AI-powered cryptography work",
+          "url": "https://www.japantimes.co.jp/business/2026/12/07/tech/us-nsa-restrictions-ai-cryptography/"
         }
       ]
     }
