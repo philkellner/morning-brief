@@ -1,0 +1,899 @@
+{
+  "version": 1,
+  "edition": "2026-12-08",
+  "generatedAt": "2026-12-08T15:10:44.293Z",
+  "timezone": "America/Chicago",
+  "storyCount": 10,
+  "method": {
+    "summary": "Stories are ranked by how many independent outlets across the political spectrum covered them, not by any one newsroom's judgement.",
+    "ranking": "breadth (distinct outlets) + diversity (spread of editorial lean) + wire presence + recency",
+    "headlineChoice": "least sensational phrasing among covering outlets, wire desks preferred",
+    "caveat": "Cross-source consensus reduces single-outlet slant. It cannot remove shared blind spots, and it favours widely-covered stories over important but under-reported ones."
+  },
+  "feeds": {
+    "attempted": 63,
+    "succeeded": 63,
+    "failed": []
+  },
+  "stories": [
+    {
+      "rank": 1,
+      "id": "2026-12-08-iog4tv",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "German far right takes power in Eastern state for first time",
+      "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+      "url": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/afd-eastern-state-win/",
+      "headlineSource": "The Japan Times",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-08T15:02:36.000Z",
+      "sourceCount": 17,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 10,
+      "score": 24.6,
+      "scoreComponents": {
+        "breadth": 12.51,
+        "diversity": 6.4,
+        "wire": 3.2,
+        "freshness": 2.49,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Far-right AfD’s Ulrich Siegmund elected premier in Germany’s Saxony-Anhalt",
+          "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt?traffic_source=rss"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Far right takes power in German state for first time since World War Two",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "Germany's far-right AfD wins state leadership post for first time",
+          "url": "https://www.cbsnews.com/news/germany-afd-ulrich-siegmund-saxony-anhalt-premier-victory-far-right/"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "AfD in power: What their rule will mean for Saxony-Anhalt",
+          "url": "https://www.dw.com/en/afd-in-power-what-their-rule-will-mean-for-saxony-anhalt/a-80164897?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Germany: Hundreds rally against prospect of first AfD-led state government",
+          "url": "https://www.euronews.com/video/2026/12/08/germany-hundreds-rally-against-prospect-of-first-afd-led-state-government"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "🔴Live: Thousands protest in eastern German state as far-right AfD takes power",
+          "url": "https://www.france24.com/en/europe/20261208-live-thousands-protest-in-eastern-german-state-as-far-right-afd-takes-power"
+        },
+        {
+          "source": "NBC News",
+          "sourceId": "nbc",
+          "lean": "center-left",
+          "title": "Far right takes power in a German state for first time since World War II",
+          "url": "https://www.nbcnews.com/world/germany/alternative-for-germany-afd-win-far-right-state-government-wwii-rcna613455"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "A far-right party will lead a German state for the first time since the Nazi era",
+          "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party"
+        },
+        {
+          "source": "Sky News",
+          "sourceId": "skynews",
+          "lean": "center",
+          "title": "Far-right party to govern German state for first time since Second World War",
+          "url": "https://news.sky.com/story/far-right-party-to-govern-german-state-for-first-time-since-second-world-war-13621391"
+        },
+        {
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
+          "lean": "center",
+          "title": "Germany elects first far-right state premier since World War II in AfD coup",
+          "url": "https://www.scmp.com/news/world/europe/article/3377311/far-right-afd-loses-first-round-vote-premier-east-german-state"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Far-right victory in German state for first time since second world war marks ‘profound turning point’, says Merz – Europe live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Germany’s AfD party forms first far-right state government since World War Two",
+          "url": "https://www.independent.co.uk/news/world/europe/germany-afd-far-right-saxony-anhalt-b3098560.html"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "German far right takes power in Eastern state for first time",
+          "url": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/afd-eastern-state-win/"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Who is Ulrich Siegmund?",
+          "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/ulrich-siegmund-saxony-anhalt"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Germany's Merz: AfD state win a rupture but democracy strong",
+          "url": "https://www.straitstimes.com/world/europe/germanys-merz-afd-state-win-a-rupture-but-democracy-strong"
+        },
+        {
+          "source": "Times of India",
+          "sourceId": "toi",
+          "lean": "center",
+          "title": "AfD wins historic vote as Germany gets first far-right state govt since Nazi era",
+          "url": "https://timesofindia.indiatimes.com/world/europe/afd-wins-historic-vote-as-germany-gets-first-far-right-state-government-since-nazi-era/articleshow/136556528.cms"
+        },
+        {
+          "source": "Washington Examiner",
+          "sourceId": "examiner",
+          "lean": "right",
+          "title": "Right-wing AfD wins German state elections as establishment ‘firewall’ fails",
+          "url": "https://www.washingtonexaminer.com/news/world/4826204/right-wing-afd-wins-german-state-election/"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "2026-12-08-9kylcj",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "summary": "New York Congresswoman Alexandria Ocasio-Cortez will forgo a presidential campaign to run for the US Senate in 2028, announcing in an email to supporters on Tuesday that she would seek to succeed retiring Senate Democratic leader Chuck Schumer. “Today I am…",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo",
+      "headlineSource": "BBC News",
+      "summarySource": "South China Morning Post",
+      "publishedAt": "2026-12-08T15:06:07.000Z",
+      "sourceCount": 14,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 7,
+      "score": 23.81,
+      "scoreComponents": {
+        "breadth": 11.72,
+        "diversity": 6.4,
+        "wire": 3.2,
+        "freshness": 2.49,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "ABC News",
+          "sourceId": "abc",
+          "lean": "center-left",
+          "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+          "url": "https://abcnews.com/Politics/alexandria-ocasio-cortez-run-senate-2028/story?id=138750754"
+        },
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "AOC announces 2028 Senate bid following Schumer retirement news",
+          "url": "https://www.aljazeera.com/news/2026/12/8/aoc-announces-2028-senate-bid-following-schumer-retirement-news?traffic_source=rss"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+          "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "US congresswoman Ocasio-Cortez announces 2028 campaign for Senate, passing on a presidential run",
+          "url": "https://www.france24.com/en/americas/20261208-us-congresswoman-ocasio-cortez-announces-2028-campaign-for-senate-passing-on-a-presidential-run"
+        },
+        {
+          "source": "New York Post",
+          "sourceId": "nypost",
+          "lean": "right",
+          "title": "Inside AOC’s decision to run for Senate — despite polling as top contender for 2028 Dem presidential pick",
+          "url": "https://nypost.com/2026/12/08/us-news/inside-aocs-decision-to-run-for-senate-despite-polling-as-top-contender-for-2028-dem-presidential-pick/"
+        },
+        {
+          "source": "Newsweek",
+          "sourceId": "newsweek",
+          "lean": "center",
+          "title": "AOC Announces Senate Run, What it Means for 2028 Election",
+          "url": "https://www.newsweek.com/alexandria-ocasio-cortez-announces-new-york-senate-run-12803810"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate"
+        },
+        {
+          "source": "Politico",
+          "sourceId": "politico",
+          "lean": "center-left",
+          "title": "AOC announces run for the Senate",
+          "url": "https://www.politico.com/news/2026/12/08/aoc-2028-senate-new-york-01197823"
+        },
+        {
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
+          "lean": "center",
+          "title": "AOC making 2028 US Senate run to replace Chuck Schumer, skipping presidential election",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377337/ocasio-cortez-announces-2028-senate-run-replace-schumer-skips-white-house"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Alexandria Ocasio-Cortez says she will run for Chuck Schumer’s Senate seat in 2028 – US politics live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates"
+        },
+        {
+          "source": "The Hill",
+          "sourceId": "thehill",
+          "lean": "center",
+          "title": "Sanders says Ocasio-Cortez would be a ‘great' president, senator",
+          "url": "https://thehill.com/homenews/senate/6265429-sanders-backs-ocasio-cortez-bid/"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "AOC calls out ‘brutality and corruption’ of Trump as she reveals 2028 Senate run",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/aoc-senate-2028-elections-b3098810.html"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Progressive Alexandria Ocasio-Cortez launches bid to succeed Schumer in US Senate",
+          "url": "https://www.straitstimes.com/world/united-states/progressive-alexandria-ocasio-cortez-launches-bid-to-succeed-schumer-in-us-senate"
+        },
+        {
+          "source": "Times of India",
+          "sourceId": "toi",
+          "lean": "center",
+          "title": "US Rep Alexandria Ocasio-Cortez announces 2028 Senate bid to succeed Chuck Schumer in NY",
+          "url": "https://timesofindia.indiatimes.com/world/us/us-rep-alexandria-ocasio-cortez-announces-2028-senate-bid-to-succeed-chuck-schumer-in-new-york/articleshow/136563664.cms"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "2026-12-08-1qs09zg",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Trump threatens troops and Ukraine aid cuts if government shuts down",
+      "summary": "US President Donald Trump's warning comes as Republicans and Democrats continue to be at odds over a government spending plan, with a Friday deadline looming.",
+      "url": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/trump-ukraine-aid-government-shutdown/",
+      "headlineSource": "The Japan Times",
+      "summarySource": "Deutsche Welle",
+      "publishedAt": "2026-12-08T14:23:21.000Z",
+      "sourceCount": 11,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 7,
+      "score": 20.83,
+      "scoreComponents": {
+        "breadth": 10.75,
+        "diversity": 4.45,
+        "wire": 3.2,
+        "freshness": 2.43,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Zelenskyy says he hopes US will not suspend aid to Ukraine",
+          "url": "https://www.aljazeera.com/news/2026/12/8/zelenskyy-says-he-hopes-us-will-not-suspend-aid-to-ukraine?traffic_source=rss"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "Hegseth prepared to halt Ukraine support if government shuts down",
+          "url": "https://www.cbsnews.com/news/hegseth-ukraine-aid-troops-europe-if-government-shutdown/"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
+          "url": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Trump threatens Ukraine aid cuts if US government shuts down",
+          "url": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Trump threatens troop and Ukraine cuts if US government shuts down",
+          "url": "https://www.euronews.com/2026/12/07/trump-threatens-troop-and-ukraine-cuts-if-us-government-shuts-down"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "War in Ukraine: Zelensky urges US pressure on Russia as Trump threatens to cut aid",
+          "url": "https://www.france24.com/en/video/20261208-war-in-ukraine-zelensky-urges-us-pressure-on-russia-as-trump-threatens-to-cut-aid"
+        },
+        {
+          "source": "NBC News",
+          "sourceId": "nbc",
+          "lean": "center-left",
+          "title": "Trump threatens to pull troops, Ukraine aid if Congress doesn’t avoid government shutdown",
+          "url": "https://www.nbcnews.com/world/ukraine/trump-threatens-pull-ukraine-aid-government-shutdown-rcna613445"
+        },
+        {
+          "source": "New York Post",
+          "sourceId": "nypost",
+          "lean": "right",
+          "title": "Pentagon readies Ukraine aid halt, European troop drawdown if government shuts down: memo",
+          "url": "https://nypost.com/2026/12/08/us-news/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-government-shuts-down-memo/"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "Trump threatens troops and Ukraine aid cuts if government shuts down",
+          "url": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/trump-ukraine-aid-government-shutdown/"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Zelenskiy says US troops in Europe vital to deter Russia after Trump threatens pullout",
+          "url": "https://www.straitstimes.com/world/europe/zelenskiy-to-visit-finland-for-summit-on-ukraines-civilian-defence"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "2026-12-08-1wa898p",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Beating death of Chinese immigrant chef sparks protests for justice and safer NYC subways",
+      "summary": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
+      "url": "https://www.pbs.org/newshour/show/beating-death-of-chinese-immigrant-chef-sparks-protests-for-justice-and-safer-nyc-subways",
+      "headlineSource": "PBS NewsHour",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-08T13:59:29.000Z",
+      "sourceCount": 10,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 6,
+      "score": 20.42,
+      "scoreComponents": {
+        "breadth": 10.38,
+        "diversity": 4.45,
+        "wire": 3.2,
+        "freshness": 2.39,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+          "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "China condemns killing of immigrant chef Liang Jie Cai in New York",
+          "url": "https://www.dw.com/en/china-condemns-killing-of-immigrant-chef-liang-jie-cai-in-new-york/a-80161349?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "New York: Protesters demand justice after fatal subway attack on Chinese immigrant",
+          "url": "https://www.euronews.com/video/2026/12/08/new-york-protesters-demand-justice-after-fatal-subway-attack-on-chinese-immigrant"
+        },
+        {
+          "source": "NBC News",
+          "sourceId": "nbc",
+          "lean": "center-left",
+          "title": "Chinese immigrant’s killing in NYC draws sorrow in his home village and across China",
+          "url": "https://www.nbcnews.com/world/asia/liang-jie-cai-china-immigrant-killing-new-york-subway-anger-protests-rcna613232"
+        },
+        {
+          "source": "New York Post",
+          "sourceId": "nypost",
+          "lean": "right",
+          "title": "Jacky Liang’s elderly mom hasn’t been told he’s been beaten to death on NYC subway, lawyer says",
+          "url": "https://nypost.com/2026/12/08/us-news/jacky-liangs-elderly-mom-hasnt-been-told-hes-been-beaten-to-death-on-nyc-subway-lawyer-says/"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
+          "url": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Beating death of Chinese immigrant chef sparks protests for justice and safer NYC subways",
+          "url": "https://www.pbs.org/newshour/show/beating-death-of-chinese-immigrant-chef-sparks-protests-for-justice-and-safer-nyc-subways"
+        },
+        {
+          "source": "Sky News",
+          "sourceId": "skynews",
+          "lean": "center",
+          "title": "Teen charged with murder as killing of chef sparks outrage",
+          "url": "https://news.sky.com/story/boy-17-indicted-over-killing-of-chinese-chef-after-thousands-strong-protest-and-donald-trumps-offer-to-nyc-13621360"
+        },
+        {
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
+          "lean": "center",
+          "title": "Was it because he was Chinese? New York subway murder heightens concerns about hate crime",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3377330/was-it-because-he-was-chinese-new-york-subway-murder-heightens-concerns-about-hate-crime"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "A Chinese chef's death in the US sparks online anger in China as Asian celebrities pay tribute",
+          "url": "https://www.independent.co.uk/news/world/americas/michelle-yeoh-jackson-wang-chinese-asian-beijing-b3098815.html"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "2026-12-08-1uh97c",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
+      "summary": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
+      "headlineSource": "NPR Science",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-08T12:46:34.000Z",
+      "sourceCount": 8,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 5,
+      "score": 19.44,
+      "scoreComponents": {
+        "breadth": 9.51,
+        "diversity": 4.45,
+        "wire": 3.2,
+        "freshness": 2.28,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "ABC News",
+          "sourceId": "abc",
+          "lean": "center-left",
+          "title": "WATCH: What stands out most in new space images",
+          "url": "https://abcnews.com/video/138735802/"
+        },
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "NASA’s new telescope captures 300 million stars in an image",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/nasas-new-telescope-captures-300-million-stars-in-an-image?traffic_source=rss"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Nasa publishes first images of the Universe from new space telescope",
+          "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o"
+        },
+        {
+          "source": "Fox Science",
+          "sourceId": "fox_scitech",
+          "lean": "right",
+          "title": "NASA releases first deep-space photos from 'extraordinary' new Roman telescope",
+          "url": "https://www.foxnews.com/science/nasa-releases-first-deep-space-photos-from-extraordinary-new-roman-telescope"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "NASA: Stunning first images from Nancy Grace Roman Space Telescope",
+          "url": "https://www.france24.com/en/video/20261208-nasa-stunning-first-images-from-nancy-grace-roman-space-telescope"
+        },
+        {
+          "source": "Newsweek",
+          "sourceId": "newsweek",
+          "lean": "center",
+          "title": "What First Images From Revolutionary Nancy Grace Roman Space Telescope Show",
+          "url": "https://www.newsweek.com/images-nancy-grace-roman-space-telescope-12803252"
+        },
+        {
+          "source": "NPR Science",
+          "sourceId": "npr_science",
+          "lean": "center-left",
+          "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
+          "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "WATCH: NASA unveils Nancy Grace Roman Space Telescope's first images of the cosmos",
+          "url": "https://www.pbs.org/newshour/science/watch-live-nasa-unveils-nancy-grace-roman-space-telescopes-first-images-of-the-cosmos"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "2026-12-08-1c0u2er",
+      "topic": "business",
+      "topicLabel": "Business",
+      "topicShort": "BUSINESS",
+      "title": "Nvidia lawyer contradicts Huang by praising his ‘amazing’ memory",
+      "summary": "The Nvidia CEO had said \"I don't know\" or \"I don't recall\" over 200 times in response to legislators' questions just a day earlier.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/08/tech/nvidia-lawyer-huang-memory/",
+      "headlineSource": "The Japan Times",
+      "summarySource": "The Japan Times",
+      "publishedAt": "2026-12-08T13:50:24.000Z",
+      "sourceCount": 9,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 3,
+      "score": 19.19,
+      "scoreComponents": {
+        "breadth": 9.97,
+        "diversity": 4.45,
+        "wire": 2.4,
+        "freshness": 2.37,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+          "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo"
+        },
+        {
+          "source": "Bloomberg",
+          "sourceId": "bloomberg",
+          "lean": "center",
+          "title": "US Stocks Rise as Nvidia Gains After Four Days of Declines",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-stock-futures-rise-as-nvidia-gains-after-four-day-rout"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "Inside Nvidia's \"secret agreement\" with China",
+          "url": "https://www.cbsnews.com/video/inside-nvidias-secret-agreement-with-china/"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+          "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html"
+        },
+        {
+          "source": "MarketWatch",
+          "sourceId": "marketwatch",
+          "lean": "center",
+          "title": "Nvidia’s stock is ‘a political target,’ claims analyst — and it’s given back nearly all the gains since Huang’s return",
+          "url": "https://www.marketwatch.com/story/nvidias-stock-is-a-political-target-claims-analyst-and-its-given-back-nearly-all-the-gains-since-huangs-return-bf5dd41f?mod=mw_rss_topstories"
+        },
+        {
+          "source": "New York Post",
+          "sourceId": "nypost",
+          "lean": "right",
+          "title": "California voters sucker-punch themselves with billions in new taxes — here’s what it’ll cost you",
+          "url": "https://nypost.com/2026/12/08/us-news/california-voters-approve-4-7b-in-annual-tax-hikes-and-21-7b-in-new-bond-borrowing/"
+        },
+        {
+          "source": "NYT Business",
+          "sourceId": "nyt_business",
+          "lean": "center-left",
+          "title": "What Did Jensen Huang Know, and When?",
+          "url": "https://www.nytimes.com/2026/12/08/business/dealbook/nvidia-divisions-huang-teter.html"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "Nvidia lawyer contradicts Huang by praising his ‘amazing’ memory",
+          "url": "https://www.japantimes.co.jp/business/2026/12/08/tech/nvidia-lawyer-huang-memory/"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Nvidia lawyer says Megaspeed raised no ‘red flags’ during customer review",
+          "url": "https://www.straitstimes.com/world/united-states/nvidia-lawyer-says-megaspeed-raised-no-red-flags-during-customer-review"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "2026-12-08-1kjcljd",
+      "topic": "business",
+      "topicLabel": "Business",
+      "topicShort": "BUSINESS",
+      "title": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
+      "summary": "The deal would have consolidated Elon Musk’s business empire, but the companies could not agree on terms, according to filings.",
+      "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
+      "headlineSource": "NYT Technology",
+      "summarySource": "NYT Technology",
+      "publishedAt": "2026-12-08T14:30:08.000Z",
+      "sourceCount": 6,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 1,
+      "score": 16.11,
+      "scoreComponents": {
+        "breadth": 8.42,
+        "diversity": 4.45,
+        "wire": 0.8,
+        "freshness": 2.44,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Ars Technica",
+          "sourceId": "arstechnica",
+          "lean": "center",
+          "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
+          "url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/"
+        },
+        {
+          "source": "Business Insider",
+          "sourceId": "businessinsider",
+          "lean": "center-left",
+          "title": "SpaceX-Tesla merger talks ended. The headwinds for both companies didn't.",
+          "url": "https://www.businessinsider.com/tesla-spacex-merger-talks-fail-elon-musk-share-price-2026-12"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
+          "url": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html"
+        },
+        {
+          "source": "Fox Business",
+          "sourceId": "foxbusiness",
+          "lean": "right",
+          "title": "Tesla, SpaceX end talks to combine companies over core disagreement",
+          "url": "https://www.foxbusiness.com/markets/tesla-spacex-end-talks-combine-companies-over-core-disagreement"
+        },
+        {
+          "source": "NYT Technology",
+          "sourceId": "nyt_tech",
+          "lean": "center-left",
+          "title": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
+          "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html"
+        },
+        {
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
+          "lean": "center",
+          "title": "Terminated Tesla-SpaceX deal exposes Musk’s reliance on China",
+          "url": "https://www.scmp.com/tech/big-tech/article/3377301/terminated-tesla-spacex-deal-exposes-musks-reliance-china"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "2026-12-08-10jubfd",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "British teenagers to be banned from 200 social media platforms from YouTube to TikTok",
+      "summary": "The BBC spoke to teenagers in Sydney and Brisbane, to hear if they think the under-16s social media ban has worked, one year on from its implementation.",
+      "url": "https://www.dailymail.com/news/article-16351847/200-online-platforms-fall-Nandys-war-tech-bros-u16-social-media-ban-start-campaigners-slam-poorly-targeted-bill.html",
+      "headlineSource": "Daily Mail",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-08T09:59:39.000Z",
+      "sourceCount": 4,
+      "leanCount": 3,
+      "leanSpread": 1,
+      "wireCount": 2,
+      "score": 15.61,
+      "scoreComponents": {
+        "breadth": 6.97,
+        "diversity": 5,
+        "wire": 1.6,
+        "freshness": 2.05,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "What do Australian teenagers think of the social media ban one year on?",
+          "url": "https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo"
+        },
+        {
+          "source": "Daily Mail",
+          "sourceId": "dailymail",
+          "lean": "right",
+          "title": "British teenagers to be banned from 200 social media platforms from YouTube to TikTok",
+          "url": "https://www.dailymail.com/news/article-16351847/200-online-platforms-fall-Nandys-war-tech-bros-u16-social-media-ban-start-campaigners-slam-poorly-targeted-bill.html"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "UK youth social media ban set to start in May",
+          "url": "https://www.dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Guardian Tech",
+          "sourceId": "guardian_tech",
+          "lean": "left",
+          "title": "British under-16s may be banned from up to 150 social media sites",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/07/uk-under-16s-social-media-ban-could-apply-to-150-online-services"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "2026-12-08-151zmb2",
+      "topic": "health",
+      "topicLabel": "Health, life science & climate",
+      "topicShort": "HEALTH",
+      "title": "Public health group releases new definition for measles-related death",
+      "summary": "A group of state epidemiologists voted Monday on a definition of measles-related deaths. It's a significant move in the disagreement states and CDC have had over defining what is a measles death.",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6068167/public-health-group-releases-new-definition-for-measles-related-death",
+      "headlineSource": "NPR Health",
+      "summarySource": "NPR Health",
+      "publishedAt": "2026-12-08T14:27:50.000Z",
+      "sourceCount": 4,
+      "leanCount": 2,
+      "leanSpread": 0.25,
+      "wireCount": 1,
+      "score": 12.15,
+      "scoreComponents": {
+        "breadth": 6.97,
+        "diversity": 1.95,
+        "wire": 0.8,
+        "freshness": 2.43,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "NPR Health",
+          "sourceId": "npr_health",
+          "lean": "center-left",
+          "title": "Public health group releases new definition for measles-related death",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6068167/public-health-group-releases-new-definition-for-measles-related-death"
+        },
+        {
+          "source": "NYT Health",
+          "sourceId": "nyt_health",
+          "lean": "center-left",
+          "title": "Disease Experts Approve National Criteria for Measles Deaths",
+          "url": "https://www.nytimes.com/2026/12/08/health/measles-death-definition-criteria-cdc.html"
+        },
+        {
+          "source": "STAT News",
+          "sourceId": "statnews",
+          "lean": "center",
+          "title": "How age can shape your reaction to the measles",
+          "url": "https://www.statnews.com/2026/12/08/health-news-how-age-can-shape-your-reaction-to-measles/"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Measles death toll mystery deepens as states report 17 fatalities while the CDC acknowledges only 12",
+          "url": "https://www.independent.co.uk/news/health/cste-cdc-measles-death-definition-b3098762.html"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "2026-12-08-tns92n",
+      "topic": "health",
+      "topicLabel": "Health, life science & climate",
+      "topicShort": "HEALTH",
+      "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
+      "summary": "Lilly CEO David Ricks spoke to CNBC about the company's obesity drug pipeline and new developments beyond the booming space.",
+      "url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
+      "headlineSource": "Ars Technica",
+      "summarySource": "CNBC",
+      "publishedAt": "2026-12-08T14:41:06.000Z",
+      "sourceCount": 4,
+      "leanCount": 2,
+      "leanSpread": 0.5,
+      "wireCount": 0,
+      "score": 11.92,
+      "scoreComponents": {
+        "breadth": 6.97,
+        "diversity": 2.5,
+        "wire": 0,
+        "freshness": 2.45,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Ars Technica",
+          "sourceId": "arstechnica",
+          "lean": "center",
+          "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
+          "url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "New conditions, less frequent doses: Eli Lilly CEO tells CNBC how the drugmaker plans to build on rapid growth",
+          "url": "https://www.cnbc.com/2026/12/07/eli-lilly-monthly-obesity-drug-brenipatide.html"
+        },
+        {
+          "source": "Daily Mail Health",
+          "sourceId": "dailymail_hea",
+          "lean": "right",
+          "title": "Weight loss shot retatrutide sheds more fat than Zepbound, new study finds - here's when it could be approved by FDA",
+          "url": "https://www.dailymail.com/health/article-16351349/retatrutide-weight-loss-fda-approval.html"
+        },
+        {
+          "source": "STAT News",
+          "sourceId": "statnews",
+          "lean": "center",
+          "title": "STAT+: Pharmalittle: We’re reading about U.S. biotech restrictions in China, a Lilly obesity pill, and more",
+          "url": "https://www.statnews.com/pharmalot/2026/12/08/us-china-biotech-restrictions-lilly-obesity-pill/"
+        }
+      ]
+    }
+  ]
+}
