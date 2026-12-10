@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "edition": "2026-12-09",
-  "generatedAt": "2026-12-09T17:38:05.020Z",
+  "edition": "2026-12-10",
+  "generatedAt": "2026-12-10T19:13:36.899Z",
   "timezone": "America/Chicago",
   "storyCount": 10,
   "method": {
@@ -12,245 +12,32 @@
   },
   "feeds": {
     "attempted": 63,
-    "succeeded": 62,
-    "failed": [
-      {
-        "id": "newsweek",
-        "error": "HTTP 404"
-      }
-    ]
+    "succeeded": 63,
+    "failed": []
   },
   "stories": [
     {
       "rank": 1,
-      "id": "2026-12-09-kpp8ul",
+      "id": "2026-12-10-an05kq",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "The far right now runs a German state. Its bigger test lies ahead.",
-      "summary": "The CDU has faced accusations that some of its state lawmakers secretly sided with the AfD.",
-      "url": "https://www.csmonitor.com/World/Europe/2026/1208/afd-germany-saxony-anhalt-politics-siegmund-coalition?icid=rss",
-      "headlineSource": "Christian Science Monitor",
-      "summarySource": "The Straits Times",
-      "publishedAt": "2026-12-09T17:35:37.000Z",
-      "sourceCount": 12,
+      "title": "Putin declines to give timeline to end Ukraine war at annual end-of-year news conference",
+      "summary": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory.",
+      "url": "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference",
+      "headlineSource": "France 24",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-10T17:52:10.000Z",
+      "sourceCount": 17,
       "leanCount": 4,
       "leanSpread": 1,
-      "wireCount": 5,
-      "score": 23.2,
+      "wireCount": 9,
+      "score": 24.48,
       "scoreComponents": {
-        "breadth": 11.1,
+        "breadth": 12.51,
         "diversity": 6.4,
         "wire": 3.2,
-        "freshness": 2.5,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
-          "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo"
-        },
-        {
-          "source": "CBS News",
-          "sourceId": "cbs",
-          "lean": "center-left",
-          "title": "Germany's far-right AfD wins state leadership post for first time",
-          "url": "https://www.cbsnews.com/news/germany-afd-ulrich-siegmund-saxony-anhalt-premier-victory-far-right/"
-        },
-        {
-          "source": "Christian Science Monitor",
-          "sourceId": "csm",
-          "lean": "center",
-          "title": "The far right now runs a German state. Its bigger test lies ahead.",
-          "url": "https://www.csmonitor.com/World/Europe/2026/1208/afd-germany-saxony-anhalt-politics-siegmund-coalition?icid=rss"
-        },
-        {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "Germany's AfD becomes first far-right party to lead a state since WWII",
-          "url": "https://www.dw.com/en/germany-s-afd-becomes-first-far-right-party-to-lead-a-state-since-wwii/live-80147209?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "Fox News",
-          "sourceId": "foxnews",
-          "lean": "right",
-          "title": "Anti-immigration conservative party wins German state governor race in rebuke to chancellor",
-          "url": "https://www.foxnews.com/world/anti-immigration-conservative-party-wins-german-state-governor-race-rebuke-chancellor"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "AfD takes power in Saxony-Anhalt",
-          "url": "https://www.france24.com/en/video/20261209-afd-takes-power-in-saxony-anhalt"
-        },
-        {
-          "source": "NBC News",
-          "sourceId": "nbc",
-          "lean": "center-left",
-          "title": "German state elects far-right candidate for first time since WWII",
-          "url": "https://www.nbcnews.com/video/german-state-elects-far-right-candidate-for-first-time-since-wwii-274905157759"
-        },
-        {
-          "source": "Sky News",
-          "sourceId": "skynews",
-          "lean": "center",
-          "title": "Far-right party to govern German state for first time since Second World War",
-          "url": "https://news.sky.com/story/far-right-party-to-govern-german-state-for-first-time-since-second-world-war-13621391"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Merz denies rebels from his party helped far-right AfD to victory in German state – Europe live",
-          "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Germany’s far-right party promise ‘more Bismarck and less Hitler’. But what will they do with state power?",
-          "url": "https://www.independent.co.uk/news/world/europe/afd-saxony-anhalt-germany-far-right-b3099395.html"
-        },
-        {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "The Far-Right AfD’s Win in Germany Rattles Europe",
-          "url": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "Germany’s Merz rebuffs suspicion his CDU party voted for far-right AfD state premier",
-          "url": "https://www.straitstimes.com/world/europe/germanys-merz-rebuffs-suspicion-his-cdu-party-voted-for-far-right-afd-state-premier"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "id": "2026-12-09-1u78xuw",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Saudi Kingdom Tower damaged and 13 injured in latest Houthi attack on a Riyadh landmark",
-      "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
-      "url": "https://www.japantimes.co.jp/news/2026/12/09/world/politics/houthis-saudi-landmark-warning/",
-      "headlineSource": "The Japan Times",
-      "summarySource": "BBC News",
-      "publishedAt": "2026-12-09T15:40:42.000Z",
-      "sourceCount": 10,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 5,
-      "score": 22.3,
-      "scoreComponents": {
-        "breadth": 10.38,
-        "diversity": 6.4,
-        "wire": 3.2,
-        "freshness": 2.32,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo"
-        },
-        {
-          "source": "CBS News",
-          "sourceId": "cbs",
-          "lean": "center-left",
-          "title": "Houthi attack on Riyadh's Kingdom Tower wounds 13",
-          "url": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/"
-        },
-        {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
-          "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html"
-        },
-        {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported",
-          "url": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "Euronews",
-          "sourceId": "euronews",
-          "lean": "center",
-          "title": "Video shows damage to Riyadh’s landmark Kingdom Tower after Houthi strike",
-          "url": "https://www.euronews.com/2026/12/09/video-shows-damage-to-riyadhs-landmark-kingdom-tower-after-houthi-strike"
-        },
-        {
-          "source": "Fox News",
-          "sourceId": "foxnews",
-          "lean": "right",
-          "title": "Houthis strike iconic Kingdom Tower in Saudi capital, injuring 13 after evacuation",
-          "url": "https://www.foxnews.com/world/houthis-strike-iconic-kingdom-tower-saudi-capital-injuring-13-evacuation"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "Houthis 'sending very powerful message' with strike on landmark Saudi tower",
-          "url": "https://www.france24.com/en/video/20261209-houthis-sending-very-powerful-message-with-strike-on-landmark-saudi-tower"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh",
-          "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia"
-        },
-        {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "Saudi Kingdom Tower damaged and 13 injured in latest Houthi attack on a Riyadh landmark",
-          "url": "https://www.japantimes.co.jp/news/2026/12/09/world/politics/houthis-saudi-landmark-warning/"
-        },
-        {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
-          "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "id": "2026-12-09-1pgrv3m",
-      "topic": "tech",
-      "topicLabel": "Technology & physical science",
-      "topicShort": "TECH",
-      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-      "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
-      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
-      "headlineSource": "BBC News",
-      "summarySource": "BBC News",
-      "publishedAt": "2026-12-09T17:24:13.000Z",
-      "sourceCount": 11,
-      "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 5,
-      "score": 20.33,
-      "scoreComponents": {
-        "breadth": 10.75,
-        "diversity": 3.9,
-        "wire": 3.2,
-        "freshness": 2.48,
+        "freshness": 2.37,
         "softPenalty": 0
       },
       "coverage": [
@@ -258,22 +45,161 @@
           "source": "Al Jazeera",
           "sourceId": "aljazeera",
           "lean": "center-left",
-          "title": "Megaspeed denies ties to Chinese businessman accused in Nvidia scandal",
-          "url": "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal?traffic_source=rss"
+          "title": "Putin refuses to give timeline for ending Ukraine war",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/putin-refuses-to-give-timeline-for-ending-ukraine-war?traffic_source=rss"
         },
         {
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo"
+          "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+          "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo"
         },
         {
-          "source": "Business Insider",
-          "sourceId": "businessinsider",
+          "source": "CBS News",
+          "sourceId": "cbs",
           "lean": "center-left",
-          "title": "Megaspeed denies connection to Chinese CEO charged in alleged Nvidia chip scheme",
-          "url": "https://www.businessinsider.com/megaspeed-denies-connection-chinese-ceo-sam-shao-nvidia-chip-scheme-2026-12"
+          "title": "Putin touts nuclear arsenal during marathon year-end press conference",
+          "url": "https://www.cbsnews.com/news/putin-touts-nuclear-arsenal-success-in-ukraine-year-end-press-conference/"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Five takeaways from Putin’s four-hour press conference. From Ukraine to Coca-Cola",
+          "url": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Russia's Putin responds to questions in annual press conference",
+          "url": "https://www.dw.com/en/russia-s-putin-responds-to-questions-in-annual-press-conference/a-80187081?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Fox News",
+          "sourceId": "foxnews",
+          "lean": "right",
+          "title": "Russia says forces poised to storm major Ukrainian city as Kyiv mocks 'fake' war claims",
+          "url": "https://www.foxnews.com/world/russia-forces-poised-storm-major-ukrainian-city-kyiv-mocks-fake-war-claims"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "Putin declines to give timeline to end Ukraine war at annual end-of-year news conference",
+          "url": "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference"
+        },
+        {
+          "source": "NBC News",
+          "sourceId": "nbc",
+          "lean": "center-left",
+          "title": "Putin boasts of nuclear might and Ukraine advances at annual news conference",
+          "url": "https://www.nbcnews.com/world/russia/russia-putin-direct-line-press-conference-ukraine-war-kremlin-rcna613650"
+        },
+        {
+          "source": "Newsweek",
+          "sourceId": "newsweek",
+          "lean": "center",
+          "title": "Four Years of Putin's Mammoth Q&As Reveal Hidden Truths About Russia's War",
+          "url": "https://www.newsweek.com/four-years-of-putins-mammoth-qas-reveal-hidden-truths-about-russias-war-12813355"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+          "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Putin boasts about Russia's position in Ukraine and nuclear arsenal in his year-end news conference",
+          "url": "https://www.pbs.org/newshour/world/putin-boasts-about-russias-position-in-ukraine-and-nuclear-arsenal-in-his-year-end-news-conference"
+        },
+        {
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
+          "lean": "center",
+          "title": "Putin doubles down on Ukraine war aims as Russians ask when it will end",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377637/putin-doubles-down-ukraine-war-aims-russians-ask-when-it-will-end"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Putin’s war in Ukraine and his economy is in trouble. So he spent four hours rambling about chicken and Tolstoy",
+          "url": "https://www.independent.co.uk/news/world/europe/putin-press-conference-ukraine-russia-war-b3100451.html"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "Putin doubles down on Ukraine war aims as Russians ask when it will end",
+          "url": "https://www.japantimes.co.jp/news/2026/12/10/world/russia-ukraine-war-aims/"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
+          "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "‘Dubious statements’: Russian general’s Ukraine war claims raise eyebrows",
+          "url": "https://www.straitstimes.com/world/europe/russian-generals-ukraine-war-claims-raise-eyebrows-at-home-and-abroad"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "2026-12-10-l1ez6e",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "Nvidia chief Jensen Huang's salary slashed to $1",
+      "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
+      "url": "https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-all-1573-rdf",
+      "headlineSource": "Deutsche Welle",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-10T19:03:48.000Z",
+      "sourceCount": 14,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 5,
+      "score": 23.8,
+      "scoreComponents": {
+        "breadth": 11.72,
+        "diversity": 6.4,
+        "wire": 3.2,
+        "freshness": 2.48,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Ars Technica",
+          "sourceId": "arstechnica",
+          "lean": "center",
+          "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+          "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go"
         },
         {
           "source": "CBS News",
@@ -283,265 +209,106 @@
           "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/"
         },
         {
-          "source": "NPR",
-          "sourceId": "npr",
-          "lean": "center-left",
-          "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
-          "url": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "DOJ says Chinese CEO helped Megaspeed smuggle Nvidia chips into China",
-          "url": "https://www.pbs.org/newshour/show/doj-accuses-chinese-ceo-of-smuggling-nvidia-chips-into-china"
-        },
-        {
-          "source": "Sky News",
-          "sourceId": "skynews",
-          "lean": "center",
-          "title": "Three charged with conspiring to divert Nvidia technology to China",
-          "url": "https://news.sky.com/story/three-people-charged-with-conspiring-to-divert-nvidia-technology-to-china-13621512"
-        },
-        {
-          "source": "South China Morning Post",
-          "sourceId": "scmp",
-          "lean": "center",
-          "title": "Nvidia scandal: Megaspeed denies authorising Chinese businessman to act on its behalf",
-          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377486/nvidia-scandal-megaspeed-denies-authorising-chinese-businessman-act-its-behalf"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
-          "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Megaspeed denies ties to businessman in China Nvidia tech scandal",
-          "url": "https://www.independent.co.uk/news/world/americas/megaspeed-doj-indictment-shuwei-shao-b3099764.html"
-        },
-        {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
-          "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "id": "2026-12-09-1hoc3eu",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Iran shuts down public facilities over fuel shortages, flu outbreak",
-      "summary": "Iran declared a one-day government shutdown on Wednesday to conserve fuel as the Middle East war strains energy supplies, with US officials claiming Tehran had been brought “to the brink” by American economic pressure. The impromptu public holiday, which was…",
-      "url": "https://www.dw.com/en/iran-shuts-down-public-facilities-over-fuel-shortages-flu-outbreak/a-80176996?maca=en-rss-en-all-1573-rdf",
-      "headlineSource": "Deutsche Welle",
-      "summarySource": "South China Morning Post",
-      "publishedAt": "2026-12-09T16:46:34.000Z",
-      "sourceCount": 10,
-      "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 5,
-      "score": 19.9,
-      "scoreComponents": {
-        "breadth": 10.38,
-        "diversity": 3.9,
-        "wire": 3.2,
-        "freshness": 2.42,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "Iran in public shutdown over flu outbreak and gas shortages",
-          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o"
-        },
-        {
-          "source": "CBS News",
-          "sourceId": "cbs",
-          "lean": "center-left",
-          "title": "Iran orders nationwide shutdown to save energy amid fuel shortages",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-energy-crisis-shutdown-trump-us-sanctions/"
-        },
-        {
           "source": "CNBC",
           "sourceId": "cnbc",
           "lean": "center",
-          "title": "Iran orders nationwide shutdown amid flu surge and fuel shortages",
-          "url": "https://www.cnbc.com/2026/12/09/iran-shutdown-flu-fuel-shortage.html"
+          "title": "Nvidia stock sinks below where it stood before Huang’s surprise comeback",
+          "url": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html"
         },
         {
           "source": "Deutsche Welle",
           "sourceId": "dw",
           "lean": "center",
-          "title": "Iran shuts down public facilities over fuel shortages, flu outbreak",
-          "url": "https://www.dw.com/en/iran-shuts-down-public-facilities-over-fuel-shortages-flu-outbreak/a-80176996?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "Euronews",
-          "sourceId": "euronews",
-          "lean": "center",
-          "title": "Tehran residents react as Iran shuts schools and banks to save fuel",
-          "url": "https://www.euronews.com/2026/12/09/tehran-residents-react-as-iran-shuts-schools-and-banks-to-save-fuel"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "'Economic asphyxiation': Iran shuts govt amid energy shortages",
-          "url": "https://www.france24.com/en/video/20261209-economic-asphyxiation-iran-shuts-govt-amid-energy-shortages"
-        },
-        {
-          "source": "Sky News",
-          "sourceId": "skynews",
-          "lean": "center",
-          "title": "Iran government shutdown over 'gas shortage and flu outbreak'",
-          "url": "https://news.sky.com/story/iran-government-and-schools-shutdown-over-gas-shortage-and-flu-outbreak-13621810"
-        },
-        {
-          "source": "South China Morning Post",
-          "sourceId": "scmp",
-          "lean": "center",
-          "title": "Iran shuts government to conserve fuel as war strains energy supplies",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3377465/iran-shuts-government-conserve-fuel-war-strains-energy-supplies"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
-          "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies"
-        },
-        {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "Iran Shuts Down to Contend With Flu and Energy Crisis",
-          "url": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "id": "2026-12-09-1q6pqv7",
-      "topic": "business",
-      "topicLabel": "Business",
-      "topicShort": "BUSINESS",
-      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-      "summary": "The Federal Reserve is expected to raise interest rates when it meets Wednesday, according to sources.",
-      "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-      "headlineSource": "CNBC",
-      "summarySource": "ABC News",
-      "publishedAt": "2026-12-09T17:24:00.000Z",
-      "sourceCount": 9,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 1,
-      "score": 19.64,
-      "scoreComponents": {
-        "breadth": 9.97,
-        "diversity": 6.4,
-        "wire": 0.8,
-        "freshness": 2.48,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "ABC News",
-          "sourceId": "abc",
-          "lean": "center-left",
-          "title": "Trump pressed Fed to cut interest rates in email to Board of Governors, sources say",
-          "url": "https://abcnews.com/Politics/trump-tells-federal-reserve-cut-interest-rates-email/story?id=138783258"
-        },
-        {
-          "source": "Bloomberg",
-          "sourceId": "bloomberg",
-          "lean": "center",
-          "title": "Fed Expected to Raise Rates, Signal 2027 Hikes",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-09/fed-expected-to-raise-rates-signal-2027-hikes-video"
-        },
-        {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-          "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html"
+          "title": "Nvidia chief Jensen Huang's salary slashed to $1",
+          "url": "https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-all-1573-rdf"
         },
         {
           "source": "Fox Business",
           "sourceId": "foxbusiness",
           "lean": "right",
-          "title": "The Fed is poised to raise rates again. What comes next could be key.",
-          "url": "https://www.foxbusiness.com/economy/fed-poised-raise-rates-again-what-comes-next-could-key"
+          "title": "Nvidia slashes embattled CEO Jensen Huang's salary to $1 following reinstatement",
+          "url": "https://www.foxbusiness.com/business-leaders/nvidia-slashes-embattled-ceo-jensen-huangs-salary-1-following-reinstatement"
         },
         {
-          "source": "Guardian Business",
-          "sourceId": "guardian_biz",
+          "source": "Guardian Tech",
+          "sourceId": "guardian_tech",
           "lean": "left",
-          "title": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
-          "url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp"
+          "title": "Jensen Huang to testify before House intelligence committee",
+          "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
         },
         {
-          "source": "MarketWatch",
-          "sourceId": "marketwatch",
-          "lean": "center",
-          "title": "Planning to pay off debt and save more in 2027? Why Wednesday’s Fed decision is critical for your financial resolutions.",
-          "url": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories"
+          "source": "New York Post",
+          "sourceId": "nypost",
+          "lean": "right",
+          "title": "Jensen Huang to admit ‘Nvidia chips have been diverted to China’ before House Intelligence Committee",
+          "url": "https://nypost.com/2026/12/10/us-news/jensen-huang-to-admit-nvidia-chips-have-been-diverted-to-china-before-house-intelligence-committee/"
         },
         {
-          "source": "NYT Business",
-          "sourceId": "nyt_business",
+          "source": "NPR",
+          "sourceId": "npr",
           "lean": "center-left",
-          "title": "The recent stock market slide complicates the Fed’s interest rate plan.",
-          "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates-warsh/the-recent-stock-market-slide-complicates-the-feds-interest-rate-plan"
+          "title": "How Nvidia has tried to influence congressional regulation",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation"
+        },
+        {
+          "source": "NYT Technology",
+          "sourceId": "nyt_tech",
+          "lean": "center-left",
+          "title": "Nvidia CEO Jensen Huang to Testify Before House Intelligence Panel in Closed-Door Hearing",
+          "url": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html"
         },
         {
           "source": "PBS NewsHour",
           "sourceId": "pbs",
           "lean": "center-left",
-          "title": "Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting",
-          "url": "https://www.pbs.org/newshour/economy/trump-pressuring-the-federal-reserve-to-lower-interest-rates-ahead-of-its-meeting"
+          "title": "Jensen Huang returns to Capitol Hill as probes deepen into AI chip sales",
+          "url": "https://www.pbs.org/newshour/politics/jensen-huang-returns-to-capitol-hill-as-probes-deepen-into-ai-chip-sales"
         },
         {
-          "source": "The Hill",
-          "sourceId": "thehill",
+          "source": "Sky News",
+          "sourceId": "skynews",
           "lean": "center",
-          "title": "Stocks slightly in red ahead of Federal Reserve rates decision",
-          "url": "https://thehill.com/business/6269094-stocks-fluctuate-ahead-fomc-decision/"
+          "title": "Nvidia cuts Jensen Huang's salary by 99.9999%",
+          "url": "https://news.sky.com/story/nvidia-cuts-jensen-huangs-salary-to-1-and-admits-it-could-face-large-penalties-13622153"
+        },
+        {
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
+          "lean": "center",
+          "title": "Nvidia’s Jensen Huang faces classified US Congress interview over China AI chip sales",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377643/nvidias-jensen-huang-faces-classified-capitol-hill-interview-over-ai-chip-sales-china"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Trump says ‘there are always limits’ to his support for Nvidia CEO Jensen Huang ahead of Intel grilling",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-jensen-huang-hearing-house-intelligence-b3100639.html"
         }
       ]
     },
     {
-      "rank": 6,
-      "id": "2026-12-09-10ijdr1",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Israel's Eisenkot set to oust Netanyahu after sealing deal with ultra-Orthodox party",
-      "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
-      "url": "https://www.france24.com/en/video/20261209-israel-s-eisenkot-set-to-oust-netanyahu-after-sealing-deal-with-ultra-orthodox-party",
-      "headlineSource": "France 24",
-      "summarySource": "BBC News",
-      "publishedAt": "2026-12-09T15:39:22.000Z",
-      "sourceCount": 8,
-      "leanCount": 3,
-      "leanSpread": 0.5,
+      "rank": 3,
+      "id": "2026-12-10-tdt8nu",
+      "topic": "business",
+      "topicLabel": "Business",
+      "topicShort": "BUSINESS",
+      "title": "Yen reaches weakest level since July as Fed hikes interest rates",
+      "summary": "The Fed on Dec 9 raised interest rates by a quarter percentage point, their second rate hike in 2026.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/10/yen-slumps-july-level/",
+      "headlineSource": "The Japan Times",
+      "summarySource": "The Straits Times",
+      "publishedAt": "2026-12-10T19:03:00.000Z",
+      "sourceCount": 11,
+      "leanCount": 4,
+      "leanSpread": 1,
       "wireCount": 4,
-      "score": 18.93,
+      "score": 22.84,
       "scoreComponents": {
-        "breadth": 9.51,
-        "diversity": 3.9,
+        "breadth": 10.75,
+        "diversity": 6.4,
         "wire": 3.2,
-        "freshness": 2.32,
+        "freshness": 2.48,
         "softPenalty": 0
       },
       "coverage": [
@@ -549,29 +316,147 @@
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-          "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo"
+          "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo"
+        },
+        {
+          "source": "Bloomberg",
+          "sourceId": "bloomberg",
+          "lean": "center",
+          "title": "Nasdaq 100 Plunges as Angst Around CPI, Fed Path Creeps Back",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/nasdaq-100-futures-fall-as-nscale-s-cash-crunch-hits-sentiment"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "12/9: CBS Evening News",
+          "url": "https://www.cbsnews.com/video/120926-cbs-evening-news/"
         },
         {
           "source": "CNBC",
           "sourceId": "cnbc",
           "lean": "center",
-          "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
-          "url": "https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html"
+          "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
+          "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html"
+        },
+        {
+          "source": "Fox Business",
+          "sourceId": "foxbusiness",
+          "lean": "right",
+          "title": "Trump accuses Fed of trying to ‘kill’ economy after rate hike, demands rate cuts",
+          "url": "https://www.foxbusiness.com/politics/trump-accuses-fed-trying-kill-economy-after-rate-hike-demands-rate-cuts"
+        },
+        {
+          "source": "Guardian Business",
+          "sourceId": "guardian_biz",
+          "lean": "left",
+          "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+          "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation"
+        },
+        {
+          "source": "MarketWatch",
+          "sourceId": "marketwatch",
+          "lean": "center",
+          "title": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
+          "url": "https://www.marketwatch.com/story/fed-rate-hikes-are-flattening-the-yield-curve-again-could-a-recession-warning-be-next-e8532034?mod=mw_rss_topstories"
+        },
+        {
+          "source": "NYT Business",
+          "sourceId": "nyt_business",
+          "lean": "center-left",
+          "title": "Do High Interest Rates Actually Bring Down Prices?",
+          "url": "https://www.nytimes.com/2026/12/10/business/economy/high-interest-rates-lower-prices.html"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "WATCH: Trump weighs in on Fed rate hike, Epstein files bill, AOC's Senate bid",
+          "url": "https://www.pbs.org/newshour/politics/watch-trump-weighs-in-on-fed-rate-hike-epstein-files-bill-aocs-senate-bid"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "Yen reaches weakest level since July as Fed hikes interest rates",
+          "url": "https://www.japantimes.co.jp/business/2026/12/10/yen-slumps-july-level/"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Trump says Warsh doesn’t want to take on Fed Board on rates",
+          "url": "https://www.straitstimes.com/world/united-states/trump-says-warsh-doesnt-want-to-take-on-fed-board-on-rates"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "2026-12-10-si6bpe",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "The challenges awaiting Israel’s Eisenkot if he ousts Netanyahu",
+      "summary": "Gadi Eisenkot is seeking to become the next prime minister of Israel with a minority government. The former army chief replaces Benjamin Netanyahu, who is out of office for the first time since 2009.",
+      "url": "https://www.japantimes.co.jp/news/2026/12/10/world/politics/israel-eisenkot-challenges-netanyahu/",
+      "headlineSource": "The Japan Times",
+      "summarySource": "Deutsche Welle",
+      "publishedAt": "2026-12-10T18:43:15.000Z",
+      "sourceCount": 11,
+      "leanCount": 3,
+      "leanSpread": 0.5,
+      "wireCount": 6,
+      "score": 20.31,
+      "scoreComponents": {
+        "breadth": 10.75,
+        "diversity": 3.9,
+        "wire": 3.2,
+        "freshness": 2.45,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Eisenkot addresses Knesset ahead of confidence vote to unseat Netanyahu",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu?traffic_source=rss"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "Israel could soon have a new prime minister. Here's what to know.",
+          "url": "https://www.cbsnews.com/video/israel-could-soon-have-a-new-prime-minister-heres-what-to-know/"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Israel: Knesset votes on new Eisenkot coalition government",
+          "url": "https://www.dw.com/en/israel-knesset-votes-on-new-eisenkot-coalition-government/a-80193422?maca=en-rss-en-all-1573-rdf"
         },
         {
           "source": "Euronews",
           "sourceId": "euronews",
           "lean": "center",
-          "title": "Israeli ultra-Orthodox party backs Eisenkot, giving key votes for new government",
-          "url": "https://www.euronews.com/2026/12/09/israeli-parliament-to-meet-on-thursday-to-vote-on-eisenkot-government"
+          "title": "Israeli parliament to vote on new government that could replace Netanyahu",
+          "url": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu"
         },
         {
           "source": "France 24",
           "sourceId": "france24",
           "lean": "center",
-          "title": "Israel's Eisenkot set to oust Netanyahu after sealing deal with ultra-Orthodox party",
-          "url": "https://www.france24.com/en/video/20261209-israel-s-eisenkot-set-to-oust-netanyahu-after-sealing-deal-with-ultra-orthodox-party"
+          "title": "REPLAY: Israel’s Eisenkot addresses Knesset ahead of vote on new govt",
+          "url": "https://www.france24.com/en/video/20261210-replay-israel-s-eisenkot-addresses-knesset-ahead-of-vote-on-new-govt"
+        },
+        {
+          "source": "NBC News",
+          "sourceId": "nbc",
+          "lean": "center-left",
+          "title": "Israel’s Eisenkot heckled and legislators ejected ahead of crucial vote to oust Netanyahu",
+          "url": "https://www.nbcnews.com/world/middle-east/gadi-eisenkot-key-vote-israels-new-leader-netanyahu-rcna612331"
         },
         {
           "source": "Sky News",
@@ -581,50 +466,292 @@
           "url": "https://news.sky.com/story/israels-gadi-eisenkot-seals-coalition-deal-in-major-step-towards-ousting-benjamin-netanyahu-his-party-says-13621894"
         },
         {
-          "source": "South China Morning Post",
-          "sourceId": "scmp",
-          "lean": "center",
-          "title": "Israel’s Eisenkot strikes deal with ultra-Orthodox party, boosting PM bid",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3377471/israels-eisenkot-strikes-deal-ultra-orthodox-party-boosting-pm-bid"
-        },
-        {
           "source": "The Guardian",
           "sourceId": "guardian",
           "lean": "left",
-          "title": "Eisenkot drafts deal with ultra-orthodox party in bid for ‘Jewish majority’ in Israeli parliament",
-          "url": "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel"
+          "title": "Eisenkot pledges to ‘heal the wounds’ in Israel amid vote on new government that could oust Netanyahu – live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "The challenges awaiting Israel’s Eisenkot if he ousts Netanyahu",
+          "url": "https://www.japantimes.co.jp/news/2026/12/10/world/politics/israel-eisenkot-challenges-netanyahu/"
         },
         {
           "source": "The New York Times",
           "sourceId": "nytimes",
           "lean": "center-left",
-          "title": "Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu",
-          "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html"
+          "title": "Eisenkot compromises on ultra-Orthodox military service in a coalition deal.",
+          "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-compromises-on-ultra-orthodox-military-service-in-coalition-deal"
+        },
+        {
+          "source": "Times of India",
+          "sourceId": "toi",
+          "lean": "center",
+          "title": "'End of Jewish state': Netanyahu's dire warning as Eisenkot moves to form govt",
+          "url": "https://timesofindia.indiatimes.com/world/middle-east/end-of-jewish-state-netanyahus-dire-warning-for-israel-as-eisenkot-faces-key-floor-test/articleshow/136624084.cms"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "2026-12-10-1kix76w",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+      "summary": "Colombian President Abelardo De La Espriella called the incident in Pasto a \"terrorist attack,\" with US Secretary of State Marco Rubio expressing his concern. One person was killed and another injured.",
+      "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo",
+      "headlineSource": "BBC News",
+      "summarySource": "Deutsche Welle",
+      "publishedAt": "2026-12-10T18:57:04.000Z",
+      "sourceCount": 7,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 3,
+      "score": 20.27,
+      "scoreComponents": {
+        "breadth": 9,
+        "diversity": 6.4,
+        "wire": 2.4,
+        "freshness": 2.47,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+          "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "Colombian president says his chopper was targeted by drone strike",
+          "url": "https://www.cbsnews.com/news/colombian-president-chopper-targeted-drone-strike-abelardo-de-la-espriella/"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Colombia president says he was targeted by drone strike",
+          "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Drone attack on Colombian President De la Espriella's helicopter kills one",
+          "url": "https://www.euronews.com/2026/12/10/drone-attack-on-colombian-president-de-la-espriellas-helicopter-kills-one"
+        },
+        {
+          "source": "Fox News",
+          "sourceId": "foxnews",
+          "lean": "right",
+          "title": "Colombian president survives suspected assassination attempt as drone strike kills one",
+          "url": "https://www.foxnews.com/world/colombian-president-survives-suspected-assassination-attempt-drone-strike-kills-one"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Colombia president says his helicopter targeted in drone attack",
+          "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Twin Drone Attacks in Colombia Signal Growing Targeting of Cities",
+          "url": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "2026-12-10-m7befe",
+      "topic": "business",
+      "topicLabel": "Business",
+      "topicShort": "BUSINESS",
+      "title": "US inflation cools to 3.7% in November as gas prices fall, but food and rent costs remain high",
+      "summary": "US inflation remained elevated last month as the cost of food and rent rose, a sign that high prices remain a challenge for consumers and for the Federal Reserve. The consumer price index increased 3.7 per cent in November compared with a year ago, the Labor…",
+      "url": "https://timesofindia.indiatimes.com/world/us/us-inflation-cools-to-3-7-in-november-as-gas-prices-fall-but-food-and-rent-costs-remain-high/articleshow/136629169.cms",
+      "headlineSource": "Times of India",
+      "summarySource": "South China Morning Post",
+      "publishedAt": "2026-12-10T19:05:08.000Z",
+      "sourceCount": 8,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 5,
+      "score": 19.65,
+      "scoreComponents": {
+        "breadth": 9.51,
+        "diversity": 4.45,
+        "wire": 3.2,
+        "freshness": 2.49,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "US inflation eases to 3.7 percent in November, but stays stubbornly high",
+          "url": "https://www.aljazeera.com/news/2026/12/10/us-consumer-inflation-eases-slightly-in-november-but-stays-stubbornly-high?traffic_source=rss"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Here's the inflation breakdown for November 2026 — in one chart",
+          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html"
+        },
+        {
+          "source": "Fox Business",
+          "sourceId": "foxbusiness",
+          "lean": "right",
+          "title": "Consumer prices dip in November but remain elevated over the last year, CPI report shows",
+          "url": "https://www.foxbusiness.com/economy/cpi-inflation-november-2026"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "Inflation stays high at 3.7% in November even as gas prices fall",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve"
+        },
+        {
+          "source": "NYT Business",
+          "sourceId": "nyt_business",
+          "lean": "center-left",
+          "title": "Inflation Eased in November, but Price Increases Remain Widespread",
+          "url": "https://www.nytimes.com/2026/12/10/business/economy/cpi-inflation-report-november.html"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Inflation stayed high last month even as gas prices eased, keeping the Federal Reserve on alert",
+          "url": "https://www.pbs.org/newshour/economy/inflation-stayed-high-last-month-even-as-gas-prices-eased-keeping-the-federal-reserve-on-alert"
+        },
+        {
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
+          "lean": "center",
+          "title": "US inflation inches down but remains above Fed’s 2% target",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377636/us-inflation-inches-down-remains-above-feds-2-target"
+        },
+        {
+          "source": "Times of India",
+          "sourceId": "toi",
+          "lean": "center",
+          "title": "US inflation cools to 3.7% in November as gas prices fall, but food and rent costs remain high",
+          "url": "https://timesofindia.indiatimes.com/world/us/us-inflation-cools-to-3-7-in-november-as-gas-prices-fall-but-food-and-rent-costs-remain-high/articleshow/136629169.cms"
         }
       ]
     },
     {
       "rank": 7,
-      "id": "2026-12-09-9be8py",
+      "id": "2026-12-10-1f9pu6w",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Liang Jie Cai murder in NYC subway: Local community rattled by deadly attack",
-      "summary": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
-      "url": "https://www.france24.com/en/video/20261209-liang-jie-cai-murder-in-nyc-subway-local-community-rattled-by-deadly-attack",
-      "headlineSource": "France 24",
-      "summarySource": "BBC News",
-      "publishedAt": "2026-12-09T17:04:48.000Z",
-      "sourceCount": 6,
-      "leanCount": 3,
-      "leanSpread": 0.75,
-      "wireCount": 3,
-      "score": 17.72,
+      "title": "Canada will create foreign spy service to gather intelligence on trade, diplomacy",
+      "summary": "Prime minister says expanded intelligence on foreign diplomacy, trade will help Canada to determine its 'own destiny'.",
+      "url": "https://www.straitstimes.com/world/canada-plans-to-boost-foreign-intelligence-capability-amid-us-strains",
+      "headlineSource": "The Straits Times",
+      "summarySource": "Al Jazeera",
+      "publishedAt": "2026-12-10T19:08:09.000Z",
+      "sourceCount": 7,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 2,
+      "score": 19.49,
       "scoreComponents": {
-        "breadth": 8.42,
-        "diversity": 4.45,
-        "wire": 2.4,
-        "freshness": 2.45,
+        "breadth": 9,
+        "diversity": 6.4,
+        "wire": 1.6,
+        "freshness": 2.49,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "‘Gap is being filled’: Canada’s Carney to launch foreign spy service",
+          "url": "https://www.aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service?traffic_source=rss"
+        },
+        {
+          "source": "Newsweek",
+          "sourceId": "newsweek",
+          "lean": "center",
+          "title": "Canada Launches James Bond-Style Spy Service as US Relations Fray",
+          "url": "https://www.newsweek.com/canada-launches-james-bond-style-spy-service-as-us-relations-fray-12813425"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
+          "url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us"
+        },
+        {
+          "source": "The Hill",
+          "sourceId": "thehill",
+          "lean": "center",
+          "title": "Carney says Canada to create foreign spy agency for the first time",
+          "url": "https://thehill.com/policy/international/6272139-carney-canada-foreign-spy-agency/"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Canada Will Create Its First Foreign Spy Agency, Carney Says",
+          "url": "https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Canada will create foreign spy service to gather intelligence on trade, diplomacy",
+          "url": "https://www.straitstimes.com/world/canada-plans-to-boost-foreign-intelligence-capability-amid-us-strains"
+        },
+        {
+          "source": "Washington Examiner",
+          "sourceId": "examiner",
+          "lean": "right",
+          "title": "Canada to build its own foreign intelligence agency like CIA or MI6, Carney says",
+          "url": "https://www.washingtonexaminer.com/policy/foreign-policy/4830056/canada-foreign-intelligence-agency-like-cia-mi6-mark-carney/"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "2026-12-10-1yyfnwq",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "Cyberattack Disrupts State Unemployment Systems",
+      "summary": "Some states experienced outages into Thursday, as the federal government opened an investigation.",
+      "url": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html",
+      "headlineSource": "NYT Business",
+      "summarySource": "NYT Business",
+      "publishedAt": "2026-12-10T19:08:20.000Z",
+      "sourceCount": 4,
+      "leanCount": 3,
+      "leanSpread": 0.5,
+      "wireCount": 0,
+      "score": 13.36,
+      "scoreComponents": {
+        "breadth": 6.97,
+        "diversity": 3.9,
+        "wire": 0,
+        "freshness": 2.49,
         "softPenalty": 0
       },
       "coverage": [
@@ -632,201 +759,125 @@
           "source": "ABC News",
           "sourceId": "abc",
           "lean": "center-left",
-          "title": "Trump joins outcry for justice as 2 boys charged with murder in fatal subway beating",
-          "url": "https://abcnews.com/US/trump-joins-national-outcry-justice-2-boys-charged/story?id=138752700"
+          "title": "Multiple state unemployment sites unavailable amid 'cybersecurity incidents'",
+          "url": "https://abcnews.com/US/multiple-state-unemployment-sites-unavailable-amid-cybersecurity-incidents/story?id=138813621"
         },
         {
-          "source": "BBC News",
-          "sourceId": "bbc",
+          "source": "CNBC",
+          "sourceId": "cnbc",
           "lean": "center",
-          "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
-          "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o"
+          "title": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
+          "url": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html"
         },
         {
-          "source": "Daily Mail",
-          "sourceId": "dailymail",
-          "lean": "right",
-          "title": "The savage New York subway murder of a Chinese restaurant worker that has ignited new racial tension between black and Asian Americans",
-          "url": "https://www.dailymail.com/news/article-16356627/New-York-subway-murder-racial-tension-black-Asian-Americans.html"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "Liang Jie Cai murder in NYC subway: Local community rattled by deadly attack",
-          "url": "https://www.france24.com/en/video/20261209-liang-jie-cai-murder-in-nyc-subway-local-community-rattled-by-deadly-attack"
-        },
-        {
-          "source": "New York Post",
-          "sourceId": "nypost",
-          "lean": "right",
-          "title": "Teen accused of brutally beating Jacky Liang to death already amassed rap sheet with violent crimes",
-          "url": "https://nypost.com/2026/12/09/us-news/inside-the-violent-past-of-nyc-teen-accused-in-jacky-liangs-murder/"
-        },
-        {
-          "source": "South China Morning Post",
-          "sourceId": "scmp",
-          "lean": "center",
-          "title": "Death of Chinese chef Jacky Liang Jiecai turns focus on Enping’s overseas diaspora",
-          "url": "https://www.scmp.com/news/china/article/3377453/death-chinese-chef-jacky-liang-jiecai-turns-focus-enpings-overseas-diaspora"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "id": "2026-12-09-1b3x22p",
-      "topic": "tech",
-      "topicLabel": "Technology & physical science",
-      "topicShort": "TECH",
-      "title": "TikTok first company to be fined under Australia's social media ban",
-      "summary": "Australia’s regulator fined social media company TikTok A$364,000 (US$240,000) on Wednesday, the first penalty issued under the country’s social media age ban, which Prime Minister Anthony Albanese called a “clear message” to tech giants. The world-first ban…",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o",
-      "headlineSource": "BBC News",
-      "summarySource": "South China Morning Post",
-      "publishedAt": "2026-12-09T15:02:14.000Z",
-      "sourceCount": 5,
-      "leanCount": 2,
-      "leanSpread": 0.5,
-      "wireCount": 4,
-      "score": 15.72,
-      "scoreComponents": {
-        "breadth": 7.75,
-        "diversity": 2.5,
-        "wire": 3.2,
-        "freshness": 2.26,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "TikTok first company to be fined under Australia's social media ban",
-          "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o"
-        },
-        {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "UK youth social media ban set to start in May",
-          "url": "https://www.dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "Guardian Business",
-          "sourceId": "guardian_biz",
+          "source": "Guardian Tech",
+          "sourceId": "guardian_tech",
           "lean": "left",
-          "title": "UK supersizes social media ban for under-16s: will it work? - The Latest",
-          "url": "https://www.theguardian.com/news/video/2026/dec/08/uk-supersizes-social-media-ban-for-under-16s-the-latest"
+          "title": "AI attacks targeted at least 17 US states’ unemployment systems",
+          "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems"
         },
         {
-          "source": "South China Morning Post",
-          "sourceId": "scmp",
-          "lean": "center",
-          "title": "Australia fines TikTok US$240,000 in first penalty under teen social media ban",
-          "url": "https://www.scmp.com/news/asia/australasia/article/3377475/australia-fines-tiktok-us240000-first-penalty-under-teen-social-media-ban"
-        },
-        {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "Australia says strong-arming social media firms is starting to work",
-          "url": "https://www.japantimes.co.jp/business/2026/12/09/tech/australia-social-media-firms/"
+          "source": "NYT Business",
+          "sourceId": "nyt_business",
+          "lean": "center-left",
+          "title": "Cyberattack Disrupts State Unemployment Systems",
+          "url": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html"
         }
       ]
     },
     {
       "rank": 9,
-      "id": "2026-12-09-1fknqag",
+      "id": "2026-12-10-hr4ubf",
       "topic": "health",
       "topicLabel": "Health, life science & climate",
       "topicShort": "HEALTH",
-      "title": "Early measles shot recommended for infants traveling in US",
-      "summary": "Citing increased risks of measles exposure during travel, the American Academy of Pediatrics advises earlier MMR vaccination for infants.",
-      "url": "https://thehill.com/policy/healthcare/6268950-infants-traveling-us-early-measles-shot-recommendation/",
-      "headlineSource": "The Hill",
-      "summarySource": "STAT News",
-      "publishedAt": "2026-12-09T16:48:41.000Z",
+      "title": "Study finds retraining the brain could help those with chronic pain",
+      "summary": "Women affected by Tony Dixon's surgery say they are still waiting for treatment and justice.",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6065245-e1/study-finds-retraining-the-brain-could-help-those-with-chronic-pain",
+      "headlineSource": "NPR Health",
+      "summarySource": "BBC Health",
+      "publishedAt": "2026-12-10T09:30:00.000Z",
+      "sourceCount": 3,
+      "leanCount": 2,
+      "leanSpread": 0.25,
+      "wireCount": 2,
+      "score": 11.27,
+      "scoreComponents": {
+        "breadth": 6,
+        "diversity": 1.95,
+        "wire": 1.6,
+        "freshness": 1.72,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC Health",
+          "sourceId": "bbc_health",
+          "lean": "center",
+          "title": "Bowel mesh scandal patients in chronic pain still waiting for treatment",
+          "url": "https://www.bbc.co.uk/news/articles/cw24e9v691vyo"
+        },
+        {
+          "source": "NPR Health",
+          "sourceId": "npr_health",
+          "lean": "center-left",
+          "title": "Study finds retraining the brain could help those with chronic pain",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6065245-e1/study-finds-retraining-the-brain-could-help-those-with-chronic-pain"
+        },
+        {
+          "source": "STAT News",
+          "sourceId": "statnews",
+          "lean": "center",
+          "title": "Opinion: A chronic pain condition upended my life. It also made me lose the plot",
+          "url": "https://www.statnews.com/2026/12/10/why-chronic-pain-is-so-hard-to-talk-about/"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "2026-12-09-1arwxov",
+      "topic": "health",
+      "topicLabel": "Health, life science & climate",
+      "topicShort": "HEALTH",
+      "title": "As Measles Spreads, Top Pediatrics Group Recommends Early Vaccines for More Babies",
+      "summary": "A \"dose zero\" is recommended for babies 6–11 months old in certain circumstances.",
+      "url": "https://www.nytimes.com/2026/12/09/well/measles-vaccines-infants.html",
+      "headlineSource": "NYT Health",
+      "summarySource": "Ars Technica",
+      "publishedAt": "2026-12-09T22:40:03.000Z",
       "sourceCount": 3,
       "leanCount": 2,
       "leanSpread": 0.25,
       "wireCount": 0,
-      "score": 10.37,
+      "score": 9.08,
       "scoreComponents": {
         "breadth": 6,
         "diversity": 1.95,
         "wire": 0,
-        "freshness": 2.42,
+        "freshness": 1.13,
         "softPenalty": 0
       },
       "coverage": [
+        {
+          "source": "Ars Technica",
+          "sourceId": "arstechnica",
+          "lean": "center",
+          "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
+          "url": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/"
+        },
+        {
+          "source": "NYT Health",
+          "sourceId": "nyt_health",
+          "lean": "center-left",
+          "title": "As Measles Spreads, Top Pediatrics Group Recommends Early Vaccines for More Babies",
+          "url": "https://www.nytimes.com/2026/12/09/well/measles-vaccines-infants.html"
+        },
         {
           "source": "STAT News",
           "sourceId": "statnews",
           "lean": "center",
           "title": "Earlier measles vaccination recommended for infants traveling near outbreaks",
           "url": "https://www.statnews.com/2026/12/09/early-measles-vaccine-infants-new-recommendation-aap/"
-        },
-        {
-          "source": "The Hill",
-          "sourceId": "thehill",
-          "lean": "center",
-          "title": "Early measles shot recommended for infants traveling in US",
-          "url": "https://thehill.com/policy/healthcare/6268950-infants-traveling-us-early-measles-shot-recommendation/"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Pediatricians issue new MMR vaccine guidance as measles surges in US",
-          "url": "https://www.independent.co.uk/news/world/americas/measles-mmr-vaccine-schedule-aap-symptoms-b3099789.html"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "id": "2026-12-09-1wbae8i",
-      "topic": "health",
-      "topicLabel": "Health, life science & climate",
-      "topicShort": "HEALTH",
-      "title": "This biotech’s stock is rallying as rival delays clinical-trial results for liver-disease drug",
-      "summary": "Inventiva delayed Phase 3 results for its liver drug lanifibranor beyond the fourth quarter after noting that biopsy readings could not be reliably interpreted.",
-      "url": "https://www.marketwatch.com/story/this-biotechs-stock-is-rallying-as-rival-delays-clinical-trial-results-for-liver-disease-drug-28c7cf2c?mod=mw_rss_topstories",
-      "headlineSource": "MarketWatch",
-      "summarySource": "CNBC",
-      "publishedAt": "2026-12-09T16:00:27.000Z",
-      "sourceCount": 3,
-      "leanCount": 1,
-      "leanSpread": 0,
-      "wireCount": 0,
-      "score": 8.35,
-      "scoreComponents": {
-        "breadth": 6,
-        "diversity": 0,
-        "wire": 0,
-        "freshness": 2.35,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "French biotech Inventiva stock falls 86% after liver disease trial setback",
-          "url": "https://www.cnbc.com/2026/12/09/inventiva-stock-mash-trial-biotech.html"
-        },
-        {
-          "source": "MarketWatch",
-          "sourceId": "marketwatch",
-          "lean": "center",
-          "title": "This biotech’s stock is rallying as rival delays clinical-trial results for liver-disease drug",
-          "url": "https://www.marketwatch.com/story/this-biotechs-stock-is-rallying-as-rival-delays-clinical-trial-results-for-liver-disease-drug-28c7cf2c?mod=mw_rss_topstories"
-        },
-        {
-          "source": "STAT News",
-          "sourceId": "statnews",
-          "lean": "center",
-          "title": "STAT+: Data issues thwart plans for closely watched MASH drug",
-          "url": "https://www.statnews.com/2026/12/09/biotech-news-data-issues-thwart-plans-for-closely-watched-mash-drug/"
         }
       ]
     }
