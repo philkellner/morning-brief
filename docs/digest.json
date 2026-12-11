@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "edition": "2026-12-10",
-  "generatedAt": "2026-12-10T19:13:36.899Z",
+  "edition": "2026-12-11",
+  "generatedAt": "2026-12-11T20:27:37.920Z",
   "timezone": "America/Chicago",
   "storyCount": 10,
   "method": {
@@ -12,32 +12,37 @@
   },
   "feeds": {
     "attempted": 63,
-    "succeeded": 63,
-    "failed": []
+    "succeeded": 62,
+    "failed": [
+      {
+        "id": "newsweek",
+        "error": "HTTP 404"
+      }
+    ]
   },
   "stories": [
     {
       "rank": 1,
-      "id": "2026-12-10-an05kq",
+      "id": "2026-12-11-47iyr3",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Putin declines to give timeline to end Ukraine war at annual end-of-year news conference",
-      "summary": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory.",
-      "url": "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference",
-      "headlineSource": "France 24",
-      "summarySource": "BBC News",
-      "publishedAt": "2026-12-10T17:52:10.000Z",
-      "sourceCount": 17,
+      "title": "New Israel PM Eisenkot vows to turn page as Netanyahu urges protests",
+      "summary": "Gadi Eisenkot has replaced Benjamin Netanyahu as Israel’s prime minister.",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3377789/new-israel-pm-eisenkot-vows-turn-page-netanyahu-urges-protests",
+      "headlineSource": "South China Morning Post",
+      "summarySource": "Al Jazeera",
+      "publishedAt": "2026-12-11T20:12:16.000Z",
+      "sourceCount": 18,
       "leanCount": 4,
       "leanSpread": 1,
       "wireCount": 9,
-      "score": 24.48,
+      "score": 24.82,
       "scoreComponents": {
-        "breadth": 12.51,
+        "breadth": 12.74,
         "diversity": 6.4,
         "wire": 3.2,
-        "freshness": 2.37,
+        "freshness": 2.48,
         "softPenalty": 0
       },
       "coverage": [
@@ -45,144 +50,601 @@
           "source": "Al Jazeera",
           "sourceId": "aljazeera",
           "lean": "center-left",
-          "title": "Putin refuses to give timeline for ending Ukraine war",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/putin-refuses-to-give-timeline-for-ending-ukraine-war?traffic_source=rss"
+          "title": "Palestinians in Gaza sceptical of change under new PM Eisenkot",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/palestinians-in-gaza-sceptical-of-change-under-new-pm-eisenkot?traffic_source=rss"
         },
         {
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
-          "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo"
+          "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o"
         },
         {
           "source": "CBS News",
           "sourceId": "cbs",
           "lean": "center-left",
-          "title": "Putin touts nuclear arsenal during marathon year-end press conference",
-          "url": "https://www.cbsnews.com/news/putin-touts-nuclear-arsenal-success-in-ukraine-year-end-press-conference/"
+          "title": "Gazans express faint hope for Israel's post-Netanyahu era",
+          "url": "https://www.cbsnews.com/news/gazans-faint-hope-future-eisenkot-netanyahu-israel-leader/"
+        },
+        {
+          "source": "Christian Science Monitor",
+          "sourceId": "csm",
+          "lean": "center",
+          "title": "World leaders congratulate Gadi Eisenkot as Israel's new prime minister",
+          "url": "https://www.csmonitor.com/World/Middle-East/2026/1211/israel-eisenkot-netanyahu-reaction-government-jerusalem?icid=rss"
         },
         {
           "source": "CNBC",
           "sourceId": "cnbc",
           "lean": "center",
-          "title": "Five takeaways from Putin’s four-hour press conference. From Ukraine to Coca-Cola",
-          "url": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html"
+          "title": "Who is Gadi Eisenkot, Israel’s new prime minister?",
+          "url": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html"
         },
         {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
+          "source": "Euronews",
+          "sourceId": "euronews",
           "lean": "center",
-          "title": "Russia's Putin responds to questions in annual press conference",
-          "url": "https://www.dw.com/en/russia-s-putin-responds-to-questions-in-annual-press-conference/a-80187081?maca=en-rss-en-all-1573-rdf"
+          "title": "Gadi Eisenkot confirmed as Israel's prime minister with Netanyahu ousted",
+          "url": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu"
         },
         {
           "source": "Fox News",
           "sourceId": "foxnews",
           "lean": "right",
-          "title": "Russia says forces poised to storm major Ukrainian city as Kyiv mocks 'fake' war claims",
-          "url": "https://www.foxnews.com/world/russia-forces-poised-storm-major-ukrainian-city-kyiv-mocks-fake-war-claims"
+          "title": "Netanyahu era ends for now as Gadi Eisenkot becomes Israel’s new prime minister",
+          "url": "https://www.foxnews.com/world/netanyahu-era-ends-gadi-eisenkot-becomes-israels-new-prime-minister"
         },
         {
           "source": "France 24",
           "sourceId": "france24",
           "lean": "center",
-          "title": "Putin declines to give timeline to end Ukraine war at annual end-of-year news conference",
-          "url": "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference"
+          "title": "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in office",
+          "url": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office"
+        },
+        {
+          "source": "MarketWatch",
+          "sourceId": "marketwatch",
+          "lean": "center",
+          "title": "Gadi Eisenkot’s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war",
+          "url": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories"
+        },
+        {
+          "source": "National Review",
+          "sourceId": "nationalreview",
+          "lean": "right",
+          "title": "Gadi Eisenkot’s Fragile Government in Israel",
+          "url": "https://www.nationalreview.com/article/gadi-eisenkot-s-fragile-government-in-israel"
         },
         {
           "source": "NBC News",
           "sourceId": "nbc",
           "lean": "center-left",
-          "title": "Putin boasts of nuclear might and Ukraine advances at annual news conference",
-          "url": "https://www.nbcnews.com/world/russia/russia-putin-direct-line-press-conference-ukraine-war-kremlin-rcna613650"
-        },
-        {
-          "source": "Newsweek",
-          "sourceId": "newsweek",
-          "lean": "center",
-          "title": "Four Years of Putin's Mammoth Q&As Reveal Hidden Truths About Russia's War",
-          "url": "https://www.newsweek.com/four-years-of-putins-mammoth-qas-reveal-hidden-truths-about-russias-war-12813355"
-        },
-        {
-          "source": "NPR",
-          "sourceId": "npr",
-          "lean": "center-left",
-          "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
-          "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
+          "title": "Gadi Eisenkot sworn in as prime minister of Israel, ousting Netanyahu",
+          "url": "https://www.nbcnews.com/video/gadi-eisenkot-sworn-in-as-prime-minister-of-israel-ousting-netanyahu-275078213786"
         },
         {
           "source": "PBS NewsHour",
           "sourceId": "pbs",
           "lean": "center-left",
-          "title": "Putin boasts about Russia's position in Ukraine and nuclear arsenal in his year-end news conference",
-          "url": "https://www.pbs.org/newshour/world/putin-boasts-about-russias-position-in-ukraine-and-nuclear-arsenal-in-his-year-end-news-conference"
+          "title": "Eisenkot takes power in Israel, ending Netanyahu's long rule as prime minister",
+          "url": "https://www.pbs.org/newshour/show/eisenkot-takes-power-in-israel-ending-netanyahus-long-rule-as-prime-minister"
         },
         {
           "source": "South China Morning Post",
           "sourceId": "scmp",
           "lean": "center",
-          "title": "Putin doubles down on Ukraine war aims as Russians ask when it will end",
-          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377637/putin-doubles-down-ukraine-war-aims-russians-ask-when-it-will-end"
+          "title": "New Israel PM Eisenkot vows to turn page as Netanyahu urges protests",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3377789/new-israel-pm-eisenkot-vows-turn-page-netanyahu-urges-protests"
         },
         {
           "source": "The Guardian",
           "sourceId": "guardian",
           "lean": "left",
-          "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates"
+          "title": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
+          "url": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change"
         },
         {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Putin’s war in Ukraine and his economy is in trouble. So he spent four hours rambling about chicken and Tolstoy",
-          "url": "https://www.independent.co.uk/news/world/europe/putin-press-conference-ukraine-russia-war-b3100451.html"
-        },
-        {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
+          "source": "The Hill",
+          "sourceId": "thehill",
           "lean": "center",
-          "title": "Putin doubles down on Ukraine war aims as Russians ask when it will end",
-          "url": "https://www.japantimes.co.jp/news/2026/12/10/world/russia-ukraine-war-aims/"
+          "title": "Fetterman after Eisenkot victory: 'My support for Israel is unbreakable'",
+          "url": "https://thehill.com/homenews/senate/6275588-fetterman-supports-israel-eisenkot/"
         },
         {
           "source": "The New York Times",
           "sourceId": "nytimes",
           "lean": "center-left",
-          "title": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
-          "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html"
+          "title": "Palestinians React to New Israeli Government and Netanyahu’s Ouster",
+          "url": "https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html"
         },
         {
           "source": "The Straits Times",
           "sourceId": "straitstimes",
           "lean": "center",
-          "title": "‘Dubious statements’: Russian general’s Ukraine war claims raise eyebrows",
-          "url": "https://www.straitstimes.com/world/europe/russian-generals-ukraine-war-claims-raise-eyebrows-at-home-and-abroad"
+          "title": "Israel’s Eisenkot vows to boost military, meets Netanyahu on first day in power",
+          "url": "https://www.straitstimes.com/world/middle-east/israels-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-power"
+        },
+        {
+          "source": "Times of India",
+          "sourceId": "toi",
+          "lean": "center",
+          "title": "Netanyahu out, Eisenkot in: What changes for India as Israel gets a new PM",
+          "url": "https://timesofindia.indiatimes.com/india/netanyahu-out-eisenkot-in-what-changes-for-india-as-israel-gets-a-new-pm/articleshow/136647274.cms"
         }
       ]
     },
     {
       "rank": 2,
-      "id": "2026-12-10-l1ez6e",
+      "id": "2026-12-11-1v093g4",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Japan’s viral baby monkey Punch dies",
+      "summary": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3377754/japans-viral-baby-monkey-punch-dies",
+      "headlineSource": "South China Morning Post",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-11T19:33:26.000Z",
+      "sourceCount": 10,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 6,
+      "score": 22.39,
+      "scoreComponents": {
+        "breadth": 10.38,
+        "diversity": 6.4,
+        "wire": 3.2,
+        "freshness": 2.41,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Punch the monkey dies in Japanese zoo",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/punch-the-monkey-dies-in-japanese-zoo?traffic_source=rss"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "Punch, the internet's favorite baby monkey, dies in Japan zoo",
+          "url": "https://www.cbsnews.com/news/punch-the-monkey-dies-in-japan-zoo/"
+        },
+        {
+          "source": "Fox News",
+          "sourceId": "foxnews",
+          "lean": "right",
+          "title": "Punch, viral Japanese zoo monkey known for hugging orangutan plush, dies at 1",
+          "url": "https://www.foxnews.com/world/punch-viral-japanese-zoo-monkey-known-hugging-orangutan-plush-dies-1"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "Punch the adorable monkey has died",
+          "url": "https://www.france24.com/en/video/20261211-punch-the-adorable-monkey-has-died"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Punch, the orphaned monkey in Japan that moved many worldwide, has died",
+          "url": "https://www.pbs.org/newshour/world/punch-the-orphaned-monkey-in-japan-that-moved-many-worldwide-has-died"
+        },
+        {
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
+          "lean": "center",
+          "title": "Japan’s viral baby monkey Punch dies",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3377754/japans-viral-baby-monkey-punch-dies"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
+          "url": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "Punch the viral monkey dies at the age of 1",
+          "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/punch-monkey-dies/"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Punch the Monkey, Who Went Viral With His Stuffed Orangutan, Dies From Parasitic Infection",
+          "url": "https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "2026-12-11-1ezf3mu",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Trump says Putin agrees to 2 holiday ceasefires with Ukraine",
+      "summary": "Donald Trump said that Vladimir Putin had agreed to a pair of holiday ceasefires in Ukraine. It comes after Ukraine blamed Russia for a car explosion that killed Ukrainian military officers in Kyiv.",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine",
+      "headlineSource": "South China Morning Post",
+      "summarySource": "Deutsche Welle",
+      "publishedAt": "2026-12-11T19:37:14.000Z",
+      "sourceCount": 15,
+      "leanCount": 3,
+      "leanSpread": 0.5,
+      "wireCount": 8,
+      "score": 21.52,
+      "scoreComponents": {
+        "breadth": 12,
+        "diversity": 3.9,
+        "wire": 3.2,
+        "freshness": 2.42,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "ABC News",
+          "sourceId": "abc",
+          "lean": "center-left",
+          "title": "Trump says Putin agreed to holiday ceasefire in Ukraine",
+          "url": "https://abcnews.com/Politics/trump-putin-agreed-holiday-ceasefire-ukraine/story?id=138854291"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
+          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "Trump says Putin agreed to holiday ceasefire with Ukraine",
+          "url": "https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
+          "url": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Trump says Putin agreed to two short ceasefires with Ukraine",
+          "url": "https://www.dw.com/en/trump-says-putin-agreed-to-two-short-ceasefires-with-ukraine/live-80204878?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Putin gives no timeline to end war on Ukraine in marathon end-of-year news conference",
+          "url": "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "War in Ukraine: Russian 'insane, savage' strikes on Zaporizhzhia buses kill at least 25",
+          "url": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25"
+        },
+        {
+          "source": "NBC News",
+          "sourceId": "nbc",
+          "lean": "center-left",
+          "title": "Trump says Putin has agreed to holiday ceasefires in Ukraine",
+          "url": "https://www.nbcnews.com/world/russia/trump-putin-holiday-ceasefires-ukraine-prisoner-exchange-rcna614095"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange",
+          "url": "https://www.pbs.org/newshour/world/putin-says-trump-informed-him-of-the-decision-to-free-russian-journalist-arrested-in-the-u-s-earlier-this-month"
+        },
+        {
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
+          "lean": "center",
+          "title": "Trump says Putin agrees to 2 holiday ceasefires with Ukraine",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Ukraine-Russia war latest: Trump says Putin agrees to holiday ceasefire after Moscow kills 25 in strikes on Kyiv",
+          "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-uk-military-news-b3100840.html"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Putin Says Trump Freed Russian State News Journalist Held by ICE",
+          "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Russia's Putin agrees to a holiday ceasefire in Ukraine",
+          "url": "https://www.straitstimes.com/world/europe/trump-says-russias-putin-has-agreed-to-a-holiday-ceasefire"
+        },
+        {
+          "source": "Times of India",
+          "sourceId": "toi",
+          "lean": "center",
+          "title": "Trump, Putin speak: Russia agrees to Ukraine holiday truce; exchange 3,404 prisoners",
+          "url": "https://timesofindia.indiatimes.com/world/us/trump-putin-speak-russia-agrees-to-ukraine-holiday-truce-3404-prisoners-to-be-exchanged/articleshow/136664168.cms"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "2026-12-11-5pme4",
       "topic": "tech",
       "topicLabel": "Technology & physical science",
       "topicShort": "TECH",
-      "title": "Nvidia chief Jensen Huang's salary slashed to $1",
-      "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
-      "url": "https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-all-1573-rdf",
-      "headlineSource": "Deutsche Welle",
-      "summarySource": "BBC News",
-      "publishedAt": "2026-12-10T19:03:48.000Z",
-      "sourceCount": 14,
+      "title": "Nvidia CEO Jensen Huang's apology does little to calm lawmakers' anger",
+      "summary": "Embattled Nvidia CEO Jensen Huang apologised Thursday for exercising “poor judgment about security,” but did little to ease the mounting anger and outrage on Capitol Hill from lawmakers investigating how his company’s most high-end chips made their way to…",
+      "url": "https://www.france24.com/en/video/20261211-nvidia-ceo-jensen-huang-s-apology-does-little-to-calm-lawmakers-anger",
+      "headlineSource": "France 24",
+      "summarySource": "France 24",
+      "publishedAt": "2026-12-11T16:20:37.000Z",
+      "sourceCount": 9,
       "leanCount": 4,
       "leanSpread": 1,
-      "wireCount": 5,
-      "score": 23.8,
+      "wireCount": 2,
+      "score": 20.1,
       "scoreComponents": {
-        "breadth": 11.72,
+        "breadth": 9.97,
         "diversity": 6.4,
-        "wire": 3.2,
+        "wire": 1.6,
+        "freshness": 2.13,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "ABC News",
+          "sourceId": "abc",
+          "lean": "center-left",
+          "title": "'Counterintelligence catastrophe': Lawmakers criticize Huang after hearing",
+          "url": "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-returning-house-classified-hearing/story?id=138757435"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+          "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
+        },
+        {
+          "source": "Fox Business",
+          "sourceId": "foxbusiness",
+          "lean": "right",
+          "title": "Nvidia CEO Jensen Huang apologizes for affair, says chips diverted to China in House Intel briefing",
+          "url": "https://www.foxbusiness.com/politics/nvidia-ceo-jensen-huang-apologizes-affair-says-chips-diverted-china-house-intel-briefing"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "Nvidia CEO Jensen Huang's apology does little to calm lawmakers' anger",
+          "url": "https://www.france24.com/en/video/20261211-nvidia-ceo-jensen-huang-s-apology-does-little-to-calm-lawmakers-anger"
+        },
+        {
+          "source": "Guardian Tech",
+          "sourceId": "guardian_tech",
+          "lean": "left",
+          "title": "Jensen Huang expresses regret in testimony before House intelligence committee",
+          "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+        },
+        {
+          "source": "National Review",
+          "sourceId": "nationalreview",
+          "lean": "right",
+          "title": "Beyond Occam’s Razor: Why the Trump Administration Is Backing Jensen Huang",
+          "url": "https://www.nationalreview.com/article/beyond-occam-s-razor-why-the-trump-administration-is-backing-jensen-huang"
+        },
+        {
+          "source": "NYT Technology",
+          "sourceId": "nyt_tech",
+          "lean": "center-left",
+          "title": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
+          "url": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Trump team policy on Nvidia CEO Jensen Huang: ‘Don’t ask, don’t tell’",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/jensen-huang-trump-white-house-press-conference-b3101280.html"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "2026-12-11-1520ft6",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Saudi crown prince pulls out of Trump's Miami G20 summit as Houthi terror attacks rock kingdom",
+      "summary": "At the G20 summit in Miami next week, China will have a prominent stage to highlight its vision of the future of the global economic order.",
+      "url": "https://www.foxnews.com/world/saudi-crown-prince-pulls-out-trump-miami-g20-summit-houthi-terror-attacks-rock-kingdom",
+      "headlineSource": "Fox News",
+      "summarySource": "Deutsche Welle",
+      "publishedAt": "2026-12-11T16:47:25.000Z",
+      "sourceCount": 5,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 3,
+      "score": 18.73,
+      "scoreComponents": {
+        "breadth": 7.75,
+        "diversity": 6.4,
+        "wire": 2.4,
+        "freshness": 2.17,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "What does China want to achieve at Trump's G20 summit?",
+          "url": "https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Fox News",
+          "sourceId": "foxnews",
+          "lean": "right",
+          "title": "Saudi crown prince pulls out of Trump's Miami G20 summit as Houthi terror attacks rock kingdom",
+          "url": "https://www.foxnews.com/world/saudi-crown-prince-pulls-out-trump-miami-g20-summit-houthi-terror-attacks-rock-kingdom"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Trump mixes his properties with the presidency for the G20, and some decry 'bad optics'",
+          "url": "https://www.pbs.org/newshour/politics/trump-mixes-his-properties-with-the-presidency-for-the-g20-and-some-decry-bad-optics"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Burnham expected to be drawn into battle over new UN secretary general",
+          "url": "https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Brazil leading opposition to US energy, trade proposals at G20",
+          "url": "https://www.straitstimes.com/world/brazil-leading-opposition-to-us-energy-trade-proposals-at-g20"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "2026-12-11-1i0iyv0",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Trump invites new Israel PM Eisenkot to White House",
+      "summary": "President Donald Trump has invited new Israeli Prime Minister Gadi Eisenkot to meet him at the White House, as both leaders quickly signaled interest in improving a historically close relationship that had deteriorated under Benjamin Netanyahu.",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3377806/trump-invites-new-israel-pm-eisenkot-white-house",
+      "headlineSource": "South China Morning Post",
+      "summarySource": "PBS NewsHour",
+      "publishedAt": "2026-12-11T19:05:55.000Z",
+      "sourceCount": 6,
+      "leanCount": 3,
+      "leanSpread": 0.5,
+      "wireCount": 2,
+      "score": 16.29,
+      "scoreComponents": {
+        "breadth": 8.42,
+        "diversity": 3.9,
+        "wire": 1.6,
+        "freshness": 2.37,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Business Insider",
+          "sourceId": "businessinsider",
+          "lean": "center-left",
+          "title": "Donald Trump called Melania Trump 'a very difficult woman' at a White House event. In her docuseries, she explained why.",
+          "url": "https://www.businessinsider.com/donald-trump-melania-trump-difficult-woman-white-house-event-2026-12"
+        },
+        {
+          "source": "NBC News",
+          "sourceId": "nbc",
+          "lean": "center-left",
+          "title": "Israeli parliament to vote on new coalition government led by Eisenkot",
+          "url": "https://www.nbcnews.com/now/video/israeli-parliament-to-vote-on-new-coalition-government-led-by-eisenkot-275015749958"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Trump invites Israel's Eisenkot to the White House as both sides seek to mend ties",
+          "url": "https://www.pbs.org/newshour/world/eisenkot-vows-to-change-the-course-of-israel-as-world-leaders-congratulate-the-new-prime-minister"
+        },
+        {
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
+          "lean": "center",
+          "title": "Trump invites new Israel PM Eisenkot to White House",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3377806/trump-invites-new-israel-pm-eisenkot-white-house"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "World leaders welcome Eisenkot’s election – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Trump calls new Israeli PM Eisenkot and invites him to White House: ‘Really nice guy’",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-eisenkot-israel-prime-minister-iran-gaza-b3101278.html"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "2026-12-11-56otup",
+      "topic": "health",
+      "topicLabel": "Health, life science & climate",
+      "topicShort": "HEALTH",
+      "title": "CDC raises measles death toll to 17, ending dispute with states",
+      "summary": "The agency changed its total after a group of disease experts established a national definition for what counts as a death from the disease.",
+      "url": "https://www.washingtonexaminer.com/policy/healthcare/4831622/cdc-raises-measles-death-toll-to-17-ending-dispute-with-states/",
+      "headlineSource": "Washington Examiner",
+      "summarySource": "NYT Health",
+      "publishedAt": "2026-12-11T20:12:21.000Z",
+      "sourceCount": 4,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 0,
+      "score": 13.89,
+      "scoreComponents": {
+        "breadth": 6.97,
+        "diversity": 4.45,
+        "wire": 0,
         "freshness": 2.48,
         "softPenalty": 0
       },
@@ -191,227 +653,156 @@
           "source": "Ars Technica",
           "sourceId": "arstechnica",
           "lean": "center",
-          "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-          "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/"
+          "title": "CDC finally reports all measles deaths after RFK Jr. deleted some from data",
+          "url": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/"
         },
         {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go"
-        },
-        {
-          "source": "CBS News",
-          "sourceId": "cbs",
+          "source": "NYT Health",
+          "sourceId": "nyt_health",
           "lean": "center-left",
-          "title": "Executive charged with diverting Nvidia tech to China",
-          "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/"
+          "title": "C.D.C. Updates Measles Death Tally to 17, Ending Feud With States",
+          "url": "https://www.nytimes.com/2026/12/11/health/measles-deaths-cdc.html"
+        },
+        {
+          "source": "STAT News",
+          "sourceId": "statnews",
+          "lean": "center",
+          "title": "CDC measles death tally now matches what’s been reported by states",
+          "url": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/"
+        },
+        {
+          "source": "Washington Examiner",
+          "sourceId": "examiner",
+          "lean": "right",
+          "title": "CDC raises measles death toll to 17, ending dispute with states",
+          "url": "https://www.washingtonexaminer.com/policy/healthcare/4831622/cdc-raises-measles-death-toll-to-17-ending-dispute-with-states/"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "2026-12-11-1ehyfgr",
+      "topic": "business",
+      "topicLabel": "Business",
+      "topicShort": "BUSINESS",
+      "title": "Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts",
+      "summary": "Anthropic co-founder Tom Brown and his wife will gift some of their personal shares of the AI firm to nearly 20 million Trump Accounts, the executive announced Friday. Brown in an online post said he and his wife believe \"Americans should benefit from this…",
+      "url": "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html",
+      "headlineSource": "CNBC",
+      "summarySource": "The Hill",
+      "publishedAt": "2026-12-11T19:55:55.000Z",
+      "sourceCount": 4,
+      "leanCount": 2,
+      "leanSpread": 0.25,
+      "wireCount": 1,
+      "score": 12.17,
+      "scoreComponents": {
+        "breadth": 6.97,
+        "diversity": 1.95,
+        "wire": 0.8,
+        "freshness": 2.45,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Business Insider",
+          "sourceId": "businessinsider",
+          "lean": "center-left",
+          "title": "Anthropic cofounder pledges a share for nearly 20 million children via Trump accounts",
+          "url": "https://www.businessinsider.com/anthropic-trump-accounts-tom-brown-donation-ai-2026-12"
         },
         {
           "source": "CNBC",
           "sourceId": "cnbc",
           "lean": "center",
-          "title": "Nvidia stock sinks below where it stood before Huang’s surprise comeback",
-          "url": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html"
+          "title": "Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts",
+          "url": "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html"
         },
         {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
+          "source": "Nature",
+          "sourceId": "nature",
           "lean": "center",
-          "title": "Nvidia chief Jensen Huang's salary slashed to $1",
-          "url": "https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-all-1573-rdf"
+          "title": "‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming",
+          "url": "https://www.nature.com/articles/d41586-026-04061-4"
         },
         {
-          "source": "Fox Business",
-          "sourceId": "foxbusiness",
-          "lean": "right",
-          "title": "Nvidia slashes embattled CEO Jensen Huang's salary to $1 following reinstatement",
-          "url": "https://www.foxbusiness.com/business-leaders/nvidia-slashes-embattled-ceo-jensen-huangs-salary-1-following-reinstatement"
+          "source": "The Hill",
+          "sourceId": "thehill",
+          "lean": "center",
+          "title": "Anthropic co-founder Tom Brown donates shares to nearly 20 million Trump Accounts",
+          "url": "https://thehill.com/policy/technology/6275409-anthropic-cofounder-gifts-trump-accounts/"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "2026-12-11-1h7t3ip",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
+      "summary": "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor. New York City Mayor Zohran Mamdani had more than 90% odds.",
+      "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic",
+      "headlineSource": "Guardian Tech",
+      "summarySource": "CNBC",
+      "publishedAt": "2026-12-11T15:42:03.000Z",
+      "sourceCount": 3,
+      "leanCount": 3,
+      "leanSpread": 0.5,
+      "wireCount": 0,
+      "score": 11.98,
+      "scoreComponents": {
+        "breadth": 6,
+        "diversity": 3.9,
+        "wire": 0,
+        "freshness": 2.08,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Business Insider",
+          "sourceId": "businessinsider",
+          "lean": "center-left",
+          "title": "Dario Amodei took a swipe at the 'thin skin' of tech CEOs who take offense to how they're portrayed by the media",
+          "url": "https://www.businessinsider.com/dario-amodei-slams-thin-skin-of-tech-execs-who-attack-the-media-2026-12"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
+          "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html"
         },
         {
           "source": "Guardian Tech",
           "sourceId": "guardian_tech",
           "lean": "left",
-          "title": "Jensen Huang to testify before House intelligence committee",
-          "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
-        },
-        {
-          "source": "New York Post",
-          "sourceId": "nypost",
-          "lean": "right",
-          "title": "Jensen Huang to admit ‘Nvidia chips have been diverted to China’ before House Intelligence Committee",
-          "url": "https://nypost.com/2026/12/10/us-news/jensen-huang-to-admit-nvidia-chips-have-been-diverted-to-china-before-house-intelligence-committee/"
-        },
-        {
-          "source": "NPR",
-          "sourceId": "npr",
-          "lean": "center-left",
-          "title": "How Nvidia has tried to influence congressional regulation",
-          "url": "https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation"
-        },
-        {
-          "source": "NYT Technology",
-          "sourceId": "nyt_tech",
-          "lean": "center-left",
-          "title": "Nvidia CEO Jensen Huang to Testify Before House Intelligence Panel in Closed-Door Hearing",
-          "url": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "Jensen Huang returns to Capitol Hill as probes deepen into AI chip sales",
-          "url": "https://www.pbs.org/newshour/politics/jensen-huang-returns-to-capitol-hill-as-probes-deepen-into-ai-chip-sales"
-        },
-        {
-          "source": "Sky News",
-          "sourceId": "skynews",
-          "lean": "center",
-          "title": "Nvidia cuts Jensen Huang's salary by 99.9999%",
-          "url": "https://news.sky.com/story/nvidia-cuts-jensen-huangs-salary-to-1-and-admits-it-could-face-large-penalties-13622153"
-        },
-        {
-          "source": "South China Morning Post",
-          "sourceId": "scmp",
-          "lean": "center",
-          "title": "Nvidia’s Jensen Huang faces classified US Congress interview over China AI chip sales",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377643/nvidias-jensen-huang-faces-classified-capitol-hill-interview-over-ai-chip-sales-china"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Trump says ‘there are always limits’ to his support for Nvidia CEO Jensen Huang ahead of Intel grilling",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-jensen-huang-hearing-house-intelligence-b3100639.html"
+          "title": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
+          "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic"
         }
       ]
     },
     {
-      "rank": 3,
-      "id": "2026-12-10-tdt8nu",
+      "rank": 10,
+      "id": "2026-12-11-1d6ews0",
       "topic": "business",
       "topicLabel": "Business",
       "topicShort": "BUSINESS",
-      "title": "Yen reaches weakest level since July as Fed hikes interest rates",
-      "summary": "The Fed on Dec 9 raised interest rates by a quarter percentage point, their second rate hike in 2026.",
-      "url": "https://www.japantimes.co.jp/business/2026/12/10/yen-slumps-july-level/",
-      "headlineSource": "The Japan Times",
-      "summarySource": "The Straits Times",
-      "publishedAt": "2026-12-10T19:03:00.000Z",
-      "sourceCount": 11,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 4,
-      "score": 22.84,
+      "title": "US House passes a 5-year farm bill with rare buy-in from both parties",
+      "summary": "The bill has to be passed in the Senate for it to become law and the Senate adjourns end of next week.",
+      "url": "https://www.aljazeera.com/economy/2026/12/11/us-house-passes-a-5-year-farm-bill-with-rare-buy-in-from-both-parties?traffic_source=rss",
+      "headlineSource": "Al Jazeera",
+      "summarySource": "Al Jazeera",
+      "publishedAt": "2026-12-11T19:58:58.000Z",
+      "sourceCount": 3,
+      "leanCount": 2,
+      "leanSpread": 0.25,
+      "wireCount": 1,
+      "score": 11.2,
       "scoreComponents": {
-        "breadth": 10.75,
-        "diversity": 6.4,
-        "wire": 3.2,
-        "freshness": 2.48,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo"
-        },
-        {
-          "source": "Bloomberg",
-          "sourceId": "bloomberg",
-          "lean": "center",
-          "title": "Nasdaq 100 Plunges as Angst Around CPI, Fed Path Creeps Back",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-10/nasdaq-100-futures-fall-as-nscale-s-cash-crunch-hits-sentiment"
-        },
-        {
-          "source": "CBS News",
-          "sourceId": "cbs",
-          "lean": "center-left",
-          "title": "12/9: CBS Evening News",
-          "url": "https://www.cbsnews.com/video/120926-cbs-evening-news/"
-        },
-        {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
-          "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html"
-        },
-        {
-          "source": "Fox Business",
-          "sourceId": "foxbusiness",
-          "lean": "right",
-          "title": "Trump accuses Fed of trying to ‘kill’ economy after rate hike, demands rate cuts",
-          "url": "https://www.foxbusiness.com/politics/trump-accuses-fed-trying-kill-economy-after-rate-hike-demands-rate-cuts"
-        },
-        {
-          "source": "Guardian Business",
-          "sourceId": "guardian_biz",
-          "lean": "left",
-          "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
-          "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation"
-        },
-        {
-          "source": "MarketWatch",
-          "sourceId": "marketwatch",
-          "lean": "center",
-          "title": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
-          "url": "https://www.marketwatch.com/story/fed-rate-hikes-are-flattening-the-yield-curve-again-could-a-recession-warning-be-next-e8532034?mod=mw_rss_topstories"
-        },
-        {
-          "source": "NYT Business",
-          "sourceId": "nyt_business",
-          "lean": "center-left",
-          "title": "Do High Interest Rates Actually Bring Down Prices?",
-          "url": "https://www.nytimes.com/2026/12/10/business/economy/high-interest-rates-lower-prices.html"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "WATCH: Trump weighs in on Fed rate hike, Epstein files bill, AOC's Senate bid",
-          "url": "https://www.pbs.org/newshour/politics/watch-trump-weighs-in-on-fed-rate-hike-epstein-files-bill-aocs-senate-bid"
-        },
-        {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "Yen reaches weakest level since July as Fed hikes interest rates",
-          "url": "https://www.japantimes.co.jp/business/2026/12/10/yen-slumps-july-level/"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "Trump says Warsh doesn’t want to take on Fed Board on rates",
-          "url": "https://www.straitstimes.com/world/united-states/trump-says-warsh-doesnt-want-to-take-on-fed-board-on-rates"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "id": "2026-12-10-si6bpe",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "The challenges awaiting Israel’s Eisenkot if he ousts Netanyahu",
-      "summary": "Gadi Eisenkot is seeking to become the next prime minister of Israel with a minority government. The former army chief replaces Benjamin Netanyahu, who is out of office for the first time since 2009.",
-      "url": "https://www.japantimes.co.jp/news/2026/12/10/world/politics/israel-eisenkot-challenges-netanyahu/",
-      "headlineSource": "The Japan Times",
-      "summarySource": "Deutsche Welle",
-      "publishedAt": "2026-12-10T18:43:15.000Z",
-      "sourceCount": 11,
-      "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 6,
-      "score": 20.31,
-      "scoreComponents": {
-        "breadth": 10.75,
-        "diversity": 3.9,
-        "wire": 3.2,
+        "breadth": 6,
+        "diversity": 1.95,
+        "wire": 0.8,
         "freshness": 2.45,
         "softPenalty": 0
       },
@@ -420,464 +811,22 @@
           "source": "Al Jazeera",
           "sourceId": "aljazeera",
           "lean": "center-left",
-          "title": "Eisenkot addresses Knesset ahead of confidence vote to unseat Netanyahu",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu?traffic_source=rss"
+          "title": "US House passes a 5-year farm bill with rare buy-in from both parties",
+          "url": "https://www.aljazeera.com/economy/2026/12/11/us-house-passes-a-5-year-farm-bill-with-rare-buy-in-from-both-parties?traffic_source=rss"
         },
         {
-          "source": "CBS News",
-          "sourceId": "cbs",
-          "lean": "center-left",
-          "title": "Israel could soon have a new prime minister. Here's what to know.",
-          "url": "https://www.cbsnews.com/video/israel-could-soon-have-a-new-prime-minister-heres-what-to-know/"
-        },
-        {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
+          "source": "Bloomberg",
+          "sourceId": "bloomberg",
           "lean": "center",
-          "title": "Israel: Knesset votes on new Eisenkot coalition government",
-          "url": "https://www.dw.com/en/israel-knesset-votes-on-new-eisenkot-coalition-government/a-80193422?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "Euronews",
-          "sourceId": "euronews",
-          "lean": "center",
-          "title": "Israeli parliament to vote on new government that could replace Netanyahu",
-          "url": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "REPLAY: Israel’s Eisenkot addresses Knesset ahead of vote on new govt",
-          "url": "https://www.france24.com/en/video/20261210-replay-israel-s-eisenkot-addresses-knesset-ahead-of-vote-on-new-govt"
-        },
-        {
-          "source": "NBC News",
-          "sourceId": "nbc",
-          "lean": "center-left",
-          "title": "Israel’s Eisenkot heckled and legislators ejected ahead of crucial vote to oust Netanyahu",
-          "url": "https://www.nbcnews.com/world/middle-east/gadi-eisenkot-key-vote-israels-new-leader-netanyahu-rcna612331"
-        },
-        {
-          "source": "Sky News",
-          "sourceId": "skynews",
-          "lean": "center",
-          "title": "Israel's Eisenkot seals coalition deal in major step towards ousting Netanyahu, his party says",
-          "url": "https://news.sky.com/story/israels-gadi-eisenkot-seals-coalition-deal-in-major-step-towards-ousting-benjamin-netanyahu-his-party-says-13621894"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Eisenkot pledges to ‘heal the wounds’ in Israel amid vote on new government that could oust Netanyahu – live",
-          "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates"
-        },
-        {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "The challenges awaiting Israel’s Eisenkot if he ousts Netanyahu",
-          "url": "https://www.japantimes.co.jp/news/2026/12/10/world/politics/israel-eisenkot-challenges-netanyahu/"
-        },
-        {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "Eisenkot compromises on ultra-Orthodox military service in a coalition deal.",
-          "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-compromises-on-ultra-orthodox-military-service-in-coalition-deal"
-        },
-        {
-          "source": "Times of India",
-          "sourceId": "toi",
-          "lean": "center",
-          "title": "'End of Jewish state': Netanyahu's dire warning as Eisenkot moves to form govt",
-          "url": "https://timesofindia.indiatimes.com/world/middle-east/end-of-jewish-state-netanyahus-dire-warning-for-israel-as-eisenkot-faces-key-floor-test/articleshow/136624084.cms"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "id": "2026-12-10-1kix76w",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
-      "summary": "Colombian President Abelardo De La Espriella called the incident in Pasto a \"terrorist attack,\" with US Secretary of State Marco Rubio expressing his concern. One person was killed and another injured.",
-      "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo",
-      "headlineSource": "BBC News",
-      "summarySource": "Deutsche Welle",
-      "publishedAt": "2026-12-10T18:57:04.000Z",
-      "sourceCount": 7,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 3,
-      "score": 20.27,
-      "scoreComponents": {
-        "breadth": 9,
-        "diversity": 6.4,
-        "wire": 2.4,
-        "freshness": 2.47,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
-          "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo"
-        },
-        {
-          "source": "CBS News",
-          "sourceId": "cbs",
-          "lean": "center-left",
-          "title": "Colombian president says his chopper was targeted by drone strike",
-          "url": "https://www.cbsnews.com/news/colombian-president-chopper-targeted-drone-strike-abelardo-de-la-espriella/"
-        },
-        {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "Colombia president says he was targeted by drone strike",
-          "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "Euronews",
-          "sourceId": "euronews",
-          "lean": "center",
-          "title": "Drone attack on Colombian President De la Espriella's helicopter kills one",
-          "url": "https://www.euronews.com/2026/12/10/drone-attack-on-colombian-president-de-la-espriellas-helicopter-kills-one"
-        },
-        {
-          "source": "Fox News",
-          "sourceId": "foxnews",
-          "lean": "right",
-          "title": "Colombian president survives suspected assassination attempt as drone strike kills one",
-          "url": "https://www.foxnews.com/world/colombian-president-survives-suspected-assassination-attempt-drone-strike-kills-one"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Colombia president says his helicopter targeted in drone attack",
-          "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack"
-        },
-        {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "Twin Drone Attacks in Colombia Signal Growing Targeting of Cities",
-          "url": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "id": "2026-12-10-m7befe",
-      "topic": "business",
-      "topicLabel": "Business",
-      "topicShort": "BUSINESS",
-      "title": "US inflation cools to 3.7% in November as gas prices fall, but food and rent costs remain high",
-      "summary": "US inflation remained elevated last month as the cost of food and rent rose, a sign that high prices remain a challenge for consumers and for the Federal Reserve. The consumer price index increased 3.7 per cent in November compared with a year ago, the Labor…",
-      "url": "https://timesofindia.indiatimes.com/world/us/us-inflation-cools-to-3-7-in-november-as-gas-prices-fall-but-food-and-rent-costs-remain-high/articleshow/136629169.cms",
-      "headlineSource": "Times of India",
-      "summarySource": "South China Morning Post",
-      "publishedAt": "2026-12-10T19:05:08.000Z",
-      "sourceCount": 8,
-      "leanCount": 3,
-      "leanSpread": 0.75,
-      "wireCount": 5,
-      "score": 19.65,
-      "scoreComponents": {
-        "breadth": 9.51,
-        "diversity": 4.45,
-        "wire": 3.2,
-        "freshness": 2.49,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
-          "lean": "center-left",
-          "title": "US inflation eases to 3.7 percent in November, but stays stubbornly high",
-          "url": "https://www.aljazeera.com/news/2026/12/10/us-consumer-inflation-eases-slightly-in-november-but-stays-stubbornly-high?traffic_source=rss"
-        },
-        {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "Here's the inflation breakdown for November 2026 — in one chart",
-          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html"
-        },
-        {
-          "source": "Fox Business",
-          "sourceId": "foxbusiness",
-          "lean": "right",
-          "title": "Consumer prices dip in November but remain elevated over the last year, CPI report shows",
-          "url": "https://www.foxbusiness.com/economy/cpi-inflation-november-2026"
-        },
-        {
-          "source": "NPR",
-          "sourceId": "npr",
-          "lean": "center-left",
-          "title": "Inflation stays high at 3.7% in November even as gas prices fall",
-          "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve"
-        },
-        {
-          "source": "NYT Business",
-          "sourceId": "nyt_business",
-          "lean": "center-left",
-          "title": "Inflation Eased in November, but Price Increases Remain Widespread",
-          "url": "https://www.nytimes.com/2026/12/10/business/economy/cpi-inflation-report-november.html"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "Inflation stayed high last month even as gas prices eased, keeping the Federal Reserve on alert",
-          "url": "https://www.pbs.org/newshour/economy/inflation-stayed-high-last-month-even-as-gas-prices-eased-keeping-the-federal-reserve-on-alert"
-        },
-        {
-          "source": "South China Morning Post",
-          "sourceId": "scmp",
-          "lean": "center",
-          "title": "US inflation inches down but remains above Fed’s 2% target",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377636/us-inflation-inches-down-remains-above-feds-2-target"
-        },
-        {
-          "source": "Times of India",
-          "sourceId": "toi",
-          "lean": "center",
-          "title": "US inflation cools to 3.7% in November as gas prices fall, but food and rent costs remain high",
-          "url": "https://timesofindia.indiatimes.com/world/us/us-inflation-cools-to-3-7-in-november-as-gas-prices-fall-but-food-and-rent-costs-remain-high/articleshow/136629169.cms"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "id": "2026-12-10-1f9pu6w",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Canada will create foreign spy service to gather intelligence on trade, diplomacy",
-      "summary": "Prime minister says expanded intelligence on foreign diplomacy, trade will help Canada to determine its 'own destiny'.",
-      "url": "https://www.straitstimes.com/world/canada-plans-to-boost-foreign-intelligence-capability-amid-us-strains",
-      "headlineSource": "The Straits Times",
-      "summarySource": "Al Jazeera",
-      "publishedAt": "2026-12-10T19:08:09.000Z",
-      "sourceCount": 7,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 2,
-      "score": 19.49,
-      "scoreComponents": {
-        "breadth": 9,
-        "diversity": 6.4,
-        "wire": 1.6,
-        "freshness": 2.49,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
-          "lean": "center-left",
-          "title": "‘Gap is being filled’: Canada’s Carney to launch foreign spy service",
-          "url": "https://www.aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service?traffic_source=rss"
-        },
-        {
-          "source": "Newsweek",
-          "sourceId": "newsweek",
-          "lean": "center",
-          "title": "Canada Launches James Bond-Style Spy Service as US Relations Fray",
-          "url": "https://www.newsweek.com/canada-launches-james-bond-style-spy-service-as-us-relations-fray-12813425"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
-          "url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us"
+          "title": "House Passes Long-Delayed Farm Bill, Keeping E15 Hopes Alive",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/house-passes-long-delayed-farm-bill-keeping-e15-hopes-alive"
         },
         {
           "source": "The Hill",
           "sourceId": "thehill",
           "lean": "center",
-          "title": "Carney says Canada to create foreign spy agency for the first time",
-          "url": "https://thehill.com/policy/international/6272139-carney-canada-foreign-spy-agency/"
-        },
-        {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "Canada Will Create Its First Foreign Spy Agency, Carney Says",
-          "url": "https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "Canada will create foreign spy service to gather intelligence on trade, diplomacy",
-          "url": "https://www.straitstimes.com/world/canada-plans-to-boost-foreign-intelligence-capability-amid-us-strains"
-        },
-        {
-          "source": "Washington Examiner",
-          "sourceId": "examiner",
-          "lean": "right",
-          "title": "Canada to build its own foreign intelligence agency like CIA or MI6, Carney says",
-          "url": "https://www.washingtonexaminer.com/policy/foreign-policy/4830056/canada-foreign-intelligence-agency-like-cia-mi6-mark-carney/"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "id": "2026-12-10-1yyfnwq",
-      "topic": "tech",
-      "topicLabel": "Technology & physical science",
-      "topicShort": "TECH",
-      "title": "Cyberattack Disrupts State Unemployment Systems",
-      "summary": "Some states experienced outages into Thursday, as the federal government opened an investigation.",
-      "url": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html",
-      "headlineSource": "NYT Business",
-      "summarySource": "NYT Business",
-      "publishedAt": "2026-12-10T19:08:20.000Z",
-      "sourceCount": 4,
-      "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 0,
-      "score": 13.36,
-      "scoreComponents": {
-        "breadth": 6.97,
-        "diversity": 3.9,
-        "wire": 0,
-        "freshness": 2.49,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "ABC News",
-          "sourceId": "abc",
-          "lean": "center-left",
-          "title": "Multiple state unemployment sites unavailable amid 'cybersecurity incidents'",
-          "url": "https://abcnews.com/US/multiple-state-unemployment-sites-unavailable-amid-cybersecurity-incidents/story?id=138813621"
-        },
-        {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
-          "url": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html"
-        },
-        {
-          "source": "Guardian Tech",
-          "sourceId": "guardian_tech",
-          "lean": "left",
-          "title": "AI attacks targeted at least 17 US states’ unemployment systems",
-          "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems"
-        },
-        {
-          "source": "NYT Business",
-          "sourceId": "nyt_business",
-          "lean": "center-left",
-          "title": "Cyberattack Disrupts State Unemployment Systems",
-          "url": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "id": "2026-12-10-hr4ubf",
-      "topic": "health",
-      "topicLabel": "Health, life science & climate",
-      "topicShort": "HEALTH",
-      "title": "Study finds retraining the brain could help those with chronic pain",
-      "summary": "Women affected by Tony Dixon's surgery say they are still waiting for treatment and justice.",
-      "url": "https://www.npr.org/2026/12/09/nx-s1-6065245-e1/study-finds-retraining-the-brain-could-help-those-with-chronic-pain",
-      "headlineSource": "NPR Health",
-      "summarySource": "BBC Health",
-      "publishedAt": "2026-12-10T09:30:00.000Z",
-      "sourceCount": 3,
-      "leanCount": 2,
-      "leanSpread": 0.25,
-      "wireCount": 2,
-      "score": 11.27,
-      "scoreComponents": {
-        "breadth": 6,
-        "diversity": 1.95,
-        "wire": 1.6,
-        "freshness": 1.72,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "BBC Health",
-          "sourceId": "bbc_health",
-          "lean": "center",
-          "title": "Bowel mesh scandal patients in chronic pain still waiting for treatment",
-          "url": "https://www.bbc.co.uk/news/articles/cw24e9v691vyo"
-        },
-        {
-          "source": "NPR Health",
-          "sourceId": "npr_health",
-          "lean": "center-left",
-          "title": "Study finds retraining the brain could help those with chronic pain",
-          "url": "https://www.npr.org/2026/12/09/nx-s1-6065245-e1/study-finds-retraining-the-brain-could-help-those-with-chronic-pain"
-        },
-        {
-          "source": "STAT News",
-          "sourceId": "statnews",
-          "lean": "center",
-          "title": "Opinion: A chronic pain condition upended my life. It also made me lose the plot",
-          "url": "https://www.statnews.com/2026/12/10/why-chronic-pain-is-so-hard-to-talk-about/"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "id": "2026-12-09-1arwxov",
-      "topic": "health",
-      "topicLabel": "Health, life science & climate",
-      "topicShort": "HEALTH",
-      "title": "As Measles Spreads, Top Pediatrics Group Recommends Early Vaccines for More Babies",
-      "summary": "A \"dose zero\" is recommended for babies 6–11 months old in certain circumstances.",
-      "url": "https://www.nytimes.com/2026/12/09/well/measles-vaccines-infants.html",
-      "headlineSource": "NYT Health",
-      "summarySource": "Ars Technica",
-      "publishedAt": "2026-12-09T22:40:03.000Z",
-      "sourceCount": 3,
-      "leanCount": 2,
-      "leanSpread": 0.25,
-      "wireCount": 0,
-      "score": 9.08,
-      "scoreComponents": {
-        "breadth": 6,
-        "diversity": 1.95,
-        "wire": 0,
-        "freshness": 1.13,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "Ars Technica",
-          "sourceId": "arstechnica",
-          "lean": "center",
-          "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
-          "url": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/"
-        },
-        {
-          "source": "NYT Health",
-          "sourceId": "nyt_health",
-          "lean": "center-left",
-          "title": "As Measles Spreads, Top Pediatrics Group Recommends Early Vaccines for More Babies",
-          "url": "https://www.nytimes.com/2026/12/09/well/measles-vaccines-infants.html"
-        },
-        {
-          "source": "STAT News",
-          "sourceId": "statnews",
-          "lean": "center",
-          "title": "Earlier measles vaccination recommended for infants traveling near outbreaks",
-          "url": "https://www.statnews.com/2026/12/09/early-measles-vaccine-infants-new-recommendation-aap/"
+          "title": "Who are the 43 House Republicans who voted against the farm bill?",
+          "url": "https://thehill.com/homenews/house/6275569-gop-farm-bill-house/"
         }
       ]
     }
