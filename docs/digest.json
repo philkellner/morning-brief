@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "edition": "2026-12-11",
-  "generatedAt": "2026-12-11T20:27:37.920Z",
+  "edition": "2026-12-12",
+  "generatedAt": "2026-12-12T19:17:14.997Z",
   "timezone": "America/Chicago",
   "storyCount": 10,
   "method": {
@@ -12,199 +12,319 @@
   },
   "feeds": {
     "attempted": 63,
-    "succeeded": 62,
-    "failed": [
-      {
-        "id": "newsweek",
-        "error": "HTTP 404"
-      }
-    ]
+    "succeeded": 63,
+    "failed": []
   },
   "stories": [
     {
       "rank": 1,
-      "id": "2026-12-11-47iyr3",
+      "id": "2026-12-12-dgw3ol",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "New Israel PM Eisenkot vows to turn page as Netanyahu urges protests",
-      "summary": "Gadi Eisenkot has replaced Benjamin Netanyahu as Israel’s prime minister.",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3377789/new-israel-pm-eisenkot-vows-turn-page-netanyahu-urges-protests",
-      "headlineSource": "South China Morning Post",
-      "summarySource": "Al Jazeera",
-      "publishedAt": "2026-12-11T20:12:16.000Z",
-      "sourceCount": 18,
+      "title": "Blast at Serbian explosives factory kills 11, injures over 1,700",
+      "summary": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured more than 1,700, damaged houses and forced evacuations.",
+      "url": "https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-11-injures-over-1-700/a-80206839?maca=en-rss-en-all-1573-rdf",
+      "headlineSource": "Deutsche Welle",
+      "summarySource": "NPR",
+      "publishedAt": "2026-12-12T18:23:49.000Z",
+      "sourceCount": 19,
       "leanCount": 4,
       "leanSpread": 1,
-      "wireCount": 9,
-      "score": 24.82,
+      "wireCount": 11,
+      "score": 24.98,
       "scoreComponents": {
-        "breadth": 12.74,
+        "breadth": 12.97,
         "diversity": 6.4,
         "wire": 3.2,
-        "freshness": 2.48,
+        "freshness": 2.42,
         "softPenalty": 0
       },
       "coverage": [
         {
+          "source": "ABC News",
+          "sourceId": "abc",
+          "lean": "center-left",
+          "title": "11 dead, over 1,700 injured in blast at Serbian explosives factory",
+          "url": "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932"
+        },
+        {
           "source": "Al Jazeera",
           "sourceId": "aljazeera",
           "lean": "center-left",
-          "title": "Palestinians in Gaza sceptical of change under new PM Eisenkot",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/palestinians-in-gaza-sceptical-of-change-under-new-pm-eisenkot?traffic_source=rss"
+          "title": "Serbia factory blast: What we know about the disaster and its implications",
+          "url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications?traffic_source=rss"
         },
         {
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o"
+          "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
+          "url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo"
+        },
+        {
+          "source": "Bloomberg",
+          "sourceId": "bloomberg",
+          "lean": "center",
+          "title": "Death Toll Rises as Serbia Probes Cause of Defense Plant Blast",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-12/serbia-defense-factory-blasts-injure-many-force-evacuations"
         },
         {
           "source": "CBS News",
           "sourceId": "cbs",
           "lean": "center-left",
-          "title": "Gazans express faint hope for Israel's post-Netanyahu era",
-          "url": "https://www.cbsnews.com/news/gazans-faint-hope-future-eisenkot-netanyahu-israel-leader/"
+          "title": "At least 11 dead, more than 1,700 injured in explosives factory blast",
+          "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/"
         },
         {
-          "source": "Christian Science Monitor",
-          "sourceId": "csm",
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
           "lean": "center",
-          "title": "World leaders congratulate Gadi Eisenkot as Israel's new prime minister",
-          "url": "https://www.csmonitor.com/World/Middle-East/2026/1211/israel-eisenkot-netanyahu-reaction-government-jerusalem?icid=rss"
-        },
-        {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "Who is Gadi Eisenkot, Israel’s new prime minister?",
-          "url": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html"
+          "title": "Blast at Serbian explosives factory kills 11, injures over 1,700",
+          "url": "https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-11-injures-over-1-700/a-80206839?maca=en-rss-en-all-1573-rdf"
         },
         {
           "source": "Euronews",
           "sourceId": "euronews",
           "lean": "center",
-          "title": "Gadi Eisenkot confirmed as Israel's prime minister with Netanyahu ousted",
-          "url": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu"
+          "title": "Video shows smoke and damaged homes after huge blast at Serbian explosives factory",
+          "url": "https://www.euronews.com/video/2026/12/12/video-shows-smoke-and-damaged-homes-after-huge-blast-at-serbian-explosives-factory"
         },
         {
           "source": "Fox News",
           "sourceId": "foxnews",
           "lean": "right",
-          "title": "Netanyahu era ends for now as Gadi Eisenkot becomes Israel’s new prime minister",
-          "url": "https://www.foxnews.com/world/netanyahu-era-ends-gadi-eisenkot-becomes-israels-new-prime-minister"
+          "title": "Massive factory blasts kill at least 11, injure more than 1,700 as officials refuse to rule out 'sabotage'",
+          "url": "https://www.foxnews.com/world/massive-factory-blasts-kill-least-11-injure-more-1600-officials-refuse-rule-out-sabotage"
         },
         {
           "source": "France 24",
           "sourceId": "france24",
           "lean": "center",
-          "title": "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in office",
-          "url": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office"
-        },
-        {
-          "source": "MarketWatch",
-          "sourceId": "marketwatch",
-          "lean": "center",
-          "title": "Gadi Eisenkot’s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war",
-          "url": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories"
-        },
-        {
-          "source": "National Review",
-          "sourceId": "nationalreview",
-          "lean": "right",
-          "title": "Gadi Eisenkot’s Fragile Government in Israel",
-          "url": "https://www.nationalreview.com/article/gadi-eisenkot-s-fragile-government-in-israel"
+          "title": "Serbia: Massive blasts at explosives factory, hundreds wounded",
+          "url": "https://www.france24.com/en/serbia-massive-blasts-at-explosives-factory-hundreds-wounded"
         },
         {
           "source": "NBC News",
           "sourceId": "nbc",
           "lean": "center-left",
-          "title": "Gadi Eisenkot sworn in as prime minister of Israel, ousting Netanyahu",
-          "url": "https://www.nbcnews.com/video/gadi-eisenkot-sworn-in-as-prime-minister-of-israel-ousting-netanyahu-275078213786"
+          "title": "At least 11 dead and 1,700 injured in massive blasts at Serbian explosives factory",
+          "url": "https://www.nbcnews.com/world/europe/powerful-explosions-rip-industrial-area-serbia-rcna614184"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
+          "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
         },
         {
           "source": "PBS NewsHour",
           "sourceId": "pbs",
           "lean": "center-left",
-          "title": "Eisenkot takes power in Israel, ending Netanyahu's long rule as prime minister",
-          "url": "https://www.pbs.org/newshour/show/eisenkot-takes-power-in-israel-ending-netanyahus-long-rule-as-prime-minister"
+          "title": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring over 1,700",
+          "url": "https://www.pbs.org/newshour/world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700"
         },
         {
           "source": "South China Morning Post",
           "sourceId": "scmp",
           "lean": "center",
-          "title": "New Israel PM Eisenkot vows to turn page as Netanyahu urges protests",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3377789/new-israel-pm-eisenkot-vows-turn-page-netanyahu-urges-protests"
+          "title": "At least 20 Chinese workers hurt in Serbia explosives plant factory that killed 11",
+          "url": "https://www.scmp.com/news/world/europe/article/3377833/blast-serbia-explosives-factory-leaves-fatalities-hundreds-injured"
         },
         {
           "source": "The Guardian",
           "sourceId": "guardian",
           "lean": "left",
-          "title": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
-          "url": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change"
+          "title": "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates"
         },
         {
-          "source": "The Hill",
-          "sourceId": "thehill",
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Eleven dead and more than 1,700 injured after massive explosion in Serbia’s capital Belgrade",
+          "url": "https://www.independent.co.uk/news/world/europe/serbia-explosion-belgrade-today-latest-baric-blast-b3101531.html"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
           "lean": "center",
-          "title": "Fetterman after Eisenkot victory: 'My support for Israel is unbreakable'",
-          "url": "https://thehill.com/homenews/senate/6275588-fetterman-supports-israel-eisenkot/"
+          "title": "Blasts at Serbia factory injure hundreds and force evacuations",
+          "url": "https://www.japantimes.co.jp/news/2026/12/12/world/serbia-factory-blast/"
         },
         {
           "source": "The New York Times",
           "sourceId": "nytimes",
           "lean": "center-left",
-          "title": "Palestinians React to New Israeli Government and Netanyahu’s Ouster",
-          "url": "https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html"
+          "title": "Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html"
         },
         {
           "source": "The Straits Times",
           "sourceId": "straitstimes",
           "lean": "center",
-          "title": "Israel’s Eisenkot vows to boost military, meets Netanyahu on first day in power",
-          "url": "https://www.straitstimes.com/world/middle-east/israels-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-power"
+          "title": "‘Everything was gone’: Blasts devastate Serbian town",
+          "url": "https://www.straitstimes.com/world/europe/everything-was-gone-blasts-devastate-serbian-town"
         },
         {
           "source": "Times of India",
           "sourceId": "toi",
           "lean": "center",
-          "title": "Netanyahu out, Eisenkot in: What changes for India as Israel gets a new PM",
-          "url": "https://timesofindia.indiatimes.com/india/netanyahu-out-eisenkot-in-what-changes-for-india-as-israel-gets-a-new-pm/articleshow/136647274.cms"
+          "title": "Serbia blast at factory: How series of explosions killed 11, injured over 1,300",
+          "url": "https://timesofindia.indiatimes.com/world/europe/serbia-blast-at-explosives-factory-how-series-of-explosions-killed-at-least-seven-injured-over-1000/articleshow/136680719.cms"
         }
       ]
     },
     {
       "rank": 2,
-      "id": "2026-12-11-1v093g4",
+      "id": "2026-12-12-l7w7cq",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Japan’s viral baby monkey Punch dies",
-      "summary": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
-      "url": "https://www.scmp.com/news/asia/east-asia/article/3377754/japans-viral-baby-monkey-punch-dies",
-      "headlineSource": "South China Morning Post",
-      "summarySource": "BBC News",
-      "publishedAt": "2026-12-11T19:33:26.000Z",
-      "sourceCount": 10,
+      "title": "Gunman opens fire at Milwaukee mosque in 'targeted attack'",
+      "summary": "Ballistic armor emblazoned with a swastika belonging to the suspect was recovered from the scene.",
+      "url": "https://www.pbs.org/newshour/show/gunman-opens-fire-at-milwaukee-mosque-in-targeted-attack",
+      "headlineSource": "PBS NewsHour",
+      "summarySource": "Deutsche Welle",
+      "publishedAt": "2026-12-12T18:57:21.000Z",
+      "sourceCount": 12,
       "leanCount": 4,
       "leanSpread": 1,
-      "wireCount": 6,
-      "score": 22.39,
+      "wireCount": 8,
+      "score": 23.17,
       "scoreComponents": {
-        "breadth": 10.38,
+        "breadth": 11.1,
         "diversity": 6.4,
         "wire": 3.2,
-        "freshness": 2.41,
+        "freshness": 2.47,
         "softPenalty": 0
       },
       "coverage": [
         {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro"
+        },
+        {
+          "source": "Daily Mail",
+          "sourceId": "dailymail",
+          "lean": "right",
+          "title": "Victim of deadly Milwaukee Islamic Center attack identified as security guard, 21, who was working his very first shift there as cops investigate possible writings of teen shooter…",
+          "url": "https://www.dailymail.com/news/article-16363681/milwaukee-islamic-center-shooting.html"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Milwaukee shooting: Gunman kills 1, injures 1 outside mosque",
+          "url": "https://www.dw.com/en/milwaukee-shooting-gunman-kills-1-injures-1-outside-mosque/a-80205992?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Two dead, including suspected gunman, in Milwaukee mosque shooting",
+          "url": "https://www.euronews.com/2026/12/11/multiple-victims-feared-in-milwaukee-islamic-centre-shooting"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "Gunman with swastika conducts deadly ‘targeted attack’ at US mosque",
+          "url": "https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque"
+        },
+        {
+          "source": "Newsweek",
+          "sourceId": "newsweek",
+          "lean": "center",
+          "title": "Fundraiser for Family of Milwaukee Mosque Shooter Shut Down",
+          "url": "https://www.newsweek.com/fundraiser-for-family-of-milwaukee-mosque-shooter-shut-down-12819544"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "Milwaukee mosque shooting was a targeted attack; suspect killed at scene, police say",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6076374/milwaukee-mosque-shooting-was-a-targeted-attack-suspect-killed-at-scene-police-say"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Gunman opens fire at Milwaukee mosque in 'targeted attack'",
+          "url": "https://www.pbs.org/newshour/show/gunman-opens-fire-at-milwaukee-mosque-in-targeted-attack"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards",
+          "url": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-dawa-mosque-shooting"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Teen named as shooter in ‘targeted attack’ on Wisconsin mosque that left 1 victim dead as racist screed found",
+          "url": "https://www.independent.co.uk/news/world/americas/crime/wisconsin-shooting-kaiden-fitterer-suspect-milwaukee-b3101642.html"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "Gunman with swastika kills one at U.S. mosque before being shot dead",
+          "url": "https://www.japantimes.co.jp/news/2026/12/12/world/crime-legal/gunman-us-mosque-shooting/"
+        },
+        {
+          "source": "Times of India",
+          "sourceId": "toi",
+          "lean": "center",
+          "title": "Milwaukee mosque shooting: Teen gunman’s neo-Nazi tract sought to spark ‘race war’",
+          "url": "https://timesofindia.indiatimes.com/world/us/milwaukee-mosque-shooting-teen-gunmans-neo-nazi-tract-sought-to-spark-race-war/articleshow/136683980.cms"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "2026-12-12-1uoxxj5",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Fans mourn Punch, the lonely monkey who died at a Japan zoo",
+      "summary": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-sv-punch-monkey-dies-japan-fans-mourn?traffic_source=rss",
+      "headlineSource": "Al Jazeera",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-12T16:10:54.000Z",
+      "sourceCount": 9,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 5,
+      "score": 21.78,
+      "scoreComponents": {
+        "breadth": 9.97,
+        "diversity": 6.4,
+        "wire": 3.2,
+        "freshness": 2.22,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "ABC News",
+          "sourceId": "abc",
+          "lean": "center-left",
+          "title": "WATCH: Punch the Monkey mourned around the world",
+          "url": "https://abcnews.com/video/138863639/"
+        },
+        {
           "source": "Al Jazeera",
           "sourceId": "aljazeera",
           "lean": "center-left",
-          "title": "Punch the monkey dies in Japanese zoo",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/punch-the-monkey-dies-in-japanese-zoo?traffic_source=rss"
+          "title": "Fans mourn Punch, the lonely monkey who died at a Japan zoo",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-sv-punch-monkey-dies-japan-fans-mourn?traffic_source=rss"
         },
         {
           "source": "BBC News",
@@ -221,6 +341,13 @@
           "url": "https://www.cbsnews.com/news/punch-the-monkey-dies-in-japan-zoo/"
         },
         {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Japan: Fans of Punch gather at zoo to mourn his death",
+          "url": "https://www.dw.com/en/japan-fans-of-punch-gather-at-zoo-to-mourn-his-death/a-80208832?maca=en-rss-en-all-1573-rdf"
+        },
+        {
           "source": "Fox News",
           "sourceId": "foxnews",
           "lean": "right",
@@ -231,22 +358,8 @@
           "source": "France 24",
           "sourceId": "france24",
           "lean": "center",
-          "title": "Punch the adorable monkey has died",
-          "url": "https://www.france24.com/en/video/20261211-punch-the-adorable-monkey-has-died"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "Punch, the orphaned monkey in Japan that moved many worldwide, has died",
-          "url": "https://www.pbs.org/newshour/world/punch-the-orphaned-monkey-in-japan-that-moved-many-worldwide-has-died"
-        },
-        {
-          "source": "South China Morning Post",
-          "sourceId": "scmp",
-          "lean": "center",
-          "title": "Japan’s viral baby monkey Punch dies",
-          "url": "https://www.scmp.com/news/asia/east-asia/article/3377754/japans-viral-baby-monkey-punch-dies"
+          "title": "Rest in peace, Punch: Japan bids tearful adieu to beloved baby monkey",
+          "url": "https://www.france24.com/en/asia-pacific/20261212-rest-in-peace-punch-japan-bids-tearful-adieu-to-beloved-baby-monkey"
         },
         {
           "source": "The Guardian",
@@ -261,54 +374,40 @@
           "lean": "center",
           "title": "Punch the viral monkey dies at the age of 1",
           "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/punch-monkey-dies/"
-        },
-        {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "Punch the Monkey, Who Went Viral With His Stuffed Orangutan, Dies From Parasitic Infection",
-          "url": "https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html"
         }
       ]
     },
     {
-      "rank": 3,
-      "id": "2026-12-11-1ezf3mu",
+      "rank": 4,
+      "id": "2026-12-12-f8omm1",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Trump says Putin agrees to 2 holiday ceasefires with Ukraine",
-      "summary": "Donald Trump said that Vladimir Putin had agreed to a pair of holiday ceasefires in Ukraine. It comes after Ukraine blamed Russia for a car explosion that killed Ukrainian military officers in Kyiv.",
-      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine",
-      "headlineSource": "South China Morning Post",
+      "title": "Russia’s Putin agrees to a holiday ceasefire in Ukraine",
+      "summary": "Donald Trump had earlier said that Vladimir Putin had agreed to two end-of-year ceasefires. It comes after Ukraine blamed Russia for a car bomb in Kyiv that killed a commander and other military personnel.",
+      "url": "https://www.japantimes.co.jp/news/2026/12/12/world/russia-putin-holiday-ceasefire-ukraine/",
+      "headlineSource": "The Japan Times",
       "summarySource": "Deutsche Welle",
-      "publishedAt": "2026-12-11T19:37:14.000Z",
-      "sourceCount": 15,
+      "publishedAt": "2026-12-12T18:40:43.000Z",
+      "sourceCount": 11,
       "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 8,
-      "score": 21.52,
+      "leanSpread": 0.75,
+      "wireCount": 6,
+      "score": 20.85,
       "scoreComponents": {
-        "breadth": 12,
-        "diversity": 3.9,
+        "breadth": 10.75,
+        "diversity": 4.45,
         "wire": 3.2,
-        "freshness": 2.42,
+        "freshness": 2.44,
         "softPenalty": 0
       },
       "coverage": [
         {
-          "source": "ABC News",
-          "sourceId": "abc",
-          "lean": "center-left",
-          "title": "Trump says Putin agreed to holiday ceasefire in Ukraine",
-          "url": "https://abcnews.com/Politics/trump-putin-agreed-holiday-ceasefire-ukraine/story?id=138854291"
-        },
-        {
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
-          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do"
+          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go"
         },
         {
           "source": "CBS News",
@@ -328,22 +427,22 @@
           "source": "Deutsche Welle",
           "sourceId": "dw",
           "lean": "center",
-          "title": "Trump says Putin agreed to two short ceasefires with Ukraine",
-          "url": "https://www.dw.com/en/trump-says-putin-agreed-to-two-short-ceasefires-with-ukraine/live-80204878?maca=en-rss-en-all-1573-rdf"
+          "title": "Ukraine: Zelenskyy backs holiday ceasefires announced by Trump",
+          "url": "https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-rdf"
         },
         {
-          "source": "Euronews",
-          "sourceId": "euronews",
-          "lean": "center",
-          "title": "Putin gives no timeline to end war on Ukraine in marathon end-of-year news conference",
-          "url": "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference"
+          "source": "Fox News",
+          "sourceId": "foxnews",
+          "lean": "right",
+          "title": "Zelenskyy invites Trump to war-torn Ukraine during phone call: 'See and hear for himself'",
+          "url": "https://www.foxnews.com/world/zelenskyy-invites-trump-war-torn-ukraine-phone-call-see-hear-himself"
         },
         {
           "source": "France 24",
           "sourceId": "france24",
           "lean": "center",
-          "title": "War in Ukraine: Russian 'insane, savage' strikes on Zaporizhzhia buses kill at least 25",
-          "url": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25"
+          "title": "Putin agrees to holiday ceasefire",
+          "url": "https://www.france24.com/en/putin-agrees-to-holiday-ceasefire"
         },
         {
           "source": "NBC News",
@@ -353,299 +452,298 @@
           "url": "https://www.nbcnews.com/world/russia/trump-putin-holiday-ceasefires-ukraine-prisoner-exchange-rcna614095"
         },
         {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange",
-          "url": "https://www.pbs.org/newshour/world/putin-says-trump-informed-him-of-the-decision-to-free-russian-journalist-arrested-in-the-u-s-earlier-this-month"
-        },
-        {
-          "source": "South China Morning Post",
-          "sourceId": "scmp",
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
           "lean": "center",
-          "title": "Trump says Putin agrees to 2 holiday ceasefires with Ukraine",
-          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Ukraine-Russia war latest: Trump says Putin agrees to holiday ceasefire after Moscow kills 25 in strikes on Kyiv",
-          "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-uk-military-news-b3100840.html"
+          "title": "Russia’s Putin agrees to a holiday ceasefire in Ukraine",
+          "url": "https://www.japantimes.co.jp/news/2026/12/12/world/russia-putin-holiday-ceasefire-ukraine/"
         },
         {
           "source": "The New York Times",
           "sourceId": "nytimes",
           "lean": "center-left",
-          "title": "Putin Says Trump Freed Russian State News Journalist Held by ICE",
+          "title": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
           "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html"
         },
         {
           "source": "The Straits Times",
           "sourceId": "straitstimes",
           "lean": "center",
-          "title": "Russia's Putin agrees to a holiday ceasefire in Ukraine",
-          "url": "https://www.straitstimes.com/world/europe/trump-says-russias-putin-has-agreed-to-a-holiday-ceasefire"
+          "title": "Trump urges Zelenskiy to go to Moscow for peace talks, FT reports",
+          "url": "https://www.straitstimes.com/world/europe/trump-urges-zelenskiy-to-go-to-moscow-for-peace-talks-ft-reports"
         },
         {
           "source": "Times of India",
           "sourceId": "toi",
           "lean": "center",
-          "title": "Trump, Putin speak: Russia agrees to Ukraine holiday truce; exchange 3,404 prisoners",
-          "url": "https://timesofindia.indiatimes.com/world/us/trump-putin-speak-russia-agrees-to-ukraine-holiday-truce-3404-prisoners-to-be-exchanged/articleshow/136664168.cms"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "id": "2026-12-11-5pme4",
-      "topic": "tech",
-      "topicLabel": "Technology & physical science",
-      "topicShort": "TECH",
-      "title": "Nvidia CEO Jensen Huang's apology does little to calm lawmakers' anger",
-      "summary": "Embattled Nvidia CEO Jensen Huang apologised Thursday for exercising “poor judgment about security,” but did little to ease the mounting anger and outrage on Capitol Hill from lawmakers investigating how his company’s most high-end chips made their way to…",
-      "url": "https://www.france24.com/en/video/20261211-nvidia-ceo-jensen-huang-s-apology-does-little-to-calm-lawmakers-anger",
-      "headlineSource": "France 24",
-      "summarySource": "France 24",
-      "publishedAt": "2026-12-11T16:20:37.000Z",
-      "sourceCount": 9,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 2,
-      "score": 20.1,
-      "scoreComponents": {
-        "breadth": 9.97,
-        "diversity": 6.4,
-        "wire": 1.6,
-        "freshness": 2.13,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "ABC News",
-          "sourceId": "abc",
-          "lean": "center-left",
-          "title": "'Counterintelligence catastrophe': Lawmakers criticize Huang after hearing",
-          "url": "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-returning-house-classified-hearing/story?id=138757435"
-        },
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o"
-        },
-        {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
-          "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
-        },
-        {
-          "source": "Fox Business",
-          "sourceId": "foxbusiness",
-          "lean": "right",
-          "title": "Nvidia CEO Jensen Huang apologizes for affair, says chips diverted to China in House Intel briefing",
-          "url": "https://www.foxbusiness.com/politics/nvidia-ceo-jensen-huang-apologizes-affair-says-chips-diverted-china-house-intel-briefing"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "Nvidia CEO Jensen Huang's apology does little to calm lawmakers' anger",
-          "url": "https://www.france24.com/en/video/20261211-nvidia-ceo-jensen-huang-s-apology-does-little-to-calm-lawmakers-anger"
-        },
-        {
-          "source": "Guardian Tech",
-          "sourceId": "guardian_tech",
-          "lean": "left",
-          "title": "Jensen Huang expresses regret in testimony before House intelligence committee",
-          "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
-        },
-        {
-          "source": "National Review",
-          "sourceId": "nationalreview",
-          "lean": "right",
-          "title": "Beyond Occam’s Razor: Why the Trump Administration Is Backing Jensen Huang",
-          "url": "https://www.nationalreview.com/article/beyond-occam-s-razor-why-the-trump-administration-is-backing-jensen-huang"
-        },
-        {
-          "source": "NYT Technology",
-          "sourceId": "nyt_tech",
-          "lean": "center-left",
-          "title": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
-          "url": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Trump team policy on Nvidia CEO Jensen Huang: ‘Don’t ask, don’t tell’",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/jensen-huang-trump-white-house-press-conference-b3101280.html"
+          "title": "Trump raises voice at Zelenskyy in tense call, tells him to negotiate with Putin",
+          "url": "https://timesofindia.indiatimes.com/world/us/donald-trump-raises-voice-at-zelenskyy-in-tense-call-tells-him-to-negotiate-directly-with-putin-report/articleshow/136686981.cms"
         }
       ]
     },
     {
       "rank": 5,
-      "id": "2026-12-11-1520ft6",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Saudi crown prince pulls out of Trump's Miami G20 summit as Houthi terror attacks rock kingdom",
-      "summary": "At the G20 summit in Miami next week, China will have a prominent stage to highlight its vision of the future of the global economic order.",
-      "url": "https://www.foxnews.com/world/saudi-crown-prince-pulls-out-trump-miami-g20-summit-houthi-terror-attacks-rock-kingdom",
-      "headlineSource": "Fox News",
-      "summarySource": "Deutsche Welle",
-      "publishedAt": "2026-12-11T16:47:25.000Z",
-      "sourceCount": 5,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 3,
-      "score": 18.73,
+      "id": "2026-12-12-1m9t2vi",
+      "topic": "business",
+      "topicLabel": "Business",
+      "topicShort": "BUSINESS",
+      "title": "How Canada's Carney and India's Modi are mending ruptured ties",
+      "summary": "Indo-Canadians in Surrey renew debate over the security and the safety of people who criticise the Indian government.",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo",
+      "headlineSource": "BBC News",
+      "summarySource": "Al Jazeera",
+      "publishedAt": "2026-12-12T14:06:00.000Z",
+      "sourceCount": 6,
+      "leanCount": 3,
+      "leanSpread": 0.5,
+      "wireCount": 4,
+      "score": 17.57,
       "scoreComponents": {
-        "breadth": 7.75,
-        "diversity": 6.4,
-        "wire": 2.4,
-        "freshness": 2.17,
+        "breadth": 8.42,
+        "diversity": 3.9,
+        "wire": 3.2,
+        "freshness": 2.05,
         "softPenalty": 0
       },
       "coverage": [
         {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "‘Sense of betrayal’ for some Sikhs as Canada seeks to improve India ties",
+          "url": "https://www.aljazeera.com/economy/2026/12/12/sense-of-betrayal-for-some-sikhs-as-canada-seeks-to-improve-india-ties?traffic_source=rss"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "How Canada's Carney and India's Modi are mending ruptured ties",
+          "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo"
+        },
+        {
           "source": "Deutsche Welle",
           "sourceId": "dw",
           "lean": "center",
-          "title": "What does China want to achieve at Trump's G20 summit?",
-          "url": "https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191?maca=en-rss-en-all-1573-rdf"
+          "title": "India, Canada seek to rebuild ties after 2023 killing, diplomatic spat",
+          "url": "https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203?maca=en-rss-en-all-1573-rdf"
         },
         {
-          "source": "Fox News",
-          "sourceId": "foxnews",
-          "lean": "right",
-          "title": "Saudi crown prince pulls out of Trump's Miami G20 summit as Houthi terror attacks rock kingdom",
-          "url": "https://www.foxnews.com/world/saudi-crown-prince-pulls-out-trump-miami-g20-summit-houthi-terror-attacks-rock-kingdom"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "Trump mixes his properties with the presidency for the G20, and some decry 'bad optics'",
-          "url": "https://www.pbs.org/newshour/politics/trump-mixes-his-properties-with-the-presidency-for-the-g20-and-some-decry-bad-optics"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
+          "source": "Guardian Business",
+          "sourceId": "guardian_biz",
           "lean": "left",
-          "title": "Burnham expected to be drawn into battle over new UN secretary general",
-          "url": "https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae"
+          "title": "Narendra Modi praises ‘new momentum’ in India-Canada ties during stadium speech to thousands",
+          "url": "https://www.theguardian.com/world/2026/dec/12/narendra-modi-praises-new-momentum-in-india-canada-ties-during-stadium-speech-to-thousands"
         },
         {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
           "lean": "center",
-          "title": "Brazil leading opposition to US energy, trade proposals at G20",
-          "url": "https://www.straitstimes.com/world/brazil-leading-opposition-to-us-energy-trade-proposals-at-g20"
+          "title": "India’s Modi eyes major trade deals in global trip as U.S. talks drag on",
+          "url": "https://www.japantimes.co.jp/business/2026/12/12/economy/modi-global-trip-trade-deals/"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Narenda Modi, India’s Prime Minister, Visits Canada and the U.S.: What to Know",
+          "url": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html"
         }
       ]
     },
     {
       "rank": 6,
-      "id": "2026-12-11-1i0iyv0",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Trump invites new Israel PM Eisenkot to White House",
-      "summary": "President Donald Trump has invited new Israeli Prime Minister Gadi Eisenkot to meet him at the White House, as both leaders quickly signaled interest in improving a historically close relationship that had deteriorated under Benjamin Netanyahu.",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3377806/trump-invites-new-israel-pm-eisenkot-white-house",
-      "headlineSource": "South China Morning Post",
-      "summarySource": "PBS NewsHour",
-      "publishedAt": "2026-12-11T19:05:55.000Z",
-      "sourceCount": 6,
+      "id": "2026-12-12-1scuw0j",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "summary": "The personal data ⁠of more than 575,000 passengers was stolen in cyberattacks reported on Friday at three budget airlines operating in Europe – Ryanair, Wizz Air and Jet2 – according to the companies and a media report, with the breach focused on ‌a…",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
+      "headlineSource": "BBC News",
+      "summarySource": "South China Morning Post",
+      "publishedAt": "2026-12-12T18:01:37.000Z",
+      "sourceCount": 5,
       "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 2,
-      "score": 16.29,
+      "leanSpread": 1,
+      "wireCount": 3,
+      "score": 17.54,
       "scoreComponents": {
-        "breadth": 8.42,
-        "diversity": 3.9,
-        "wire": 1.6,
-        "freshness": 2.37,
+        "breadth": 7.75,
+        "diversity": 5,
+        "wire": 2.4,
+        "freshness": 2.38,
         "softPenalty": 0
       },
       "coverage": [
         {
-          "source": "Business Insider",
-          "sourceId": "businessinsider",
-          "lean": "center-left",
-          "title": "Donald Trump called Melania Trump 'a very difficult woman' at a White House event. In her docuseries, she explained why.",
-          "url": "https://www.businessinsider.com/donald-trump-melania-trump-difficult-woman-white-house-event-2026-12"
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o"
         },
         {
-          "source": "NBC News",
-          "sourceId": "nbc",
-          "lean": "center-left",
-          "title": "Israeli parliament to vote on new coalition government led by Eisenkot",
-          "url": "https://www.nbcnews.com/now/video/israeli-parliament-to-vote-on-new-coalition-government-led-by-eisenkot-275015749958"
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Ryanair data breach exposes personal details of 500,000 passengers",
+          "url": "https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf"
         },
         {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "Trump invites Israel's Eisenkot to the White House as both sides seek to mend ties",
-          "url": "https://www.pbs.org/newshour/world/eisenkot-vows-to-change-the-course-of-israel-as-world-leaders-congratulate-the-new-prime-minister"
+          "source": "Fox Business",
+          "sourceId": "foxbusiness",
+          "lean": "right",
+          "title": "Half a million passengers' data potentially breached in cyberattack on budget airliners",
+          "url": "https://www.foxbusiness.com/technology/half-million-passengers-data-potentially-breached-cyberattack-budget-airliners"
+        },
+        {
+          "source": "Guardian Tech",
+          "sourceId": "guardian_tech",
+          "lean": "left",
+          "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
+          "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks"
         },
         {
           "source": "South China Morning Post",
           "sourceId": "scmp",
           "lean": "center",
-          "title": "Trump invites new Israel PM Eisenkot to White House",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3377806/trump-invites-new-israel-pm-eisenkot-white-house"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "World leaders welcome Eisenkot’s election – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Trump calls new Israeli PM Eisenkot and invites him to White House: ‘Really nice guy’",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-eisenkot-israel-prime-minister-iran-gaza-b3101278.html"
+          "title": "Data breaches hit European budget airlines including Ryanair, Jet2",
+          "url": "https://www.scmp.com/news/world/europe/article/3377840/data-breach-hits-european-airlines-including-ryanair-wizz-air"
         }
       ]
     },
     {
       "rank": 7,
-      "id": "2026-12-11-56otup",
+      "id": "2026-12-12-1eaushb",
+      "topic": "business",
+      "topicLabel": "Business",
+      "topicShort": "BUSINESS",
+      "title": "Why Europe faces a high-stakes G20 test as Donald Trump hosts leaders in Miami",
+      "summary": "As the Ukraine war appears set to grind on for another winter and instability roils the Middle East, Washington is narrowing the themes of next week’s Group of 20 summit to a business-first focus on deregulation, energy supply chains and emerging…",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377791/why-europe-faces-high-stakes-g20-test-donald-trump-hosts-leaders-miami",
+      "headlineSource": "South China Morning Post",
+      "summarySource": "South China Morning Post",
+      "publishedAt": "2026-12-12T18:18:34.000Z",
+      "sourceCount": 4,
+      "leanCount": 3,
+      "leanSpread": 1,
+      "wireCount": 2,
+      "score": 15.97,
+      "scoreComponents": {
+        "breadth": 6.97,
+        "diversity": 5,
+        "wire": 1.6,
+        "freshness": 2.41,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
+          "lean": "center",
+          "title": "Why Europe faces a high-stakes G20 test as Donald Trump hosts leaders in Miami",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3377791/why-europe-faces-high-stakes-g20-test-donald-trump-hosts-leaders-miami"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
+          "url": "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai"
+        },
+        {
+          "source": "Times of India",
+          "sourceId": "toi",
+          "lean": "center",
+          "title": "Miami G20 visit: Trump confirms bilateral with PM Modi, says India-US trade deal ‘going fine’",
+          "url": "https://timesofindia.indiatimes.com/india/miami-g20-visit-trump-confirms-bilateral-meeting-with-pm-modi-says-india-us-trade-deal-going-fine/articleshow/136687596.cms"
+        },
+        {
+          "source": "Washington Examiner",
+          "sourceId": "examiner",
+          "lean": "right",
+          "title": "Trump to host world leaders at G20, but whether significant deals with China will be announced is unclear",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4831220/trump-g20-trade-deal-china/"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "2026-12-12-kgzl3q",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "Welcome to the $1 club, Jensen Huang",
+      "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+      "url": "https://www.businessinsider.com/nvidia-ceo-jensen-huang-salary-compensation-dollar-club-jobs-zuck-2026-12",
+      "headlineSource": "Business Insider",
+      "summarySource": "BBC Technology",
+      "publishedAt": "2026-12-12T12:00:35.000Z",
+      "sourceCount": 4,
+      "leanCount": 3,
+      "leanSpread": 0.5,
+      "wireCount": 1,
+      "score": 13.55,
+      "scoreComponents": {
+        "breadth": 6.97,
+        "diversity": 3.9,
+        "wire": 0.8,
+        "freshness": 1.89,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC Technology",
+          "sourceId": "bbc_tech",
+          "lean": "center",
+          "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+          "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo"
+        },
+        {
+          "source": "Business Insider",
+          "sourceId": "businessinsider",
+          "lean": "center-left",
+          "title": "Welcome to the $1 club, Jensen Huang",
+          "url": "https://www.businessinsider.com/nvidia-ceo-jensen-huang-salary-compensation-dollar-club-jobs-zuck-2026-12"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+          "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html"
+        },
+        {
+          "source": "Guardian Tech",
+          "sourceId": "guardian_tech",
+          "lean": "left",
+          "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
+          "url": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "2026-12-12-ek1jff",
       "topic": "health",
       "topicLabel": "Health, life science & climate",
       "topicShort": "HEALTH",
-      "title": "CDC raises measles death toll to 17, ending dispute with states",
-      "summary": "The agency changed its total after a group of disease experts established a national definition for what counts as a death from the disease.",
-      "url": "https://www.washingtonexaminer.com/policy/healthcare/4831622/cdc-raises-measles-death-toll-to-17-ending-dispute-with-states/",
-      "headlineSource": "Washington Examiner",
-      "summarySource": "NYT Health",
-      "publishedAt": "2026-12-11T20:12:21.000Z",
-      "sourceCount": 4,
-      "leanCount": 3,
-      "leanSpread": 0.75,
+      "title": "CDC measles death tally now matches what’s been reported by states",
+      "summary": "The change follows a new definition of what counts as a measles death",
+      "url": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/",
+      "headlineSource": "STAT News",
+      "summarySource": "The Independent",
+      "publishedAt": "2026-12-12T18:21:29.000Z",
+      "sourceCount": 5,
+      "leanCount": 2,
+      "leanSpread": 0.25,
       "wireCount": 0,
-      "score": 13.89,
+      "score": 12.12,
       "scoreComponents": {
-        "breadth": 6.97,
-        "diversity": 4.45,
+        "breadth": 7.75,
+        "diversity": 1.95,
         "wire": 0,
-        "freshness": 2.48,
+        "freshness": 2.41,
         "softPenalty": 0
       },
       "coverage": [
@@ -671,162 +769,66 @@
           "url": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/"
         },
         {
-          "source": "Washington Examiner",
-          "sourceId": "examiner",
-          "lean": "right",
-          "title": "CDC raises measles death toll to 17, ending dispute with states",
-          "url": "https://www.washingtonexaminer.com/policy/healthcare/4831622/cdc-raises-measles-death-toll-to-17-ending-dispute-with-states/"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "id": "2026-12-11-1ehyfgr",
-      "topic": "business",
-      "topicLabel": "Business",
-      "topicShort": "BUSINESS",
-      "title": "Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts",
-      "summary": "Anthropic co-founder Tom Brown and his wife will gift some of their personal shares of the AI firm to nearly 20 million Trump Accounts, the executive announced Friday. Brown in an online post said he and his wife believe \"Americans should benefit from this…",
-      "url": "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html",
-      "headlineSource": "CNBC",
-      "summarySource": "The Hill",
-      "publishedAt": "2026-12-11T19:55:55.000Z",
-      "sourceCount": 4,
-      "leanCount": 2,
-      "leanSpread": 0.25,
-      "wireCount": 1,
-      "score": 12.17,
-      "scoreComponents": {
-        "breadth": 6.97,
-        "diversity": 1.95,
-        "wire": 0.8,
-        "freshness": 2.45,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "Business Insider",
-          "sourceId": "businessinsider",
-          "lean": "center-left",
-          "title": "Anthropic cofounder pledges a share for nearly 20 million children via Trump accounts",
-          "url": "https://www.businessinsider.com/anthropic-trump-accounts-tom-brown-donation-ai-2026-12"
-        },
-        {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts",
-          "url": "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html"
-        },
-        {
-          "source": "Nature",
-          "sourceId": "nature",
-          "lean": "center",
-          "title": "‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming",
-          "url": "https://www.nature.com/articles/d41586-026-04061-4"
-        },
-        {
           "source": "The Hill",
           "sourceId": "thehill",
           "lean": "center",
-          "title": "Anthropic co-founder Tom Brown donates shares to nearly 20 million Trump Accounts",
-          "url": "https://thehill.com/policy/technology/6275409-anthropic-cofounder-gifts-trump-accounts/"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "id": "2026-12-11-1h7t3ip",
-      "topic": "tech",
-      "topicLabel": "Technology & physical science",
-      "topicShort": "TECH",
-      "title": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
-      "summary": "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor. New York City Mayor Zohran Mamdani had more than 90% odds.",
-      "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic",
-      "headlineSource": "Guardian Tech",
-      "summarySource": "CNBC",
-      "publishedAt": "2026-12-11T15:42:03.000Z",
-      "sourceCount": 3,
-      "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 0,
-      "score": 11.98,
-      "scoreComponents": {
-        "breadth": 6,
-        "diversity": 3.9,
-        "wire": 0,
-        "freshness": 2.08,
-        "softPenalty": 0
-      },
-      "coverage": [
+          "title": "Shapiro jabs at CDC, Kennedy on acknowledgement of measles deaths",
+          "url": "https://thehill.com/policy/healthcare/6276790-shapiro-criticizes-kennedy-cdc-measles/"
+        },
         {
-          "source": "Business Insider",
-          "sourceId": "businessinsider",
+          "source": "The Independent",
+          "sourceId": "independent",
           "lean": "center-left",
-          "title": "Dario Amodei took a swipe at the 'thin skin' of tech CEOs who take offense to how they're portrayed by the media",
-          "url": "https://www.businessinsider.com/dario-amodei-slams-thin-skin-of-tech-execs-who-attack-the-media-2026-12"
-        },
-        {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
-          "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html"
-        },
-        {
-          "source": "Guardian Tech",
-          "sourceId": "guardian_tech",
-          "lean": "left",
-          "title": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
-          "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic"
+          "title": "CDC updates measles death tally after months of tension with states",
+          "url": "https://www.independent.co.uk/news/world/americas/measles-deaths-2026-cdc-update-vaccine-symptoms-b3101436.html"
         }
       ]
     },
     {
       "rank": 10,
-      "id": "2026-12-11-1d6ews0",
-      "topic": "business",
-      "topicLabel": "Business",
-      "topicShort": "BUSINESS",
-      "title": "US House passes a 5-year farm bill with rare buy-in from both parties",
-      "summary": "The bill has to be passed in the Senate for it to become law and the Senate adjourns end of next week.",
-      "url": "https://www.aljazeera.com/economy/2026/12/11/us-house-passes-a-5-year-farm-bill-with-rare-buy-in-from-both-parties?traffic_source=rss",
-      "headlineSource": "Al Jazeera",
-      "summarySource": "Al Jazeera",
-      "publishedAt": "2026-12-11T19:58:58.000Z",
+      "id": "2026-12-12-1j3slx0",
+      "topic": "health",
+      "topicLabel": "Health, life science & climate",
+      "topicShort": "HEALTH",
+      "title": "Urgent warning not to pet stray cats as outbreak of flea-borne typhus disease in Los Angeles sickens 11",
+      "summary": "Health officials in Los Angeles are warning residents to keep their hands off stray cats after a disturbing disease outbreak.",
+      "url": "https://www.dailymail.com/health/article-16363679/stray-cats-typhus-fever-los-angeles.html",
+      "headlineSource": "Daily Mail Health",
+      "summarySource": "New York Post",
+      "publishedAt": "2026-12-12T16:30:00.000Z",
       "sourceCount": 3,
       "leanCount": 2,
-      "leanSpread": 0.25,
-      "wireCount": 1,
-      "score": 11.2,
+      "leanSpread": 0.75,
+      "wireCount": 0,
+      "score": 11.3,
       "scoreComponents": {
         "breadth": 6,
-        "diversity": 1.95,
-        "wire": 0.8,
-        "freshness": 2.45,
+        "diversity": 3.05,
+        "wire": 0,
+        "freshness": 2.25,
         "softPenalty": 0
       },
       "coverage": [
         {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
+          "source": "Daily Mail Health",
+          "sourceId": "dailymail_hea",
+          "lean": "right",
+          "title": "Urgent warning not to pet stray cats as outbreak of flea-borne typhus disease in Los Angeles sickens 11",
+          "url": "https://www.dailymail.com/health/article-16363679/stray-cats-typhus-fever-los-angeles.html"
+        },
+        {
+          "source": "New York Post",
+          "sourceId": "nypost",
+          "lean": "right",
+          "title": "LA’s stray cat problem is fueling a disturbing disease outbreak — and spreading to humans",
+          "url": "https://nypost.com/2026/12/12/us-news/la-health-officials-warn-against-stray-cats-amid-typhus-outbreak/"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
           "lean": "center-left",
-          "title": "US House passes a 5-year farm bill with rare buy-in from both parties",
-          "url": "https://www.aljazeera.com/economy/2026/12/11/us-house-passes-a-5-year-farm-bill-with-rare-buy-in-from-both-parties?traffic_source=rss"
-        },
-        {
-          "source": "Bloomberg",
-          "sourceId": "bloomberg",
-          "lean": "center",
-          "title": "House Passes Long-Delayed Farm Bill, Keeping E15 Hopes Alive",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-11/house-passes-long-delayed-farm-bill-keeping-e15-hopes-alive"
-        },
-        {
-          "source": "The Hill",
-          "sourceId": "thehill",
-          "lean": "center",
-          "title": "Who are the 43 House Republicans who voted against the farm bill?",
-          "url": "https://thehill.com/homenews/house/6275569-gop-farm-bill-house/"
+          "title": "Typhus outbreaks in Los Angeles send 10 people to the hospital",
+          "url": "https://www.independent.co.uk/news/health/flea-typhus-outbreak-los-angeles-10-hospitalized-b3101394.html"
         }
       ]
     }
