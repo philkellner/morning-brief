@@ -13,14 +13,20 @@ on:
     # midnight builds and the rest exit at the gate in a few seconds. Under both
     # CDT and CST at least one attempt precedes the 06:00 delivery slot unless
     # GitHub drops seven in a row.
-    - cron: '0 4 * * *'
-    - cron: '0 5 * * *'
-    - cron: '0 6 * * *'
-    - cron: '0 7 * * *'
-    - cron: '0 8 * * *'
-    - cron: '0 9 * * *'
-    - cron: '0 10 * * *'
-    - cron: '0 11 * * *'
+    - cron: '17 4 * * *'
+    - cron: '17 5 * * *'
+    - cron: '17 6 * * *'
+    - cron: '17 7 * * *'
+    - cron: '17 8 * * *'
+    - cron: '17 9 * * *'
+    - cron: '17 10 * * *'
+    - cron: '17 11 * * *'
+  # Primary trigger: an outside scheduler posts this event at 05:00 Chicago.
+  # It goes through the same gate as `schedule`, so a duplicate does nothing.
+  # The crons above stay as a backup, moved off the top of the hour, which
+  # GitHub names as its busiest time for scheduled runs.
+  repository_dispatch:
+    types: [build-digest]
   workflow_dispatch:
     inputs:
       limit:
@@ -39,7 +45,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       # GitHub cron is UTC-only and has no notion of daylight saving, so the
       # workflow fires at both candidate hours. Deciding by clock hour turned out
@@ -69,7 +75,7 @@ jobs:
             echo "run=true" >> "$GITHUB_OUTPUT"
           fi
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         if: steps.gate.outputs.run == 'true'
         with:
           node-version: '20'
