@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "edition": "2026-12-13",
-  "generatedAt": "2026-12-13T18:50:16.651Z",
+  "edition": "2026-12-14",
+  "generatedAt": "2026-12-14T20:24:56.887Z",
   "timezone": "America/Chicago",
   "storyCount": 10,
   "method": {
@@ -18,246 +18,225 @@
   "stories": [
     {
       "rank": 1,
-      "id": "2026-12-13-4o81n7",
+      "id": "2026-12-14-k4ycnt",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Trump’s G20 to feature Putin on Zoom, dinner with Xi",
-      "summary": "World leaders, including French President Emmanuel Macron, arrive in Miami on Sunday for a G20 summit hosted by US President Donald Trump. The agenda will be dominated by the fallout of the Ukraine and Iran wars, but notably Ukraine's Volodymyr Zelensky has…",
-      "url": "https://www.straitstimes.com/world/united-states/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi",
-      "headlineSource": "The Straits Times",
-      "summarySource": "France 24",
-      "publishedAt": "2026-12-13T17:42:59.000Z",
-      "sourceCount": 13,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 7,
-      "score": 23.42,
-      "scoreComponents": {
-        "breadth": 11.42,
-        "diversity": 6.4,
-        "wire": 3.2,
-        "freshness": 2.39,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "ABC News",
-          "sourceId": "abc",
-          "lean": "center-left",
-          "title": "Trump and Xi prepare to meet again as Nvidia fallout leaves a rockier path for US-China relations",
-          "url": "https://abcnews.com/US/wireStory/trump-xi-prepare-meet-nvidia-fallout-leaves-rockier-138882370"
-        },
-        {
-          "source": "Bloomberg",
-          "sourceId": "bloomberg",
-          "lean": "center",
-          "title": "Vance’s Globalism Remarks Set Tone for G20 Summit",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-13/vance-s-globalism-remarks-set-tone-for-g20-summit-video"
-        },
-        {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "Vance calls on all Fortune 100 CEOs to support Trump Accounts",
-          "url": "https://www.cnbc.com/2026/12/13/jd-vance-employer-trump-accounts.html"
-        },
-        {
-          "source": "Euronews",
-          "sourceId": "euronews",
-          "lean": "center",
-          "title": "US gears up to host G20 leaders' summit in Miami as global conflicts loom large",
-          "url": "https://www.euronews.com/2026/12/13/us-gears-up-to-host-g20-leaders-summit-in-miami-as-global-conflicts-loom-large"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "Trump’s G20 to feature Putin on ‘Zoom’, dinner with Xi – and no Zelensky",
-          "url": "https://www.france24.com/en/americas/20261213-trump-s-g20-to-feature-putin-on-zoom-dinner-with-xi-%E2%80%93-and-no-zelensky"
-        },
-        {
-          "source": "Guardian Tech",
-          "sourceId": "guardian_tech",
-          "lean": "left",
-          "title": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
-          "url": "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai"
-        },
-        {
-          "source": "NPR",
-          "sourceId": "npr",
-          "lean": "center-left",
-          "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
-          "url": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "Judge blocks Trump's golf course redo in latest setback for the president's D.C. revamp",
-          "url": "https://www.pbs.org/newshour/politics/judge-blocks-trumps-golf-course-redo-in-latest-setback-for-the-presidents-d-c-revamp"
-        },
-        {
-          "source": "South China Morning Post",
-          "sourceId": "scmp",
-          "lean": "center",
-          "title": "US court nixes Trump’s plan to turn Washington park into elite golf course",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377875/us-court-nixes-trumps-plan-turn-washington-park-elite-golf-course"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Trump hit with major legal setback over controversial plan to redo DC golf course",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-golf-course-east-potomac-b3101785.html"
-        },
-        {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "Trump says Putin will ‘Zoom’ into G20, sidelining Zelenskyy",
-          "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-putin-zoom-g20-zelenskyy/"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "Trump’s G20 to feature Putin on Zoom, dinner with Xi",
-          "url": "https://www.straitstimes.com/world/united-states/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi"
-        },
-        {
-          "source": "Washington Examiner",
-          "sourceId": "examiner",
-          "lean": "right",
-          "title": "Federal judge halts Trump’s planned renovation of DC golf course",
-          "url": "https://www.washingtonexaminer.com/news/justice/4832821/federal-judge-halts-trump-renovation-dc-golf-course/"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "id": "2026-12-13-hwouig",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Israel’s New Government Faces Netanyahu Protests",
-      "summary": "Police in Israel arrested people blocking Tel Aviv's main highway during protest against Gadi Eisenkot's new government, while pro-government rally expressed relief at Benjamin Netanyahu's departure.",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-13/israel-s-new-government-faces-netanyahu-protests-video",
-      "headlineSource": "Bloomberg",
+      "title": "China earthquake kills at least 62 as hundreds of rescuers search rubble in freezing conditions",
+      "summary": "State media are reporting that a strong earthquake has struck a rural area of northwestern China, killing at least 62 people and injuring more than 120.",
+      "url": "https://www.euronews.com/2026/12/14/china-earthquake-kills-at-least-62-as-hundreds-of-rescuers-search-rubble-in-freezing-condi",
+      "headlineSource": "Euronews",
       "summarySource": "NPR",
-      "publishedAt": "2026-12-13T15:54:54.000Z",
+      "publishedAt": "2026-12-14T16:15:30.000Z",
       "sourceCount": 11,
       "leanCount": 4,
       "leanSpread": 1,
-      "wireCount": 5,
-      "score": 22.59,
+      "wireCount": 7,
+      "score": 22.49,
       "scoreComponents": {
         "breadth": 10.75,
         "diversity": 6.4,
         "wire": 3.2,
-        "freshness": 2.23,
+        "freshness": 2.13,
         "softPenalty": 0
       },
       "coverage": [
         {
-          "source": "Bloomberg",
-          "sourceId": "bloomberg",
+          "source": "BBC News",
+          "sourceId": "bbc",
           "lean": "center",
-          "title": "Israel’s New Government Faces Netanyahu Protests",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-13/israel-s-new-government-faces-netanyahu-protests-video"
+          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "At least 62 killed in strong earthquake in China",
+          "url": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Deadly earthquake jolts northwest China",
+          "url": "https://www.dw.com/en/deadly-earthquake-jolts-northwest-china/a-80214901?maca=en-rss-en-all-1573-rdf"
         },
         {
           "source": "Euronews",
           "sourceId": "euronews",
           "lean": "center",
-          "title": "Rallies for and against Israel's new government sweep Tel Aviv",
-          "url": "https://www.euronews.com/2026/12/13/rallies-for-and-against-israels-new-government-sweep-tel-aviv"
+          "title": "China earthquake kills at least 62 as hundreds of rescuers search rubble in freezing conditions",
+          "url": "https://www.euronews.com/2026/12/14/china-earthquake-kills-at-least-62-as-hundreds-of-rescuers-search-rubble-in-freezing-condi"
         },
         {
           "source": "Fox News",
           "sourceId": "foxnews",
           "lean": "right",
-          "title": "Netanyahu vows political comeback as supporters rally against Israel's new government: 'We will return'",
-          "url": "https://www.foxnews.com/world/netanyahu-vows-political-comeback-supporters-rally-against-israels-new-government-we-will-return"
+          "title": "Deadly earthquake rocks northwestern China, killing at least 61 as rescuers brave freezing temperatures",
+          "url": "https://www.foxnews.com/world/china-earthquake-kills-dozens-gansu-province-rescue-efforts"
         },
         {
           "source": "France 24",
           "sourceId": "france24",
           "lean": "center",
-          "title": "Israelis hold rival rallies for and against Eisenkot, Netanyahu supporters clash with police",
-          "url": "https://www.france24.com/en/israelis-hold-rival-rallies-for-and-against-eisenkot"
+          "title": "Earthquake in northwestern China kills scores",
+          "url": "https://www.france24.com/en/video/20261214-earthquake-in-northwestern-china-kills-scores"
         },
         {
           "source": "NPR",
           "sourceId": "npr",
           "lean": "center-left",
-          "title": "Protest against Israel's new government leads to arrests",
-          "url": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government"
+          "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
         },
         {
-          "source": "Sky News",
-          "sourceId": "skynews",
-          "lean": "center",
-          "title": "Netanyahu 'proud' of demonstrators after clashes in Tel Aviv, saying 'we've only just begun'",
-          "url": "https://news.sky.com/story/netanyahu-proud-of-demonstrators-after-violent-clashes-in-tel-aviv-13623301"
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Strong earthquake in northwest China kills at least 62 as rescuers search in freezing temperatures",
+          "url": "https://www.pbs.org/newshour/world/strong-earthquake-in-northwest-china-kills-at-least-62-as-rescuers-search-in-freezing-temperatures"
         },
         {
           "source": "The Guardian",
           "sourceId": "guardian",
           "lean": "left",
-          "title": "Benjamin Netanyahu endorses violent, racist Israeli anti-government protest",
-          "url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest"
+          "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+          "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
         },
         {
           "source": "The Japan Times",
           "sourceId": "japantimes",
           "lean": "center",
-          "title": "Thousands join Tel Aviv rallies for and against new Israeli government",
-          "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/tel-aviv-rallies-israeli-government/"
+          "title": "China’s deadliest earthquake of 2026 kills dozens in Gansu province",
+          "url": "https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/earthquake-in-northwest-china/"
         },
         {
           "source": "The New York Times",
           "sourceId": "nytimes",
           "lean": "center-left",
-          "title": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
-          "url": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html"
+          "title": "Earthquake in Northwest China Kills at Least 62",
+          "url": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "2026-12-14-1jjnqpa",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Israel's new government approves official inquiry into security failures around the Oct. 7 attacks",
+      "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+      "url": "https://www.pbs.org/newshour/world/israels-new-government-approves-official-inquiry-into-security-failures-around-the-oct-7-attacks",
+      "headlineSource": "PBS NewsHour",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-14T19:07:40.000Z",
+      "sourceCount": 10,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 5,
+      "score": 22.36,
+      "scoreComponents": {
+        "breadth": 10.38,
+        "diversity": 6.4,
+        "wire": 3.2,
+        "freshness": 2.38,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Israel’s new prime minister announces October 7 investigation",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss"
         },
         {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
+          "source": "BBC News",
+          "sourceId": "bbc",
           "lean": "center",
-          "title": "Netanyahu says ‘We’ve only just begun’ after protest ends in violence",
-          "url": "https://www.straitstimes.com/world/middle-east/netanyahu-says-weve-only-just-begun-after-protest-ends-in-violence"
+          "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o"
         },
         {
-          "source": "Washington Examiner",
-          "sourceId": "examiner",
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "Israel's new government approves official inquiry to Oct. 7 attack",
+          "url": "https://www.cbsnews.com/news/eisenkot-prime-minister-israel-inquiry-october-7-attack/"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Israel's government backs state inquiry into 7 October 2023 security failures",
+          "url": "https://www.euronews.com/2026/12/14/israels-government-backs-state-inquiry-into-october-7-security-failures"
+        },
+        {
+          "source": "Fox News",
+          "sourceId": "foxnews",
           "lean": "right",
-          "title": "Netanyahu vows ‘struggle’ against new Israeli government after violent protests",
-          "url": "https://www.washingtonexaminer.com/news/world/4832891/netanyahu-eisenkot-israel-government-violent-protests/"
+          "title": "Eisenkot's cabinet approves Oct 7 investigation over 3 years after terrorist attack",
+          "url": "https://www.foxnews.com/world/eisenkots-cabinet-approves-oct-7-investigation-3-years-after-terrorist-attack"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Israel's new government approves official inquiry into security failures around the Oct. 7 attacks",
+          "url": "https://www.pbs.org/newshour/world/israels-new-government-approves-official-inquiry-into-security-failures-around-the-oct-7-attacks"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Israel’s new government approves inquiry into 7 October 2023 attacks",
+          "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "From Netanyahu’s corruption case to October 7 inquiry – what now for the ousted PM refusing to go quietly",
+          "url": "https://www.independent.co.uk/news/world/middle-east/netanyahu-israel-elections-eisenkot-corruption-trial-b3102304.html"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
+          "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html"
         }
       ]
     },
     {
       "rank": 3,
-      "id": "2026-12-13-1ou4eq6",
+      "id": "2026-12-14-1pvreua",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Serbia begins three days of mourning after factory explosion kills 13 and injures over 1,700 people",
-      "summary": "As Serbia begins three days of mourning for victims, criminal prosecutors are looking for causes of Saturday's disaster. Possible sabotage cannot be ruled out, according to the country's caretaker defense minister.",
-      "url": "https://www.independent.co.uk/news/world/europe/serbia-explosions-belgrade-factory-blast-mourning-toll-b3101766.html",
-      "headlineSource": "The Independent",
-      "summarySource": "Deutsche Welle",
-      "publishedAt": "2026-12-13T18:38:07.000Z",
-      "sourceCount": 14,
+      "title": "Trump's Florida G20 summit begins Monday with some notable absences",
+      "summary": "China's Xi Jinping and other world leaders began arriving in Florida Sunday for the G20 summit hosted by Donald Trump, with simmering trade tensions and the intractable Ukraine conflict likely to top the agenda. Weakened at home by the Democratic rout of his…",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit",
+      "headlineSource": "NPR",
+      "summarySource": "France 24",
+      "publishedAt": "2026-12-14T20:11:25.000Z",
+      "sourceCount": 11,
       "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 8,
-      "score": 21.3,
+      "leanSpread": 0.75,
+      "wireCount": 6,
+      "score": 20.88,
       "scoreComponents": {
-        "breadth": 11.72,
-        "diversity": 3.9,
+        "breadth": 10.75,
+        "diversity": 4.45,
         "wire": 3.2,
         "freshness": 2.48,
         "softPenalty": 0
@@ -267,21 +246,333 @@
           "source": "Al Jazeera",
           "sourceId": "aljazeera",
           "lean": "center-left",
-          "title": "Aid pours in for survivors of Serbia’s deadly factory blasts",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aid-pours-in-for-survivors-of-serbias-deadly-factory-blasts?traffic_source=rss"
+          "title": "LIVE: G20 summit kicks off in Florida with some leaders missing",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?traffic_source=rss"
         },
         {
-          "source": "BBC News",
-          "sourceId": "bbc",
+          "source": "Bloomberg",
+          "sourceId": "bloomberg",
           "lean": "center",
-          "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-          "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o"
+          "title": "G20 Summit Brings World Leaders to Trump's Florida Resort",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-14/g20-summit-brings-world-leaders-to-trump-s-resort-video"
         },
         {
           "source": "CBS News",
           "sourceId": "cbs",
           "lean": "center-left",
-          "title": "At least 14 dead, more than 1,700 injured in blasts at explosives factory",
+          "title": "Global leaders gather in Florida for Trump-hosted G20 summit",
+          "url": "https://www.cbsnews.com/video/global-leaders-gather-in-florida-for-trump-hosted-g20-summit/"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "World leaders arrive for Trump-hosted G20, Putin to join on Zoom",
+          "url": "https://www.france24.com/en/video/20261214-world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom"
+        },
+        {
+          "source": "New York Post",
+          "sourceId": "nypost",
+          "lean": "right",
+          "title": "Trump kicks off G20 giving spots of honor to China, Turkey — while sidelining Canada",
+          "url": "https://nypost.com/2026/12/14/us-news/trump-kicks-off-g20-giving-spots-of-honor-to-china-turkey-while-sidelining-canada/"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "Trump's Florida G20 summit begins Monday with some notable absences",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Mexico and U.S. fail to reach trade deal ahead of G20",
+          "url": "https://www.pbs.org/newshour/world/mexico-and-u-s-fail-to-reach-trade-deal-ahead-of-g20"
+        },
+        {
+          "source": "Politico",
+          "sourceId": "politico",
+          "lean": "center-left",
+          "title": "Trump takes the G20 stage",
+          "url": "https://www.politico.com/video/2026/12/14/trump-takes-the-g20-stage-2253957"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Watch G20 summit live: Putin to make video appearance as Trump welcomes world leaders",
+          "url": "https://www.independent.co.uk/news/world/g20-summit-watch-live-putin-trump-b3102264.html"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "China’s Xi calls for ‘unfettered trade’ as G20 summit opens under Trump in Florida",
+          "url": "https://www.straitstimes.com/world/united-states/chinas-xi-calls-for-unfettered-trade-as-g20-summit-opens-under-trump-in-florida"
+        },
+        {
+          "source": "Times of India",
+          "sourceId": "toi",
+          "lean": "center",
+          "title": "G20: Xi takes swipe at Trump's tariffs, calls for US-China cooperation; key points",
+          "url": "https://timesofindia.indiatimes.com/world/us/g20-summit-xi-takes-swipe-at-trumps-tariffs-calls-for-us-china-cooperation-top-developments/articleshow/136736030.cms"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "2026-12-14-4i9mkr",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Trump opens G20 summit, urges peace deals in Iran, Ukraine",
+      "summary": "The U.K. prime minister is less concerned than his predecessor about upsetting the U.S. president.",
+      "url": "https://www.dw.com/en/trump-opens-g20-summit-urges-peace-deals-in-iran-ukraine/live-80214236?maca=en-rss-en-all-1573-rdf",
+      "headlineSource": "Deutsche Welle",
+      "summarySource": "The Japan Times",
+      "publishedAt": "2026-12-14T20:07:37.000Z",
+      "sourceCount": 11,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 7,
+      "score": 20.88,
+      "scoreComponents": {
+        "breadth": 10.75,
+        "diversity": 4.45,
+        "wire": 3.2,
+        "freshness": 2.47,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Trump at G20 touts record of ‘settling wars’, wants to ‘get Iran done’",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-at-g20-touts-record-of-settling-wars-wants-to-get-iran?traffic_source=rss"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+          "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Trump opens G20 summit, urges peace deals in Iran, Ukraine",
+          "url": "https://www.dw.com/en/trump-opens-g20-summit-urges-peace-deals-in-iran-ukraine/live-80214236?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Fox News",
+          "sourceId": "foxnews",
+          "lean": "right",
+          "title": "Trump urges 'respectful' G20 summit as UK prime minister vows to confront Putin on Zoom",
+          "url": "https://www.foxnews.com/world/trump-urges-respectful-g20-summit-uk-prime-minister-vows-confront-putin-zoom"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "Putin denies Russian 'invasion' of Ukraine in speech to G20",
+          "url": "https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20"
+        },
+        {
+          "source": "NBC News",
+          "sourceId": "nbc",
+          "lean": "center-left",
+          "title": "Putin’s virtual return to G20 fuels tensions as Trump urges respect and leaves out Zelenskyy",
+          "url": "https://www.nbcnews.com/world/russia/putin-g20-summit-video-trump-respect-russian-leader-ukraine-burnham-rcna614467"
+        },
+        {
+          "source": "The Hill",
+          "sourceId": "thehill",
+          "lean": "center",
+          "title": "Putin defends invasion of Ukraine in video message to G20",
+          "url": "https://thehill.com/policy/international/6279292-putin-defends-ukraine-invasion-g20/"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Ukraine-Russia war latest: Burnham issues direct challenge to Putin in front of Trump at G20",
+          "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-g20-nato-ww3-b3102007.html"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "Burnham will confront Putin at G20 and risk showdown with Trump",
+          "url": "https://www.japantimes.co.jp/news/2026/12/14/world/politics/burnham-putin-g20-trump/"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Putin says Russia is ready to work with Ukraine, US and Europe on peace settlement",
+          "url": "https://www.straitstimes.com/world/united-states/putin-says-russia-is-ready-to-work-with-ukraine-us-and-europe-on-peace-settlement"
+        },
+        {
+          "source": "Times of India",
+          "sourceId": "toi",
+          "lean": "center",
+          "title": "'Not an invasion': Putin defends Ukraine conflict, blasts western sanctions at G20",
+          "url": "https://timesofindia.indiatimes.com/world/us/not-an-invasion-putin-defends-ukraine-conflict-blasts-western-sanctions-at-g20-summit/articleshow/136735677.cms"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "2026-12-14-1wnfrnb",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Russia confirms three holiday ceasefires in Ukraine",
+      "summary": "Russia's military has said it will pause its invasion of Ukraine during the Christmas and New Year holidays. Moscow's campaign is approaching its fifth year, with no end in sight as it flounders on the battlefield.",
+      "url": "https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine",
+      "headlineSource": "France 24",
+      "summarySource": "Deutsche Welle",
+      "publishedAt": "2026-12-14T19:32:58.000Z",
+      "sourceCount": 11,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 7,
+      "score": 20.82,
+      "scoreComponents": {
+        "breadth": 10.75,
+        "diversity": 4.45,
+        "wire": 3.2,
+        "freshness": 2.42,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "ABC News",
+          "sourceId": "abc",
+          "lean": "center-left",
+          "title": "At G20, Trump announces Christmas ceasefire between Russia, Ukraine",
+          "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178"
+        },
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Russia agrees additional holiday pause in hostilities against Ukraine",
+          "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+          "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "Russian confirms Ukraine ceasefire over Christmas, New Year holidays",
+          "url": "https://www.cbsnews.com/news/russia-ukraine-war-ceasefire-christmas-new-year-holidays/"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Russia confirms three Christmas and New Year ceasefires in Ukraine",
+          "url": "https://www.dw.com/en/russia-confirms-three-christmas-and-new-year-ceasefires-in-ukraine/a-80222328?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Russian defence ministry confirms holiday ceasefires",
+          "url": "https://www.euronews.com/2026/12/14/russian-defence-ministry-confirms-holiday-ceasefires"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "Russia confirms three holiday ceasefires in Ukraine",
+          "url": "https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Russia announces 3 holiday ceasefires in Ukraine, urges Kyiv to reciprocate",
+          "url": "https://www.pbs.org/newshour/world/russia-announces-3-holiday-ceasefires-in-ukraine-urges-kyiv-to-reciprocate"
+        },
+        {
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
+          "lean": "center",
+          "title": "Russia announces 3 holiday ceasefires in Ukraine, warns it will respond if Kyiv fights on",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378061/russia-announces-3-holiday-ceasefires-ukraine-warns-it-will-respond-if-kyiv-fights"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Russia claims it will observe Christmas ceasefire with Ukraine",
+          "url": "https://www.independent.co.uk/news/world/europe/putin-ukraine-ceasefire-christmas-russia-b3102371.html"
+        },
+        {
+          "source": "Washington Examiner",
+          "sourceId": "examiner",
+          "lean": "right",
+          "title": "Trump announces expansion of Russia-Ukraine ceasefire to Christmas",
+          "url": "https://www.washingtonexaminer.com/news/world/4833443/trump-announces-expansion-russia-ukraine-ceasefire-christmas/"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "2026-12-14-13uug1v",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "14 dead, more than 1,700 injured at explosives factory in Serbia",
+      "summary": "As Serbia begins three days of mourning for victims, criminal prosecutors are looking for causes of Saturday's disaster. Possible sabotage cannot be ruled out, according to the country's caretaker defense minister.",
+      "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+      "headlineSource": "CBS News",
+      "summarySource": "Deutsche Welle",
+      "publishedAt": "2026-12-14T19:50:17.000Z",
+      "sourceCount": 12,
+      "leanCount": 3,
+      "leanSpread": 0.5,
+      "wireCount": 8,
+      "score": 20.65,
+      "scoreComponents": {
+        "breadth": 11.1,
+        "diversity": 3.9,
+        "wire": 3.2,
+        "freshness": 2.45,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Serbia blast is latest at a European arms factory: What’s going on?",
+          "url": "https://www.aljazeera.com/news/2026/12/14/serbia-blast-is-latest-at-a-european-arms-factory-whats-going-on?traffic_source=rss"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
+          "url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "14 dead, more than 1,700 injured at explosives factory in Serbia",
           "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/"
         },
         {
@@ -292,11 +583,18 @@
           "url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf"
         },
         {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Serbia: Scenes of devastation as residents return to blast-hit Barič",
+          "url": "https://www.euronews.com/video/2026/12/14/serbia-scenes-of-devastation-as-residents-return-to-blast-hit-baric"
+        },
+        {
           "source": "France 24",
           "sourceId": "france24",
           "lean": "center",
-          "title": "Serbia: Death toll from factory blast rises to 13",
-          "url": "https://www.france24.com/en/serbia-death-toll-from-factory-blast-rises-to-13"
+          "title": "Serbia: Barić residents return to homes devastated by factory explosions",
+          "url": "https://www.france24.com/en/video/20261214-serbia-bari%C4%87-residents-return-to-homes-devastated-by-factory-explosions"
         },
         {
           "source": "NBC News",
@@ -309,36 +607,15 @@
           "source": "PBS NewsHour",
           "sourceId": "pbs",
           "lean": "center-left",
-          "title": "Serbia increases security at military facilities following deadly blasts, acting president says",
-          "url": "https://www.pbs.org/newshour/world/serbia-increases-security-at-military-facilities-following-deadly-blasts-acting-president-says"
-        },
-        {
-          "source": "Sky News",
-          "sourceId": "skynews",
-          "lean": "center",
-          "title": "Three days of mourning begin after deadly blast at Serbia explosives factory",
-          "url": "https://news.sky.com/story/three-days-of-mourning-begin-after-deadly-blast-at-serbia-explosives-factory-13623247"
-        },
-        {
-          "source": "South China Morning Post",
-          "sourceId": "scmp",
-          "lean": "center",
-          "title": "Death toll in Serbia explosives factory blast rises to 13",
-          "url": "https://www.scmp.com/news/world/europe/article/3377900/death-toll-serbia-explosives-factory-blast-rises-13"
+          "title": "Residents venture into homes near Serbia factory blast site",
+          "url": "https://www.pbs.org/newshour/world/residents-venture-into-homes-near-serbia-factory-blast-site"
         },
         {
           "source": "The Guardian",
           "sourceId": "guardian",
           "lean": "left",
-          "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
-          "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Serbia begins three days of mourning after factory explosion kills 13 and injures over 1,700 people",
-          "url": "https://www.independent.co.uk/news/world/europe/serbia-explosions-belgrade-factory-blast-mourning-toll-b3101766.html"
+          "title": "Serbians return to devastated homes to collect belongings after deadly factory blasts",
+          "url": "https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return"
         },
         {
           "source": "The New York Times",
@@ -351,426 +628,40 @@
           "source": "The Straits Times",
           "sourceId": "straitstimes",
           "lean": "center",
-          "title": "Serbia tightens security as death toll from blasts rises to 13",
-          "url": "https://www.straitstimes.com/world/europe/serbia-seeks-cause-of-blasts-at-explosives-plant-residents-sift-rubble"
+          "title": "Serbian explosives plant blast threatens already tight European TNT supply",
+          "url": "https://www.straitstimes.com/world/europe/serbian-explosives-plant-blast-threatens-already-tight-european-tnt-supply"
         },
         {
           "source": "Times of India",
           "sourceId": "toi",
           "lean": "center",
-          "title": "'Unease and speculation': Serbia boosts security after factory blasts hint sabotage",
-          "url": "https://timesofindia.indiatimes.com/world/europe/unease-and-speculation-serbia-boosts-security-after-factory-blasts-hint-sabotage/articleshow/136704822.cms"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "id": "2026-12-13-1mwls8",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-      "summary": "In the wake of a Friday \"targeted attack\" by a gunman, leaders of a Milwaukee mosque praised the 21-year-old volunteer security guard who they said saved lives by sacrificing himself.",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
-      "headlineSource": "BBC News",
-      "summarySource": "NPR",
-      "publishedAt": "2026-12-13T17:37:21.000Z",
-      "sourceCount": 7,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 4,
-      "score": 20.99,
-      "scoreComponents": {
-        "breadth": 9,
-        "diversity": 6.4,
-        "wire": 3.2,
-        "freshness": 2.39,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
-          "lean": "center-left",
-          "title": "How X amplified Milwaukee mosque shooter’s video, manifesto",
-          "url": "https://www.aljazeera.com/news/2026/12/13/how-x-amplified-milwaukee-mosque-shooters-video-manifesto?traffic_source=rss"
-        },
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro"
-        },
-        {
-          "source": "NPR",
-          "sourceId": "npr",
-          "lean": "center-left",
-          "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
-          "url": "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "Attack at Milwaukee mosque caps a year of both trauma and triumph for Muslim Americans",
-          "url": "https://www.pbs.org/newshour/nation/attack-at-milwaukee-mosque-caps-a-year-of-both-trauma-and-triumph-for-muslim-americans"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Mamdani calls out ‘normalization of bigotry’ in wake of Milwaukee mosque shooting",
-          "url": "https://www.theguardian.com/us-news/2026/dec/13/mamdani-milwaukee-mosque-shooting"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "GiveSendGo crowdfunding site removes campaign for Milwaukee mosque shooter",
-          "url": "https://www.independent.co.uk/news/world/americas/milwaukee-mosque-shooter-givesendgo-b3101833.html"
-        },
-        {
-          "source": "Washington Examiner",
-          "sourceId": "examiner",
-          "lean": "right",
-          "title": "Mamdani blames ‘normalization of bigotry’ for rise in mosque attacks after Milwaukee shooting",
-          "url": "https://www.washingtonexaminer.com/news/crime/4832934/mamdani-bigotry-mosque-attacks-milwaukee-shooting/"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "id": "2026-12-13-js9fzj",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Pope Leo to appoint first 7 cardinals of his papacy, including New York archbishop",
-      "summary": "Pope Leo XIV said Sunday that seven men will be made cardinals in February, including New York Archbishop Ronald Hicks.",
-      "url": "https://www.scmp.com/news/world/europe/article/3377904/pope-leo-appoint-first-7-cardinals-his-papacy-including-new-york-archbishop",
-      "headlineSource": "South China Morning Post",
-      "summarySource": "NPR",
-      "publishedAt": "2026-12-13T17:58:29.000Z",
-      "sourceCount": 9,
-      "leanCount": 3,
-      "leanSpread": 0.75,
-      "wireCount": 5,
-      "score": 20.03,
-      "scoreComponents": {
-        "breadth": 9.97,
-        "diversity": 4.45,
-        "wire": 3.2,
-        "freshness": 2.42,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "CBS News",
-          "sourceId": "cbs",
-          "lean": "center-left",
-          "title": "Pope announces 7 new cardinals, including the archbishop of New York",
-          "url": "https://www.cbsnews.com/news/pope-leo-xiv-announces-7-new-cardinals-including-american/"
-        },
-        {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "Pope Leo XIV appoints 7 new cardinals in first papal picks",
-          "url": "https://www.dw.com/en/pope-leo-xiv-appoints-7-new-cardinals-in-first-papal-picks/a-80212320?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "Pope Leo announces his first new cardinals, including Paris archbishop",
-          "url": "https://www.france24.com/en/europe/20261213-pope-leo-announces-his-first-new-cardinals-including-paris-archbishop"
-        },
-        {
-          "source": "NPR",
-          "sourceId": "npr",
-          "lean": "center-left",
-          "title": "New York Archbishop named among Pope Leo's first new cardinals",
-          "url": "https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals"
-        },
-        {
-          "source": "South China Morning Post",
-          "sourceId": "scmp",
-          "lean": "center",
-          "title": "Pope Leo to appoint first 7 cardinals of his papacy, including New York archbishop",
-          "url": "https://www.scmp.com/news/world/europe/article/3377904/pope-leo-appoint-first-7-cardinals-his-papacy-including-new-york-archbishop"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Pope Leo names seven new cardinals in first move to shape his succession",
-          "url": "https://www.independent.co.uk/news/world/europe/pope-leo-cardinals-new-york-westminster-b3101852.html"
-        },
-        {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
-          "url": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "Pope Leo to appoint first seven cardinals of his papacy, including New York archbishop",
-          "url": "https://www.straitstimes.com/world/europe/pope-leo-to-appoint-first-seven-cardinals-of-his-papacy-including-new-york-archbishop"
-        },
-        {
-          "source": "Washington Examiner",
-          "sourceId": "examiner",
-          "lean": "right",
-          "title": "Pope Leo XIV announces his first new cardinals, adding seven new ‘princes’ of the church",
-          "url": "https://www.washingtonexaminer.com/news/world/4832824/pope-leo-xiv-seven-new-cardinals/"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "id": "2026-12-13-gfadtq",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "In Gaza, Morocco balances ties with Israel and aid for Palestinians",
-      "summary": "Israel's foreign minister outlined the goal of living in peace with Palestinians, but ruled out Palestinian statehood.",
-      "url": "https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219?maca=en-rss-en-all-1573-rdf",
-      "headlineSource": "Deutsche Welle",
-      "summarySource": "Al Jazeera",
-      "publishedAt": "2026-12-13T16:21:11.000Z",
-      "sourceCount": 7,
-      "leanCount": 3,
-      "leanSpread": 0.75,
-      "wireCount": 4,
-      "score": 18.92,
-      "scoreComponents": {
-        "breadth": 9,
-        "diversity": 4.45,
-        "wire": 3.2,
-        "freshness": 2.27,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
-          "lean": "center-left",
-          "title": "Lapid says Gaza suffering contributes nothing to Israel’s security",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/lapid-says-gaza-suffering-contributes-nothing-to-israels-security?traffic_source=rss"
-        },
-        {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "In Gaza, Morocco balances ties with Israel and aid for Palestinians",
-          "url": "https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "Fox News",
-          "sourceId": "foxnews",
-          "lean": "right",
-          "title": "Inside Israel’s diplomatic reset: Eisenkot government looks to rebuild US ties, reshape Middle East alliances",
-          "url": "https://www.foxnews.com/world/inside-israels-diplomatic-reset-eisenkot-government-looks-rebuild-us-ties-reshape-middle-east-alliances"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "New Israel FM vows to restore diplomatic relations and address Palestinian suffering",
-          "url": "https://www.france24.com/en/middle-east/20261213-new-israel-fm-vows-to-address-palestinian-suffering-and-restore-diplomatic-relations"
-        },
-        {
-          "source": "NBC News",
-          "sourceId": "nbc",
-          "lean": "center-left",
-          "title": "Israel seeks diplomatic reset with the West under Eisenkot, but continues Gaza strikes",
-          "url": "https://www.nbcnews.com/world/israel/israel-seeks-diplomatic-reset-west-eisenkot-continues-gaza-strikes-rcna614297"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Israel and UK urged to repair ties by new foreign minister",
-          "url": "https://www.independent.co.uk/news/uk/politics/israel-gaza-uk-ed-miliband-b3101727.html"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "Israel’s new foreign minister says relations with the Palestinians not a ‘zero-sum game’",
-          "url": "https://www.straitstimes.com/world/middle-east/israels-new-foreign-minister-says-relations-with-the-palestinians-not-a-zero-sum-game"
+          "title": "Before and after: Sat images show craters, flattened homes after Serbia factory blast",
+          "url": "https://timesofindia.indiatimes.com/world/europe/before-and-after-satellite-images-show-craters-rubble-flattened-homes-after-serbia-factory-blast/articleshow/136731834.cms"
         }
       ]
     },
     {
       "rank": 7,
-      "id": "2026-12-13-1hs0c8",
-      "topic": "business",
-      "topicLabel": "Business",
-      "topicShort": "BUSINESS",
-      "title": "Fed Chair Kevin Warsh says rate hike aims to protect Americans’ buying power",
-      "summary": "Federal Reserve Chair Kevin Warsh says inflation erodes purchasing power and Main Street needs stable money after the Fed hiked rates by 25 basis points.",
-      "url": "https://www.foxbusiness.com/economy/fed-chair-kevin-warsh-says-rate-hike-aims-protect-americans-buying-power",
-      "headlineSource": "Fox Business",
-      "summarySource": "Fox Business",
-      "publishedAt": "2026-12-13T17:35:20.000Z",
-      "sourceCount": 3,
+      "id": "2026-12-14-1f75r2f",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Teen pleads not guilty to murder in New York subway beating of Chinese chef Jacky Liang",
+      "summary": "A 17-year-old suspect pleaded not guilty on Monday to charges stemming from the fatal subway beating of Chinese immigrant chef Jacky Liang Jiecai, a case that has sparked a movement among Asian communities across the United States and abroad, while fuelling…",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378060/teen-pleads-not-guilty-murder-new-york-subway-beating-chinese-chef-jacky-liang",
+      "headlineSource": "South China Morning Post",
+      "summarySource": "South China Morning Post",
+      "publishedAt": "2026-12-14T20:06:17.000Z",
+      "sourceCount": 8,
       "leanCount": 3,
       "leanSpread": 0.75,
-      "wireCount": 0,
-      "score": 12.83,
+      "wireCount": 3,
+      "score": 18.83,
       "scoreComponents": {
-        "breadth": 6,
+        "breadth": 9.51,
         "diversity": 4.45,
-        "wire": 0,
-        "freshness": 2.38,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "Business Insider",
-          "sourceId": "businessinsider",
-          "lean": "center-left",
-          "title": "School spirit days were my arch-nemesis. Here's how I stopped buying new outfits.",
-          "url": "https://www.businessinsider.com/school-spirit-days-breaking-mom-solution-dress-up-lending-library-2026-12"
-        },
-        {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "Warsh killed the Fed put. Here's how that changes our approach to stocks",
-          "url": "https://www.cnbc.com/investingclub/2026/12/13/cramer-warsh-killed-the-fed-put-how-that-changes-our-approach-to-stocks.html"
-        },
-        {
-          "source": "Fox Business",
-          "sourceId": "foxbusiness",
-          "lean": "right",
-          "title": "Fed Chair Kevin Warsh says rate hike aims to protect Americans’ buying power",
-          "url": "https://www.foxbusiness.com/economy/fed-chair-kevin-warsh-says-rate-hike-aims-protect-americans-buying-power"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "id": "2026-12-12-1scuw0j",
-      "topic": "tech",
-      "topicLabel": "Technology & physical science",
-      "topicShort": "TECH",
-      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-      "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
-      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
-      "headlineSource": "BBC Technology",
-      "summarySource": "BBC Technology",
-      "publishedAt": "2026-12-12T18:01:37.000Z",
-      "sourceCount": 3,
-      "leanCount": 3,
-      "leanSpread": 1,
-      "wireCount": 1,
-      "score": 12.76,
-      "scoreComponents": {
-        "breadth": 6,
-        "diversity": 5,
-        "wire": 0.8,
-        "freshness": 0.96,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "BBC Technology",
-          "sourceId": "bbc_tech",
-          "lean": "center",
-          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o"
-        },
-        {
-          "source": "Fox Business",
-          "sourceId": "foxbusiness",
-          "lean": "right",
-          "title": "Half a million passengers' data potentially breached in cyberattack on budget airliners",
-          "url": "https://www.foxbusiness.com/technology/half-million-passengers-data-potentially-breached-cyberattack-budget-airliners"
-        },
-        {
-          "source": "Guardian Tech",
-          "sourceId": "guardian_tech",
-          "lean": "left",
-          "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
-          "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "id": "2026-12-13-82h3oz",
-      "topic": "business",
-      "topicLabel": "Business",
-      "topicShort": "BUSINESS",
-      "title": "Israel PM Eisenkot planning to meet Trump at Florida's Mar-a-Lago next week: Report",
-      "summary": "Eisenkot is reportedly arranging a meeting with President Donald Trump at Mar-a-Lago next week as Washington engages Israel’s leaders. Trump welcomed Eisenkot by phone and said they would meet soon, while inviting him to the White House.",
-      "url": "https://timesofindia.indiatimes.com/world/middle-east/israel-pm-eisenkot-planning-to-meet-trump-at-floridas-mar-a-lago-next-week-report/articleshow/136707546.cms",
-      "headlineSource": "Times of India",
-      "summarySource": "Times of India",
-      "publishedAt": "2026-12-13T18:30:01.000Z",
-      "sourceCount": 3,
-      "leanCount": 2,
-      "leanSpread": 0.5,
-      "wireCount": 1,
-      "score": 11.77,
-      "scoreComponents": {
-        "breadth": 6,
-        "diversity": 2.5,
-        "wire": 0.8,
+        "wire": 2.4,
         "freshness": 2.47,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "Bloomberg",
-          "sourceId": "bloomberg",
-          "lean": "center",
-          "title": "Israel’s Eisenkot Plans to Visit Trump at Mar-a-Lago Next Week",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-13/israel-s-eisenkot-plans-to-visit-trump-at-mar-a-lago-next-week"
-        },
-        {
-          "source": "Guardian Business",
-          "sourceId": "guardian_biz",
-          "lean": "left",
-          "title": "Is the world still on the menu for Trump at the G20 after his loss of grip at home?",
-          "url": "https://www.theguardian.com/us-news/2026/dec/12/donald-trump-foreign-policy-era-coming-to-an-end"
-        },
-        {
-          "source": "Times of India",
-          "sourceId": "toi",
-          "lean": "center",
-          "title": "Israel PM Eisenkot planning to meet Trump at Florida's Mar-a-Lago next week: Report",
-          "url": "https://timesofindia.indiatimes.com/world/middle-east/israel-pm-eisenkot-planning-to-meet-trump-at-floridas-mar-a-lago-next-week-report/articleshow/136707546.cms"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "id": "2026-12-12-1p6vcys",
-      "topic": "health",
-      "topicLabel": "Health, life science & climate",
-      "topicShort": "HEALTH",
-      "title": "12 Republican-led states press ahead with Medicaid work rules despite the option for delay",
-      "summary": "Federal law requires most states to implement expanded work requirements in their Medicaid programs starting Jan. 1. But the U.S. Centers for Medicare & Medicaid Services recently gave states the option to delay enforcement until July 1.",
-      "url": "https://www.pbs.org/newshour/health/12-republican-led-states-press-ahead-with-medicaid-work-rules-despite-the-option-for-delay",
-      "headlineSource": "PBS NewsHour",
-      "summarySource": "PBS NewsHour",
-      "publishedAt": "2026-12-12T22:58:03.000Z",
-      "sourceCount": 3,
-      "leanCount": 2,
-      "leanSpread": 0.25,
-      "wireCount": 1,
-      "score": 9.91,
-      "scoreComponents": {
-        "breadth": 6,
-        "diversity": 1.95,
-        "wire": 0.8,
-        "freshness": 1.16,
         "softPenalty": 0
       },
       "coverage": [
@@ -778,22 +669,250 @@
           "source": "ABC News",
           "sourceId": "abc",
           "lean": "center-left",
-          "title": "12 GOP-led states press ahead with Medicaid work rules despite the option for delay",
-          "url": "https://abcnews.com/Health/wireStory/12-republican-led-states-press-ahead-medicaid-work-138871217"
+          "title": "17-year-old suspect pleads not guilty in subway beating of chef Jie Cai 'Jacky' Liang",
+          "url": "https://abcnews.com/US/teen-suspects-brooklyn-chef-subway-killing-due-back/story?id=138873399"
         },
         {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "New Medicaid work rules arrive in 2027. Here's who is affected and who may be exempt",
-          "url": "https://www.cnbc.com/2026/12/12/new-medicaid-work-rules-arrive-in-2027-whos-affected-who-may-be-exempt-.html"
+          "source": "Fox Business",
+          "sourceId": "foxbusiness",
+          "lean": "right",
+          "title": "Luxury tea brand to leave NYC over deadly Jacky Liang subway attack",
+          "url": "https://www.foxbusiness.com/retail/luxury-tea-brand-leave-nyc-over-deadly-jacky-liang-subway-attack"
+        },
+        {
+          "source": "New York Post",
+          "sourceId": "nypost",
+          "lean": "right",
+          "title": "Jacky Liang murder ‘started as a fare beat,’ prosecutors say as video of teens slipping through subway door revealed",
+          "url": "https://nypost.com/2026/12/14/us-news/jacky-liang-murder-started-as-a-fare-beat-prosecutors-say-as-video-of-teens-slipping-through-subway-door-revealed/"
         },
         {
           "source": "PBS NewsHour",
           "sourceId": "pbs",
           "lean": "center-left",
-          "title": "12 Republican-led states press ahead with Medicaid work rules despite the option for delay",
-          "url": "https://www.pbs.org/newshour/health/12-republican-led-states-press-ahead-with-medicaid-work-rules-despite-the-option-for-delay"
+          "title": "Judge rules 17-year-old charged in NYC subway killing should be tried in adult court",
+          "url": "https://www.pbs.org/newshour/nation/judge-rules-17-year-old-charged-in-nyc-subway-killing-should-be-tried-in-adult-court"
+        },
+        {
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
+          "lean": "center",
+          "title": "Teen pleads not guilty to murder in New York subway beating of Chinese chef Jacky Liang",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378060/teen-pleads-not-guilty-murder-new-york-subway-beating-chinese-chef-jacky-liang"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "17-year-old suspect in Jacky Liang’s subway killing to be tried as an adult, judge rules",
+          "url": "https://www.independent.co.uk/news/world/americas/crime/jacky-liang-suspect-naizaya-gaddist-court-subway-killing-b3102522.html"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "17-year-old pleads not guilty to murder of Chinese immigrant in New York, media reports",
+          "url": "https://www.straitstimes.com/world/17-year-old-pleads-not-guilty-to-murder-of-chinese-immigrant-in-new-york-media-reports"
+        },
+        {
+          "source": "Washington Examiner",
+          "sourceId": "examiner",
+          "lean": "right",
+          "title": "The 17-year-old charged in death of chef Jacky Liang pleads not guilty",
+          "url": "https://www.washingtonexaminer.com/news/crime/4833415/17-year-old-charged-death-chef-jacky-liang-pleads-not-guilty/"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "2026-12-14-1bkeubp",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "summary": "Over 40,000 Meta users reported issues on Downdetector during the Monday outage, spanning multiple platforms.",
+      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o",
+      "headlineSource": "BBC Technology",
+      "summarySource": "Al Jazeera",
+      "publishedAt": "2026-12-14T19:00:56.000Z",
+      "sourceCount": 6,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 2,
+      "score": 18.79,
+      "scoreComponents": {
+        "breadth": 8.42,
+        "diversity": 6.4,
+        "wire": 1.6,
+        "freshness": 2.37,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Instagram, Facebook, WhatsApp restored after a widespread outage hit users",
+          "url": "https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users?traffic_source=rss"
+        },
+        {
+          "source": "BBC Technology",
+          "sourceId": "bbc_tech",
+          "lean": "center",
+          "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+          "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+          "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html"
+        },
+        {
+          "source": "Daily Mail",
+          "sourceId": "dailymail",
+          "lean": "right",
+          "title": "Meta resolves 'technical issue' behind outage: Facebook, Instagram and WhatsApp owner rules out 'cyber attack' after users hit by disruption",
+          "url": "https://www.dailymail.com/news/article-16367439/Meta-outage-sparks-chaos-Tech-giant-says-users-having-trouble-accessing-Facebook-Instagram-WhatsApp-hit-high-disruptions.html"
+        },
+        {
+          "source": "Fox Business",
+          "sourceId": "foxbusiness",
+          "lean": "right",
+          "title": "Meta's Instagram, Facebook and WhatsApp hit by global service outage",
+          "url": "https://www.foxbusiness.com/technology/metas-instagram-facebook-whatsapp-hit-global-service-outage"
+        },
+        {
+          "source": "Guardian Tech",
+          "sourceId": "guardian_tech",
+          "lean": "left",
+          "title": "Instagram, Facebook and WhatsApp access problems fixed, says Meta",
+          "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "2026-12-14-ykq8mt",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+      "summary": "IndiGo said its systems had been restored and operations were returning to normal.",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o",
+      "headlineSource": "BBC News",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-14T19:47:27.000Z",
+      "sourceCount": 7,
+      "leanCount": 3,
+      "leanSpread": 0.5,
+      "wireCount": 3,
+      "score": 17.74,
+      "scoreComponents": {
+        "breadth": 9,
+        "diversity": 3.9,
+        "wire": 2.4,
+        "freshness": 2.44,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Ars Technica",
+          "sourceId": "arstechnica",
+          "lean": "center",
+          "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
+          "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+          "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "India's young traders are betting on quick money, big risks",
+          "url": "https://www.dw.com/en/india-s-young-traders-are-betting-on-quick-money-big-risks/a-80220044?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Guardian Business",
+          "sourceId": "guardian_biz",
+          "lean": "left",
+          "title": "Microsoft outages cancel flights in India and disrupt range of services in Europe",
+          "url": "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+          "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html"
+        },
+        {
+          "source": "Times of India",
+          "sourceId": "toi",
+          "lean": "center",
+          "title": "Hours after Azure outage, Microsoft 365 services disrupted",
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/hours-after-azure-outage-microsoft-365-services-disrupted-company-says-investigating-root-cause/articleshow/136734757.cms"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "2026-12-14-10z6010",
+      "topic": "health",
+      "topicLabel": "Health, life science & climate",
+      "topicShort": "HEALTH",
+      "title": "Ohio reports first measles death in decades, in Wayne County",
+      "summary": "An unvaccinated Ohio teen's measles death is the state's first in decades, pushing the 2026 national toll to 18 amid 495 cases and 50 hospitalizations.",
+      "url": "https://www.statnews.com/2026/12/14/ohio-measles-death-first-in-decades/",
+      "headlineSource": "STAT News",
+      "summarySource": "Fox Health",
+      "publishedAt": "2026-12-14T19:20:31.000Z",
+      "sourceCount": 3,
+      "leanCount": 3,
+      "leanSpread": 1,
+      "wireCount": 0,
+      "score": 13.4,
+      "scoreComponents": {
+        "breadth": 6,
+        "diversity": 5,
+        "wire": 0,
+        "freshness": 2.4,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Fox Health",
+          "sourceId": "fox_health",
+          "lean": "right",
+          "title": "Unvaccinated teen dies from rare measles complications, marking state’s first death in decades",
+          "url": "https://www.foxnews.com/health/unvaccinated-teen-dies-rare-measles-complications-marking-states-first-death-decades"
+        },
+        {
+          "source": "STAT News",
+          "sourceId": "statnews",
+          "lean": "center",
+          "title": "Ohio reports first measles death in decades, in Wayne County",
+          "url": "https://www.statnews.com/2026/12/14/ohio-measles-death-first-in-decades/"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Ohio announces state’s first measles death since 1982 amid US outbreak",
+          "url": "https://www.theguardian.com/us-news/2026/dec/14/ohio-announces-first-measles-death-since-1982-outbreak"
         }
       ]
     }

@@ -1,0 +1,1952 @@
+{
+  "edition": "2026-12-14",
+  "generatedAt": "2026-12-14T20:24:56.887Z",
+  "stories": [
+    {
+      "rank": 1,
+      "id": "2026-12-14-k4ycnt",
+      "topic": "world",
+      "title": "China earthquake kills at least 62 as hundreds of rescuers search rubble in freezing conditions",
+      "summary": "State media are reporting that a strong earthquake has struck a rural area of northwestern China, killing at least 62 people and injuring more than 120.",
+      "headlineSource": "Euronews",
+      "sourceCount": 11,
+      "score": 22.49,
+      "scoreComponents": {
+        "breadth": 10.75,
+        "diversity": 6.4,
+        "wire": 3.2,
+        "freshness": 2.13,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 11,
+        "specialistOutlets": 0,
+        "specialistShare": 0,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "npr",
+          "outlet": "npr",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
+          "description": "State media are reporting that a strong earthquake has struck a rural area of northwestern China, killing at least 62 people and injuring more than 120.",
+          "link": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+          "published": "2026-12-14T06:46:24.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+          "description": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+          "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro",
+          "published": "2026-12-14T15:03:43.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "dw",
+          "outlet": "dw",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Deadly earthquake jolts northwest China",
+          "description": "Snow and blocked roads slow rescue efforts as dozens remain trapped and temperatures stay below freezing. Local authorities put the magnitude at 5.8.",
+          "link": "https://www.dw.com/en/deadly-earthquake-jolts-northwest-china/a-80214901?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-14T06:01:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Earthquake in northwestern China kills scores",
+          "description": "An earthquake in China’s northwestern Gansu province on Monday killed at least 61 people. Chinese President Xi Jinping urged an “all-out” effort to rescue any victims trapped under the rubble and minimise casualties, the state news agency Xinhua reported.",
+          "link": "https://www.france24.com/en/video/20261214-earthquake-in-northwestern-china-kills-scores",
+          "published": "2026-12-14T16:15:30.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "cbs",
+          "outlet": "cbs",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "At least 62 killed in strong earthquake in China",
+          "description": "China's President Xi Jinping is in Miami for the G20 summit meeting as a strong earthquake strikes northwestern China's Gansu province.",
+          "link": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/",
+          "published": "2026-12-14T14:49:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "guardian",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": null,
+          "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+          "description": "Dozens trapped under rubble after 5.4-magnitude quake in Gansu province A strong earthquake struck a rural area of north-west China early on Monday, toppling houses, killing at least 62 people and trapping dozens more under rubble in freezing temperatures. Footage from the state broadcaster CCTV showed rescue workers searching through collapsed buildings in snowy weather in mountainous rural areas",
+          "link": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+          "published": "2026-12-14T12:09:25.000Z",
+          "categories": [
+            "China",
+            "Earthquakes",
+            "Asia Pacific",
+            "World news"
+          ]
+        },
+        {
+          "sourceId": "nytimes",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Earthquake in Northwest China Kills at Least 62",
+          "description": "Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, damaging thousands of homes.",
+          "link": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
+          "published": "2026-12-14T13:28:09.000Z",
+          "categories": [
+            "Rescues",
+            "Earthquakes",
+            "Deaths (Fatalities)",
+            "China",
+            "Gansu Province (China)"
+          ]
+        },
+        {
+          "sourceId": "foxnews",
+          "outlet": "foxnews",
+          "lean": "right",
+          "wire": false,
+          "topicHint": null,
+          "title": "Deadly earthquake rocks northwestern China, killing at least 61 as rescuers brave freezing temperatures",
+          "description": "A Gansu province earthquake has rescue crews racing through sub-freezing cold as 41 people remain trapped beneath collapsed buildings in northwest China.",
+          "link": "https://www.foxnews.com/world/china-earthquake-kills-dozens-gansu-province-rescue-efforts",
+          "published": "2026-12-14T10:15:09.000Z",
+          "categories": [
+            "bd9e9f47-1a2e-54ff-a9eb-d9f7eb372ff6",
+            "fnc",
+            "Fox News",
+            "fox-news/world/world-regions/china",
+            "fox-news/asia",
+            "fox-news/news-events",
+            "fox-news/disaster-response",
+            "fox-news/us",
+            "fox-news/science/planet-earth/natural-disasters",
+            "fox-news/us/disasters",
+            "fox-news/world",
+            "fox-news/world",
+            "article"
+          ]
+        },
+        {
+          "sourceId": "euronews",
+          "outlet": "euronews",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "China earthquake kills at least 62 as hundreds of rescuers search rubble in freezing conditions",
+          "description": "At least 62 people have been killed and 121 injured after a 5.8-magnitude earthquake struck northwestern China's Gansu province. More than 900 rescuers have been deployed to search collapsed buildings for survivors, working through heavy snow and freezing temperatures.",
+          "link": "https://www.euronews.com/2026/12/14/china-earthquake-kills-at-least-62-as-hundreds-of-rescuers-search-rubble-in-freezing-condi",
+          "published": "2026-12-14T15:30:22.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "euronews",
+          "outlet": "euronews",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "China: Buildings shake violently as deadly earthquake strikes Gansu Province",
+          "description": "At least 39 people have been killed in a magnitude 5.8 earthquake in northwestern province of Gansu early on Monday 14 December 2026. Hundreds of rescuers are searching for survivors beneath collapsed buildings in freezing winter conditions.",
+          "link": "https://www.euronews.com/video/2026/12/14/china-buildings-shake-violently-as-deadly-earthquake-strikes-gansu-province",
+          "published": "2026-12-14T08:05:48.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "euronews",
+          "outlet": "euronews",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Powerful 5.8 magnitude earthquake kills at least 62 people in China's northwestern Gansu province",
+          "description": "The United States Geological Survey put the magnitude of the quake, which also shook the Ningxia region, at 5.4 and the depth at 10 kilometres. China's Xinhua state news agency reported the magnitude as measuring 5.8.",
+          "link": "https://www.euronews.com/2026/12/14/powerful-58-magnitude-earthquake-kills-at-least-39-people-in-chinas-northwestern-gansu-pro",
+          "published": "2026-12-14T04:03:18.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "japantimes",
+          "outlet": "japantimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "China’s deadliest earthquake of 2026 kills dozens in Gansu province",
+          "description": "At least 39 people were killed after the 5.8 magnitude quake struck the northwest province Monday morning.",
+          "link": "https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/earthquake-in-northwest-china/",
+          "published": "2026-12-14T05:22:00.000Z",
+          "categories": [
+            "ASIA PACIFIC"
+          ]
+        },
+        {
+          "sourceId": "pbs",
+          "outlet": "pbs",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Strong earthquake in northwest China kills at least 62 as rescuers search in freezing temperatures",
+          "description": "Rescuers searched for 41 people who are believed to be under debris, according to state broadcaster CCTV, as snow blanketed the area.",
+          "link": "https://www.pbs.org/newshour/world/strong-earthquake-in-northwest-china-kills-at-least-62-as-rescuers-search-in-freezing-temperatures",
+          "published": "2026-12-14T12:40:15.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Scores killed as earthquake strikes mountainous Chinese region",
+          "description": "Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west.",
+          "link": "https://www.bbc.co.uk/news/videos/c98r7638km4eo",
+          "published": "2026-12-14T09:19:52.000Z",
+          "categories": []
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "2026-12-14-1jjnqpa",
+      "topic": "world",
+      "title": "Israel's new government approves official inquiry into security failures around the Oct. 7 attacks",
+      "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+      "headlineSource": "PBS NewsHour",
+      "sourceCount": 10,
+      "score": 22.36,
+      "scoreComponents": {
+        "breadth": 10.38,
+        "diversity": 6.4,
+        "wire": 3.2,
+        "freshness": 2.38,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 10,
+        "specialistOutlets": 0,
+        "specialistShare": 0,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "npr",
+          "outlet": "npr",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+          "description": "Three years after Hamas launched attacks from Gaza, Israel's new Prime Minister Gadi Eisenkot has launched a long-delayed independent investigation into the country's intelligence failures.",
+          "link": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+          "published": "2026-12-14T12:42:40.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+          "description": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+          "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o",
+          "published": "2026-12-14T16:03:02.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "aljazeera",
+          "outlet": "aljazeera",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Israel’s new prime minister announces October 7 investigation",
+          "description": "Israeli PM Gadi Eisenkot has announced the formation of an official commission of inquiry into the October 7 attack.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss",
+          "published": "2026-12-14T16:02:31.000Z",
+          "categories": [
+            "Show Types"
+          ]
+        },
+        {
+          "sourceId": "aljazeera",
+          "outlet": "aljazeera",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Jerusalem Daily: Israel’s new government to investigate October 7 attacks",
+          "description": "Jerusalem Daily: Israel’s new government to investigate October 7 attacks",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/jerusalem-daily-israels-new-government-to-investigate-october-7-attacks?traffic_source=rss",
+          "published": "2026-12-14T14:11:49.000Z",
+          "categories": [
+            "News"
+          ]
+        },
+        {
+          "sourceId": "cbs",
+          "outlet": "cbs",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Israel's new government approves official inquiry to Oct. 7 attack",
+          "description": "The Oct. 7, 2023, attack by Hamas-led militants killed more than 1,200 people, mainly civilians, and took 251 others hostage.",
+          "link": "https://www.cbsnews.com/news/eisenkot-prime-minister-israel-inquiry-october-7-attack/",
+          "published": "2026-12-14T15:05:13.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "guardian",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Israel’s new government approves inquiry into 7 October 2023 attacks",
+          "description": "Decision means leadership of former PM Benjamin Netanyahu will come under intense scrutiny Israel’s new government has approved a state commission of inquiry into the Hamas-led attacks of 7 October 2023, meeting a longstanding demand of survivors and the bereaved that Benjamin Netanyahu fiercely resisted. Launching an independent inquiry into the deadliest day in Israel’s history was a key campaig",
+          "link": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
+          "published": "2026-12-14T14:07:45.000Z",
+          "categories": [
+            "Israel-Gaza war",
+            "Israel",
+            "Hamas",
+            "Middle East and north Africa",
+            "Benjamin Netanyahu",
+            "Gaza",
+            "Gadi Eisenkot",
+            "World news",
+            "Palestine"
+          ]
+        },
+        {
+          "sourceId": "nytimes",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
+          "description": "Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office.",
+          "link": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
+          "published": "2026-12-14T19:07:40.000Z",
+          "categories": [
+            "Israel-Gaza War (2023-)",
+            "Eisenkot, Gadi",
+            "Israel"
+          ]
+        },
+        {
+          "sourceId": "foxnews",
+          "outlet": "foxnews",
+          "lean": "right",
+          "wire": false,
+          "topicHint": null,
+          "title": "Eisenkot's cabinet approves Oct 7 investigation over 3 years after terrorist attack",
+          "description": "Israel's cabinet unanimously approved a state commission of inquiry into Oct. 7 Hamas attack, examining intelligence failures and Qatari funds to Hamas.",
+          "link": "https://www.foxnews.com/world/eisenkots-cabinet-approves-oct-7-investigation-3-years-after-terrorist-attack",
+          "published": "2026-12-14T14:04:03.000Z",
+          "categories": [
+            "5cfb025a-e894-5df6-9eb8-dabce72114f1",
+            "fnc",
+            "Fox News",
+            "fox-news/world/world-regions/israel",
+            "fox-news/world/hamas",
+            "fox-news/politics/executive/national-security",
+            "fox-news/politics/finance/investigations",
+            "fox-news/world",
+            "fox-news/person/benjamin-netanyahu",
+            "fox-news/world/world-regions/middle-east",
+            "fox-news/person/gadi-eisenkot",
+            "fox-news/world",
+            "article"
+          ]
+        },
+        {
+          "sourceId": "euronews",
+          "outlet": "euronews",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Israel's government backs state inquiry into 7 October 2023 security failures",
+          "description": "The move reverses the position of Benjamin Netanyahu, who had refused to set up such an investigation while he was prime minister.",
+          "link": "https://www.euronews.com/2026/12/14/israels-government-backs-state-inquiry-into-october-7-security-failures",
+          "published": "2026-12-14T10:56:58.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "pbs",
+          "outlet": "pbs",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Israel's new government approves official inquiry into security failures around the Oct. 7 attacks",
+          "description": "New Prime Minister Gadi Eisenkot campaigned on a vow to hold officials accountable for the attack, in which around 1,200 people were killed and 251 taken hostage.",
+          "link": "https://www.pbs.org/newshour/world/israels-new-government-approves-official-inquiry-into-security-failures-around-the-oct-7-attacks",
+          "published": "2026-12-14T13:07:37.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "independent",
+          "outlet": "independent",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "From Netanyahu’s corruption case to October 7 inquiry – what now for the ousted PM refusing to go quietly",
+          "description": "The Israeli leader is determined to return to power but an ongoing corruption trial, fractures in the Knesset, an impending 7 October inquiry, an ICC arrest warrant and the legacy of his Iran war all pose barriers. Experts tell Maira Butt that Netanyahu is determined to overcome all of them.",
+          "link": "https://www.independent.co.uk/news/world/middle-east/netanyahu-israel-elections-eisenkot-corruption-trial-b3102304.html",
+          "published": "2026-12-14T18:12:43.000Z",
+          "categories": []
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "2026-12-14-1pvreua",
+      "topic": "world",
+      "title": "Trump's Florida G20 summit begins Monday with some notable absences",
+      "summary": "China's Xi Jinping and other world leaders began arriving in Florida Sunday for the G20 summit hosted by Donald Trump, with simmering trade tensions and the intractable Ukraine conflict likely to top the agenda. Weakened at home by the Democratic rout of his…",
+      "headlineSource": "NPR",
+      "sourceCount": 11,
+      "score": 20.88,
+      "scoreComponents": {
+        "breadth": 10.75,
+        "diversity": 4.45,
+        "wire": 3.2,
+        "freshness": 2.48,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 11,
+        "specialistOutlets": 1,
+        "specialistShare": 0.09,
+        "votes": {
+          "tech": 0,
+          "business": 1,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "npr",
+          "outlet": "npr",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Trump's Florida G20 summit begins Monday with some notable absences",
+          "description": "The Saudi Crown Prince is missing this year's summit. Russian President Vladimir Putin will only attend virtually, while Trump has barred South Africa's President Cyril Ramaphosa.",
+          "link": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit",
+          "published": "2026-12-14T09:03:21.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "aljazeera",
+          "outlet": "aljazeera",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "LIVE: G20 summit kicks off in Florida with some leaders missing",
+          "description": "The US president is hosting some of the world's most powerful leaders at his Florida golf resort.",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?traffic_source=rss",
+          "published": "2026-12-14T13:49:34.000Z",
+          "categories": [
+            "News"
+          ]
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "World leaders arrive for Trump-hosted G20, Putin to join on Zoom",
+          "description": "China's Xi Jinping and other world leaders began arriving in Florida Sunday for the G20 summit hosted by Donald Trump, with simmering trade tensions and the intractable Ukraine conflict likely to top the agenda. Weakened at home by the Democratic rout of his Republican party in the US midterms, President Trump is seeking to show he is still a force to be reckoned with on the global stage.",
+          "link": "https://www.france24.com/en/video/20261214-world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom",
+          "published": "2026-12-14T14:53:17.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Xi arrives in Miami for G20 meeting, discusses trade imbalance with top EU officials",
+          "description": "President Xi Jinping arrived in Florida on Sunday, Chinese state broadcaster CCTV said, ahead of the G20 leaders' summit and his meeting with his US counterpart Donald Trump. Trade imbalance ​between China and the ​EU is an issue arising in the course of ​development, President ‌Xi ⁠Jinping told European Council President ‌Antonio Costa and European Commission ⁠President Ursula von der Leyen in Mi",
+          "link": "https://www.france24.com/en/video/20261214-xi-arrives-in-miami-for-g20-meeting-discusses-trade-imbalance-with-top-eu-officials",
+          "published": "2026-12-14T14:48:55.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "cbs",
+          "outlet": "cbs",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Global leaders gather in Florida for Trump-hosted G20 summit",
+          "description": "Global leaders are gathering in Doral, Florida, on Monday for the G20 summit hosted by President Trump. Ed O'Keefe reports.",
+          "link": "https://www.cbsnews.com/video/global-leaders-gather-in-florida-for-trump-hosted-g20-summit/",
+          "published": "2026-12-14T14:30:06.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "cbs",
+          "outlet": "cbs",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Trump preparing to host G20 summit at his Florida golf resort",
+          "description": "President Trump will host leaders of several of the world's largest economies at his private club in Doral, Florida, for the G20 summit. Olivia Gazis has more details from West Palm Beach.",
+          "link": "https://www.cbsnews.com/video/trump-preparing-host-g20-summit-florida-golf-resort/",
+          "published": "2026-12-14T01:59:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "straitstimes",
+          "outlet": "straitstimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "China’s Xi calls for ‘unfettered trade’ as G20 summit opens under Trump in Florida",
+          "description": "",
+          "link": "https://www.straitstimes.com/world/united-states/chinas-xi-calls-for-unfettered-trade-as-g20-summit-opens-under-trump-in-florida",
+          "published": "2026-12-14T19:12:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "straitstimes",
+          "outlet": "straitstimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Xi, Trump split on tariffs ahead of trade talks at G20 summit",
+          "description": "DORAL, Florida Dec 14 - Chinese President Xi Jinping said on Monday the way to address trade imbalances was through greater cooperation, not new restrictions, sharply contrasting with US President Donald Trump's defense of tariffs as a driver of investment and growth at the G20 summit.",
+          "link": "https://www.straitstimes.com/world/united-states/xi-trump-split-on-tariffs-ahead-of-trade-talks-at-g20-summit",
+          "published": "2026-12-14T19:00:18.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "toi",
+          "outlet": "toi",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "G20: Xi takes swipe at Trump's tariffs, calls for US-China cooperation; key points",
+          "description": "",
+          "link": "https://timesofindia.indiatimes.com/world/us/g20-summit-xi-takes-swipe-at-trumps-tariffs-calls-for-us-china-cooperation-top-developments/articleshow/136736030.cms",
+          "published": "2026-12-14T17:20:23.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "pbs",
+          "outlet": "pbs",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Mexico and U.S. fail to reach trade deal ahead of G20",
+          "description": "Mexico and the United States have been racing to reach an interim trade agreement to ease tensions caused by U.S. President Donald Trump's tariff policies.",
+          "link": "https://www.pbs.org/newshour/world/mexico-and-u-s-fail-to-reach-trade-deal-ahead-of-g20",
+          "published": "2026-12-14T19:11:10.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "pbs",
+          "outlet": "pbs",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "China's Xi calls for 'unfettered trade' as G20 summit opens in Florida",
+          "description": "AI and trade deals are key topics, with discussions expected on restricting advanced computer chips.",
+          "link": "https://www.pbs.org/newshour/world/mar-a-lago-g20-summit-talks-expected-to-touch-on-ai-and-war-in-ukraine",
+          "published": "2026-12-14T15:56:48.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "politico",
+          "outlet": "politico",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Trump takes the G20 stage",
+          "description": "Trump takes the G20 stage lead image",
+          "link": "https://www.politico.com/video/2026/12/14/trump-takes-the-g20-stage-2253957",
+          "published": "2026-12-14T10:45:00.000Z",
+          "categories": [
+            "Politics",
+            "DC",
+            "Podcast: Playbook"
+          ]
+        },
+        {
+          "sourceId": "independent",
+          "outlet": "independent",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Watch G20 summit live: Putin to make video appearance as Trump welcomes world leaders",
+          "description": "Watch the G20 summit live as US president Donald Trump welcomes world leaders to Florida.",
+          "link": "https://www.independent.co.uk/news/world/g20-summit-watch-live-putin-trump-b3102264.html",
+          "published": "2026-12-14T15:35:02.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "bloomberg",
+          "outlet": "bloomberg",
+          "lean": "center",
+          "wire": false,
+          "topicHint": "business",
+          "title": "G20 Summit Brings World Leaders to Trump's Florida Resort",
+          "description": "US President Donald Trump kicked off the G20 at his Florida resort Monday, welcoming leaders, including Xi Jinping, Sanae Takaichi and Narendra Modi. (Source: Bloomberg)",
+          "link": "https://www.bloomberg.com/news/videos/2026-12-14/g20-summit-brings-world-leaders-to-trump-s-resort-video",
+          "published": "2026-12-14T18:23:56.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "cbs",
+          "outlet": "cbs",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "What to know as G20 summit kicks off at Trump's Doral resort",
+          "description": "President Trump is scheduled to host Chinese President Xi Jinping for a private dinner on Tuesday evening, which a senior U.S. official described as a \"fairly unscripted meeting.\"",
+          "link": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/",
+          "published": "2026-12-14T18:35:36.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "nypost",
+          "outlet": "nypost",
+          "lean": "right",
+          "wire": false,
+          "topicHint": null,
+          "title": "Trump kicks off G20 giving spots of honor to China, Turkey — while sidelining Canada",
+          "description": "Trump was flanked by his authoritarian counterparts, whom he has courted to address major world conflicts, in the initial group snap and then again at the opening session of discussions around a large round table.",
+          "link": "https://nypost.com/2026/12/14/us-news/trump-kicks-off-g20-giving-spots-of-honor-to-china-turkey-while-sidelining-canada/",
+          "published": "2026-12-14T18:13:36.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "independent",
+          "outlet": "independent",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Trump appears to nod off during G20 summit — and the internet mocks the ‘old fossil’",
+          "description": "Trump has been known to briefly close his eyes during Oval Office and Cabinet events, fueling speculation that he is not physically fit enough to be president",
+          "link": "https://www.independent.co.uk/news/world/americas/us-politics/trump-g20-summit-sleeping-b3102614.html",
+          "published": "2026-12-14T20:11:25.000Z",
+          "categories": []
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "2026-12-14-4i9mkr",
+      "topic": "world",
+      "title": "Trump opens G20 summit, urges peace deals in Iran, Ukraine",
+      "summary": "The U.K. prime minister is less concerned than his predecessor about upsetting the U.S. president.",
+      "headlineSource": "Deutsche Welle",
+      "sourceCount": 11,
+      "score": 20.88,
+      "scoreComponents": {
+        "breadth": 10.75,
+        "diversity": 4.45,
+        "wire": 3.2,
+        "freshness": 2.47,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 11,
+        "specialistOutlets": 0,
+        "specialistShare": 0,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+          "description": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+          "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo",
+          "published": "2026-12-14T19:35:45.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Putin denies Russian 'invasion' of Ukraine in speech to G20",
+          "description": "President Vladimir Putin on Monday insisted at a G20 summit hosted by his US counterpart Donald Trump that Russia did not invade Ukraine. Speaking by remote video link to the summit in Doral, Florida, Putin said that Russia's nearly five-year war in the country -- the biggest conflict in Europe since World War II -- is about \"self-determination.\" \"It is not about an invasion of Ukraine by Russian ",
+          "link": "https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20",
+          "published": "2026-12-14T20:07:37.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "🔴 Live: 'Russia is ready to work with Ukraine, US and Europe,' Putin says at G20",
+          "description": "",
+          "link": "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely",
+          "published": "2026-12-14T17:00:49.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "G20 Live: A 'simple' way to ease painful sanctions is to end Ukraine war, Macron tells Putin",
+          "description": "French President Emmanuel Macron told his Russian counterpart Vladimir Putin “to put an end to the war that you started” if he wanted painful sanctions lifted. Macron made the remarks during his G20 address in Miami, Florida on Monday. Putin had earlier told the heads of state by video that Russia was ready to work with the US and Europe on settling the Ukraine war but denied it was a Russian 'inv",
+          "link": "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely",
+          "published": "2026-12-14T16:21:06.000Z",
+          "categories": [
+            "Americas"
+          ]
+        },
+        {
+          "sourceId": "thehill",
+          "outlet": "thehill",
+          "lean": "center",
+          "wire": false,
+          "topicHint": null,
+          "title": "Putin defends invasion of Ukraine in video message to G20",
+          "description": "Russian President Vladimir Putin defended his invasion of Ukraine in a video message to the Group of 20 (G20) summit on Monday, addressing more than a dozen of the world’s leading economies, which have imposed economic pressure on Moscow over the course of the nearly five-year war. Putin said European economic sanctions and ending energy...",
+          "link": "https://thehill.com/policy/international/6279292-putin-defends-ukraine-invasion-g20/",
+          "published": "2026-12-14T18:13:10.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "foxnews",
+          "outlet": "foxnews",
+          "lean": "right",
+          "wire": false,
+          "topicHint": null,
+          "title": "Trump urges 'respectful' G20 summit as UK prime minister vows to confront Putin on Zoom",
+          "description": "British Prime Minister Andy Burnham plans to stay in the room and call out Russia's invasion of Ukraine as Vladimir Putin is set to join the G20 summit remotely.",
+          "link": "https://www.foxnews.com/world/trump-urges-respectful-g20-summit-uk-prime-minister-vows-confront-putin-zoom",
+          "published": "2026-12-14T02:56:14.000Z",
+          "categories": [
+            "8e837881-6dcb-53fb-ae21-463e4ce2c521",
+            "fnc",
+            "Fox News",
+            "fox-news/world",
+            "fox-news/person/donald-trump",
+            "fox-news/g20",
+            "fox-news/world/personalities/vladimir-putin",
+            "fox-news/person/andy-burnham",
+            "fox-news/politics/foreign-policy",
+            "fox-news/politics/foreign-policy/geopolitics",
+            "fox-news/politics",
+            "fox-news/world",
+            "article"
+          ]
+        },
+        {
+          "sourceId": "straitstimes",
+          "outlet": "straitstimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Putin says Russia is ready to work with Ukraine, US and Europe on peace settlement",
+          "description": "Speaking to the G20 summit, he defended Russia’s campaign in Ukraine as a move to uphold the rights of Russians and Russian speakers in Ukraine.",
+          "link": "https://www.straitstimes.com/world/united-states/putin-says-russia-is-ready-to-work-with-ukraine-us-and-europe-on-peace-settlement",
+          "published": "2026-12-14T18:45:57.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "japantimes",
+          "outlet": "japantimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Burnham will confront Putin at G20 and risk showdown with Trump",
+          "description": "The U.K. prime minister is less concerned than his predecessor about upsetting the U.S. president.",
+          "link": "https://www.japantimes.co.jp/news/2026/12/14/world/politics/burnham-putin-g20-trump/",
+          "published": "2026-12-14T03:59:00.000Z",
+          "categories": [
+            "WORLD"
+          ]
+        },
+        {
+          "sourceId": "toi",
+          "outlet": "toi",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "'Not an invasion': Putin defends Ukraine conflict, blasts western sanctions at G20",
+          "description": "Putin defended Russia’s military action in Ukraine at the G20, saying it protected people exercising their right to self-determination. He acknowledged Trump’s contribution to peace efforts, while urging peaceful resolutions and criticising severed ties with Russia. Putin spoke by videolink rather than attending, while Foreign Minister Sergei Lavrov represented Russia at the summit.",
+          "link": "https://timesofindia.indiatimes.com/world/us/not-an-invasion-putin-defends-ukraine-conflict-blasts-western-sanctions-at-g20-summit/articleshow/136735677.cms",
+          "published": "2026-12-14T17:00:05.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "independent",
+          "outlet": "independent",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Ukraine-Russia war latest: Burnham issues direct challenge to Putin in front of Trump at G20",
+          "description": "British prime minister Andy Burnham earlier vowed to directly call out Russian President Vladimir Putin over the illegal invasion of Ukraine when Putin attends the G20 summit virtually",
+          "link": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-g20-nato-ww3-b3102007.html",
+          "published": "2026-12-14T17:14:59.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "aljazeera",
+          "outlet": "aljazeera",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Trump at G20 touts record of ‘settling wars’, wants to ‘get Iran done’",
+          "description": "US President Donald Trump told leaders at the G20 summit that he's settled eight wars.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-at-g20-touts-record-of-settling-wars-wants-to-get-iran?traffic_source=rss",
+          "published": "2026-12-14T17:15:12.000Z",
+          "categories": [
+            "Show Types"
+          ]
+        },
+        {
+          "sourceId": "dw",
+          "outlet": "dw",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Trump opens G20 summit, urges peace deals in Iran, Ukraine",
+          "description": "As the G20 summit starts in Miami, US President Donald Trump said he would like to see peace deals for Iran and Ukraine \"done.\" Russia's Vladimir Putin said Moscow was ready to work with the US and Europe. DW has more.",
+          "link": "https://www.dw.com/en/trump-opens-g20-summit-urges-peace-deals-in-iran-ukraine/live-80214236?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-14T16:51:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "nbc",
+          "outlet": "nbc",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Putin’s virtual return to G20 fuels tensions as Trump urges respect and leaves out Zelenskyy",
+          "description": "The mood in Miami took a frosty turn Monday when Russian President Vladimir Putin dialed in to the G20 summit, making a virtual return to the meeting even as he presses ahead with his war in Ukraine.",
+          "link": "https://www.nbcnews.com/world/russia/putin-g20-summit-video-trump-respect-russian-leader-ukraine-burnham-rcna614467",
+          "published": "2026-12-14T11:23:53.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "foxnews",
+          "outlet": "foxnews",
+          "lean": "right",
+          "wire": false,
+          "topicHint": null,
+          "title": "Putin warns Europe, touts ‘Satan 2’ nuclear missile on 'combat duty' as leaders arrive for G20",
+          "description": "Russian President Vladimir Putin says the Sarmat missile system, dubbed Satan II, is on combat duty, claiming it can overcome all missile defense systems.",
+          "link": "https://www.foxnews.com/world/putin-warns-europe-touts-satan-2-nuclear-missile-combat-duty-leaders-arrive-g20",
+          "published": "2026-12-13T21:15:05.000Z",
+          "categories": [
+            "0ca52e35-a8d9-5c5e-9fb9-043280aaac23",
+            "fnc",
+            "Fox News",
+            "fox-news/world",
+            "fox-news/world/personalities/vladimir-putin",
+            "fox-news/world/world-regions/russia",
+            "fox-news/g20",
+            "fox-news/politics/foreign-policy/geopolitics",
+            "fox-news/politics/foreign-policy",
+            "fox-news/world/nato",
+            "fox-news/world/conflicts/ukraine",
+            "fox-news/world",
+            "article"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "2026-12-14-1wnfrnb",
+      "topic": "world",
+      "title": "Russia confirms three holiday ceasefires in Ukraine",
+      "summary": "Russia's military has said it will pause its invasion of Ukraine during the Christmas and New Year holidays. Moscow's campaign is approaching its fifth year, with no end in sight as it flounders on the battlefield.",
+      "headlineSource": "France 24",
+      "sourceCount": 11,
+      "score": 20.82,
+      "scoreComponents": {
+        "breadth": 10.75,
+        "diversity": 4.45,
+        "wire": 3.2,
+        "freshness": 2.42,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 11,
+        "specialistOutlets": 0,
+        "specialistShare": 0,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+          "description": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
+          "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o",
+          "published": "2026-12-14T16:23:19.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "aljazeera",
+          "outlet": "aljazeera",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Russia agrees additional holiday pause in hostilities against Ukraine",
+          "description": "Moscow adds third holiday 'ceasefire' as US-backed pauses continue, but peace efforts remain stalled.",
+          "link": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss",
+          "published": "2026-12-14T15:31:27.000Z",
+          "categories": [
+            "News"
+          ]
+        },
+        {
+          "sourceId": "dw",
+          "outlet": "dw",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Russia confirms three Christmas and New Year ceasefires in Ukraine",
+          "description": "Russia's military has said it will pause its invasion of Ukraine during the Christmas and New Year holidays. Moscow's campaign is approaching its fifth year, with no end in sight as it flounders on the battlefield.",
+          "link": "https://www.dw.com/en/russia-confirms-three-christmas-and-new-year-ceasefires-in-ukraine/a-80222328?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-14T16:26:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Russia confirms three holiday ceasefires in Ukraine",
+          "description": "Russia's armed forces on Monday pledged to observe ceasefires in Ukraine over Christmas and New Year holidays as the United Nations released figures showing the numbers of civilians killed and injured on Ukraine controlled territory had surged by 76 percent compared to the same period last year.",
+          "link": "https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine",
+          "published": "2026-12-14T15:12:51.000Z",
+          "categories": [
+            "Europe"
+          ]
+        },
+        {
+          "sourceId": "abc",
+          "outlet": "abc",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "At G20, Trump announces Christmas ceasefire between Russia, Ukraine",
+          "description": "Putin delivered remarks virtually.",
+          "link": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178",
+          "published": "2026-12-14T19:32:58.000Z",
+          "categories": [
+            "Politics"
+          ]
+        },
+        {
+          "sourceId": "cbs",
+          "outlet": "cbs",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Russian confirms Ukraine ceasefire over Christmas, New Year holidays",
+          "description": "Russia declared a holiday ceasefire Monday, which Ukraine looks set to accept as President Trump pushes to end the conflict.",
+          "link": "https://www.cbsnews.com/news/russia-ukraine-war-ceasefire-christmas-new-year-holidays/",
+          "published": "2026-12-14T19:22:26.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "examiner",
+          "outlet": "examiner",
+          "lean": "right",
+          "wire": false,
+          "topicHint": null,
+          "title": "Trump announces expansion of Russia-Ukraine ceasefire to Christmas",
+          "description": "President Donald Trump announced that a ceasefire between Russia and Ukraine would take place on Christmas Eve, Christmas Day, and the day after, as celebrated in the Gregorian calendar. Previous negotiations had settled on two ceasefires — one around New Year’s Day celebrations, from Dec. 31 to Jan. 2, and the other around Orthodox Christmas,",
+          "link": "https://www.washingtonexaminer.com/news/world/4833443/trump-announces-expansion-russia-ukraine-ceasefire-christmas/",
+          "published": "2026-12-14T18:37:04.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "euronews",
+          "outlet": "euronews",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Russian defence ministry confirms holiday ceasefires",
+          "description": "US President Donald Trump announced on Friday that he had held a call with Putin and that the Russian leader had agreed to a \"holiday ceasefire.\" Kyiv signalled its support for the proposal.",
+          "link": "https://www.euronews.com/2026/12/14/russian-defence-ministry-confirms-holiday-ceasefires",
+          "published": "2026-12-14T18:11:30.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "scmp",
+          "outlet": "scmp",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Russia announces 3 holiday ceasefires in Ukraine, warns it will respond if Kyiv fights on",
+          "description": "Russia’s military will pause hostilities with Ukraine during three 48-hour ceasefires covering the Christmas and New Year holidays, Russia’s Defence Ministry announced on Monday. The three ceasefires, ordered by Russian President Vladimir Putin, will be in effect during the western Christmas holiday from December 24 to December 26, as well as for the New Year holiday from December 31 to January 2 ",
+          "link": "https://www.scmp.com/news/world/russia-central-asia/article/3378061/russia-announces-3-holiday-ceasefires-ukraine-warns-it-will-respond-if-kyiv-fights",
+          "published": "2026-12-14T18:34:30.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "pbs",
+          "outlet": "pbs",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Russia announces 3 holiday ceasefires in Ukraine, urges Kyiv to reciprocate",
+          "description": "Russia's military will pause hostilities with Ukraine during three 48-hour ceasefires covering the Christmas and New Year's holidays, Russia's Defense Ministry announced on Monday.",
+          "link": "https://www.pbs.org/newshour/world/russia-announces-3-holiday-ceasefires-in-ukraine-urges-kyiv-to-reciprocate",
+          "published": "2026-12-14T19:24:59.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "independent",
+          "outlet": "independent",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Russia claims it will observe Christmas ceasefire with Ukraine",
+          "description": "Trump has ‌backed the holiday ceasefires between the two countries",
+          "link": "https://www.independent.co.uk/news/world/europe/putin-ukraine-ceasefire-christmas-russia-b3102371.html",
+          "published": "2026-12-14T17:44:59.000Z",
+          "categories": []
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "2026-12-14-13uug1v",
+      "topic": "world",
+      "title": "14 dead, more than 1,700 injured at explosives factory in Serbia",
+      "summary": "As Serbia begins three days of mourning for victims, criminal prosecutors are looking for causes of Saturday's disaster. Possible sabotage cannot be ruled out, according to the country's caretaker defense minister.",
+      "headlineSource": "CBS News",
+      "sourceCount": 12,
+      "score": 20.65,
+      "scoreComponents": {
+        "breadth": 11.1,
+        "diversity": 3.9,
+        "wire": 3.2,
+        "freshness": 2.45,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 12,
+        "specialistOutlets": 0,
+        "specialistShare": 0,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
+          "description": "Human error, mechanical failure or state-sponsored sabotage – whatever the story of Prva Iskra may be, it is a defining one.",
+          "link": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo",
+          "published": "2026-12-14T17:55:28.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "dw",
+          "outlet": "dw",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Serbian prosecutors probe deadly blast at explosives factory",
+          "description": "As Serbia begins three days of mourning for victims, criminal prosecutors are looking for causes of Saturday's disaster. Possible sabotage cannot be ruled out, according to the country's caretaker defense minister.",
+          "link": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-13T19:29:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "guardian",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Serbians return to devastated homes to collect belongings after deadly factory blasts",
+          "description": "Police escort evacuees wearing protective gear as investigation continues into explosions that killed at least 14 people Residents have attempted to retrieve belongings from devastated homes as Serbian police sealed off a state-owned explosives factory amid an investigation into a series of blasts that killed at least 14 people and injured more than 1,700. The pre-dawn explosions on Saturday at th",
+          "link": "https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return",
+          "published": "2026-12-14T18:18:03.000Z",
+          "categories": [
+            "Serbia",
+            "Europe",
+            "World news"
+          ]
+        },
+        {
+          "sourceId": "nytimes",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Serbian Factory Blasts Fit a Pattern of Mayhem",
+          "description": "But investigators have no answers yet as to what caused the explosions at an explosives site or the fire at a military vehicle plant.",
+          "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html",
+          "published": "2026-12-13T20:46:43.000Z",
+          "categories": [
+            "Baric (Serbia)",
+            "Serbia",
+            "Russia",
+            "Ukraine",
+            "Russian Invasion of Ukraine (2022)",
+            "Explosions (Accidental)",
+            "Sabotage (Crime)"
+          ]
+        },
+        {
+          "sourceId": "straitstimes",
+          "outlet": "straitstimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Serbian explosives plant blast threatens already tight European TNT supply",
+          "description": "BELGRADE, Dec 14 - Blasts that tore through a Serbian explosives plant on Saturday, killing 14 people and ruining hundreds of homes, will strain regional TNT supplies that were already stretched due to high demand linked to the Ukraine war, companies and officials said.",
+          "link": "https://www.straitstimes.com/world/europe/serbian-explosives-plant-blast-threatens-already-tight-european-tnt-supply",
+          "published": "2026-12-14T17:06:59.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "straitstimes",
+          "outlet": "straitstimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Homes surrounded a Serbian explosives plant for decades. Then disaster struck",
+          "description": "BELGRADE, Dec 14 - When a munitions factory exploded in Serbia on Saturday, sending deadly shockwaves across a suburb of Belgrade, it exposed a dangerous reality: the plant, which produces tons of explosives each week, was surrounded by hundreds of homes.",
+          "link": "https://www.straitstimes.com/world/europe/homes-surrounded-a-serbian-explosives-plant-for-decades-then-disaster-struck",
+          "published": "2026-12-14T15:37:59.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+          "description": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o",
+          "published": "2026-12-13T20:59:41.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+          "description": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
+          "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o",
+          "published": "2026-12-13T10:38:08.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "aljazeera",
+          "outlet": "aljazeera",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Serbia blast is latest at a European arms factory: What’s going on?",
+          "description": "Spate of fires and explosions at European arms factories raises concerns over sabotage.",
+          "link": "https://www.aljazeera.com/news/2026/12/14/serbia-blast-is-latest-at-a-european-arms-factory-whats-going-on?traffic_source=rss",
+          "published": "2026-12-14T14:16:43.000Z",
+          "categories": [
+            "News"
+          ]
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Serbia: Barić residents return to homes devastated by factory explosions",
+          "description": "Locals are beginning to return home to Barić, in the suburbs of Belgrade, after a series of deadly blasts at a nearby explosives factory killed at least 14 people, injured more than 1,700 and displaced thousands. The blasts devastated the surrounding area, damaging homes, shattering windows and forcing thousands of people to flee. FRANCE 24’s team on the ground reports.",
+          "link": "https://www.france24.com/en/video/20261214-serbia-bari%C4%87-residents-return-to-homes-devastated-by-factory-explosions",
+          "published": "2026-12-14T15:01:51.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Ruins smoulder in Serbian town, two days after blast",
+          "description": "Serbia on Monday marked the second day of national mourning after a devastating explosion in the town of Baric early on Saturday killed at least 14 people. The cause of the blast, at a factory for explosives, has not been established so far.",
+          "link": "https://www.france24.com/en/video/20261214-ruins-smoulder-in-serbian-town-two-days-after-blast",
+          "published": "2026-12-14T13:17:20.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "cbs",
+          "outlet": "cbs",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "14 dead, more than 1,700 injured at explosives factory in Serbia",
+          "description": "A detonation triggered a chain reaction at an explosives factory in Serbia, ripping through houses and forcing evacuations.",
+          "link": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+          "published": "2026-12-14T03:39:08.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "cbs",
+          "outlet": "cbs",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Latest developments after deadly factory explosions in Serbia",
+          "description": "Serbia began its three days of national mourning on Sunday after powerful detonations went off at an explosives factory. At least 13 people were killed, and the death toll is expected to keep rising. Leigh Kiniry is tracking the latest developments.",
+          "link": "https://www.cbsnews.com/video/latest-developments-deadly-factory-explosions-serbia/",
+          "published": "2026-12-14T02:01:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "nbc",
+          "outlet": "nbc",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Serbia mourns victims of devastating blasts that killed 13 and injured 1,700",
+          "description": "Serbia began three days of national mourning on Sunday after a series of huge blasts at an explosives factory killed at least 14 people and injured more than 1,700, a tragedy that has rattled the Balkan state.",
+          "link": "https://www.nbcnews.com/world/europe/serbia-mourns-victims-giant-blasts-ripped-buildings-rcna614291",
+          "published": "2026-12-13T12:10:03.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "nytimes",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Death Toll Rises to 13 in Serbia Explosions",
+          "description": "Here’s what to know about the series of blasts at an explosives factory that shook a suburb of Belgrade, Serbia’s capital.",
+          "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html",
+          "published": "2026-12-14T08:35:51.000Z",
+          "categories": [
+            "Serbia",
+            "Explosions (Accidental)",
+            "Deaths (Fatalities)",
+            "Factories and Manufacturing",
+            "Sabotage (Crime)",
+            "Russia",
+            "Ukraine",
+            "Russian Invasion of Ukraine (2022)"
+          ]
+        },
+        {
+          "sourceId": "toi",
+          "outlet": "toi",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Before and after: Sat images show craters, flattened homes after Serbia factory blast",
+          "description": "Satellite images revealed extensive destruction at Serbia’s Prva Iskra explosives factory and nearby homes after December 12 explosions. The blasts killed at least 14 people, injured more than 1,700, and prompted evacuation of all 6,500 Baric residents. Images from April and December show intact industrial buildings replaced by craters and debris across the factory site.",
+          "link": "https://timesofindia.indiatimes.com/world/europe/before-and-after-satellite-images-show-craters-rubble-flattened-homes-after-serbia-factory-blast/articleshow/136731834.cms",
+          "published": "2026-12-14T15:20:32.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "pbs",
+          "outlet": "pbs",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Residents venture into homes near Serbia factory blast site",
+          "description": "Residents faced the devastation of their small town ravaged by a series of blasts on weekend at an explosives factory outside Serbia's capital Belgrade.",
+          "link": "https://www.pbs.org/newshour/world/residents-venture-into-homes-near-serbia-factory-blast-site",
+          "published": "2026-12-14T19:50:17.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "euronews",
+          "outlet": "euronews",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Serbia: Scenes of devastation as residents return to blast-hit Barič",
+          "description": "Residents of Barič returned to their devastated homes on Monday 14 December 2026 to retrieve belongings and assess the damage caused by explosions at the nearby explosives factory, which killed 14 people and injured more than 1,700. In Belgrade, blood donors rallied to support the victims.",
+          "link": "https://www.euronews.com/video/2026/12/14/serbia-scenes-of-devastation-as-residents-return-to-blast-hit-baric",
+          "published": "2026-12-14T13:11:36.000Z",
+          "categories": []
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "2026-12-14-1f75r2f",
+      "topic": "world",
+      "title": "Teen pleads not guilty to murder in New York subway beating of Chinese chef Jacky Liang",
+      "summary": "A 17-year-old suspect pleaded not guilty on Monday to charges stemming from the fatal subway beating of Chinese immigrant chef Jacky Liang Jiecai, a case that has sparked a movement among Asian communities across the United States and abroad, while fuelling…",
+      "headlineSource": "South China Morning Post",
+      "sourceCount": 8,
+      "score": 18.83,
+      "scoreComponents": {
+        "breadth": 9.51,
+        "diversity": 4.45,
+        "wire": 2.4,
+        "freshness": 2.47,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 8,
+        "specialistOutlets": 1,
+        "specialistShare": 0.13,
+        "votes": {
+          "tech": 0,
+          "business": 1,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "abc",
+          "outlet": "abc",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "17-year-old suspect pleads not guilty in subway beating of chef Jie Cai 'Jacky' Liang",
+          "description": "The three teenage suspects arrested in connection with the death of Jie Cai \"Jacky\" Liang are back in court Monday as calls for justice grow.",
+          "link": "https://abcnews.com/US/teen-suspects-brooklyn-chef-subway-killing-due-back/story?id=138873399",
+          "published": "2026-12-14T18:34:11.000Z",
+          "categories": [
+            "US"
+          ]
+        },
+        {
+          "sourceId": "nypost",
+          "outlet": "nypost",
+          "lean": "right",
+          "wire": false,
+          "topicHint": null,
+          "title": "Jacky Liang murder ‘started as a fare beat,’ prosecutors say as video of teens slipping through subway door revealed",
+          "description": "The marauding pack of teens charged in the beating death of chef Jacky Liang began their deadly Thanksgiving Eve rampage by farebeating, Brooklyn prosecutors said Monday.",
+          "link": "https://nypost.com/2026/12/14/us-news/jacky-liang-murder-started-as-a-fare-beat-prosecutors-say-as-video-of-teens-slipping-through-subway-door-revealed/",
+          "published": "2026-12-14T17:51:49.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "examiner",
+          "outlet": "examiner",
+          "lean": "right",
+          "wire": false,
+          "topicHint": null,
+          "title": "The 17-year-old charged in death of chef Jacky Liang pleads not guilty",
+          "description": "The 17-year-old suspect in the murder of a 42-year-old Chinese immigrant and New York City chef pleaded not guilty to murder and manslaughter charges on Monday. The prosecutor argued during the Monday arraignment that Naizaya Gaddist, the oldest of three suspects charged in the fatal beating of Jie Cai “Jacky” Liang, played a necessary role",
+          "link": "https://www.washingtonexaminer.com/news/crime/4833415/17-year-old-charged-death-chef-jacky-liang-pleads-not-guilty/",
+          "published": "2026-12-14T19:19:12.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "straitstimes",
+          "outlet": "straitstimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "17-year-old pleads not guilty to murder of Chinese immigrant in New York, media reports",
+          "description": "NEW YORK, Dec 14 - The 17-year-old boy charged with the murder of Chinese immigrant chef Jie Cai Liang on a New York City subway pleaded not guilty in a Brooklyn courtroom on Monday, US media reported. It was the latest development in a case that has prompted national outrage and calls for harsher juvenile justice laws.",
+          "link": "https://www.straitstimes.com/world/17-year-old-pleads-not-guilty-to-murder-of-chinese-immigrant-in-new-york-media-reports",
+          "published": "2026-12-14T20:06:17.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "straitstimes",
+          "outlet": "straitstimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Judge rules that 17-year-old charged in Jacky Liang’s killing should be tried in adult court",
+          "description": "Liang’s family, including his 11-year-old son, got emergency US visas and attended a Brooklyn vigil.",
+          "link": "https://www.straitstimes.com/world/united-states/judge-rules-that-17-year-old-charged-in-brooklyn-subway-killing-should-be-tried-in-adult-court",
+          "published": "2026-12-14T15:40:07.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "scmp",
+          "outlet": "scmp",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Teen pleads not guilty to murder in New York subway beating of Chinese chef Jacky Liang",
+          "description": "A 17-year-old suspect pleaded not guilty on Monday to charges stemming from the fatal subway beating of Chinese immigrant chef Jacky Liang Jiecai, a case that has sparked a movement among Asian communities across the United States and abroad, while fuelling calls to reform New York’s juvenile justice laws. Naizaya Gaddist, who is charged as an adult, pleaded not guilty to second-degree murder and ",
+          "link": "https://www.scmp.com/news/china/diplomacy/article/3378060/teen-pleads-not-guilty-murder-new-york-subway-beating-chinese-chef-jacky-liang",
+          "published": "2026-12-14T18:00:48.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "scmp",
+          "outlet": "scmp",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Jacky Liang’s son attends New York subway vigil in weekend of global protest",
+          "description": "The 11-year-old son of Jacky Liang Jiecai was among the mourners at a New York subway station vigil for the Guangdong-born chef on the weekend, as protesters around the globe turned out to demonstrate against violence targeting Asian communities. A vigil on Saturday night took place at the Fort Hamilton Parkway station in Brooklyn, where Liang was attacked on his way home on November 25. He died n",
+          "link": "https://www.scmp.com/news/china/diplomacy/article/3378011/jacky-liangs-son-attends-new-york-subway-vigil-weekend-global-protest",
+          "published": "2026-12-14T10:00:13.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "pbs",
+          "outlet": "pbs",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Judge rules 17-year-old charged in NYC subway killing should be tried in adult court",
+          "description": "A 17-year-old charged with murder in the fatal beating of a Chinese immigrant in the New York City subway will be tried in adult court.",
+          "link": "https://www.pbs.org/newshour/nation/judge-rules-17-year-old-charged-in-nyc-subway-killing-should-be-tried-in-adult-court",
+          "published": "2026-12-14T18:41:15.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "independent",
+          "outlet": "independent",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "17-year-old suspect in Jacky Liang’s subway killing to be tried as an adult, judge rules",
+          "description": "The teen pled not guilty to murder and other charges during a Monday court hearing",
+          "link": "https://www.independent.co.uk/news/world/americas/crime/jacky-liang-suspect-naizaya-gaddist-court-subway-killing-b3102522.html",
+          "published": "2026-12-14T17:20:10.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "foxbusiness",
+          "outlet": "foxnews",
+          "lean": "right",
+          "wire": false,
+          "topicHint": "business",
+          "title": "Luxury tea brand to leave NYC over deadly Jacky Liang subway attack",
+          "description": "Royal Cathay plans to shift its U.S. headquarters and main operations from New York City to Irvine, California, in February 2027, citing public safety concerns after Jacky Liang's death.",
+          "link": "https://www.foxbusiness.com/retail/luxury-tea-brand-leave-nyc-over-deadly-jacky-liang-subway-attack",
+          "published": "2026-12-14T03:19:52.000Z",
+          "categories": [
+            "ccf019e0-b18d-5f68-9358-7ab8c1fee992",
+            "fbn",
+            "Fox Business",
+            "fox-business/industries/retail",
+            "fox-news/fox-news-travel/fox-news-vacation-destinations/fox-news-new-york-city",
+            "fox-business/money/crime",
+            "fox-news/fox-news-tech/fox-news-companies",
+            "fox-business/retail",
+            "article"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "2026-12-14-1bkeubp",
+      "topic": "tech",
+      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "summary": "Over 40,000 Meta users reported issues on Downdetector during the Monday outage, spanning multiple platforms.",
+      "headlineSource": "BBC Technology",
+      "sourceCount": 6,
+      "score": 18.79,
+      "scoreComponents": {
+        "breadth": 8.42,
+        "diversity": 6.4,
+        "wire": 1.6,
+        "freshness": 2.37,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "tech",
+        "coverageTopic": "tech",
+        "reconciled": null,
+        "outlets": 6,
+        "specialistOutlets": 4,
+        "specialistShare": 0.67,
+        "votes": {
+          "tech": 3,
+          "business": 3,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "aljazeera",
+          "outlet": "aljazeera",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Instagram, Facebook, WhatsApp restored after a widespread outage hit users",
+          "description": "Over 40,000 Meta users reported issues on Downdetector during the Monday outage, spanning multiple platforms.",
+          "link": "https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users?traffic_source=rss",
+          "published": "2026-12-14T19:00:56.000Z",
+          "categories": [
+            "News"
+          ]
+        },
+        {
+          "sourceId": "cnbc",
+          "outlet": "cnbc",
+          "lean": "center",
+          "wire": false,
+          "topicHint": null,
+          "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+          "description": "Images were unable to be sent via WhatsApp, while Instagram profiles were refreshing into what a new user would see.",
+          "link": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+          "published": "2026-12-14T13:08:19.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "dailymail",
+          "outlet": "dailymail",
+          "lean": "right",
+          "wire": false,
+          "topicHint": null,
+          "title": "Meta resolves 'technical issue' behind outage: Facebook, Instagram and WhatsApp owner rules out 'cyber attack' after users hit by disruption",
+          "description": "Tech giant Meta said it has resolved a technical issue which led to thousands of users reporting outages. Tens of thousands of customers had issues using WhatsApp Instagram and Facebook.",
+          "link": "https://www.dailymail.com/news/article-16367439/Meta-outage-sparks-chaos-Tech-giant-says-users-having-trouble-accessing-Facebook-Instagram-WhatsApp-hit-high-disruptions.html",
+          "published": "2026-12-14T15:29:13.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "guardian_tech",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": "tech",
+          "title": "Instagram, Facebook and WhatsApp access problems fixed, says Meta",
+          "description": "More than 40,000 people reported issues accessing platforms, according to outage tracker Downdetector Business live – latest updates Meta has said an issue that left tens of thousands of users across the globe struggling to access Facebook, Instagram and WhatsApp has been fixed. More than 40,000 users reported problems with Instagram during the early hours of Monday, with users experiencing troubl",
+          "link": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+          "published": "2026-12-14T11:20:45.000Z",
+          "categories": [
+            "Meta",
+            "Facebook",
+            "Instagram",
+            "WhatsApp",
+            "Social networking",
+            "Technology",
+            "Australia news",
+            "US news",
+            "UK news",
+            "World news",
+            "Media",
+            "Technology sector",
+            "Business"
+          ]
+        },
+        {
+          "sourceId": "bbc_tech",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": "tech",
+          "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+          "description": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+          "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o",
+          "published": "2026-12-14T12:53:07.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "guardian_biz",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": "business",
+          "title": "Instagram, Facebook and WhatsApp access problems fixed, says Meta",
+          "description": "More than 40,000 people reported issues accessing platforms, according to outage tracker Downdetector Business live – latest updates Meta has said an issue that left tens of thousands of users across the globe struggling to access Facebook, Instagram and WhatsApp has been fixed. More than 40,000 users reported problems with Instagram during the early hours of Monday, with users experiencing troubl",
+          "link": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+          "published": "2026-12-14T11:20:45.000Z",
+          "categories": [
+            "Meta",
+            "Facebook",
+            "Instagram",
+            "WhatsApp",
+            "Social networking",
+            "Technology",
+            "Australia news",
+            "US news",
+            "UK news",
+            "World news",
+            "Media",
+            "Technology sector",
+            "Business"
+          ]
+        },
+        {
+          "sourceId": "foxbusiness",
+          "outlet": "foxnews",
+          "lean": "right",
+          "wire": false,
+          "topicHint": "business",
+          "title": "Meta's Instagram, Facebook and WhatsApp hit by global service outage",
+          "description": "Users across the U.S. and abroad reported trouble loading feeds, sending messages and accessing accounts on Meta's Instagram, Facebook and WhatsApp starting late Sunday.",
+          "link": "https://www.foxbusiness.com/technology/metas-instagram-facebook-whatsapp-hit-global-service-outage",
+          "published": "2026-12-14T05:51:09.000Z",
+          "categories": [
+            "06ef3938-3de1-5424-9cd1-9fb9cfe2e43c",
+            "fbn",
+            "Fox Business",
+            "fox-business/technology/social-media",
+            "fox-business/tech",
+            "fox-business/technology",
+            "fox-business/technology/facebook",
+            "fox-news/fox-news-tech/fox-news-companies/fox-news-instagram",
+            "fox-business/technology",
+            "article"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "2026-12-14-ykq8mt",
+      "topic": "tech",
+      "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+      "summary": "IndiGo said its systems had been restored and operations were returning to normal.",
+      "headlineSource": "BBC News",
+      "sourceCount": 7,
+      "score": 17.74,
+      "scoreComponents": {
+        "breadth": 9,
+        "diversity": 3.9,
+        "wire": 2.4,
+        "freshness": 2.44,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "tech",
+        "coverageTopic": "tech",
+        "reconciled": null,
+        "outlets": 7,
+        "specialistOutlets": 5,
+        "specialistShare": 0.71,
+        "votes": {
+          "tech": 5,
+          "business": 2,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+          "description": "IndiGo said its systems had been restored and operations were returning to normal.",
+          "link": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o",
+          "published": "2026-12-14T07:54:07.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Should India's bank customers be worried about their money?",
+          "description": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+          "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o",
+          "published": "2026-12-13T23:34:11.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "dw",
+          "outlet": "dw",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "India's young traders are betting on quick money, big risks",
+          "description": "As more young Indians enter the high-risk derivatives market, many are learning the cost of trading the hard way.",
+          "link": "https://www.dw.com/en/india-s-young-traders-are-betting-on-quick-money-big-risks/a-80220044?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-14T14:30:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "cnbc",
+          "outlet": "cnbc",
+          "lean": "center",
+          "wire": false,
+          "topicHint": null,
+          "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+          "description": "India's largest airline IndiGo has canceled hundreds of flights amid a global Microsoft service outage that disrupted its flight operations.",
+          "link": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+          "published": "2026-12-14T08:57:27.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "bbc_tech",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": "tech",
+          "title": "Should India's bank customers be worried about their money?",
+          "description": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+          "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o",
+          "published": "2026-12-13T23:34:11.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "nytimes",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+          "description": "Problems with Azure, Microsoft’s cloud computing service, were mostly resolved by Monday morning and did not appear to be caused by a security breach, the company said. Meta services were also briefly down.",
+          "link": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+          "published": "2026-12-14T11:40:20.000Z",
+          "categories": [
+            "Computer Network Outages",
+            "Cloud Computing",
+            "Microsoft Corp",
+            "Meta Platforms Inc",
+            "WhatsApp Inc",
+            "Facebook Inc",
+            "Instagram Inc",
+            "internal-eafs"
+          ]
+        },
+        {
+          "sourceId": "toi",
+          "outlet": "toi",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Hours after Azure outage, Microsoft 365 services disrupted",
+          "description": "Microsoft 365 is experiencing another disruption after an Azure Front Door routing problem in West Europe. SharePoint Online, OneDrive for Business, Teams and the Microsoft 365 admin centre are affected. Engineers are reviewing diagnostics and failover options; most reports are from Europe. Microsoft says the outage’s scope remains under investigation, leaving users unable to access services or fe",
+          "link": "https://timesofindia.indiatimes.com/technology/tech-news/hours-after-azure-outage-microsoft-365-services-disrupted-company-says-investigating-root-cause/articleshow/136734757.cms",
+          "published": "2026-12-14T16:25:01.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "nyt_tech",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": "tech",
+          "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+          "description": "Problems with Azure, Microsoft’s cloud computing service, were mostly resolved by Monday morning and did not appear to be caused by a security breach, the company said. Meta services were also briefly down.",
+          "link": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+          "published": "2026-12-14T11:40:20.000Z",
+          "categories": [
+            "Computer Network Outages",
+            "Cloud Computing",
+            "Microsoft Corp",
+            "Meta Platforms Inc",
+            "WhatsApp Inc",
+            "Facebook Inc",
+            "Instagram Inc",
+            "internal-eafs"
+          ]
+        },
+        {
+          "sourceId": "nyt_business",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": "business",
+          "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+          "description": "Problems with Azure, Microsoft’s cloud computing service, were mostly resolved by Monday morning and did not appear to be caused by a security breach, the company said. Meta services were also briefly down.",
+          "link": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+          "published": "2026-12-14T11:40:20.000Z",
+          "categories": [
+            "Computer Network Outages",
+            "Cloud Computing",
+            "Microsoft Corp",
+            "Meta Platforms Inc",
+            "WhatsApp Inc",
+            "Facebook Inc",
+            "Instagram Inc",
+            "internal-eafs"
+          ]
+        },
+        {
+          "sourceId": "guardian_biz",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": "business",
+          "title": "Microsoft outages cancel flights in India and disrupt range of services in Europe",
+          "description": "Issues affected Word, Teams, Powerpoint and Outlook in Europe while India’s largest airline cancelled 287 flights Microsoft service outages in India and western Europe hit business operations and forced India’s largest airline to cancel nearly 300 flights on Monday. In India, the tech giant’s Azure cloud computing service suffered outages. In Europe, “network-level issues” affected Microsoft’s 365",
+          "link": "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services",
+          "published": "2026-12-14T18:26:54.000Z",
+          "categories": [
+            "Microsoft",
+            "Technology",
+            "Cloud computing"
+          ]
+        },
+        {
+          "sourceId": "arstechnica",
+          "outlet": "arstechnica",
+          "lean": "center",
+          "wire": false,
+          "topicHint": "tech",
+          "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
+          "description": "Tooling and permissions issues led to a delay in automated recovery.",
+          "link": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
+          "published": "2026-12-14T19:47:27.000Z",
+          "categories": []
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "2026-12-14-10z6010",
+      "topic": "health",
+      "title": "Ohio reports first measles death in decades, in Wayne County",
+      "summary": "An unvaccinated Ohio teen's measles death is the state's first in decades, pushing the 2026 national toll to 18 amid 495 cases and 50 hospitalizations.",
+      "headlineSource": "STAT News",
+      "sourceCount": 3,
+      "score": 13.4,
+      "scoreComponents": {
+        "breadth": 6,
+        "diversity": 5,
+        "wire": 0,
+        "freshness": 2.4,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "health",
+        "coverageTopic": "health",
+        "reconciled": null,
+        "outlets": 3,
+        "specialistOutlets": 2,
+        "specialistShare": 0.67,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 2
+        }
+      },
+      "members": [
+        {
+          "sourceId": "guardian",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Ohio announces state’s first measles death since 1982 amid US outbreak",
+          "description": "State’s health department says an unvaccinated 17-year old resident from Wayne county died from the virus Ohio health officials have announced their state’s first measles death since 1982 amid an outbreak of the disease spreading across the US. The state’s health department said on Sunday that a 17-year-old resident from Wayne county died from the virus – adding that the teenager was unvaccinated.",
+          "link": "https://www.theguardian.com/us-news/2026/dec/14/ohio-announces-first-measles-death-since-1982-outbreak",
+          "published": "2026-12-14T17:47:55.000Z",
+          "categories": [
+            "Ohio",
+            "US healthcare",
+            "MMR",
+            "US news",
+            "Vaccines and immunisation",
+            "Trump administration",
+            "Robert F Kennedy Jr"
+          ]
+        },
+        {
+          "sourceId": "fox_health",
+          "outlet": "foxnews",
+          "lean": "right",
+          "wire": false,
+          "topicHint": "health",
+          "title": "Unvaccinated teen dies from rare measles complications, marking state’s first death in decades",
+          "description": "An unvaccinated Ohio teen's measles death is the state's first in decades, pushing the 2026 national toll to 18 amid 495 cases and 50 hospitalizations.",
+          "link": "https://www.foxnews.com/health/unvaccinated-teen-dies-rare-measles-complications-marking-states-first-death-decades",
+          "published": "2026-12-14T19:20:31.000Z",
+          "categories": [
+            "cb060f3a-d2f1-59f0-8647-d38dc81f21fc",
+            "fnc",
+            "Fox News",
+            "fox-news/health",
+            "fox-news/health/measles",
+            "fox-news/us/us-regions/midwest/ohio",
+            "fox-news/health/healthy-living/childrens-health",
+            "fox-news/health/infectious-disease/outbreaks",
+            "fox-news/science/wild-nature/viruses",
+            "fox-news/health/infectious-disease",
+            "fox-news/lifestyle",
+            "fox-news/health",
+            "article"
+          ]
+        },
+        {
+          "sourceId": "statnews",
+          "outlet": "statnews",
+          "lean": "center",
+          "wire": false,
+          "topicHint": "health",
+          "title": "Ohio reports first measles death in decades, in Wayne County",
+          "description": "Ohio has reported its first measles-associated death in decades, involving an unvaccinated 17-year-old from a county south of Cleveland.",
+          "link": "https://www.statnews.com/2026/12/14/ohio-measles-death-first-in-decades/",
+          "published": "2026-12-14T17:35:19.000Z",
+          "categories": []
+        }
+      ]
+    }
+  ]
+}
