@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "edition": "2026-12-15",
-  "generatedAt": "2026-12-16T00:23:31.358Z",
+  "edition": "2026-12-16",
+  "generatedAt": "2026-12-16T15:25:06.441Z",
   "timezone": "America/Chicago",
   "storyCount": 10,
   "method": {
@@ -12,29 +12,34 @@
   },
   "feeds": {
     "attempted": 63,
-    "succeeded": 63,
-    "failed": []
+    "succeeded": 62,
+    "failed": [
+      {
+        "id": "newsweek",
+        "error": "HTTP 404"
+      }
+    ]
   },
   "stories": [
     {
       "rank": 1,
-      "id": "2026-12-16-jyiudn",
+      "id": "2026-12-16-m3g5sn",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Russia and Ukraine free 1,000 prisoners of war",
-      "summary": "The swap is due to be completed Wednesday and is expected to be the biggest prisoner exchange of the nearly 5-year-old war.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss",
-      "headlineSource": "Al Jazeera",
-      "summarySource": "PBS NewsHour",
-      "publishedAt": "2026-12-16T00:01:41.000Z",
-      "sourceCount": 16,
+      "title": "G20 ends with divisions over Russia and Ukraine war on full display",
+      "summary": "Both Russia and Ukraine agree to three 48-hour ceasefires to take place this month and January.",
+      "url": "https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display",
+      "headlineSource": "PBS NewsHour",
+      "summarySource": "Al Jazeera",
+      "publishedAt": "2026-12-16T15:05:32.000Z",
+      "sourceCount": 15,
       "leanCount": 4,
       "leanSpread": 1,
-      "wireCount": 9,
-      "score": 24.33,
+      "wireCount": 8,
+      "score": 24.07,
       "scoreComponents": {
-        "breadth": 12.26,
+        "breadth": 12,
         "diversity": 6.4,
         "wire": 3.2,
         "freshness": 2.47,
@@ -45,15 +50,15 @@
           "source": "Al Jazeera",
           "sourceId": "aljazeera",
           "lean": "center-left",
-          "title": "Russia and Ukraine free 1,000 prisoners of war",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss"
+          "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
+          "url": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss"
         },
         {
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
+          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po"
         },
         {
           "source": "CBS News",
@@ -63,11 +68,25 @@
           "url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/"
         },
         {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
+          "url": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Ukraine: US hails record prisoner swap as Russia's strikes continue",
+          "url": "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-as-russia-s-strikes-continue/live-80238867?maca=en-rss-en-all-1573-rdf"
+        },
+        {
           "source": "Euronews",
           "sourceId": "euronews",
           "lean": "center",
-          "title": "US citizen sentenced to 7.5 years in prison in Russia drug smuggling case",
-          "url": "https://www.euronews.com/2026/12/15/us-citizen-sentenced-to-75-years-in-prison-in-russia-in-drug-smuggling-case"
+          "title": "Trump says Zelenskyy and Putin should meet for talks on ending Ukraine war",
+          "url": "https://www.euronews.com/2026/12/15/trump-says-zelenskyy-and-putin-should-meet-for-talks-on-ending-ukraine-war"
         },
         {
           "source": "Fox News",
@@ -80,193 +99,82 @@
           "source": "France 24",
           "sourceId": "france24",
           "lean": "center",
-          "title": "Russia, Ukraine exchange 500 prisoners of war each in first leg of major swap",
-          "url": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says"
-        },
-        {
-          "source": "New York Post",
-          "sourceId": "nypost",
-          "lean": "right",
-          "title": "Trump slams Zelensky as ‘not a good president,’ urges him to step down or hold election",
-          "url": "https://nypost.com/2026/12/15/us-news/trump-slams-zelensky-as-not-a-good-president-urges-him-to-step-down-or-hold-election/"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "Russia and Ukraine say they've exchanged 500 prisoners of war from each side",
-          "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-say-theyve-exchanged-500-prisoners-of-war-from-each-side"
-        },
-        {
-          "source": "South China Morning Post",
-          "sourceId": "scmp",
-          "lean": "center",
-          "title": "Russia and Ukraine undertake major prisoner swap in Belarus",
-          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378217/russia-and-ukraine-undertake-major-prisoner-swap-belarus"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – live",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates"
-        },
-        {
-          "source": "The Hill",
-          "sourceId": "thehill",
-          "lean": "center",
-          "title": "Trump says Putin wants to make a deal, Zelensky doesn't",
-          "url": "https://thehill.com/homenews/administration/6283548-trump-putin-deal-zelensky/"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Ukraine-Russia war latest: Trump ends G20 by cosying up to Putin again with claim Zelensky ‘doesn’t want a deal’",
-          "url": "https://www.independent.co.uk/news/world/europe/g20-russia-ukraine-war-live-updates-trump-burnham-putin-b3102752.html"
-        },
-        {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "Putin’s defense of Ukraine war gets heavy pushback at G20",
-          "url": "https://www.japantimes.co.jp/news/2026/12/15/world/politics/g20-putin-defense/"
-        },
-        {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "Russia and Ukraine Swap Record Number of POWs",
-          "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "1,000 prisoners of war swopped, in first day of Ukraine-Russia exchange",
-          "url": "https://www.straitstimes.com/world/europe/ukraine-and-russia-swop-500-pows-each-in-first-day-of-major-exchange"
-        },
-        {
-          "source": "Times of India",
-          "sourceId": "toi",
-          "lean": "center",
-          "title": "Christmas home-coming: Russia, Ukraine exchange 1,000 PoW's in major swap",
-          "url": "https://timesofindia.indiatimes.com/world/europe/christmas-home-coming-russia-ukraine-exchange-1000-prisoners-in-first-phase-of-major-swap/articleshow/136766710.cms"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "id": "2026-12-15-i1b6lc",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Trump-Putin ‘friendship’ blocking Ukraine peace, says leaked UK envoy note",
-      "summary": "Britain’s top envoy in Washington made the comment in a letter to Prime Minister Andy Burnham.",
-      "url": "https://www.straitstimes.com/world/united-states/trump-putin-friendship-blocking-ukraine-peace-says-leaked-uk-envoy-note",
-      "headlineSource": "The Straits Times",
-      "summarySource": "The Straits Times",
-      "publishedAt": "2026-12-15T23:41:00.000Z",
-      "sourceCount": 9,
-      "leanCount": 3,
-      "leanSpread": 0.75,
-      "wireCount": 4,
-      "score": 20.05,
-      "scoreComponents": {
-        "breadth": 9.97,
-        "diversity": 4.45,
-        "wire": 3.2,
-        "freshness": 2.43,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
-          "lean": "center-left",
-          "title": "Merz: EU to keep ‘pressure’ on Russia in Ukraine peace talks",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss"
-        },
-        {
-          "source": "Daily Mail",
-          "sourceId": "dailymail",
-          "lean": "right",
-          "title": "Embarrassing leaked memo by PM's US ambassador condemns 'Angry Bird' Trump's 'friendship' with Putin",
-          "url": "https://www.dailymail.com/news/article-16371319/Trumps-friendship-Putin-scuppering-efforts-end-Ukraine-war-Britains-US-ambassador-warns-Burnham-leaked-memo.html"
-        },
-        {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "Trump questions Zelenskyy's interest in peace deal with Russia",
-          "url": "https://www.dw.com/en/trump-questions-zelenskyy-s-interest-in-peace-deal-with-russia/live-80226795?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "Fox News",
-          "sourceId": "foxnews",
-          "lean": "right",
-          "title": "Leaked UK envoy memo calls Trump more ‘angry bird’ than ‘lame duck’ within hours of G20 handover",
-          "url": "https://www.foxnews.com/world/leaked-uk-envoy-memo-calls-trump-more-angry-bird-lame-duck-hours-g20-handover"
+          "title": "REPLAY: Macron hits back at Trump on Ukraine after Zelensky meeting",
+          "url": "https://www.france24.com/en/video/20261216-replay-macron-hits-back-at-trump-on-ukraine-after-zelensky-meeting"
         },
         {
           "source": "NBC News",
           "sourceId": "nbc",
           "lean": "center-left",
-          "title": "U.K. investigates leaked memo saying Trump’s ‘friendship’ with Putin is blocking Ukraine peace",
-          "url": "https://www.nbcnews.com/world/united-kingdom/trump-angry-bird-leaked-memo-uk-ambassador-christian-turner-says-putin-rcna614769"
+          "title": "Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine",
+          "url": "https://www.nbcnews.com/world/ukraine/russia-ukraine-prisoner-exchange-kushner-witkoff-belarus-trump-putin-rcna614871"
         },
         {
           "source": "NPR",
           "sourceId": "npr",
           "lean": "center-left",
-          "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-          "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
+          "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "G20 ends with divisions over Russia and Ukraine war on full display",
+          "url": "https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – Europe live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news"
+        },
+        {
+          "source": "The Hill",
+          "sourceId": "thehill",
+          "lean": "center",
+          "title": "Zelensky says he'd be willing to step down if it would end war",
+          "url": "https://thehill.com/policy/international/6284038-volodymyr-zelensky-russia-ukraine-war-elections-step-down/"
         },
         {
           "source": "The Independent",
           "sourceId": "independent",
           "lean": "center-left",
-          "title": "Downing Street announces inquiry into ‘serious’ leak of UK ambassador’s Trump memo",
-          "url": "https://www.independent.co.uk/news/world/europe/trump-putin-uk-ambassador-russia-ukraine-b3103126.html"
+          "title": "Zelensky says he is willing to step down if Putin ends the war",
+          "url": "https://www.independent.co.uk/news/world/europe/zelensky-step-down-putin-ukraine-war-russia-b3103500.html"
         },
         {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "U.K. Orders Inquiry After Leak of Ambassador’s Trump Memo",
-          "url": "https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
           "lean": "center",
-          "title": "Trump-Putin ‘friendship’ blocking Ukraine peace, says leaked UK envoy note",
-          "url": "https://www.straitstimes.com/world/united-states/trump-putin-friendship-blocking-ukraine-peace-says-leaked-uk-envoy-note"
+          "title": "Zelenskyy says he is ready to step down if Russia stops the war",
+          "url": "https://www.japantimes.co.jp/news/2026/12/16/world/politics/zelenskyy-step-down-russia-war/"
         }
       ]
     },
     {
-      "rank": 3,
-      "id": "2026-12-15-1buap06",
+      "rank": 2,
+      "id": "2026-12-16-2xngak",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "G20 leaders to tackle AI risks ahead of Trump-Xi dinner",
-      "summary": "Donald Trump hosted a banquet at Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
-      "url": "https://www.france24.com/en/americas/20261215-g20-leaders-to-tackle-ai-risks-ahead-of-trump-xi-dinner",
-      "headlineSource": "France 24",
-      "summarySource": "BBC News",
-      "publishedAt": "2026-12-15T17:42:51.000Z",
-      "sourceCount": 7,
+      "title": "4 takeaways from G20 hosted by Trump",
+      "summary": "The final declaration made no mention of Ukraine, while founding member South Africa was excluded.",
+      "url": "https://www.pbs.org/newshour/world/4-takeaways-from-g20-hosted-by-trump",
+      "headlineSource": "PBS NewsHour",
+      "summarySource": "The Straits Times",
+      "publishedAt": "2026-12-16T14:41:59.000Z",
+      "sourceCount": 12,
       "leanCount": 4,
       "leanSpread": 1,
-      "wireCount": 3,
-      "score": 19.73,
+      "wireCount": 6,
+      "score": 23.13,
       "scoreComponents": {
-        "breadth": 9,
+        "breadth": 11.1,
         "diversity": 6.4,
-        "wire": 2.4,
-        "freshness": 1.93,
+        "wire": 3.2,
+        "freshness": 2.43,
         "softPenalty": 0
       },
       "coverage": [
@@ -274,8 +182,8 @@
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "'Some of them I do not like': Trump on G20 leaders",
-          "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo"
+          "title": "G20 exposes rifts between Trump and allies on Russia",
+          "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko"
         },
         {
           "source": "CBS News",
@@ -285,67 +193,109 @@
           "url": "https://www.cbsnews.com/video/european-leaders-criticize-putin-at-g20-over-ukraine-war/"
         },
         {
-          "source": "Daily Mail",
-          "sourceId": "dailymail",
-          "lean": "right",
-          "title": "Burnham banished to the back row of G20 leaders AGAIN at Mar-a-Lago dinner - as Trump snaps back at PM's message to Putin",
-          "url": "https://www.dailymail.com/news/article-16370347/Burnham-G20-leaders-dinner-Mar-Lago-Trump-Putin-Ukraine-NATO.html"
-        },
-        {
-          "source": "Fox News",
-          "sourceId": "foxnews",
-          "lean": "right",
-          "title": "Burnham warns Putin over 'first-of-its-kind' cyberattack as Russian leader defends Ukraine war at G20",
-          "url": "https://www.foxnews.com/world/burnham-warns-putin-first-of-its-kind-cyberattack-defends-ukraine-war-g20"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
+          "source": "CNBC",
+          "sourceId": "cnbc",
           "lean": "center",
-          "title": "G20 leaders to tackle AI risks ahead of Trump-Xi dinner",
-          "url": "https://www.france24.com/en/americas/20261215-g20-leaders-to-tackle-ai-risks-ahead-of-trump-xi-dinner"
+          "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+          "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html"
         },
         {
-          "source": "The Guardian",
-          "sourceId": "guardian",
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Trump expresses openness to holding AI guardrail talks but denies urgency for overregulation",
+          "url": "https://www.euronews.com/2026/12/16/trump-expresses-openness-to-holding-ai-guardrail-talks-but-denies-urgency-for-overregulati"
+        },
+        {
+          "source": "Guardian Business",
+          "sourceId": "guardian_biz",
           "lean": "left",
-          "title": "Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row",
-          "url": "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat"
+          "title": "Trump’s side hustles turn G20 into deal-making bazaar focused on US interests",
+          "url": "https://www.theguardian.com/world/2026/dec/15/trump-side-hustles-turn-g20-deal-making-bazaar-us-interests"
         },
         {
-          "source": "Times of India",
-          "sourceId": "toi",
+          "source": "NBC News",
+          "sourceId": "nbc",
+          "lean": "center-left",
+          "title": "Chips and Taiwan: What China says Trump told Xi at their G20 dinner",
+          "url": "https://www.nbcnews.com/world/asia/chips-taiwan-china-trump-told-xi-g20-dinner-rcna614870"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "4 takeaways from G20 hosted by Trump",
+          "url": "https://www.pbs.org/newshour/world/4-takeaways-from-g20-hosted-by-trump"
+        },
+        {
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
           "lean": "center",
-          "title": "Trainwreck Trump torches G20 with boasts and insults amid deference for China & Russia",
-          "url": "https://timesofindia.indiatimes.com/world/us/trainwreck-donald-trump-torches-g20-with-boasts-and-insults-amid-deference-for-china-and-russia/articleshow/136766324.cms"
+          "title": "From Trump’s logos to a US$4,000 dress, things you may have missed from G20 in Miami",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378290/trumps-logos-us4000-dress-things-you-may-have-missed-g20-miami"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "G20 takeaways: A boost for Russia, a warm welcome for Xi and little progress on AI",
+          "url": "https://www.japantimes.co.jp/news/2026/12/16/world/politics/g20-takeaways-russia-xi-ai/"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "On Trump’s G20 Stage, Europe Remained in the Wings",
+          "url": "https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "‘The one not tangoing is Putin’: Inside the on-camera European revolt at Trump’s Miami G20 summit",
+          "url": "https://www.straitstimes.com/world/at-trumps-miami-g20-european-allies-finally-stopped-flattering-him-and-pushed-back"
+        },
+        {
+          "source": "Washington Examiner",
+          "sourceId": "examiner",
+          "lean": "right",
+          "title": "Five takeaways from the G20 summit: Russia, AI, tariffs, and more",
+          "url": "https://www.washingtonexaminer.com/news/world/4835767/g20-summit-takeaways-russia-ai-tariffs/"
         }
       ]
     },
     {
-      "rank": 4,
-      "id": "2026-12-15-17h6oa8",
+      "rank": 3,
+      "id": "2026-12-16-sxc2fs",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Venezuela pardons more than 1,000 people detained over political protests",
+      "title": "Venezuela Pardons More Than 1,000 People, Including Political Prisoners",
       "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
-      "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo",
-      "headlineSource": "BBC News",
+      "url": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html",
+      "headlineSource": "The New York Times",
       "summarySource": "BBC News",
-      "publishedAt": "2026-12-15T22:27:49.000Z",
-      "sourceCount": 6,
-      "leanCount": 4,
+      "publishedAt": "2026-12-16T14:50:41.000Z",
+      "sourceCount": 7,
+      "leanCount": 5,
       "leanSpread": 1,
       "wireCount": 3,
-      "score": 19.54,
+      "score": 21.65,
       "scoreComponents": {
-        "breadth": 8.42,
-        "diversity": 6.4,
+        "breadth": 9,
+        "diversity": 7.8,
         "wire": 2.4,
-        "freshness": 2.32,
+        "freshness": 2.45,
         "softPenalty": 0
       },
       "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Cuba announces pardons for 709 prisoners ahead of Christmas",
+          "url": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss"
+        },
         {
           "source": "BBC News",
           "sourceId": "bbc",
@@ -354,11 +304,11 @@
           "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo"
         },
         {
-          "source": "Euronews",
-          "sourceId": "euronews",
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
           "lean": "center",
-          "title": "Venezuela pardons 1,200 as Kallas pushes for sanctions relief",
-          "url": "https://www.euronews.com/2026/12/15/venezuela-pardons-1200-as-kallas-pushes-for-sanctions-relief"
+          "title": "Cuba to grant presidential pardon to more than 700 prisoners",
+          "url": "https://www.dw.com/en/cuba-to-grant-presidential-pardon-to-more-than-700-prisoners/a-80235558?maca=en-rss-en-all-1573-rdf"
         },
         {
           "source": "Fox News",
@@ -368,11 +318,11 @@
           "url": "https://www.foxnews.com/world/maria-corina-machado-declares-infinite-victory-venezuela-pardons-over-1000-detainees"
         },
         {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "Venezuela’s Rodriguez pardons 1,200 people in major amnesty push",
-          "url": "https://www.france24.com/en/americas/20261215-venezuela-rodriguez-pardons-1200-people-in-major-amnesty-push"
+          "source": "Reason",
+          "sourceId": "reason",
+          "lean": "center-right",
+          "title": "Venezuela Frees Political Prisoners, but Their Jailers Are Still at Large",
+          "url": "https://reason.com/2026/12/16/venezuela-frees-political-prisoners-but-their-jailers-are-still-at-large/"
         },
         {
           "source": "The Guardian",
@@ -391,27 +341,179 @@
       ]
     },
     {
+      "rank": 4,
+      "id": "2026-12-16-184g4r6",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
+      "summary": "The Nvidia CEO has admitted to having a sexual relationship with a woman in Taiwan and at least one other foreign woman.",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
+      "headlineSource": "Guardian Tech",
+      "summarySource": "Al Jazeera",
+      "publishedAt": "2026-12-16T13:28:55.000Z",
+      "sourceCount": 9,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 3,
+      "score": 21.09,
+      "scoreComponents": {
+        "breadth": 9.97,
+        "diversity": 6.4,
+        "wire": 2.4,
+        "freshness": 2.32,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Jensen Huang admits to yet more affairs: Are Nvidia’s troubles mounting?",
+          "url": "https://www.aljazeera.com/news/2026/12/16/jensen-huang-admits-to-yet-more-affairs-are-nvidias-troubles-mounting?traffic_source=rss"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+          "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "NYT: Jensen Huang admits to sex with more foreign nationals, risks perjury",
+          "url": "https://www.france24.com/en/tv-shows/press-review/20261216-nyt-jensen-huang-admits-to-sex-with-more-foreign-nationals-risks-perjury"
+        },
+        {
+          "source": "Guardian Tech",
+          "sourceId": "guardian_tech",
+          "lean": "left",
+          "title": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
+          "url": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports"
+        },
+        {
+          "source": "New York Post",
+          "sourceId": "nypost",
+          "lean": "right",
+          "title": "NY AG Tish James launches Nvidia investigation over Jensen Huang affairs",
+          "url": "https://nypost.com/2026/12/16/us-news/ny-ag-tish-james-launches-investigation-in-nvidia-over-jensen-huang-affairs/"
+        },
+        {
+          "source": "NYT Technology",
+          "sourceId": "nyt_tech",
+          "lean": "center-left",
+          "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
+          "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Jensen Huang admits to at least two other affairs in new revelations as share price halves",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/jensen-huang-new-affairs-confession-nvidia-b3103615.html"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "Nvidia’s Huang admitted to sex with more foreign women, report says",
+          "url": "https://www.japantimes.co.jp/business/2026/12/16/tech/nvidia-huang-sex-foreign-women/"
+        },
+        {
+          "source": "Washington Examiner",
+          "sourceId": "examiner",
+          "lean": "right",
+          "title": "Jensen Huang admits to more affairs with foreign women in classified hearing",
+          "url": "https://www.washingtonexaminer.com/policy/national-security/4835738/jensen-huang-admits-more-affairs-foreign-women-classified-hearing/"
+        }
+      ]
+    },
+    {
       "rank": 5,
-      "id": "2026-12-15-1yqd763",
+      "id": "2026-12-16-kyz08a",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "summary": "A bipartisan group of attorneys general are asking a federal court to force AI developers to adopt new safety practices in face of threats to security and critical infrastructure.",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
+      "headlineSource": "BBC Technology",
+      "summarySource": "NPR",
+      "publishedAt": "2026-12-16T14:49:26.000Z",
+      "sourceCount": 5,
+      "leanCount": 3,
+      "leanSpread": 0.5,
+      "wireCount": 3,
+      "score": 16.5,
+      "scoreComponents": {
+        "breadth": 7.75,
+        "diversity": 3.9,
+        "wire": 2.4,
+        "freshness": 2.44,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC Technology",
+          "sourceId": "bbc_tech",
+          "lean": "center",
+          "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+          "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "4 states sue AI companies for more safety measures before 'high-risk' technology is released",
+          "url": "https://www.pbs.org/newshour/nation/4-states-sue-ai-companies-for-more-safety-measures-before-high-risk-technology-is-released"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety"
+        },
+        {
+          "source": "The Verge",
+          "sourceId": "verge",
+          "lean": "center-left",
+          "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+          "url": "https://www.theverge.com/?p=1057364"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "2026-12-16-1yqd763",
       "topic": "health",
       "topicLabel": "Health, life science & climate",
       "topicShort": "HEALTH",
       "title": "FDA approves unproven blood test for multiple cancers; experts wary",
-      "summary": "The Galleri test already was commercially available for those who could afford it, but the FDA's nod Tuesday may widen availability if insurers decide to cover it.",
+      "summary": "The Food and Drug Administration has approved a pioneering new blood test that could detect 100 types of cancer.",
       "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
       "headlineSource": "Ars Technica",
-      "summarySource": "PBS NewsHour",
-      "publishedAt": "2026-12-15T23:33:33.000Z",
-      "sourceCount": 8,
+      "summarySource": "Daily Mail Health",
+      "publishedAt": "2026-12-16T12:00:07.000Z",
+      "sourceCount": 5,
       "leanCount": 3,
       "leanSpread": 0.75,
-      "wireCount": 1,
-      "score": 17.18,
+      "wireCount": 0,
+      "score": 14.4,
       "scoreComponents": {
-        "breadth": 9.51,
+        "breadth": 7.75,
         "diversity": 4.45,
-        "wire": 0.8,
-        "freshness": 2.42,
+        "wire": 0,
+        "freshness": 2.19,
         "softPenalty": 0
       },
       "coverage": [
@@ -433,22 +535,8 @@
           "source": "Fox Health",
           "sourceId": "fox_health",
           "lean": "right",
-          "title": "FDA approves first blood test to screen for dozens of cancers in older adults",
-          "url": "https://www.foxnews.com/health/fda-approves-first-blood-test-screen-dozens-cancers-older-adults"
-        },
-        {
-          "source": "MarketWatch",
-          "sourceId": "marketwatch",
-          "lean": "center",
-          "title": "A blood test that screens for several cancers could soon be covered by Medicare",
-          "url": "https://www.marketwatch.com/story/a-blood-test-that-screens-for-several-cancers-could-soon-be-covered-by-medicare-9d07cf44?mod=mw_rss_topstories"
-        },
-        {
-          "source": "Newsweek",
-          "sourceId": "newsweek",
-          "lean": "center",
-          "title": "Grail's Galleri Test Detects Multiple Cancers: What It Means for Patients",
-          "url": "https://www.newsweek.com/fda-blood-galleri-test-cancer-list-detection-12828874"
+          "title": "Simple breath test could catch America’s deadliest cancer without a painful biopsy",
+          "url": "https://www.foxnews.com/health/simple-breath-test-catch-americas-deadliest-cancer-without-painful-biopsy"
         },
         {
           "source": "NYT Business",
@@ -456,13 +544,6 @@
           "lean": "center-left",
           "title": "Blood Test Risks Fruitless Hunts for Cancer, Experts Warn",
           "url": "https://www.nytimes.com/2026/12/15/science/grail-galleri-blood-test-cancer-confusion.html"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "What to know about the FDA-approved blood test that checks for dozens of cancers",
-          "url": "https://www.pbs.org/newshour/health/what-to-know-about-the-fda-approved-blood-test-that-checks-for-dozens-of-cancers"
         },
         {
           "source": "STAT News",
@@ -474,27 +555,27 @@
       ]
     },
     {
-      "rank": 6,
-      "id": "2026-12-15-1lvv38o",
+      "rank": 7,
+      "id": "2026-12-16-70abhk",
       "topic": "tech",
       "topicLabel": "Technology & physical science",
       "topicShort": "TECH",
-      "title": "Andy Burnham publicly scolds Russian envoy at G20 summit over Ukraine comments",
-      "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
-      "url": "https://www.independent.co.uk/news/uk/politics/andy-burnham-sergei-lavrov-g20-russia-ukraine-b3103437.html",
-      "headlineSource": "The Independent",
-      "summarySource": "BBC Technology",
-      "publishedAt": "2026-12-15T23:09:12.000Z",
-      "sourceCount": 4,
+      "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
+      "summary": "The Prime Minister issued the stark warning as he was asked what had made him say this week that a dangerous incident could be just 'weeks away'.",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
+      "headlineSource": "Guardian Tech",
+      "summarySource": "Daily Mail",
+      "publishedAt": "2026-12-16T14:53:43.000Z",
+      "sourceCount": 3,
       "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 2,
-      "score": 14.85,
+      "leanSpread": 1,
+      "wireCount": 1,
+      "score": 14.25,
       "scoreComponents": {
-        "breadth": 6.97,
-        "diversity": 3.9,
-        "wire": 1.6,
-        "freshness": 2.38,
+        "breadth": 6,
+        "diversity": 5,
+        "wire": 0.8,
+        "freshness": 2.45,
         "softPenalty": 0
       },
       "coverage": [
@@ -506,231 +587,162 @@
           "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o"
         },
         {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Andy Burnham prepares to cut licence fee in plan to secure BBC’s future",
-          "url": "https://www.theguardian.com/media/2026/dec/15/bbc-further-cuts-under-andy-burnham-funding-plans-chair-warns"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Andy Burnham publicly scolds Russian envoy at G20 summit over Ukraine comments",
-          "url": "https://www.independent.co.uk/news/uk/politics/andy-burnham-sergei-lavrov-g20-russia-ukraine-b3103437.html"
-        },
-        {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "Xi stands next to Trump in G20 family photo, with Burnham at the back",
-          "url": "https://www.japantimes.co.jp/news/2026/12/15/world/politics/xi-trump-g20-photo-burnham/"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "id": "2026-12-15-hf4xln",
-      "topic": "business",
-      "topicLabel": "Business",
-      "topicShort": "BUSINESS",
-      "title": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company",
-      "summary": "Trump Media, which runs Truth Social, is merging with a nuclear fusion company called TAE Technologies. It's a deal that not many – in Wall Street or in nuclear fusion – seem to understand.",
-      "url": "https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html",
-      "headlineSource": "NYT Business",
-      "summarySource": "NPR",
-      "publishedAt": "2026-12-15T21:24:00.000Z",
-      "sourceCount": 4,
-      "leanCount": 3,
-      "leanSpread": 0.75,
-      "wireCount": 1,
-      "score": 14.44,
-      "scoreComponents": {
-        "breadth": 6.97,
-        "diversity": 4.45,
-        "wire": 0.8,
-        "freshness": 2.23,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "Fox Business",
-          "sourceId": "foxbusiness",
+          "source": "Daily Mail",
+          "sourceId": "dailymail",
           "lean": "right",
-          "title": "Trump Media shareholders approve merger with nuclear fusion developer TAE Technologies",
-          "url": "https://www.foxbusiness.com/markets/trump-media-shareholders-approve-tae-technologies-merger"
+          "title": "AI meltdown could see Brits shut out of bank accounts and unable to access their cash within WEEKS, warns PM",
+          "url": "https://www.dailymail.com/news/article-16372759/AI-cyber-attack-paralyse-banks-Burnham.html"
         },
         {
-          "source": "MarketWatch",
-          "sourceId": "marketwatch",
-          "lean": "center",
-          "title": "Trump talks up fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
-          "url": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories"
-        },
-        {
-          "source": "NPR",
-          "sourceId": "npr",
-          "lean": "center-left",
-          "title": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
-          "url": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion"
-        },
-        {
-          "source": "NYT Business",
-          "sourceId": "nyt_business",
-          "lean": "center-left",
-          "title": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company",
-          "url": "https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html"
+          "source": "Guardian Tech",
+          "sourceId": "guardian_tech",
+          "lean": "left",
+          "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
+          "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning"
         }
       ]
     },
     {
       "rank": 8,
-      "id": "2026-12-15-1xy5489",
-      "topic": "tech",
-      "topicLabel": "Technology & physical science",
-      "topicShort": "TECH",
-      "title": "States Sue Federal Regulator Over New Prediction Market Rule",
-      "summary": "Young Kalshi users lost millions. Now 24 states are fighting Trump's prediction market rule over consumer protections.",
-      "url": "https://www.nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html",
-      "headlineSource": "NYT Business",
-      "summarySource": "Newsweek",
-      "publishedAt": "2026-12-15T23:53:22.000Z",
-      "sourceCount": 4,
-      "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 0,
-      "score": 13.32,
+      "id": "2026-12-16-robnym",
+      "topic": "business",
+      "topicLabel": "Business",
+      "topicShort": "BUSINESS",
+      "title": "Popular sliced breads sold at Walmart and other major US supermarkets recalled after pieces of metal found in loaves",
+      "summary": "One of the largest US packaged bakery companies recalls multiple products after finding the metal fragments.",
+      "url": "https://www.dailymail.com/health/article-16371117/flowers-foods-bread-recall-aluminum-lewiston-maine.html",
+      "headlineSource": "Daily Mail Health",
+      "summarySource": "Al Jazeera",
+      "publishedAt": "2026-12-16T13:50:30.000Z",
+      "sourceCount": 3,
+      "leanCount": 2,
+      "leanSpread": 0.75,
+      "wireCount": 1,
+      "score": 12.2,
       "scoreComponents": {
-        "breadth": 6.97,
-        "diversity": 3.9,
-        "wire": 0,
-        "freshness": 2.45,
+        "breadth": 6,
+        "diversity": 3.05,
+        "wire": 0.8,
+        "freshness": 2.35,
         "softPenalty": 0
       },
       "coverage": [
         {
-          "source": "Ars Technica",
-          "sourceId": "arstechnica",
-          "lean": "center",
-          "title": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling",
-          "url": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/"
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "‘Killer bread’: How aluminium flakes triggered sliced loaves recall in US",
+          "url": "https://www.aljazeera.com/news/2026/12/16/killer-bread-how-aluminium-flakes-triggered-sliced-loaves-recall-in-us?traffic_source=rss"
         },
         {
-          "source": "Newsweek",
-          "sourceId": "newsweek",
-          "lean": "center",
-          "title": "What Trump's Prediction Market Rules Could Mean for Young Gamblers",
-          "url": "https://www.newsweek.com/what-trumps-prediction-market-rules-could-mean-for-young-gamblers-12829006"
+          "source": "Daily Mail Health",
+          "sourceId": "dailymail_hea",
+          "lean": "right",
+          "title": "Popular sliced breads sold at Walmart and other major US supermarkets recalled after pieces of metal found in loaves",
+          "url": "https://www.dailymail.com/health/article-16371117/flowers-foods-bread-recall-aluminum-lewiston-maine.html"
         },
         {
           "source": "NYT Business",
           "sourceId": "nyt_business",
           "lean": "center-left",
-          "title": "States Sue Federal Regulator Over New Prediction Market Rule",
-          "url": "https://www.nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html"
-        },
-        {
-          "source": "Reason",
-          "sourceId": "reason",
-          "lean": "center-right",
-          "title": "Ohio and New York Lead State Coalition Suing Trump Administration Over Prediction Market Regulation.",
-          "url": "https://reason.com/2026/12/15/ohio-and-new-york-lead-state-coalition-suing-trump-administration-over-prediction-market-regulation/"
+          "title": "Packaged Bread Sold in 12 States Is Recalled Over Aluminum Risk",
+          "url": "https://www.nytimes.com/2026/12/16/business/bread-recall-aluminum-flowers-foods.html"
         }
       ]
     },
     {
       "rank": 9,
-      "id": "2026-12-15-1s6pfaq",
+      "id": "2026-12-16-1lcyk1x",
       "topic": "business",
       "topicLabel": "Business",
       "topicShort": "BUSINESS",
-      "title": "U.K. Leader Blames Russia for Cyber Attack on Energy Sector",
-      "summary": "The announcement came amid warnings that the Kremlin is likely to increase so-called hybrid attacks next year.",
-      "url": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
-      "headlineSource": "The New York Times",
-      "summarySource": "The New York Times",
-      "publishedAt": "2026-12-15T16:08:57.000Z",
+      "title": "Who Warren Buffett named in his will, from his family to Berkshire employees",
+      "summary": "Most of the billionaire’s wealth — and all of his Berkshire Hathaway stock — went to charity. But his will also spells out a range of beneficiaries.",
+      "url": "https://www.businessinsider.com/who-warren-buffett-named-in-his-will-2026-12",
+      "headlineSource": "Business Insider",
+      "summarySource": "NYT Business",
+      "publishedAt": "2026-12-16T14:54:06.000Z",
       "sourceCount": 3,
-      "leanCount": 3,
-      "leanSpread": 1,
-      "wireCount": 0,
-      "score": 12.82,
+      "leanCount": 2,
+      "leanSpread": 0.25,
+      "wireCount": 1,
+      "score": 11.2,
       "scoreComponents": {
         "breadth": 6,
-        "diversity": 5,
-        "wire": 0,
-        "freshness": 1.82,
+        "diversity": 1.95,
+        "wire": 0.8,
+        "freshness": 2.45,
         "softPenalty": 0
       },
       "coverage": [
         {
-          "source": "Daily Mail",
-          "sourceId": "dailymail",
-          "lean": "right",
-          "title": "Now Sainsbury's customers become victims of cyber attack as hackers steal personal data",
-          "url": "https://www.dailymail.com/money/markets/article-16370747/Now-Sainsburys-customers-victims-cyber-attack-hackers-steal-personal-data.html"
-        },
-        {
-          "source": "Guardian Business",
-          "sourceId": "guardian_biz",
-          "lean": "left",
-          "title": "Did Russia really try to hack the UK’s energy network, and how do we know?",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer"
-        },
-        {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
+          "source": "Business Insider",
+          "sourceId": "businessinsider",
           "lean": "center-left",
-          "title": "U.K. Leader Blames Russia for Cyber Attack on Energy Sector",
-          "url": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html"
+          "title": "Who Warren Buffett named in his will, from his family to Berkshire employees",
+          "url": "https://www.businessinsider.com/who-warren-buffett-named-in-his-will-2026-12"
+        },
+        {
+          "source": "NYT Business",
+          "sourceId": "nyt_business",
+          "lean": "center-left",
+          "title": "Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will",
+          "url": "https://www.nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html"
+        },
+        {
+          "source": "Times of India",
+          "sourceId": "toi",
+          "lean": "center",
+          "title": "CNBC’s Becky Quick declines share of Warren Buffett’s $20 million medical trust",
+          "url": "https://timesofindia.indiatimes.com/world/us/i-will-not-take-any-money-cnbc-anchor-becky-quick-turns-down-share-of-warren-buffetts-20-million-medical-trust/articleshow/136794286.cms"
         }
       ]
     },
     {
       "rank": 10,
-      "id": "2026-12-15-1mlfslq",
+      "id": "2026-12-16-yi09bd",
       "topic": "health",
       "topicLabel": "Health, life science & climate",
       "topicShort": "HEALTH",
-      "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
-      "summary": "Chief Raoni Metuktire became a global symbol of the fight to protect the Amazon and Indigenous rights over decades of advocacy.",
-      "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
-      "headlineSource": "NPR Science",
-      "summarySource": "NPR Science",
-      "publishedAt": "2026-12-15T04:14:31.000Z",
+      "title": "AstraZeneca to buy US obesity drugmaker Rhythm in $11.2bn deal",
+      "summary": "AstraZeneca agreed to acquire Rhythm Pharmaceuticals, which makes a medicine for rare forms of obesity, for $10.1 billion",
+      "url": "https://www.theguardian.com/business/2026/dec/15/astrazeneca-buy-us-obesity-drugmaker-rhythm-pharmaceuticals",
+      "headlineSource": "Guardian Business",
+      "summarySource": "STAT News",
+      "publishedAt": "2026-12-16T12:35:53.000Z",
       "sourceCount": 3,
-      "leanCount": 3,
+      "leanCount": 2,
       "leanSpread": 0.5,
-      "wireCount": 2,
-      "score": 12.65,
+      "wireCount": 0,
+      "score": 10.74,
       "scoreComponents": {
         "breadth": 6,
-        "diversity": 3.9,
-        "wire": 1.6,
-        "freshness": 1.15,
+        "diversity": 2.5,
+        "wire": 0,
+        "freshness": 2.24,
         "softPenalty": 0
       },
       "coverage": [
         {
-          "source": "BBC News",
-          "sourceId": "bbc",
+          "source": "CNBC",
+          "sourceId": "cnbc",
           "lean": "center",
-          "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-          "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo"
+          "title": "Why AstraZeneca just bet $11 billion on a tiny corner of the obesity market",
+          "url": "https://www.cnbc.com/2026/12/16/astrazeneca-deal-obesity-rhythm-glp1.html"
         },
         {
-          "source": "NPR Science",
-          "sourceId": "npr_science",
-          "lean": "center-left",
-          "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
-          "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
+          "source": "Guardian Business",
+          "sourceId": "guardian_biz",
           "lean": "left",
-          "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
-          "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil"
+          "title": "AstraZeneca to buy US obesity drugmaker Rhythm in $11.2bn deal",
+          "url": "https://www.theguardian.com/business/2026/dec/15/astrazeneca-buy-us-obesity-drugmaker-rhythm-pharmaceuticals"
+        },
+        {
+          "source": "STAT News",
+          "sourceId": "statnews",
+          "lean": "center",
+          "title": "STAT+: Pharmalittle: We’re reading about AstraZeneca buying Rhythm, a Bristol Myers setback, and more",
+          "url": "https://www.statnews.com/pharmalot/2026/12/15/astrazeneca-buying-rhythm-bristol-myers-blood-thinner-milvexian-setback/"
         }
       ]
     }

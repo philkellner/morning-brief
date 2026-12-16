@@ -1,0 +1,750 @@
+{
+  "version": 1,
+  "edition": "2026-12-16",
+  "generatedAt": "2026-12-16T15:25:06.441Z",
+  "timezone": "America/Chicago",
+  "storyCount": 10,
+  "method": {
+    "summary": "Stories are ranked by how many independent outlets across the political spectrum covered them, not by any one newsroom's judgement.",
+    "ranking": "breadth (distinct outlets) + diversity (spread of editorial lean) + wire presence + recency",
+    "headlineChoice": "least sensational phrasing among covering outlets, wire desks preferred",
+    "caveat": "Cross-source consensus reduces single-outlet slant. It cannot remove shared blind spots, and it favours widely-covered stories over important but under-reported ones."
+  },
+  "feeds": {
+    "attempted": 63,
+    "succeeded": 62,
+    "failed": [
+      {
+        "id": "newsweek",
+        "error": "HTTP 404"
+      }
+    ]
+  },
+  "stories": [
+    {
+      "rank": 1,
+      "id": "2026-12-16-m3g5sn",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "G20 ends with divisions over Russia and Ukraine war on full display",
+      "summary": "Both Russia and Ukraine agree to three 48-hour ceasefires to take place this month and January.",
+      "url": "https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display",
+      "headlineSource": "PBS NewsHour",
+      "summarySource": "Al Jazeera",
+      "publishedAt": "2026-12-16T15:05:32.000Z",
+      "sourceCount": 15,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 8,
+      "score": 24.07,
+      "scoreComponents": {
+        "breadth": 12,
+        "diversity": 6.4,
+        "wire": 3.2,
+        "freshness": 2.47,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
+          "url": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "Prisoner swap begins between Russia and Ukraine",
+          "url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
+          "url": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Ukraine: US hails record prisoner swap as Russia's strikes continue",
+          "url": "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-as-russia-s-strikes-continue/live-80238867?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Trump says Zelenskyy and Putin should meet for talks on ending Ukraine war",
+          "url": "https://www.euronews.com/2026/12/15/trump-says-zelenskyy-and-putin-should-meet-for-talks-on-ending-ukraine-war"
+        },
+        {
+          "source": "Fox News",
+          "sourceId": "foxnews",
+          "lean": "right",
+          "title": "Zelenskyy offers to 'go out' if Putin ends war as Trump pushes for Ukraine election",
+          "url": "https://www.foxnews.com/world/zelenskyy-offers-go-out-putin-ends-war-trump-pushes-ukraine-election"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "REPLAY: Macron hits back at Trump on Ukraine after Zelensky meeting",
+          "url": "https://www.france24.com/en/video/20261216-replay-macron-hits-back-at-trump-on-ukraine-after-zelensky-meeting"
+        },
+        {
+          "source": "NBC News",
+          "sourceId": "nbc",
+          "lean": "center-left",
+          "title": "Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine",
+          "url": "https://www.nbcnews.com/world/ukraine/russia-ukraine-prisoner-exchange-kushner-witkoff-belarus-trump-putin-rcna614871"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "G20 ends with divisions over Russia and Ukraine war on full display",
+          "url": "https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – Europe live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news"
+        },
+        {
+          "source": "The Hill",
+          "sourceId": "thehill",
+          "lean": "center",
+          "title": "Zelensky says he'd be willing to step down if it would end war",
+          "url": "https://thehill.com/policy/international/6284038-volodymyr-zelensky-russia-ukraine-war-elections-step-down/"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Zelensky says he is willing to step down if Putin ends the war",
+          "url": "https://www.independent.co.uk/news/world/europe/zelensky-step-down-putin-ukraine-war-russia-b3103500.html"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "Zelenskyy says he is ready to step down if Russia stops the war",
+          "url": "https://www.japantimes.co.jp/news/2026/12/16/world/politics/zelenskyy-step-down-russia-war/"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "2026-12-16-2xngak",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "4 takeaways from G20 hosted by Trump",
+      "summary": "The final declaration made no mention of Ukraine, while founding member South Africa was excluded.",
+      "url": "https://www.pbs.org/newshour/world/4-takeaways-from-g20-hosted-by-trump",
+      "headlineSource": "PBS NewsHour",
+      "summarySource": "The Straits Times",
+      "publishedAt": "2026-12-16T14:41:59.000Z",
+      "sourceCount": 12,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 6,
+      "score": 23.13,
+      "scoreComponents": {
+        "breadth": 11.1,
+        "diversity": 6.4,
+        "wire": 3.2,
+        "freshness": 2.43,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "G20 exposes rifts between Trump and allies on Russia",
+          "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "European leaders criticize Putin at G20 over Ukraine war",
+          "url": "https://www.cbsnews.com/video/european-leaders-criticize-putin-at-g20-over-ukraine-war/"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+          "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Trump expresses openness to holding AI guardrail talks but denies urgency for overregulation",
+          "url": "https://www.euronews.com/2026/12/16/trump-expresses-openness-to-holding-ai-guardrail-talks-but-denies-urgency-for-overregulati"
+        },
+        {
+          "source": "Guardian Business",
+          "sourceId": "guardian_biz",
+          "lean": "left",
+          "title": "Trump’s side hustles turn G20 into deal-making bazaar focused on US interests",
+          "url": "https://www.theguardian.com/world/2026/dec/15/trump-side-hustles-turn-g20-deal-making-bazaar-us-interests"
+        },
+        {
+          "source": "NBC News",
+          "sourceId": "nbc",
+          "lean": "center-left",
+          "title": "Chips and Taiwan: What China says Trump told Xi at their G20 dinner",
+          "url": "https://www.nbcnews.com/world/asia/chips-taiwan-china-trump-told-xi-g20-dinner-rcna614870"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "4 takeaways from G20 hosted by Trump",
+          "url": "https://www.pbs.org/newshour/world/4-takeaways-from-g20-hosted-by-trump"
+        },
+        {
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
+          "lean": "center",
+          "title": "From Trump’s logos to a US$4,000 dress, things you may have missed from G20 in Miami",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378290/trumps-logos-us4000-dress-things-you-may-have-missed-g20-miami"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "G20 takeaways: A boost for Russia, a warm welcome for Xi and little progress on AI",
+          "url": "https://www.japantimes.co.jp/news/2026/12/16/world/politics/g20-takeaways-russia-xi-ai/"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "On Trump’s G20 Stage, Europe Remained in the Wings",
+          "url": "https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "‘The one not tangoing is Putin’: Inside the on-camera European revolt at Trump’s Miami G20 summit",
+          "url": "https://www.straitstimes.com/world/at-trumps-miami-g20-european-allies-finally-stopped-flattering-him-and-pushed-back"
+        },
+        {
+          "source": "Washington Examiner",
+          "sourceId": "examiner",
+          "lean": "right",
+          "title": "Five takeaways from the G20 summit: Russia, AI, tariffs, and more",
+          "url": "https://www.washingtonexaminer.com/news/world/4835767/g20-summit-takeaways-russia-ai-tariffs/"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "2026-12-16-sxc2fs",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Venezuela Pardons More Than 1,000 People, Including Political Prisoners",
+      "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
+      "url": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html",
+      "headlineSource": "The New York Times",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-16T14:50:41.000Z",
+      "sourceCount": 7,
+      "leanCount": 5,
+      "leanSpread": 1,
+      "wireCount": 3,
+      "score": 21.65,
+      "scoreComponents": {
+        "breadth": 9,
+        "diversity": 7.8,
+        "wire": 2.4,
+        "freshness": 2.45,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Cuba announces pardons for 709 prisoners ahead of Christmas",
+          "url": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Venezuela pardons more than 1,000 people detained over political protests",
+          "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Cuba to grant presidential pardon to more than 700 prisoners",
+          "url": "https://www.dw.com/en/cuba-to-grant-presidential-pardon-to-more-than-700-prisoners/a-80235558?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Fox News",
+          "sourceId": "foxnews",
+          "lean": "right",
+          "title": "María Corina Machado declares ‘infinite victory’ as Venezuela pardons over 1,000 detainees",
+          "url": "https://www.foxnews.com/world/maria-corina-machado-declares-infinite-victory-venezuela-pardons-over-1000-detainees"
+        },
+        {
+          "source": "Reason",
+          "sourceId": "reason",
+          "lean": "center-right",
+          "title": "Venezuela Frees Political Prisoners, but Their Jailers Are Still at Large",
+          "url": "https://reason.com/2026/12/16/venezuela-frees-political-prisoners-but-their-jailers-are-still-at-large/"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
+          "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Venezuela Pardons More Than 1,000 People, Including Political Prisoners",
+          "url": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "2026-12-16-184g4r6",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
+      "summary": "The Nvidia CEO has admitted to having a sexual relationship with a woman in Taiwan and at least one other foreign woman.",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
+      "headlineSource": "Guardian Tech",
+      "summarySource": "Al Jazeera",
+      "publishedAt": "2026-12-16T13:28:55.000Z",
+      "sourceCount": 9,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 3,
+      "score": 21.09,
+      "scoreComponents": {
+        "breadth": 9.97,
+        "diversity": 6.4,
+        "wire": 2.4,
+        "freshness": 2.32,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Jensen Huang admits to yet more affairs: Are Nvidia’s troubles mounting?",
+          "url": "https://www.aljazeera.com/news/2026/12/16/jensen-huang-admits-to-yet-more-affairs-are-nvidias-troubles-mounting?traffic_source=rss"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+          "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "NYT: Jensen Huang admits to sex with more foreign nationals, risks perjury",
+          "url": "https://www.france24.com/en/tv-shows/press-review/20261216-nyt-jensen-huang-admits-to-sex-with-more-foreign-nationals-risks-perjury"
+        },
+        {
+          "source": "Guardian Tech",
+          "sourceId": "guardian_tech",
+          "lean": "left",
+          "title": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
+          "url": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports"
+        },
+        {
+          "source": "New York Post",
+          "sourceId": "nypost",
+          "lean": "right",
+          "title": "NY AG Tish James launches Nvidia investigation over Jensen Huang affairs",
+          "url": "https://nypost.com/2026/12/16/us-news/ny-ag-tish-james-launches-investigation-in-nvidia-over-jensen-huang-affairs/"
+        },
+        {
+          "source": "NYT Technology",
+          "sourceId": "nyt_tech",
+          "lean": "center-left",
+          "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
+          "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Jensen Huang admits to at least two other affairs in new revelations as share price halves",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/jensen-huang-new-affairs-confession-nvidia-b3103615.html"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "Nvidia’s Huang admitted to sex with more foreign women, report says",
+          "url": "https://www.japantimes.co.jp/business/2026/12/16/tech/nvidia-huang-sex-foreign-women/"
+        },
+        {
+          "source": "Washington Examiner",
+          "sourceId": "examiner",
+          "lean": "right",
+          "title": "Jensen Huang admits to more affairs with foreign women in classified hearing",
+          "url": "https://www.washingtonexaminer.com/policy/national-security/4835738/jensen-huang-admits-more-affairs-foreign-women-classified-hearing/"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "2026-12-16-kyz08a",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "summary": "A bipartisan group of attorneys general are asking a federal court to force AI developers to adopt new safety practices in face of threats to security and critical infrastructure.",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
+      "headlineSource": "BBC Technology",
+      "summarySource": "NPR",
+      "publishedAt": "2026-12-16T14:49:26.000Z",
+      "sourceCount": 5,
+      "leanCount": 3,
+      "leanSpread": 0.5,
+      "wireCount": 3,
+      "score": 16.5,
+      "scoreComponents": {
+        "breadth": 7.75,
+        "diversity": 3.9,
+        "wire": 2.4,
+        "freshness": 2.44,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC Technology",
+          "sourceId": "bbc_tech",
+          "lean": "center",
+          "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+          "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "4 states sue AI companies for more safety measures before 'high-risk' technology is released",
+          "url": "https://www.pbs.org/newshour/nation/4-states-sue-ai-companies-for-more-safety-measures-before-high-risk-technology-is-released"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety"
+        },
+        {
+          "source": "The Verge",
+          "sourceId": "verge",
+          "lean": "center-left",
+          "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+          "url": "https://www.theverge.com/?p=1057364"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "2026-12-16-1yqd763",
+      "topic": "health",
+      "topicLabel": "Health, life science & climate",
+      "topicShort": "HEALTH",
+      "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+      "summary": "The Food and Drug Administration has approved a pioneering new blood test that could detect 100 types of cancer.",
+      "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+      "headlineSource": "Ars Technica",
+      "summarySource": "Daily Mail Health",
+      "publishedAt": "2026-12-16T12:00:07.000Z",
+      "sourceCount": 5,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 0,
+      "score": 14.4,
+      "scoreComponents": {
+        "breadth": 7.75,
+        "diversity": 4.45,
+        "wire": 0,
+        "freshness": 2.19,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Ars Technica",
+          "sourceId": "arstechnica",
+          "lean": "center",
+          "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+          "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/"
+        },
+        {
+          "source": "Daily Mail Health",
+          "sourceId": "dailymail_hea",
+          "lean": "right",
+          "title": "FDA approves 'holy grail' blood test that screens for more than 50 cancers - here's who can get the swab",
+          "url": "https://www.dailymail.com/health/article-16371813/fda-approves-galleri-cancer-test.html"
+        },
+        {
+          "source": "Fox Health",
+          "sourceId": "fox_health",
+          "lean": "right",
+          "title": "Simple breath test could catch America’s deadliest cancer without a painful biopsy",
+          "url": "https://www.foxnews.com/health/simple-breath-test-catch-americas-deadliest-cancer-without-painful-biopsy"
+        },
+        {
+          "source": "NYT Business",
+          "sourceId": "nyt_business",
+          "lean": "center-left",
+          "title": "Blood Test Risks Fruitless Hunts for Cancer, Experts Warn",
+          "url": "https://www.nytimes.com/2026/12/15/science/grail-galleri-blood-test-cancer-confusion.html"
+        },
+        {
+          "source": "STAT News",
+          "sourceId": "statnews",
+          "lean": "center",
+          "title": "STAT+: FDA grants broad approval to Grail’s cancer detection blood test",
+          "url": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "2026-12-16-70abhk",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
+      "summary": "The Prime Minister issued the stark warning as he was asked what had made him say this week that a dangerous incident could be just 'weeks away'.",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
+      "headlineSource": "Guardian Tech",
+      "summarySource": "Daily Mail",
+      "publishedAt": "2026-12-16T14:53:43.000Z",
+      "sourceCount": 3,
+      "leanCount": 3,
+      "leanSpread": 1,
+      "wireCount": 1,
+      "score": 14.25,
+      "scoreComponents": {
+        "breadth": 6,
+        "diversity": 5,
+        "wire": 0.8,
+        "freshness": 2.45,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC Technology",
+          "sourceId": "bbc_tech",
+          "lean": "center",
+          "title": "Dangerous AI incident could be weeks away, warns PM",
+          "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o"
+        },
+        {
+          "source": "Daily Mail",
+          "sourceId": "dailymail",
+          "lean": "right",
+          "title": "AI meltdown could see Brits shut out of bank accounts and unable to access their cash within WEEKS, warns PM",
+          "url": "https://www.dailymail.com/news/article-16372759/AI-cyber-attack-paralyse-banks-Burnham.html"
+        },
+        {
+          "source": "Guardian Tech",
+          "sourceId": "guardian_tech",
+          "lean": "left",
+          "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
+          "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "2026-12-16-robnym",
+      "topic": "business",
+      "topicLabel": "Business",
+      "topicShort": "BUSINESS",
+      "title": "Popular sliced breads sold at Walmart and other major US supermarkets recalled after pieces of metal found in loaves",
+      "summary": "One of the largest US packaged bakery companies recalls multiple products after finding the metal fragments.",
+      "url": "https://www.dailymail.com/health/article-16371117/flowers-foods-bread-recall-aluminum-lewiston-maine.html",
+      "headlineSource": "Daily Mail Health",
+      "summarySource": "Al Jazeera",
+      "publishedAt": "2026-12-16T13:50:30.000Z",
+      "sourceCount": 3,
+      "leanCount": 2,
+      "leanSpread": 0.75,
+      "wireCount": 1,
+      "score": 12.2,
+      "scoreComponents": {
+        "breadth": 6,
+        "diversity": 3.05,
+        "wire": 0.8,
+        "freshness": 2.35,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "‘Killer bread’: How aluminium flakes triggered sliced loaves recall in US",
+          "url": "https://www.aljazeera.com/news/2026/12/16/killer-bread-how-aluminium-flakes-triggered-sliced-loaves-recall-in-us?traffic_source=rss"
+        },
+        {
+          "source": "Daily Mail Health",
+          "sourceId": "dailymail_hea",
+          "lean": "right",
+          "title": "Popular sliced breads sold at Walmart and other major US supermarkets recalled after pieces of metal found in loaves",
+          "url": "https://www.dailymail.com/health/article-16371117/flowers-foods-bread-recall-aluminum-lewiston-maine.html"
+        },
+        {
+          "source": "NYT Business",
+          "sourceId": "nyt_business",
+          "lean": "center-left",
+          "title": "Packaged Bread Sold in 12 States Is Recalled Over Aluminum Risk",
+          "url": "https://www.nytimes.com/2026/12/16/business/bread-recall-aluminum-flowers-foods.html"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "2026-12-16-1lcyk1x",
+      "topic": "business",
+      "topicLabel": "Business",
+      "topicShort": "BUSINESS",
+      "title": "Who Warren Buffett named in his will, from his family to Berkshire employees",
+      "summary": "Most of the billionaire’s wealth — and all of his Berkshire Hathaway stock — went to charity. But his will also spells out a range of beneficiaries.",
+      "url": "https://www.businessinsider.com/who-warren-buffett-named-in-his-will-2026-12",
+      "headlineSource": "Business Insider",
+      "summarySource": "NYT Business",
+      "publishedAt": "2026-12-16T14:54:06.000Z",
+      "sourceCount": 3,
+      "leanCount": 2,
+      "leanSpread": 0.25,
+      "wireCount": 1,
+      "score": 11.2,
+      "scoreComponents": {
+        "breadth": 6,
+        "diversity": 1.95,
+        "wire": 0.8,
+        "freshness": 2.45,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Business Insider",
+          "sourceId": "businessinsider",
+          "lean": "center-left",
+          "title": "Who Warren Buffett named in his will, from his family to Berkshire employees",
+          "url": "https://www.businessinsider.com/who-warren-buffett-named-in-his-will-2026-12"
+        },
+        {
+          "source": "NYT Business",
+          "sourceId": "nyt_business",
+          "lean": "center-left",
+          "title": "Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will",
+          "url": "https://www.nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html"
+        },
+        {
+          "source": "Times of India",
+          "sourceId": "toi",
+          "lean": "center",
+          "title": "CNBC’s Becky Quick declines share of Warren Buffett’s $20 million medical trust",
+          "url": "https://timesofindia.indiatimes.com/world/us/i-will-not-take-any-money-cnbc-anchor-becky-quick-turns-down-share-of-warren-buffetts-20-million-medical-trust/articleshow/136794286.cms"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "2026-12-16-yi09bd",
+      "topic": "health",
+      "topicLabel": "Health, life science & climate",
+      "topicShort": "HEALTH",
+      "title": "AstraZeneca to buy US obesity drugmaker Rhythm in $11.2bn deal",
+      "summary": "AstraZeneca agreed to acquire Rhythm Pharmaceuticals, which makes a medicine for rare forms of obesity, for $10.1 billion",
+      "url": "https://www.theguardian.com/business/2026/dec/15/astrazeneca-buy-us-obesity-drugmaker-rhythm-pharmaceuticals",
+      "headlineSource": "Guardian Business",
+      "summarySource": "STAT News",
+      "publishedAt": "2026-12-16T12:35:53.000Z",
+      "sourceCount": 3,
+      "leanCount": 2,
+      "leanSpread": 0.5,
+      "wireCount": 0,
+      "score": 10.74,
+      "scoreComponents": {
+        "breadth": 6,
+        "diversity": 2.5,
+        "wire": 0,
+        "freshness": 2.24,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Why AstraZeneca just bet $11 billion on a tiny corner of the obesity market",
+          "url": "https://www.cnbc.com/2026/12/16/astrazeneca-deal-obesity-rhythm-glp1.html"
+        },
+        {
+          "source": "Guardian Business",
+          "sourceId": "guardian_biz",
+          "lean": "left",
+          "title": "AstraZeneca to buy US obesity drugmaker Rhythm in $11.2bn deal",
+          "url": "https://www.theguardian.com/business/2026/dec/15/astrazeneca-buy-us-obesity-drugmaker-rhythm-pharmaceuticals"
+        },
+        {
+          "source": "STAT News",
+          "sourceId": "statnews",
+          "lean": "center",
+          "title": "STAT+: Pharmalittle: We’re reading about AstraZeneca buying Rhythm, a Bristol Myers setback, and more",
+          "url": "https://www.statnews.com/pharmalot/2026/12/15/astrazeneca-buying-rhythm-bristol-myers-blood-thinner-milvexian-setback/"
+        }
+      ]
+    }
+  ]
+}
