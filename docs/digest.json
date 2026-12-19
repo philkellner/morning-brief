@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "edition": "2026-12-18",
-  "generatedAt": "2026-12-18T10:34:30.882Z",
+  "edition": "2026-12-19",
+  "generatedAt": "2026-12-19T10:03:37.100Z",
   "timezone": "America/Chicago",
   "storyCount": 10,
   "method": {
@@ -23,26 +23,26 @@
   "stories": [
     {
       "rank": 1,
-      "id": "2026-12-18-b9fkms",
+      "id": "2026-12-19-fjyha1",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "U.K. leader Andy Burnham announces plan to abolish House of Lords",
-      "summary": "Prime Minister Andy Burnham says that from the next national election, his plan is to abolish the centuries-old House of Lords in the U.K. Parliament.",
-      "url": "https://www.cbsnews.com/news/uk-house-of-lords-andy-burnham-plan-to-abolish-parliamentary-chamber/",
-      "headlineSource": "CBS News",
-      "summarySource": "NPR",
-      "publishedAt": "2026-12-18T10:28:28.000Z",
-      "sourceCount": 11,
-      "leanCount": 5,
+      "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+      "summary": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+      "headlineSource": "Al Jazeera",
+      "summarySource": "Al Jazeera",
+      "publishedAt": "2026-12-19T09:22:00.000Z",
+      "sourceCount": 9,
+      "leanCount": 4,
       "leanSpread": 1,
-      "wireCount": 4,
-      "score": 24.25,
+      "wireCount": 6,
+      "score": 22,
       "scoreComponents": {
-        "breadth": 10.75,
-        "diversity": 7.8,
+        "breadth": 9.97,
+        "diversity": 6.4,
         "wire": 3.2,
-        "freshness": 2.49,
+        "freshness": 2.43,
         "softPenalty": 0
       },
       "coverage": [
@@ -50,103 +50,89 @@
           "source": "Al Jazeera",
           "sourceId": "aljazeera",
           "lean": "center-left",
-          "title": "UK plans to abolish 700-year-old House of Lords: What happens next?",
-          "url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next?traffic_source=rss"
+          "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+          "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss"
         },
         {
           "source": "CBS News",
           "sourceId": "cbs",
           "lean": "center-left",
-          "title": "U.K. leader Andy Burnham announces plan to abolish House of Lords",
-          "url": "https://www.cbsnews.com/news/uk-house-of-lords-andy-burnham-plan-to-abolish-parliamentary-chamber/"
+          "title": "12/18: The Takeout with Major Garrett",
+          "url": "https://www.cbsnews.com/video/121826-the-takeout-with-major-garrett/"
         },
         {
-          "source": "Daily Mail",
-          "sourceId": "dailymail",
-          "lean": "right",
-          "title": "From housing to AI and buses, Andy Burnham's 10-year vision",
-          "url": "https://www.dailymail.com/news/article-16378563/From-housing-AI-buses-Andy-Burnhams-10-year-vision.html"
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
+          "url": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf"
         },
         {
           "source": "Fox News",
           "sourceId": "foxnews",
           "lean": "right",
-          "title": "UK prime minister proposes abolishing centuries-old chamber of parliament",
-          "url": "https://www.foxnews.com/world/uk-prime-minister-proposes-abolishing-centuries-old-chamber-parliament"
+          "title": "Trump threatens to pull US troops from South Korea over trade and military costs",
+          "url": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs"
         },
         {
-          "source": "France 24",
-          "sourceId": "france24",
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Trump threatens to pull U.S. troops from South Korea unless deal on trade is reached",
+          "url": "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached"
+        },
+        {
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
           "lean": "center",
-          "title": "UK's Burnham wants to scrap 700-year old House of Lords. Here's what that means",
-          "url": "https://www.france24.com/en/europe/20261217-uk-pm-burnham-presents-plan-to-scrap-700-year-old-house-of-lords"
+          "title": "Trump ties future of US troops in South Korea to trade deficit",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit"
         },
         {
-          "source": "Guardian Tech",
-          "sourceId": "guardian_tech",
+          "source": "The Guardian",
+          "sourceId": "guardian",
           "lean": "left",
-          "title": "Smartphone guidance and free buses among steps to ‘reclaim childhood’ in Burnham 10-year plan",
-          "url": "https://www.theguardian.com/politics/2026/dec/17/smartphone-ban-and-free-buses-among-measures-in-burnhams-10-year-plan-to-reclaim-childhood"
-        },
-        {
-          "source": "NBC News",
-          "sourceId": "nbc",
-          "lean": "center-left",
-          "title": "Why Burnham's plan to abolish the House of Lords would be 'a major change'",
-          "url": "https://www.nbcnews.com/now/video/why-burnham-s-plan-to-abolish-the-house-of-lords-would-be-a-major-change-275479621587"
-        },
-        {
-          "source": "NPR",
-          "sourceId": "npr",
-          "lean": "center-left",
-          "title": "British Prime Minister proposes abolishing the unelected House of Lords",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords"
-        },
-        {
-          "source": "Reason",
-          "sourceId": "reason",
-          "lean": "center-right",
-          "title": "British Prime Minister Andy Burnham Wants To Abolish the House of Lords",
-          "url": "https://reason.com/2026/12/17/british-prime-minister-andy-burnham-wants-to-abolish-the-house-of-lords/"
+          "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+          "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
         },
         {
           "source": "The Japan Times",
           "sourceId": "japantimes",
           "lean": "center",
-          "title": "Five things to know about Britain’s House of Lords",
-          "url": "https://www.japantimes.co.jp/news/2026/12/18/world/politics/uk-house-of-lords/"
+          "title": "Trump threatens to pull U.S. troops from South Korea over trade deficit",
+          "url": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/"
         },
         {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
-          "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html"
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Trump presses South Korea on trade gap, troop costs at summit",
+          "url": "https://www.straitstimes.com/world/united-states/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more"
         }
       ]
     },
     {
       "rank": 2,
-      "id": "2026-12-18-15otld3",
+      "id": "2026-12-19-1vlj3pg",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Congress pushes back against Trump, overriding his Epstein files veto",
-      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-      "url": "https://www.pbs.org/newshour/show/congress-pushes-back-against-trump-overriding-his-epstein-files-veto",
-      "headlineSource": "PBS NewsHour",
-      "summarySource": "BBC News",
-      "publishedAt": "2026-12-18T09:47:36.000Z",
-      "sourceCount": 14,
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+      "summary": "In a historic vote, the US Congress has overturned the president's veto of the Epstein Files Transparency Act II, which has now gone into effect. What's next?",
+      "url": "https://www.euronews.com/2026/12/18/trump-says-he-has-nothing-to-hide-after-congress-overrides-epstein-files-veto",
+      "headlineSource": "Euronews",
+      "summarySource": "Deutsche Welle",
+      "publishedAt": "2026-12-19T02:55:44.000Z",
+      "sourceCount": 9,
       "leanCount": 4,
-      "leanSpread": 0.75,
-      "wireCount": 8,
-      "score": 23.2,
+      "leanSpread": 1,
+      "wireCount": 5,
+      "score": 21.47,
       "scoreComponents": {
-        "breadth": 11.72,
-        "diversity": 5.85,
+        "breadth": 9.97,
+        "diversity": 6.4,
         "wire": 3.2,
-        "freshness": 2.43,
+        "freshness": 1.9,
         "softPenalty": 0
       },
       "coverage": [
@@ -158,32 +144,11 @@
           "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
         },
         {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
-          "lean": "center-left",
-          "title": "Expert picks apart Trump’s defence of Epstein files veto",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/expert-picks-apart-trumps-defence-of-epstein-files-veto?traffic_source=rss"
-        },
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
-        },
-        {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
-          "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
-        },
-        {
           "source": "Deutsche Welle",
           "sourceId": "dw",
           "lean": "center",
-          "title": "US Congress votes overwhelmingly to ban Chinese cars",
-          "url": "https://www.dw.com/en/us-congress-votes-overwhelmingly-to-ban-chinese-cars/a-80260621?maca=en-rss-en-all-1573-rdf"
+          "title": "What will happen to Epstein files after Congress overrides Trump veto?",
+          "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-all-1573-rdf"
         },
         {
           "source": "Euronews",
@@ -196,290 +161,165 @@
           "source": "France 24",
           "sourceId": "france24",
           "lean": "center",
-          "title": "Trump gets a triple whammy in Congress and loses a whip-grip on Republican party",
-          "url": "https://www.france24.com/en/trump-gets-a-triple-whammy-in-congress-and-loses-a-whip-grip-on-republican-party"
+          "title": "US Congress overrides Trump's Epstein veto in humiliating rebuke",
+          "url": "https://www.france24.com/en/video/20261218-us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke"
         },
         {
-          "source": "New York Post",
-          "sourceId": "nypost",
+          "source": "National Review",
+          "sourceId": "nationalreview",
           "lean": "right",
-          "title": "DOJ must release more Epstein files — here’s what could be revealed after Senate overrides Trump veto",
-          "url": "https://nypost.com/2026/12/17/us-news/what-material-could-the-new-epstein-transparency-law-reveal/"
-        },
-        {
-          "source": "NYT Business",
-          "sourceId": "nyt_business",
-          "lean": "center-left",
-          "title": "Epstein Victims Sue Justice Department to Slow Down Release of More Files",
-          "url": "https://www.nytimes.com/2026/12/17/business/epstein-victims-lawsuit-files-release.html"
+          "title": "The Crushing Banality of the Epstein Veto Override",
+          "url": "https://www.nationalreview.com/article/the-crushing-banality-of-the-epstein-veto-override"
         },
         {
           "source": "PBS NewsHour",
           "sourceId": "pbs",
           "lean": "center-left",
-          "title": "Congress pushes back against Trump, overriding his Epstein files veto",
-          "url": "https://www.pbs.org/newshour/show/congress-pushes-back-against-trump-overriding-his-epstein-files-veto"
+          "title": "Brooks and Capehart the political consequences of Trump's Epstein files veto",
+          "url": "https://www.pbs.org/newshour/show/brooks-and-capehart-the-political-consequences-of-trumps-epstein-files-veto"
         },
         {
-          "source": "Reason",
-          "sourceId": "reason",
-          "lean": "center-right",
-          "title": "Trump Threatens Congress Over Epstein Files: 'I Will Veto Again'",
-          "url": "https://reason.com/podcast/2026/12/17/trump-threatens-congress-over-epstein-files-i-will-veto-again/"
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Trump claims his Epstein bill veto was ‘popular’ with Republican lawmakers who called to thank him – as it happened",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates"
         },
         {
           "source": "The Independent",
           "sourceId": "independent",
           "lean": "center-left",
-          "title": "GOP strategist says Trump’s veto power ‘didn’t even make it to January’ after Epstein files override",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-epstein-files-veto-override-b3105113.html"
+          "title": "Trump oddly claims Republicans called to apologize for overriding his Epstein files veto",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-epstein-files-veto-republicans-b3105553.html"
         },
         {
           "source": "The Japan Times",
           "sourceId": "japantimes",
           "lean": "center",
-          "title": "Defying Trump, Republican Congress quickly overrides his Epstein veto",
-          "url": "https://www.japantimes.co.jp/news/2026/12/18/world/politics/congress-overrides-epstein-veto/"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "What’s next after US Congress overrides Trump’s veto of Epstein transparency Bill",
-          "url": "https://www.straitstimes.com/world/united-states/explainer-congress-overrode-trumps-veto-of-epstein-transparency-bill-now-what"
+          "title": "Trump’s grip on Republicans weakened by Epstein veto",
+          "url": "https://www.japantimes.co.jp/news/2026/12/19/world/politics/trump-republicans-weakened-epstein-veto/"
         }
       ]
     },
     {
       "rank": 3,
-      "id": "2026-12-18-19p8tzl",
-      "topic": "business",
-      "topicLabel": "Business",
-      "topicShort": "BUSINESS",
-      "title": "Japan hikes interest rates to highest level since 1995",
-      "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
-      "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss",
-      "headlineSource": "Al Jazeera",
-      "summarySource": "BBC News",
-      "publishedAt": "2026-12-18T10:28:40.000Z",
-      "sourceCount": 9,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 4,
-      "score": 22.06,
+      "id": "2026-12-19-vxmqrb",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "summary": "He was accused of using inside knowledge to win US$400,000 in Polymarket bets..",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o",
+      "headlineSource": "BBC News",
+      "summarySource": "The Straits Times",
+      "publishedAt": "2026-12-19T09:56:18.000Z",
+      "sourceCount": 10,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 5,
+      "score": 20.52,
       "scoreComponents": {
-        "breadth": 9.97,
-        "diversity": 6.4,
+        "breadth": 10.38,
+        "diversity": 4.45,
         "wire": 3.2,
         "freshness": 2.49,
         "softPenalty": 0
       },
       "coverage": [
         {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
-          "lean": "center-left",
-          "title": "Japan hikes interest rates to highest level since 1995",
-          "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss"
-        },
-        {
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-          "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo"
+          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o"
         },
         {
           "source": "Bloomberg",
           "sourceId": "bloomberg",
           "lean": "center",
-          "title": "ECB Isn’t Necessarily Finished With Rate Hikes, Kazimir Says",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-18/ecb-isn-t-necessarily-finished-with-rate-hikes-kazimir-says"
+          "title": "Soldier Found Guilty of Wire Fraud in Maduro Betting Case",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/soldier-found-guilty-of-wire-fraud-in-maduro-betting-case"
         },
         {
           "source": "CNBC",
           "sourceId": "cnbc",
           "lean": "center",
-          "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-          "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
-        },
-        {
-          "source": "Daily Mail",
-          "sourceId": "dailymail",
-          "lean": "right",
-          "title": "Early Christmas present for borrowers as Bank of England HOLDS interest rates at 4% - defying expectations of another painful hike",
-          "url": "https://www.dailymail.com/money/markets/article-16376523/Early-Christmas-present-borrowers-Bank-England-HOLDS-rates-4-defying-expectations-painful-hike.html"
+          "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+          "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
         },
         {
           "source": "Deutsche Welle",
           "sourceId": "dw",
           "lean": "center",
-          "title": "ECB raises interest rates again amid Iran war energy inflation",
-          "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "Guardian Business",
-          "sourceId": "guardian_biz",
-          "lean": "left",
-          "title": "Bank of England leaves interest rates on hold at 4%",
-          "url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy"
-        },
-        {
-          "source": "NYT Business",
-          "sourceId": "nyt_business",
-          "lean": "center-left",
-          "title": "Japan Declares Its Deflationary Days Over",
-          "url": "https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html"
-        },
-        {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "Bank of Japan increases rates, with two Takaichi picks dissenting",
-          "url": "https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "id": "2026-12-18-b65aga",
-      "topic": "tech",
-      "topicLabel": "Technology & physical science",
-      "topicShort": "TECH",
-      "title": "Lutnick defiant as bipartisan scrutiny grows over Nvidia chips reaching China",
-      "summary": "He was questioned about how his department managed the sale of advanced chips key to developing AI.",
-      "url": "https://www.pbs.org/newshour/show/lutnick-defiant-as-bipartisan-scrutiny-grows-over-nvidia-chips-reaching-china",
-      "headlineSource": "PBS NewsHour",
-      "summarySource": "The Straits Times",
-      "publishedAt": "2026-12-18T02:34:47.000Z",
-      "sourceCount": 13,
-      "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 6,
-      "score": 20.36,
-      "scoreComponents": {
-        "breadth": 11.42,
-        "diversity": 3.9,
-        "wire": 3.2,
-        "freshness": 1.84,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "ABC News",
-          "sourceId": "abc",
-          "lean": "center-left",
-          "title": "Key takeaways from Lutnick's Senate grilling over Nvidia chip scandal",
-          "url": "https://abcnews.com/Politics/key-takeaways-howard-lutnicks-senate-grilling-nvidia-chip/story?id=139013374"
-        },
-        {
-          "source": "Ars Technica",
-          "sourceId": "arstechnica",
-          "lean": "center",
-          "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
-          "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/"
-        },
-        {
-          "source": "BBC Technology",
-          "sourceId": "bbc_tech",
-          "lean": "center",
-          "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o"
-        },
-        {
-          "source": "Business Insider",
-          "sourceId": "businessinsider",
-          "lean": "center-left",
-          "title": "What smart people are saying about Howard Lutnick’s Senate grilling over Nvidia chip smuggling",
-          "url": "https://www.businessinsider.com/howard-lutnick-senate-hearing-reactions-nvidia-china-smart-people-say-2026-12"
-        },
-        {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
-          "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
-        },
-        {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "US Commerce chief Howard Lutnick denies criticism over Nvidia scandal",
-          "url": "https://www.dw.com/en/us-commerce-chief-howard-lutnick-denies-criticism-over-nvidia-scandal/a-80260301?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "Euronews",
-          "sourceId": "euronews",
-          "lean": "center",
-          "title": "US commerce chief Lutnick says Alice Huang will be indicted 'very soon'",
-          "url": "https://www.euronews.com/2026/12/17/us-commerce-chief-lutnick-says-alice-huang-will-be-indicted-very-soon"
+          "title": "US soldier convicted of fraud for Polymarket bets on Maduro's capture",
+          "url": "https://www.dw.com/en/us-soldier-convicted-of-fraud-for-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-rdf"
         },
         {
           "source": "France 24",
           "sourceId": "france24",
           "lean": "center",
-          "title": "Lutnick grilled in US Senate over Nvidia scandal",
-          "url": "https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal"
-        },
-        {
-          "source": "Guardian Tech",
-          "sourceId": "guardian_tech",
-          "lean": "left",
-          "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
-          "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia"
-        },
-        {
-          "source": "NYT Technology",
-          "sourceId": "nyt_tech",
-          "lean": "center-left",
-          "title": "Lutnick Obfuscates Over Ways Megaspeed Was Blocked From Chips",
-          "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-nvidia-chip-sales-china.html"
+          "title": "US soldier who helped capture Maduro convicted for betting on ex-Venezuelan leader’s ouster",
+          "url": "https://www.france24.com/en/americas/20261219-us-soldier-who-helped-capture-maduro-convicted-for-betting-on-ex-venezuelan-leader-s-ouster"
         },
         {
           "source": "PBS NewsHour",
           "sourceId": "pbs",
           "lean": "center-left",
-          "title": "Lutnick defiant as bipartisan scrutiny grows over Nvidia chips reaching China",
-          "url": "https://www.pbs.org/newshour/show/lutnick-defiant-as-bipartisan-scrutiny-grows-over-nvidia-chips-reaching-china"
+          "title": "U.S. soldier convicted of wire fraud in case involving bets on Maduro's ouster in Venezuela",
+          "url": "https://www.pbs.org/newshour/nation/u-s-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela"
+        },
+        {
+          "source": "Sky News",
+          "sourceId": "skynews",
+          "lean": "center",
+          "title": "US soldier who bet over $400k on Maduro's capture found guilty of wire fraud",
+          "url": "https://news.sky.com/story/us-soldier-who-helped-capture-nicolas-maduro-guilty-of-wire-fraud-after-betting-over-400k-on-his-removal-13625528"
         },
         {
           "source": "The Hill",
           "sourceId": "thehill",
           "lean": "center",
-          "title": "Lutnick deflected blame for Nvidia’s chip scandal. Here is who he said was responsible",
-          "url": "https://thehill.com/homenews/administration/6289629-senate-hears-lutnick-nvidia-chip-smuggling/"
+          "title": "US soldier who bet $400K on Maduro's capture found guilty of wire fraud",
+          "url": "https://thehill.com/regulation/court-battles/6292398-soldier-guilty-maduro-bet/"
         },
         {
           "source": "The Straits Times",
           "sourceId": "straitstimes",
           "lean": "center",
-          "title": "Five takeaways from US commerce chief Lutnick’s Senate hearing on Nvidia, chips",
-          "url": "https://www.straitstimes.com/world/united-states/five-takeaways-from-us-commerce-chiefs-senate-hearing-on-nvidia-chips"
+          "title": "US soldier convicted of wire fraud in case involving bets on Maduro’s ouster in Venezuela",
+          "url": "https://www.straitstimes.com/world/united-states/us-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela"
+        },
+        {
+          "source": "Washington Examiner",
+          "sourceId": "examiner",
+          "lean": "right",
+          "title": "Jury convicts US soldier for Polymarket insider trading on Maduro raid",
+          "url": "https://www.washingtonexaminer.com/news/crime/4840342/jury-convicts-us-soldier-polymarket-insider-trading-maduro-raid/"
         }
       ]
     },
     {
-      "rank": 5,
-      "id": "2026-12-18-1u0tio7",
+      "rank": 4,
+      "id": "2026-12-19-fgsg0z",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Funeral to be held for Chinese chef Jacky Liang murdered on New York subway",
-      "summary": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
-      "url": "https://www.straitstimes.com/world/united-states/funeral-to-be-held-for-chinese-chef-jacky-liang-murdered-on-new-york-subway",
-      "headlineSource": "The Straits Times",
-      "summarySource": "BBC News",
-      "publishedAt": "2026-12-18T10:33:55.000Z",
-      "sourceCount": 8,
+      "title": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
+      "summary": "Mangione admitted in August to stalking and shooting UnitedHealthcare CEO Brian Thompson in 2024.",
+      "url": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing",
+      "headlineSource": "France 24",
+      "summarySource": "The Straits Times",
+      "publishedAt": "2026-12-19T06:45:39.000Z",
+      "sourceCount": 12,
       "leanCount": 3,
-      "leanSpread": 0.75,
-      "wireCount": 5,
-      "score": 19.66,
+      "leanSpread": 0.5,
+      "wireCount": 7,
+      "score": 20.4,
       "scoreComponents": {
-        "breadth": 9.51,
-        "diversity": 4.45,
+        "breadth": 11.1,
+        "diversity": 3.9,
         "wire": 3.2,
-        "freshness": 2.5,
+        "freshness": 2.2,
         "softPenalty": 0
       },
       "coverage": [
@@ -487,395 +327,436 @@
           "source": "ABC News",
           "sourceId": "abc",
           "lean": "center-left",
-          "title": "Funeral set for Jie Cai Liang amid national outrage over fatal subway beating",
-          "url": "https://abcnews.com/US/profound-sadness-funeral-set-jie-cai-jacky-liang/story?id=139003262"
+          "title": "Luigi Mangione sentenced to 35 years for killing of UnitedHealthcare CEO",
+          "url": "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090"
         },
         {
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-          "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o"
+          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo"
         },
         {
-          "source": "Daily Mail",
-          "sourceId": "dailymail",
-          "lean": "right",
-          "title": "Orange-haired girl, 15, accused of kneeing Jacky Liang before his murder is freed from custody to applause from her supporters after mom showed up to court with Chinese amulet",
-          "url": "https://www.dailymail.com/news/article-16378133/jacky-liang-girl-freed.html"
+          "source": "Bloomberg",
+          "sourceId": "bloomberg",
+          "lean": "center",
+          "title": "Mangione Gets 35 Years in Prison for Killing Healthcare CEO",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-18/mangione-gets-35-years-for-killing-healthcare-ceo-video"
         },
         {
           "source": "Deutsche Welle",
           "sourceId": "dw",
           "lean": "center",
-          "title": "New York: 15-year-old girl bailed in Jacky Liang murder case",
-          "url": "https://www.dw.com/en/new-york-15-year-old-girl-bailed-in-jacky-liang-murder-case/a-80260367?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "NPR",
-          "sourceId": "npr",
-          "lean": "center-left",
-          "title": "Jacky Liang's family and community gather to mourn his death in Brooklyn",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6081656/jacky-liang-funeral"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "Judge releases 15-year-old girl arrested after NYC subway beating that killed Liang Jiecai",
-          "url": "https://www.pbs.org/newshour/nation/judge-releases-15-year-old-girl-arrested-after-nyc-subway-beating-that-killed-liang-jiecai"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Judge releases 15-year-old girl arrested after Jacky Liang’s fatal subway beating",
-          "url": "https://www.independent.co.uk/news/world/americas/crime/jacky-liang-suspect-released-subway-killing-nyc-b3104909.html"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "Funeral to be held for Chinese chef Jacky Liang murdered on New York subway",
-          "url": "https://www.straitstimes.com/world/united-states/funeral-to-be-held-for-chinese-chef-jacky-liang-murdered-on-new-york-subway"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "id": "2026-12-18-1qh0f7p",
-      "topic": "business",
-      "topicLabel": "Business",
-      "topicShort": "BUSINESS",
-      "title": "New York passes ‘landmark’ Bill on rules for Amazon deliveries",
-      "summary": "The Bill sets rules to tighten the responsibility of Amazon and other delivery companies.",
-      "url": "https://www.straitstimes.com/world/united-states/new-york-passes-landmark-bill-on-rules-for-amazon-deliveries",
-      "headlineSource": "The Straits Times",
-      "summarySource": "The Straits Times",
-      "publishedAt": "2026-12-18T00:02:50.000Z",
-      "sourceCount": 8,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 2,
-      "score": 19.18,
-      "scoreComponents": {
-        "breadth": 9.51,
-        "diversity": 6.4,
-        "wire": 1.6,
-        "freshness": 1.67,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "Amazon versus Walmart – the race for faster delivery",
-          "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o"
-        },
-        {
-          "source": "Business Insider",
-          "sourceId": "businessinsider",
-          "lean": "center-left",
-          "title": "NYC defies Amazon, passing new regulations the company fought to scrap",
-          "url": "https://www.businessinsider.com/amazon-new-york-delivery-workers-bill-mamdani-2026-12"
-        },
-        {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "NYC Council passes delivery bill that targets Amazon’s package network",
-          "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html"
-        },
-        {
-          "source": "Fox Business",
-          "sourceId": "foxbusiness",
-          "lean": "right",
-          "title": "How NYC’s delivery regulation bill targeting Amazon could become a national blueprint",
-          "url": "https://www.foxbusiness.com/politics/how-nycs-delivery-regulation-bill-targeting-amazon-could-become-national-blueprint"
-        },
-        {
-          "source": "Guardian Business",
-          "sourceId": "guardian_biz",
-          "lean": "left",
-          "title": "New York City moves to regulate Amazon deliveries as company threatens new fees",
-          "url": "https://www.theguardian.com/us-news/2026/dec/17/nyc-amazon-delivery-bill-fees"
-        },
-        {
-          "source": "NYT Business",
-          "sourceId": "nyt_business",
-          "lean": "center-left",
-          "title": "How a New Law Could Upend Speedy Amazon Deliveries in N.Y.C.",
-          "url": "https://www.nytimes.com/2026/12/17/business/amazon-delivery-drivers-nyc-law.html"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "New York passes ‘landmark’ Bill on rules for Amazon deliveries",
-          "url": "https://www.straitstimes.com/world/united-states/new-york-passes-landmark-bill-on-rules-for-amazon-deliveries"
-        },
-        {
-          "source": "The Verge",
-          "sourceId": "verge",
-          "lean": "center-left",
-          "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-          "url": "https://www.theverge.com/?p=1058863"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "id": "2026-12-18-v3re0b",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "US sees more departures than arrivals amid immigration crackdown",
-      "summary": "The US population grew at the slowest yearly rate ever recorded amid President Donald Trump’s immigration crackdown, as for the first time in decades, more people moved out of the United States than into it, according to new data from the US Census Bureau…",
-      "url": "https://www.dw.com/en/us-sees-more-departures-than-arrivals-amid-immigration-crackdown/a-80260027?maca=en-rss-en-all-1573-rdf",
-      "headlineSource": "Deutsche Welle",
-      "summarySource": "South China Morning Post",
-      "publishedAt": "2026-12-18T03:33:13.000Z",
-      "sourceCount": 6,
-      "leanCount": 3,
-      "leanSpread": 0.75,
-      "wireCount": 4,
-      "score": 17.98,
-      "scoreComponents": {
-        "breadth": 8.42,
-        "diversity": 4.45,
-        "wire": 3.2,
-        "freshness": 1.91,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "US sees more departures than arrivals amid immigration crackdown",
-          "url": "https://www.dw.com/en/us-sees-more-departures-than-arrivals-amid-immigration-crackdown/a-80260027?maca=en-rss-en-all-1573-rdf"
+          "title": "Luigi Mangione sentenced to 35 years for health care CEO's killing",
+          "url": "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-for-health-care-ceo-s-killing/a-80263160?maca=en-rss-en-all-1573-rdf"
         },
         {
           "source": "Euronews",
           "sourceId": "euronews",
           "lean": "center",
-          "title": "US population grows at slowest rate on record as immigration numbers turn negative",
-          "url": "https://www.euronews.com/2026/12/17/us-population-grows-at-slowest-rate-on-record-as-immigration-numbers-turn-negative"
-        },
-        {
-          "source": "South China Morning Post",
-          "sourceId": "scmp",
-          "lean": "center",
-          "title": "More people leave US than arrive for first time in 72 years amid immigration crackdown",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378555/more-people-leave-us-arrive-first-time-72-years-amid-immigration-crackdown"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "US population grew at slowest rate ever recorded amid Trump’s ICE crackdown",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/us-population-growth-slowdown-trump-ice-b3104893.html"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "ICE plans Christmas crackdown in Texas before Democrats take office",
-          "url": "https://www.straitstimes.com/world/united-states/ice-plans-christmas-crackdown-in-texas-before-democrats-take-office"
-        },
-        {
-          "source": "Washington Examiner",
-          "sourceId": "examiner",
-          "lean": "right",
-          "title": "US records first net migration loss since 1954",
-          "url": "https://www.washingtonexaminer.com/policy/immigration/4838958/us-first-net-migration-loss-1954/"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "id": "2026-12-18-ctv5b3",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Dozens dead in India coal mine explosion, rescuers still searching for survivors",
-      "summary": "Six days after a coal mine explosion in eastern India, the death toll has risen to 42.",
-      "url": "https://www.france24.com/en/asia-pacific/20261218-dozens-dead-in-india-coal-mine-explosion-rescuers-still-searching-for-survivors",
-      "headlineSource": "France 24",
-      "summarySource": "Al Jazeera",
-      "publishedAt": "2026-12-18T09:45:03.000Z",
-      "sourceCount": 6,
-      "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 4,
-      "score": 17.94,
-      "scoreComponents": {
-        "breadth": 8.42,
-        "diversity": 3.9,
-        "wire": 3.2,
-        "freshness": 2.42,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
-          "lean": "center-left",
-          "title": "India mine blast exposes safety lapses as death toll climbs",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs?traffic_source=rss"
-        },
-        {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "India news: West Bengal coal mine blast toll rises to 42",
-          "url": "https://www.dw.com/en/india-news-west-bengal-coal-mine-blast-toll-rises-to-42/live-80260614?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "Euronews",
-          "sourceId": "euronews",
-          "lean": "center",
-          "title": "India coal mine explosion kills at least 33 as rescuers hunt for missing workers",
-          "url": "https://www.euronews.com/2026/12/17/india-coal-mine-explosion-kills-at-least-33-as-rescuers-hunt-for-missing-workers"
+          "title": "Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive",
+          "url": "https://www.euronews.com/2026/12/19/luigi-mangione-sentenced-to-35-years-in-prison-over-killing-of-us-healthcare-executive"
         },
         {
           "source": "France 24",
           "sourceId": "france24",
           "lean": "center",
-          "title": "Dozens dead in India coal mine explosion, rescuers still searching for survivors",
-          "url": "https://www.france24.com/en/asia-pacific/20261218-dozens-dead-in-india-coal-mine-explosion-rescuers-still-searching-for-survivors"
+          "title": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
+          "url": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing"
         },
         {
-          "source": "Sky News",
-          "sourceId": "skynews",
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "News Wrap: Luigi Mangione sentenced to 35 years in health insurance CEO killing",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-luigi-mangione-sentenced-to-35-years-in-health-insurance-ceo-killing"
+        },
+        {
+          "source": "STAT News",
+          "sourceId": "statnews",
           "lean": "center",
-          "title": "India mine explosion deaths rise as hopes fade of finding survivors",
-          "url": "https://news.sky.com/story/india-mine-explosion-deaths-rise-to-42-as-hopes-fade-of-finding-survivors-13625199"
+          "title": "STAT+: Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare’s Brian Thompson",
+          "url": "https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-brian-thompson/"
         },
         {
           "source": "The Guardian",
           "sourceId": "guardian",
           "lean": "left",
-          "title": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
-          "url": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission"
+          "title": "Luigi Mangione’s sentencing marks end of two-year saga that shocked America",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Luigi Mangione says he’s not a hero for killing healthcare CEO as judge delivers prison sentence",
+          "url": "https://www.independent.co.uk/news/world/americas/crime/luigi-mangione-sentencing-updates-b3105243.html"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+          "url": "https://www.japantimes.co.jp/news/2026/12/19/world/crime-legal/luigi-mangione-sentenced-35-years/"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+          "url": "https://www.straitstimes.com/world/united-states/luigi-mangiones-lawyer-urges-judge-to-spare-him-life-sentence-for-insurance-ceo-killing"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "2026-12-19-1x3cckp",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Rubio lays groundwork to deport Somali refugees from US",
+      "summary": "US Secretary of State Marco Rubio has cleared the way to deport thousands of Somali refugees without a green card.",
+      "url": "https://www.straitstimes.com/world/rubio-lays-groundwork-to-deport-somali-refugees-from-us",
+      "headlineSource": "The Straits Times",
+      "summarySource": "Al Jazeera",
+      "publishedAt": "2026-12-19T08:27:11.000Z",
+      "sourceCount": 8,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 5,
+      "score": 19.51,
+      "scoreComponents": {
+        "breadth": 9.51,
+        "diversity": 4.45,
+        "wire": 3.2,
+        "freshness": 2.35,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "ABC News",
+          "sourceId": "abc",
+          "lean": "center-left",
+          "title": "Rubio determines Somali refugees without permanent residence can be deported",
+          "url": "https://abcnews.com/US/wireStory/rubio-determines-somali-refugees-permanent-residence-deported-139050659"
+        },
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Somali refugees in the US face deportation under new plans",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "US says thousands of Somali refugees could be deported",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "Rubio says Somalis without permanent residence can be deported",
+          "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Trump administration moves to deport 4,400 Somali refugees",
+          "url": "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "New York Post",
+          "sourceId": "nypost",
+          "lean": "right",
+          "title": "Rubio moves to deport thousands of Somali refugees of terrorism, fraud concerns: ‘Merry Christmas’",
+          "url": "https://nypost.com/2026/12/18/us-news/rubio-moves-to-deport-thousands-of-somali-refugees-who-entered-us-legally-over-terrorism-welfare-fraud-concerns/"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Somali refugees without permanent residence can be deported, Rubio determines",
+          "url": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Rubio lays groundwork to deport Somali refugees from US",
+          "url": "https://www.straitstimes.com/world/rubio-lays-groundwork-to-deport-somali-refugees-from-us"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "2026-12-19-145pn42",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
+      "summary": "Britain cannot be a museum state. Prime minister Andy Burnham defends his plan to scrap one the country's oldest institutions, the House of Lords in a ten year plan.",
+      "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention",
+      "headlineSource": "The Guardian",
+      "summarySource": "France 24",
+      "publishedAt": "2026-12-19T08:00:00.000Z",
+      "sourceCount": 5,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 1,
+      "score": 17.26,
+      "scoreComponents": {
+        "breadth": 7.75,
+        "diversity": 6.4,
+        "wire": 0.8,
+        "freshness": 2.31,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Bloomberg",
+          "sourceId": "bloomberg",
+          "lean": "center",
+          "title": "Burnham’s UK Plan Left Out a Key Postcode: The City of London",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/burnham-s-uk-plan-left-out-a-key-postcode-the-city-of-london"
+        },
+        {
+          "source": "Daily Mail",
+          "sourceId": "dailymail",
+          "lean": "right",
+          "title": "Wish-list will take us back to the 70s: Andy Burnham unveils his blueprint - but can't say how it will be funded",
+          "url": "https://www.dailymail.com/news/article-16378443/Andy-Burnham-unveils-blueprint-funding.html"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "UK PM wants to replace the unelected chamber with an elected Senate",
+          "url": "https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
+          "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
+          "url": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "2026-12-18-1kcdd4z",
+      "topic": "business",
+      "topicLabel": "Business",
+      "topicShort": "BUSINESS",
+      "title": "Elizabeth Holmes seeks prison release by alleging the jury didn't see everything related to her case",
+      "summary": "Theranos founder was sentenced to more than 11 years in prison for defrauding investors of her blood-testing firm Elizabeth Holmes, the disgraced Theranos founder, is seeking to vacate her fraud conviction, alleging that prosecutors concealed evidence…",
+      "url": "https://www.pbs.org/newshour/nation/elizabeth-holmes-seeks-prison-release-by-alleging-the-jury-didnt-see-everything-related-to-her-case",
+      "headlineSource": "PBS NewsHour",
+      "summarySource": "Guardian Business",
+      "publishedAt": "2026-12-18T19:11:59.000Z",
+      "sourceCount": 4,
+      "leanCount": 3,
+      "leanSpread": 0.5,
+      "wireCount": 1,
+      "score": 13.08,
+      "scoreComponents": {
+        "breadth": 6.97,
+        "diversity": 3.9,
+        "wire": 0.8,
+        "freshness": 1.41,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
+          "url": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html"
+        },
+        {
+          "source": "Guardian Business",
+          "sourceId": "guardian_biz",
+          "lean": "left",
+          "title": "Elizabeth Holmes seeks to vacate fraud conviction, alleging prosecutors concealed evidence",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/elizabeth-holmes-seeks-to-vacate-conviction"
+        },
+        {
+          "source": "NYT Technology",
+          "sourceId": "nyt_tech",
+          "lean": "center-left",
+          "title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
+          "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Elizabeth Holmes seeks prison release by alleging the jury didn't see everything related to her case",
+          "url": "https://www.pbs.org/newshour/nation/elizabeth-holmes-seeks-prison-release-by-alleging-the-jury-didnt-see-everything-related-to-her-case"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "2026-12-19-yrk0af",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+      "summary": "Neel Nanda, who led Google DeepMind's interpretability team, has resigned from Google, warning that AI is moving faster than AI safety research can keep up. He says AI models are getting better at hiding their thinking, and that reading their step-by-step…",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+      "headlineSource": "Guardian Business",
+      "summarySource": "Times of India",
+      "publishedAt": "2026-12-19T04:31:33.000Z",
+      "sourceCount": 3,
+      "leanCount": 2,
+      "leanSpread": 0.5,
+      "wireCount": 2,
+      "score": 12.12,
+      "scoreComponents": {
+        "breadth": 6,
+        "diversity": 2.5,
+        "wire": 1.6,
+        "freshness": 2.02,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Guardian Business",
+          "sourceId": "guardian_biz",
+          "lean": "left",
+          "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+          "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Second Google engineer resigns publicly amid AI concerns",
+          "url": "https://www.straitstimes.com/world/united-states/second-google-engineer-resigns-publicly-amid-ai-concerns"
+        },
+        {
+          "source": "Times of India",
+          "sourceId": "toi",
+          "lean": "center",
+          "title": "Google DeepMind's AI 'mind-reader' Neel Nanda quits, has a warning: AI may fool us",
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/google-deepminds-ai-mind-reader-neel-nanda-quits-says-this-is-not-just-about-google-and-warns-ai-may-soon-be-smart-enough-to-fool-humans/articleshow/136868675.cms"
         }
       ]
     },
     {
       "rank": 9,
-      "id": "2026-12-17-1uboeqk",
+      "id": "2026-12-19-1qvhdja",
       "topic": "tech",
       "topicLabel": "Technology & physical science",
       "topicShort": "TECH",
-      "title": "TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’",
-      "summary": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
-      "url": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
-      "headlineSource": "NYT Business",
-      "summarySource": "NPR",
-      "publishedAt": "2026-12-17T22:09:22.000Z",
-      "sourceCount": 6,
-      "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 2,
-      "score": 15.47,
+      "title": "US adds dozens of companies to trade blacklist",
+      "summary": "The move will clamp down on flows of AI technology to companies in China and other countries.",
+      "url": "https://www.straitstimes.com/world/united-states/us-adds-dozens-of-companies-to-trade-blacklist",
+      "headlineSource": "The Straits Times",
+      "summarySource": "The Straits Times",
+      "publishedAt": "2026-12-19T04:20:00.000Z",
+      "sourceCount": 4,
+      "leanCount": 2,
+      "leanSpread": 0.25,
+      "wireCount": 1,
+      "score": 11.72,
       "scoreComponents": {
-        "breadth": 8.42,
-        "diversity": 3.9,
-        "wire": 1.6,
-        "freshness": 1.55,
+        "breadth": 6.97,
+        "diversity": 1.95,
+        "wire": 0.8,
+        "freshness": 2.01,
         "softPenalty": 0
       },
       "coverage": [
         {
-          "source": "Ars Technica",
-          "sourceId": "arstechnica",
+          "source": "CNBC",
+          "sourceId": "cnbc",
           "lean": "center",
-          "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
-          "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/"
-        },
-        {
-          "source": "BBC Technology",
-          "sourceId": "bbc_tech",
-          "lean": "center",
-          "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go"
-        },
-        {
-          "source": "Guardian Tech",
-          "sourceId": "guardian_tech",
-          "lean": "left",
-          "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-          "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission"
-        },
-        {
-          "source": "NPR",
-          "sourceId": "npr",
-          "lean": "center-left",
-          "title": "The EU fines TikTok $2 billion over its 'addictive' design",
-          "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
+          "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+          "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
         },
         {
           "source": "NYT Business",
           "sourceId": "nyt_business",
           "lean": "center-left",
-          "title": "TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’",
-          "url": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html"
+          "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
+          "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html"
         },
         {
-          "source": "Sky News",
-          "sourceId": "skynews",
+          "source": "The Hill",
+          "sourceId": "thehill",
           "lean": "center",
-          "title": "TikTok fined record £1.6bn by EU",
-          "url": "https://news.sky.com/story/tiktok-fined-record-16bn-by-eu-13624220"
+          "title": "Commerce Department blacklists dozens of foreign firms, including Megaspeed unit",
+          "url": "https://thehill.com/policy/technology/6292331-commerce-department-megaspeed-indonesia-blacklist-lutnick/"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "US adds dozens of companies to trade blacklist",
+          "url": "https://www.straitstimes.com/world/united-states/us-adds-dozens-of-companies-to-trade-blacklist"
         }
       ]
     },
     {
       "rank": 10,
-      "id": "2026-12-17-hapt15",
-      "topic": "health",
-      "topicLabel": "Health, life science & climate",
-      "topicShort": "HEALTH",
-      "title": "16 people hospitalized after taking experimental weight loss drug bought online, study finds",
-      "summary": "A new study found those who underwent weight-loss surgery shed up to three times as much bodyweight as those on GLP-1 injections.",
-      "url": "https://www.foxnews.com/health/16-people-hospitalized-experimental-weight-loss-drug-bought-online-study-finds",
-      "headlineSource": "Fox Health",
-      "summarySource": "Daily Mail Health",
-      "publishedAt": "2026-12-17T21:55:26.000Z",
+      "id": "2026-12-18-sa83bo",
+      "topic": "business",
+      "topicLabel": "Business",
+      "topicShort": "BUSINESS",
+      "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+      "summary": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
+      "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o",
+      "headlineSource": "BBC News",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-18T21:14:04.000Z",
       "sourceCount": 3,
       "leanCount": 2,
-      "leanSpread": 0.5,
+      "leanSpread": 0.25,
       "wireCount": 1,
-      "score": 10.84,
+      "score": 10.28,
       "scoreComponents": {
         "breadth": 6,
-        "diversity": 2.5,
+        "diversity": 1.95,
         "wire": 0.8,
-        "freshness": 1.54,
+        "freshness": 1.53,
         "softPenalty": 0
       },
       "coverage": [
         {
-          "source": "Daily Mail Health",
-          "sourceId": "dailymail_hea",
-          "lean": "right",
-          "title": "Patients lose more weight after surgery than on weight loss drugs, largest study to date finds",
-          "url": "https://www.dailymail.com/health/article-16374807/weight-loss-surgery-vs-drugs-study.html"
-        },
-        {
-          "source": "Fox Health",
-          "sourceId": "fox_health",
-          "lean": "right",
-          "title": "16 people hospitalized after taking experimental weight loss drug bought online, study finds",
-          "url": "https://www.foxnews.com/health/16-people-hospitalized-experimental-weight-loss-drug-bought-online-study-finds"
-        },
-        {
-          "source": "Nature",
-          "sourceId": "nature",
+          "source": "BBC News",
+          "sourceId": "bbc",
           "lean": "center",
-          "title": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
-          "url": "https://www.nature.com/articles/d41586-026-04072-1"
+          "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+          "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o"
+        },
+        {
+          "source": "Business Insider",
+          "sourceId": "businessinsider",
+          "lean": "center-left",
+          "title": "Disney executives are taking an early victory lap as 'Avengers: Doomsday' makes its blockbuster debut",
+          "url": "https://www.businessinsider.com/disney-avengers-doomsday-movie-josh-damaro-alan-bergman-exec-memo-2026-12"
+        },
+        {
+          "source": "NYT Business",
+          "sourceId": "nyt_business",
+          "lean": "center-left",
+          "title": "What to Know About ‘Dunesday,’ the Parallel Releases of ‘Dune’ and ‘Avengers’",
+          "url": "https://www.nytimes.com/2026/12/18/movies/avengers-doomsday-dune-part-three-dunesday-release.html"
         }
       ]
     }
