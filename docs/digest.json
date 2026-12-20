@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "edition": "2026-12-19",
-  "generatedAt": "2026-12-19T10:03:37.100Z",
+  "edition": "2026-12-20",
+  "generatedAt": "2026-12-20T10:09:55.972Z",
   "timezone": "America/Chicago",
   "storyCount": 10,
   "method": {
@@ -23,26 +23,26 @@
   "stories": [
     {
       "rank": 1,
-      "id": "2026-12-19-fjyha1",
+      "id": "2026-12-20-1i28ymx",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Trump threatens to pull US troops from South Korea over trade deficit",
-      "summary": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
-      "headlineSource": "Al Jazeera",
-      "summarySource": "Al Jazeera",
-      "publishedAt": "2026-12-19T09:22:00.000Z",
-      "sourceCount": 9,
+      "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+      "summary": "Thousands rally for protests against Israel’s new government, encouraged by the former PM.",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
+      "headlineSource": "BBC News",
+      "summarySource": "The Straits Times",
+      "publishedAt": "2026-12-20T09:56:21.000Z",
+      "sourceCount": 18,
       "leanCount": 4,
       "leanSpread": 1,
-      "wireCount": 6,
-      "score": 22,
+      "wireCount": 11,
+      "score": 24.82,
       "scoreComponents": {
-        "breadth": 9.97,
+        "breadth": 12.74,
         "diversity": 6.4,
         "wire": 3.2,
-        "freshness": 2.43,
+        "freshness": 2.48,
         "softPenalty": 0
       },
       "coverage": [
@@ -50,89 +50,526 @@
           "source": "Al Jazeera",
           "sourceId": "aljazeera",
           "lean": "center-left",
-          "title": "Trump threatens to pull US troops from South Korea over trade deficit",
-          "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss"
+          "title": "Dozens injured at Israel’s biggest protest yet against new government",
+          "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o"
         },
         {
           "source": "CBS News",
           "sourceId": "cbs",
           "lean": "center-left",
-          "title": "12/18: The Takeout with Major Garrett",
-          "url": "https://www.cbsnews.com/video/121826-the-takeout-with-major-garrett/"
+          "title": "Thousands of anti-government protesters rally in Tel Aviv",
+          "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/"
+        },
+        {
+          "source": "Daily Mail",
+          "sourceId": "dailymail",
+          "lean": "right",
+          "title": "Israeli PM Gadi Eisenkot insists he 'will not surrender to violence' after protesters clash with riot police following Benjamin Netanyahu's call 'fight' to bring down new…",
+          "url": "https://www.dailymail.com/news/article-16383369/Israeli-PM-Gadi-Eisenkot-insists-not-surrender-violence-protesters-clash-riot-police-following-Benjamin-Netanyahus-call-fight-bring-new-government.html"
         },
         {
           "source": "Deutsche Welle",
           "sourceId": "dw",
           "lean": "center",
-          "title": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
-          "url": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf"
+          "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+          "url": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "At least 29 police officers injured as Israeli anti-government protests turn violent",
+          "url": "https://www.euronews.com/2026/12/20/at-least-29-police-officers-injured-as-israeli-anti-government-protests-turn-violent"
         },
         {
           "source": "Fox News",
           "sourceId": "foxnews",
           "lean": "right",
-          "title": "Trump threatens to pull US troops from South Korea over trade and military costs",
-          "url": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs"
+          "title": "Violent clashes rock Tel Aviv as thousands rally against Israel's new government",
+          "url": "https://www.foxnews.com/world/violent-clashes-rock-tel-aviv-thousands-rally-against-israels-new-government"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "Netanyahu supporters riot in Tel Aviv, leaving 43 police injured",
+          "url": "https://www.france24.com/en/middle-east/20261220-netanyahu-supporters-riot-in-tel-aviv-leaving-43-police-injured"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
         },
         {
           "source": "PBS NewsHour",
           "sourceId": "pbs",
           "lean": "center-left",
-          "title": "Trump threatens to pull U.S. troops from South Korea unless deal on trade is reached",
-          "url": "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached"
+          "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+          "url": "https://www.pbs.org/newshour/world/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office"
+        },
+        {
+          "source": "Sky News",
+          "sourceId": "skynews",
+          "lean": "center",
+          "title": "Dozens of protesters arrested and police injured in Israel clashes",
+          "url": "https://news.sky.com/story/dozens-of-protesters-arrested-and-police-officers-injured-in-violent-clashes-in-israel-13625972"
         },
         {
           "source": "South China Morning Post",
           "sourceId": "scmp",
           "lean": "center",
-          "title": "Trump ties future of US troops in South Korea to trade deficit",
-          "url": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit"
+          "title": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government"
         },
         {
           "source": "The Guardian",
           "sourceId": "guardian",
           "lean": "left",
-          "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-          "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+          "title": "Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates",
+          "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Thousands gather for Israel’s biggest protest since Eisenkot ousted Netanyahu",
+          "url": "https://www.independent.co.uk/news/world/middle-east/israel-protest-eisenkot-netanyahu-tel-aviv-b3105805.html"
         },
         {
           "source": "The Japan Times",
           "sourceId": "japantimes",
           "lean": "center",
-          "title": "Trump threatens to pull U.S. troops from South Korea over trade deficit",
-          "url": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/"
+          "title": "Twenty-nine police officers wounded as protests against new Israeli government turns violent",
+          "url": "https://www.japantimes.co.jp/news/2026/12/20/world/politics/protests-new-israeli-government/"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
+          "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html"
         },
         {
           "source": "The Straits Times",
           "sourceId": "straitstimes",
           "lean": "center",
-          "title": "Trump presses South Korea on trade gap, troop costs at summit",
-          "url": "https://www.straitstimes.com/world/united-states/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more"
+          "title": "Netanyahu calls for toppling of Eisenkot’s government, as Tel Aviv protests again turn violent",
+          "url": "https://www.straitstimes.com/world/middle-east/netanyahu-calls-for-toppling-of-eisenkots-government-as-tel-aviv-protests-again-turn-violent"
+        },
+        {
+          "source": "Times of India",
+          "sourceId": "toi",
+          "lean": "center",
+          "title": "‘No Netanyahu intifada’: Eisenkot vows ‘won’t surrender’ amid Israel protests",
+          "url": "https://timesofindia.indiatimes.com/world/middle-east/no-netanyahu-intifada-eisenkot-vows-wont-surrender-as-violent-protests-rock-israel/articleshow/136892984.cms"
         }
       ]
     },
     {
       "rank": 2,
-      "id": "2026-12-19-1vlj3pg",
+      "id": "2026-12-20-10a3rj6",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-      "summary": "In a historic vote, the US Congress has overturned the president's veto of the Epstein Files Transparency Act II, which has now gone into effect. What's next?",
-      "url": "https://www.euronews.com/2026/12/18/trump-says-he-has-nothing-to-hide-after-congress-overrides-epstein-files-veto",
-      "headlineSource": "Euronews",
-      "summarySource": "Deutsche Welle",
-      "publishedAt": "2026-12-19T02:55:44.000Z",
-      "sourceCount": 9,
+      "title": "JD Vance booed and heckled at Turning Point conference",
+      "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+      "url": "https://www.politico.com/news/2026/12/19/jd-vance-booed-hecklers-turning-point-01222004",
+      "headlineSource": "Politico",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-20T04:15:07.000Z",
+      "sourceCount": 11,
       "leanCount": 4,
       "leanSpread": 1,
       "wireCount": 5,
-      "score": 21.47,
+      "score": 22.35,
       "scoreComponents": {
-        "breadth": 9.97,
+        "breadth": 10.75,
         "diversity": 6.4,
         "wire": 3.2,
-        "freshness": 1.9,
+        "freshness": 1.99,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "ABC News",
+          "sourceId": "abc",
+          "lean": "center-left",
+          "title": "Vance spars with hecklers as he addresses Turning Point USA crowd",
+          "url": "https://abcnews.com/Politics/vance-spars-hecklers-addresses-turning-point-usa-crowd/story?id=139065474"
+        },
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "US Vice President JD Vance jeered at conservative convention",
+          "url": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Vance calls out hecklers as he's booed at conservative conference",
+          "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "WATCH: Vance speaks at Turning Point USA's AmericaFest conference in Phoenix",
+          "url": "https://www.pbs.org/newshour/politics/watch-vance-speaks-at-turning-point-usas-americafest-conference-in-phoenix"
+        },
+        {
+          "source": "Politico",
+          "sourceId": "politico",
+          "lean": "center-left",
+          "title": "JD Vance booed and heckled at Turning Point conference",
+          "url": "https://www.politico.com/news/2026/12/19/jd-vance-booed-hecklers-turning-point-01222004"
+        },
+        {
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
+          "lean": "center",
+          "title": "Vance confronts hecklers at AmericaFest as Republican rift deepens over Iran war",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378736/vance-confronts-hecklers-americafest-republican-rift-deepens-over-iran-war"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention"
+        },
+        {
+          "source": "The Hill",
+          "sourceId": "thehill",
+          "lean": "center",
+          "title": "Vance confronts hecklers at Turning Point USA conference",
+          "url": "https://thehill.com/homenews/administration/6292811-vance-confronts-turning-point-usa-hecklers/"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "JD Vance yells over jeering crowd during Turning Point speech: ‘Get your a** up here and speak for yourself’",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/vance-turning-point-speech-crowd-reaction-b3105776.html"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "US V-P Vance jeered during speech at conservative conference",
+          "url": "https://www.straitstimes.com/world/united-states/us-v-p-vance-jeered-during-speech-at-conservative-conference"
+        },
+        {
+          "source": "Washington Examiner",
+          "sourceId": "examiner",
+          "lean": "right",
+          "title": "Vance’s speech at TPUSA AmFest disrupted by boos and heckles",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4840761/vances-speech-tpusa-amfest-disrupt-boo-heckle/"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "2026-12-20-1w62612",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "France: Hundreds arrested in cost-of-living protests before Christmas",
+      "summary": "An estimated 73,000 people took to the streets, including 5,500 in Paris.",
+      "url": "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
+      "headlineSource": "Deutsche Welle",
+      "summarySource": "The Straits Times",
+      "publishedAt": "2026-12-20T05:02:37.000Z",
+      "sourceCount": 10,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 5,
+      "score": 22.03,
+      "scoreComponents": {
+        "breadth": 10.38,
+        "diversity": 6.4,
+        "wire": 3.2,
+        "freshness": 2.05,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Christian Science Monitor",
+          "sourceId": "csm",
+          "lean": "center",
+          "title": "Small crowds defy bans on cost-of-living protests as France deploys 70,000 police",
+          "url": "https://www.csmonitor.com/World/Europe/2026/1219/france-protests-police-cost-of-living?icid=rss"
+        },
+        {
+          "source": "Daily Mail",
+          "sourceId": "dailymail",
+          "lean": "right",
+          "title": "Police arrest 662 in France as protesters clash with cops and burn effigies in the streets of Paris the weekend before Christmas",
+          "url": "https://www.dailymail.com/news/article-16381755/Paris-France-riots-Christmas-mass-protests-return.html"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "France: Hundreds arrested in cost-of-living protests before Christmas",
+          "url": "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Fox News",
+          "sourceId": "foxnews",
+          "lean": "right",
+          "title": "France arrests hundreds of protesters as 70,000 officers deployed to manage pre-Christmas unrest",
+          "url": "https://www.foxnews.com/world/france-arrests-hundreds-protesters-70000-officers-deployed-manage-pre-christmas-unrest"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "🔴 Live: 73,000 people take to the streets across France amid high police presence",
+          "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students"
+        },
+        {
+          "source": "Sky News",
+          "sourceId": "skynews",
+          "lean": "center",
+          "title": "Hundreds arrested in French cost-of-living protests",
+          "url": "https://news.sky.com/story/hundreds-arrested-as-protesters-take-to-streets-of-france-for-cost-of-living-demonstrations-13625889"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Police and courts crack down on France’s pre-Christmas protests",
+          "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Hundreds arrested as cost-of-living protesters and police clash in France",
+          "url": "https://www.independent.co.uk/news/world/europe/france-protests-police-cost-of-living-paris-arrests-b3105801.html"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Police arrest hundreds as cost-of-living protests erupt across France amid Christmas rush",
+          "url": "https://www.straitstimes.com/world/europe/police-arrest-hundreds-as-anti-government-protests-erupt-across-france-amid-christmas-rush"
+        },
+        {
+          "source": "Times of India",
+          "sourceId": "toi",
+          "lean": "center",
+          "title": "Tear gas, mass arrests as protests sweep France! 73,000 hit streets - watch",
+          "url": "https://timesofindia.indiatimes.com/world/europe/mass-protests-again-rock-france-70000-police-deployed-as-73000-rally-against-rising-living-costs-watch/articleshow/136889327.cms"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "2026-12-20-1q1iji2",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Three people survive strike on drug boat in Pacific, US military says",
+      "summary": "The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean.",
+      "url": "https://www.straitstimes.com/world/three-people-survive-strike-on-drug-boat-in-pacific-us-military-says",
+      "headlineSource": "The Straits Times",
+      "summarySource": "Al Jazeera",
+      "publishedAt": "2026-12-20T07:00:43.000Z",
+      "sourceCount": 8,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 3,
+      "score": 20.52,
+      "scoreComponents": {
+        "breadth": 9.51,
+        "diversity": 6.4,
+        "wire": 2.4,
+        "freshness": 2.21,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "US strike on alleged drug boat in Caribbean kills four",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "3 people rescued after U.S. strike on alleged drug boat near Colombia",
+          "url": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-near-colombia/"
+        },
+        {
+          "source": "Daily Mail",
+          "sourceId": "dailymail",
+          "lean": "right",
+          "title": "Three 'narco-terrorists' survive US boat strike in the Eastern Pacific",
+          "url": "https://www.dailymail.com/news/article-16383189/Three-narcoterrorists-survive-US-boat-strike.html"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "US strikes on alleged drug boats kill four people in Caribbean while three survive in Pacific",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors"
+        },
+        {
+          "source": "The Hill",
+          "sourceId": "thehill",
+          "lean": "center",
+          "title": "3 survive US military drug boat strike; transferred to Coast Guard ship",
+          "url": "https://thehill.com/policy/defense/6292825-southcom-drug-boat-strike-three-rescued/"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Three people survive strike on drug boat in Pacific, US military says",
+          "url": "https://www.straitstimes.com/world/three-people-survive-strike-on-drug-boat-in-pacific-us-military-says"
+        },
+        {
+          "source": "Times of India",
+          "sourceId": "toi",
+          "lean": "center",
+          "title": "4 killed in US strike on drug boat in Caribbean; 257 dead in campaign so far",
+          "url": "https://timesofindia.indiatimes.com/world/us/4-killed-in-us-strike-on-drug-boat-in-caribbean-257-dead-in-campaign-so-far-video/articleshow/136890686.cms"
+        },
+        {
+          "source": "Washington Examiner",
+          "sourceId": "examiner",
+          "lean": "right",
+          "title": "Three survive US strikes on alleged drug-smuggling boat near Colombia",
+          "url": "https://www.washingtonexaminer.com/news/world/4840785/three-survive-strikes-alleged-drug-smuggling-boat-colombia/"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "2026-12-20-ctjgt",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
+      "summary": "European Council president Antonio Costa on Saturday condemned drone attacks against three merchant ships in the Black Sea off the coast of Romania as \"reckless\" moves that \"pose a serious threat to maritime security\". Russia was “⁠without a doubt⁠” behind…",
+      "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf",
+      "headlineSource": "Deutsche Welle",
+      "summarySource": "France 24",
+      "publishedAt": "2026-12-20T09:57:02.000Z",
+      "sourceCount": 9,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 5,
+      "score": 20.1,
+      "scoreComponents": {
+        "breadth": 9.97,
+        "diversity": 4.45,
+        "wire": 3.2,
+        "freshness": 2.48,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "Romania accuses Russia of attacking its ships, shoots down drone",
+          "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/"
+        },
+        {
+          "source": "Daily Mail",
+          "sourceId": "dailymail",
+          "lean": "right",
+          "title": "Romania says there is 'no doubt' Russia is attacking cargo ships after three vessels targeted and as one of its fighter jets downs drone over Black Sea",
+          "url": "https://www.dailymail.com/news/article-16382673/Romanian-shoots-Russian-drone-Black-Sea.html"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
+          "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Fox News",
+          "sourceId": "foxnews",
+          "lean": "right",
+          "title": "Romanian president blames Russia for Black Sea drone strikes, warns of wider war against Europe",
+          "url": "https://www.foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters",
+          "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Romanian president says Russia to blame for Black Sea drone attack after three ships struck",
+          "url": "https://www.independent.co.uk/news/world/europe/russia-black-sea-drone-strikes-romania-ships-ukraine-war-b3105727.html"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Ukraine stages new attack on Crimea bridge: Russia",
+          "url": "https://www.straitstimes.com/world/europe/ukraine-stages-new-attack-on-crimea-bridge-russia"
+        },
+        {
+          "source": "Times of India",
+          "sourceId": "toi",
+          "lean": "center",
+          "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+          "url": "https://timesofindia.indiatimes.com/world/europe/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea/articleshow/136893056.cms"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "2026-12-20-gme7ql",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Melania Trump accuses lawmaker of 'lies' about Epstein files",
+      "summary": "Thomas Massie had suggested the Epstein files contain embarrassing revelations about Melania Trump.",
+      "url": "https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-rdf",
+      "headlineSource": "Deutsche Welle",
+      "summarySource": "The Straits Times",
+      "publishedAt": "2026-12-20T07:31:46.000Z",
+      "sourceCount": 9,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 4,
+      "score": 19.87,
+      "scoreComponents": {
+        "breadth": 9.97,
+        "diversity": 4.45,
+        "wire": 3.2,
+        "freshness": 2.26,
         "softPenalty": 0
       },
       "coverage": [
@@ -144,293 +581,85 @@
           "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
         },
         {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "What will happen to Epstein files after Congress overrides Trump veto?",
-          "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "Euronews",
-          "sourceId": "euronews",
-          "lean": "center",
-          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-          "url": "https://www.euronews.com/2026/12/18/trump-says-he-has-nothing-to-hide-after-congress-overrides-epstein-files-veto"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "US Congress overrides Trump's Epstein veto in humiliating rebuke",
-          "url": "https://www.france24.com/en/video/20261218-us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke"
-        },
-        {
-          "source": "National Review",
-          "sourceId": "nationalreview",
-          "lean": "right",
-          "title": "The Crushing Banality of the Epstein Veto Override",
-          "url": "https://www.nationalreview.com/article/the-crushing-banality-of-the-epstein-veto-override"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "Brooks and Capehart the political consequences of Trump's Epstein files veto",
-          "url": "https://www.pbs.org/newshour/show/brooks-and-capehart-the-political-consequences-of-trumps-epstein-files-veto"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Trump claims his Epstein bill veto was ‘popular’ with Republican lawmakers who called to thank him – as it happened",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Trump oddly claims Republicans called to apologize for overriding his Epstein files veto",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-epstein-files-veto-republicans-b3105553.html"
-        },
-        {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "Trump’s grip on Republicans weakened by Epstein veto",
-          "url": "https://www.japantimes.co.jp/news/2026/12/19/world/politics/trump-republicans-weakened-epstein-veto/"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "id": "2026-12-19-vxmqrb",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "summary": "He was accused of using inside knowledge to win US$400,000 in Polymarket bets..",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o",
-      "headlineSource": "BBC News",
-      "summarySource": "The Straits Times",
-      "publishedAt": "2026-12-19T09:56:18.000Z",
-      "sourceCount": 10,
-      "leanCount": 3,
-      "leanSpread": 0.75,
-      "wireCount": 5,
-      "score": 20.52,
-      "scoreComponents": {
-        "breadth": 10.38,
-        "diversity": 4.45,
-        "wire": 3.2,
-        "freshness": 2.49,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o"
+          "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo"
         },
         {
-          "source": "Bloomberg",
-          "sourceId": "bloomberg",
-          "lean": "center",
-          "title": "Soldier Found Guilty of Wire Fraud in Maduro Betting Case",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-18/soldier-found-guilty-of-wire-fraud-in-maduro-betting-case"
-        },
-        {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-          "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
+          "source": "Daily Mail",
+          "sourceId": "dailymail",
+          "lean": "right",
+          "title": "'Apologize for using me': Melania Trump unleashes an unprecedented outburst over Epstein files",
+          "url": "https://www.dailymail.com/news/article-16382431/melania-trump-epstein-files-thomas-massie.html"
         },
         {
           "source": "Deutsche Welle",
           "sourceId": "dw",
           "lean": "center",
-          "title": "US soldier convicted of fraud for Polymarket bets on Maduro's capture",
-          "url": "https://www.dw.com/en/us-soldier-convicted-of-fraud-for-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-rdf"
+          "title": "Melania Trump accuses lawmaker of 'lies' about Epstein files",
+          "url": "https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-rdf"
         },
         {
-          "source": "France 24",
-          "sourceId": "france24",
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
           "lean": "center",
-          "title": "US soldier who helped capture Maduro convicted for betting on ex-Venezuelan leader’s ouster",
-          "url": "https://www.france24.com/en/americas/20261219-us-soldier-who-helped-capture-maduro-convicted-for-betting-on-ex-venezuelan-leader-s-ouster"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "U.S. soldier convicted of wire fraud in case involving bets on Maduro's ouster in Venezuela",
-          "url": "https://www.pbs.org/newshour/nation/u-s-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela"
-        },
-        {
-          "source": "Sky News",
-          "sourceId": "skynews",
-          "lean": "center",
-          "title": "US soldier who bet over $400k on Maduro's capture found guilty of wire fraud",
-          "url": "https://news.sky.com/story/us-soldier-who-helped-capture-nicolas-maduro-guilty-of-wire-fraud-after-betting-over-400k-on-his-removal-13625528"
+          "title": "Melania Trump demands apology from US lawmaker over Epstein comments",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378732/melania-trump-demands-apology-us-lawmaker-over-epstein-comments"
         },
         {
           "source": "The Hill",
           "sourceId": "thehill",
           "lean": "center",
-          "title": "US soldier who bet $400K on Maduro's capture found guilty of wire fraud",
-          "url": "https://thehill.com/regulation/court-battles/6292398-soldier-guilty-maduro-bet/"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "US soldier convicted of wire fraud in case involving bets on Maduro’s ouster in Venezuela",
-          "url": "https://www.straitstimes.com/world/united-states/us-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela"
-        },
-        {
-          "source": "Washington Examiner",
-          "sourceId": "examiner",
-          "lean": "right",
-          "title": "Jury convicts US soldier for Polymarket insider trading on Maduro raid",
-          "url": "https://www.washingtonexaminer.com/news/crime/4840342/jury-convicts-us-soldier-polymarket-insider-trading-maduro-raid/"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "id": "2026-12-19-fgsg0z",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
-      "summary": "Mangione admitted in August to stalking and shooting UnitedHealthcare CEO Brian Thompson in 2024.",
-      "url": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing",
-      "headlineSource": "France 24",
-      "summarySource": "The Straits Times",
-      "publishedAt": "2026-12-19T06:45:39.000Z",
-      "sourceCount": 12,
-      "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 7,
-      "score": 20.4,
-      "scoreComponents": {
-        "breadth": 11.1,
-        "diversity": 3.9,
-        "wire": 3.2,
-        "freshness": 2.2,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "ABC News",
-          "sourceId": "abc",
-          "lean": "center-left",
-          "title": "Luigi Mangione sentenced to 35 years for killing of UnitedHealthcare CEO",
-          "url": "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090"
-        },
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo"
-        },
-        {
-          "source": "Bloomberg",
-          "sourceId": "bloomberg",
-          "lean": "center",
-          "title": "Mangione Gets 35 Years in Prison for Killing Healthcare CEO",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-18/mangione-gets-35-years-for-killing-healthcare-ceo-video"
-        },
-        {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "Luigi Mangione sentenced to 35 years for health care CEO's killing",
-          "url": "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-for-health-care-ceo-s-killing/a-80263160?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "Euronews",
-          "sourceId": "euronews",
-          "lean": "center",
-          "title": "Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive",
-          "url": "https://www.euronews.com/2026/12/19/luigi-mangione-sentenced-to-35-years-in-prison-over-killing-of-us-healthcare-executive"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
-          "url": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "News Wrap: Luigi Mangione sentenced to 35 years in health insurance CEO killing",
-          "url": "https://www.pbs.org/newshour/show/news-wrap-luigi-mangione-sentenced-to-35-years-in-health-insurance-ceo-killing"
-        },
-        {
-          "source": "STAT News",
-          "sourceId": "statnews",
-          "lean": "center",
-          "title": "STAT+: Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare’s Brian Thompson",
-          "url": "https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-brian-thompson/"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Luigi Mangione’s sentencing marks end of two-year saga that shocked America",
-          "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson"
+          "title": "Melania Trump fires back at Massie over Epstein files insinuation",
+          "url": "https://thehill.com/homenews/administration/6292931-melania-trump-massie-epstein-files/"
         },
         {
           "source": "The Independent",
           "sourceId": "independent",
           "lean": "center-left",
-          "title": "Luigi Mangione says he’s not a hero for killing healthcare CEO as judge delivers prison sentence",
-          "url": "https://www.independent.co.uk/news/world/americas/crime/luigi-mangione-sentencing-updates-b3105243.html"
-        },
-        {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-          "url": "https://www.japantimes.co.jp/news/2026/12/19/world/crime-legal/luigi-mangione-sentenced-35-years/"
+          "title": "Melania Trump fires back at Thomas Massie after congressman claims Epstein files hold ‘embarrassing’ info about First Lady",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/melania-trump-epstein-files-response-b3105771.html"
         },
         {
           "source": "The Straits Times",
           "sourceId": "straitstimes",
           "lean": "center",
-          "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-          "url": "https://www.straitstimes.com/world/united-states/luigi-mangiones-lawyer-urges-judge-to-spare-him-life-sentence-for-insurance-ceo-killing"
+          "title": "Melania Trump accuses Republican lawmaker of ‘baseless lies’ about Epstein files",
+          "url": "https://www.straitstimes.com/world/united-states/melania-trump-accuses-republican-lawmaker-of-baseless-lies-about-epstein-files"
+        },
+        {
+          "source": "Washington Examiner",
+          "sourceId": "examiner",
+          "lean": "right",
+          "title": "Melania Trump demands Massie apologize for saying Epstein files contain ‘embarrassing’ details about first lady",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4840737/melania-trump-demand-massie-apologize-epstein-files-embarrassing/"
         }
       ]
     },
     {
-      "rank": 5,
-      "id": "2026-12-19-1x3cckp",
+      "rank": 7,
+      "id": "2026-12-19-jbrfj5",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Rubio lays groundwork to deport Somali refugees from US",
-      "summary": "US Secretary of State Marco Rubio has cleared the way to deport thousands of Somali refugees without a green card.",
-      "url": "https://www.straitstimes.com/world/rubio-lays-groundwork-to-deport-somali-refugees-from-us",
-      "headlineSource": "The Straits Times",
-      "summarySource": "Al Jazeera",
-      "publishedAt": "2026-12-19T08:27:11.000Z",
+      "title": "Somali refugees without permanent residence can be deported, Rubio determines",
+      "summary": "The State Department said Rubio made the decision Friday and it would allow the Department of Homeland Security to begin removal proceedings of all Somali refugees who have not become lawful permanent residents.",
+      "url": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines",
+      "headlineSource": "PBS NewsHour",
+      "summarySource": "PBS NewsHour",
+      "publishedAt": "2026-12-19T21:00:36.000Z",
       "sourceCount": 8,
       "leanCount": 3,
-      "leanSpread": 0.75,
-      "wireCount": 5,
-      "score": 19.51,
+      "leanSpread": 0.5,
+      "wireCount": 4,
+      "score": 18.12,
       "scoreComponents": {
         "breadth": 9.51,
-        "diversity": 4.45,
+        "diversity": 3.9,
         "wire": 3.2,
-        "freshness": 2.35,
+        "freshness": 1.51,
         "softPenalty": 0
       },
       "coverage": [
@@ -440,13 +669,6 @@
           "lean": "center-left",
           "title": "Rubio determines Somali refugees without permanent residence can be deported",
           "url": "https://abcnews.com/US/wireStory/rubio-determines-somali-refugees-permanent-residence-deported-139050659"
-        },
-        {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
-          "lean": "center-left",
-          "title": "Somali refugees in the US face deportation under new plans",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss"
         },
         {
           "source": "BBC News",
@@ -463,18 +685,18 @@
           "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/"
         },
         {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
+          "source": "France 24",
+          "sourceId": "france24",
           "lean": "center",
-          "title": "Trump administration moves to deport 4,400 Somali refugees",
-          "url": "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-rdf"
+          "title": "US says Somali refugees without permanent residence can be deported",
+          "url": "https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported"
         },
         {
-          "source": "New York Post",
-          "sourceId": "nypost",
-          "lean": "right",
-          "title": "Rubio moves to deport thousands of Somali refugees of terrorism, fraud concerns: ‘Merry Christmas’",
-          "url": "https://nypost.com/2026/12/18/us-news/rubio-moves-to-deport-thousands-of-somali-refugees-who-entered-us-legally-over-terrorism-welfare-fraud-concerns/"
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat"
         },
         {
           "source": "PBS NewsHour",
@@ -484,279 +706,197 @@
           "url": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines"
         },
         {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "Rubio lays groundwork to deport Somali refugees from US",
-          "url": "https://www.straitstimes.com/world/rubio-lays-groundwork-to-deport-somali-refugees-from-us"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "id": "2026-12-19-145pn42",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
-      "summary": "Britain cannot be a museum state. Prime minister Andy Burnham defends his plan to scrap one the country's oldest institutions, the House of Lords in a ten year plan.",
-      "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention",
-      "headlineSource": "The Guardian",
-      "summarySource": "France 24",
-      "publishedAt": "2026-12-19T08:00:00.000Z",
-      "sourceCount": 5,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 1,
-      "score": 17.26,
-      "scoreComponents": {
-        "breadth": 7.75,
-        "diversity": 6.4,
-        "wire": 0.8,
-        "freshness": 2.31,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "Bloomberg",
-          "sourceId": "bloomberg",
-          "lean": "center",
-          "title": "Burnham’s UK Plan Left Out a Key Postcode: The City of London",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-19/burnham-s-uk-plan-left-out-a-key-postcode-the-city-of-london"
-        },
-        {
-          "source": "Daily Mail",
-          "sourceId": "dailymail",
-          "lean": "right",
-          "title": "Wish-list will take us back to the 70s: Andy Burnham unveils his blueprint - but can't say how it will be funded",
-          "url": "https://www.dailymail.com/news/article-16378443/Andy-Burnham-unveils-blueprint-funding.html"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "UK PM wants to replace the unelected chamber with an elected Senate",
-          "url": "https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate"
-        },
-        {
           "source": "The Guardian",
           "sourceId": "guardian",
           "lean": "left",
-          "title": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
-          "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention"
+          "title": "Rubio says Somali refugees in US without permanent residence status can be deported",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department"
         },
         {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
+          "source": "The Independent",
+          "sourceId": "independent",
           "lean": "center-left",
-          "title": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
-          "url": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "id": "2026-12-18-1kcdd4z",
-      "topic": "business",
-      "topicLabel": "Business",
-      "topicShort": "BUSINESS",
-      "title": "Elizabeth Holmes seeks prison release by alleging the jury didn't see everything related to her case",
-      "summary": "Theranos founder was sentenced to more than 11 years in prison for defrauding investors of her blood-testing firm Elizabeth Holmes, the disgraced Theranos founder, is seeking to vacate her fraud conviction, alleging that prosecutors concealed evidence…",
-      "url": "https://www.pbs.org/newshour/nation/elizabeth-holmes-seeks-prison-release-by-alleging-the-jury-didnt-see-everything-related-to-her-case",
-      "headlineSource": "PBS NewsHour",
-      "summarySource": "Guardian Business",
-      "publishedAt": "2026-12-18T19:11:59.000Z",
-      "sourceCount": 4,
-      "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 1,
-      "score": 13.08,
-      "scoreComponents": {
-        "breadth": 6.97,
-        "diversity": 3.9,
-        "wire": 0.8,
-        "freshness": 1.41,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
-          "url": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html"
-        },
-        {
-          "source": "Guardian Business",
-          "sourceId": "guardian_biz",
-          "lean": "left",
-          "title": "Elizabeth Holmes seeks to vacate fraud conviction, alleging prosecutors concealed evidence",
-          "url": "https://www.theguardian.com/us-news/2026/dec/17/elizabeth-holmes-seeks-to-vacate-conviction"
-        },
-        {
-          "source": "NYT Technology",
-          "sourceId": "nyt_tech",
-          "lean": "center-left",
-          "title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
-          "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "Elizabeth Holmes seeks prison release by alleging the jury didn't see everything related to her case",
-          "url": "https://www.pbs.org/newshour/nation/elizabeth-holmes-seeks-prison-release-by-alleging-the-jury-didnt-see-everything-related-to-her-case"
+          "title": "Trump and Marco Rubio kickstart deportations for thousands of Somali refugees: ‘Cruel and indefensible’",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-somalia-refugees-marco-rubio-deport-b3105700.html"
         }
       ]
     },
     {
       "rank": 8,
-      "id": "2026-12-19-yrk0af",
-      "topic": "tech",
-      "topicLabel": "Technology & physical science",
-      "topicShort": "TECH",
-      "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
-      "summary": "Neel Nanda, who led Google DeepMind's interpretability team, has resigned from Google, warning that AI is moving faster than AI safety research can keep up. He says AI models are getting better at hiding their thinking, and that reading their step-by-step…",
-      "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-      "headlineSource": "Guardian Business",
-      "summarySource": "Times of India",
-      "publishedAt": "2026-12-19T04:31:33.000Z",
-      "sourceCount": 3,
-      "leanCount": 2,
-      "leanSpread": 0.5,
-      "wireCount": 2,
-      "score": 12.12,
-      "scoreComponents": {
-        "breadth": 6,
-        "diversity": 2.5,
-        "wire": 1.6,
-        "freshness": 2.02,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "Guardian Business",
-          "sourceId": "guardian_biz",
-          "lean": "left",
-          "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
-          "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "Second Google engineer resigns publicly amid AI concerns",
-          "url": "https://www.straitstimes.com/world/united-states/second-google-engineer-resigns-publicly-amid-ai-concerns"
-        },
-        {
-          "source": "Times of India",
-          "sourceId": "toi",
-          "lean": "center",
-          "title": "Google DeepMind's AI 'mind-reader' Neel Nanda quits, has a warning: AI may fool us",
-          "url": "https://timesofindia.indiatimes.com/technology/tech-news/google-deepminds-ai-mind-reader-neel-nanda-quits-says-this-is-not-just-about-google-and-warns-ai-may-soon-be-smart-enough-to-fool-humans/articleshow/136868675.cms"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "id": "2026-12-19-1qvhdja",
-      "topic": "tech",
-      "topicLabel": "Technology & physical science",
-      "topicShort": "TECH",
-      "title": "US adds dozens of companies to trade blacklist",
-      "summary": "The move will clamp down on flows of AI technology to companies in China and other countries.",
-      "url": "https://www.straitstimes.com/world/united-states/us-adds-dozens-of-companies-to-trade-blacklist",
-      "headlineSource": "The Straits Times",
+      "id": "2026-12-20-cw667w",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+      "summary": "With this legislation, US President Donald Trump has sought a large increase in Pentagon spending.",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
+      "headlineSource": "NPR",
       "summarySource": "The Straits Times",
-      "publishedAt": "2026-12-19T04:20:00.000Z",
-      "sourceCount": 4,
-      "leanCount": 2,
-      "leanSpread": 0.25,
-      "wireCount": 1,
-      "score": 11.72,
+      "publishedAt": "2026-12-20T10:05:08.000Z",
+      "sourceCount": 6,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 3,
+      "score": 17.76,
       "scoreComponents": {
-        "breadth": 6.97,
-        "diversity": 1.95,
-        "wire": 0.8,
-        "freshness": 2.01,
+        "breadth": 8.42,
+        "diversity": 4.45,
+        "wire": 2.4,
+        "freshness": 2.49,
         "softPenalty": 0
       },
       "coverage": [
         {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-          "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
+          "source": "New York Post",
+          "sourceId": "nypost",
+          "lean": "right",
+          "title": "US Senate sends college sports overhaul to Trump",
+          "url": "https://nypost.com/2026/12/20/us-news/us-senate-sends-college-sports-overhaul-to-trump/"
         },
         {
-          "source": "NYT Business",
-          "sourceId": "nyt_business",
+          "source": "NPR",
+          "sourceId": "npr",
           "lean": "center-left",
-          "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
-          "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html"
+          "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports"
+        },
+        {
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
+          "lean": "center",
+          "title": "US breaks 65-year streak, does not approve US$1 trillion defence budget",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378755/us-breaks-65-year-streak-does-not-approve-us1-trillion-defence-budget"
         },
         {
           "source": "The Hill",
           "sourceId": "thehill",
           "lean": "center",
-          "title": "Commerce Department blacklists dozens of foreign firms, including Megaspeed unit",
-          "url": "https://thehill.com/policy/technology/6292331-commerce-department-megaspeed-indonesia-blacklist-lutnick/"
+          "title": "Senate passes landmark college sports bill, sending it to Trump",
+          "url": "https://thehill.com/homenews/senate/6291615-senate-passes-protect-college-sports-act/"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
+          "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html"
         },
         {
           "source": "The Straits Times",
           "sourceId": "straitstimes",
           "lean": "center",
-          "title": "US adds dozens of companies to trade blacklist",
-          "url": "https://www.straitstimes.com/world/united-states/us-adds-dozens-of-companies-to-trade-blacklist"
+          "title": "US Senate blocks defence policy Bill, approves renewal of key surveillance law",
+          "url": "https://www.straitstimes.com/world/united-states/us-senate-blocks-defence-policy-bill-approves-renewal-of-key-surveillance-law"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "2026-12-20-1l4t1xl",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Trump administration moves to send Israel nearly $7 billion in arms",
+      "summary": "A State Department spokesperson said that the 13 arms sales cases also included the United Arab Emirates, El Salvador and Georgia.",
+      "url": "https://www.japantimes.co.jp/news/2026/12/20/world/politics/trump-israel-us-arms-deal/",
+      "headlineSource": "The Japan Times",
+      "summarySource": "The Japan Times",
+      "publishedAt": "2026-12-20T09:08:59.000Z",
+      "sourceCount": 5,
+      "leanCount": 3,
+      "leanSpread": 0.5,
+      "wireCount": 4,
+      "score": 17.26,
+      "scoreComponents": {
+        "breadth": 7.75,
+        "diversity": 3.9,
+        "wire": 3.2,
+        "freshness": 2.4,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Rhetoric vs reality: Israel’s new PR offensive",
+          "url": "https://www.aljazeera.com/video/the-listening-post/2026/12/20/rhetoric-vs-reality-israels-new-pr-offensive?traffic_source=rss"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+          "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Trump administration advances nearly $7 billion in arms sales to Israel",
+          "url": "https://www.euronews.com/2026/12/19/trump-administration-advances-nearly-7-billion-in-arms-sales-to-israel"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "Trump administration moves to send Israel nearly $7 billion in arms",
+          "url": "https://www.japantimes.co.jp/news/2026/12/20/world/politics/trump-israel-us-arms-deal/"
         }
       ]
     },
     {
       "rank": 10,
-      "id": "2026-12-18-sa83bo",
-      "topic": "business",
-      "topicLabel": "Business",
-      "topicShort": "BUSINESS",
-      "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-      "summary": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
-      "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o",
-      "headlineSource": "BBC News",
-      "summarySource": "BBC News",
-      "publishedAt": "2026-12-18T21:14:04.000Z",
+      "id": "2026-12-20-1acr0b9",
+      "topic": "health",
+      "topicLabel": "Health, life science & climate",
+      "topicShort": "HEALTH",
+      "title": "Ohio Supreme Court upholds state ban on hormone therapy, puberty blockers for trans youth",
+      "summary": "House Bill 68 bars doctors from prescribing hormone therapy or puberty-blocking drugs to patients under 18 for the purpose of gender transitions. It also prohibits transition surgeries for minors and bars transgender girls and women from competing on girls'…",
+      "url": "https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth",
+      "headlineSource": "PBS NewsHour",
+      "summarySource": "PBS NewsHour",
+      "publishedAt": "2026-12-20T02:50:57.000Z",
       "sourceCount": 3,
       "leanCount": 2,
-      "leanSpread": 0.25,
+      "leanSpread": 0.75,
       "wireCount": 1,
-      "score": 10.28,
+      "score": 11.74,
       "scoreComponents": {
         "breadth": 6,
-        "diversity": 1.95,
+        "diversity": 3.05,
         "wire": 0.8,
-        "freshness": 1.53,
+        "freshness": 1.89,
         "softPenalty": 0
       },
       "coverage": [
         {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-          "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o"
+          "source": "ABC News",
+          "sourceId": "abc",
+          "lean": "center-left",
+          "title": "Ohio Supreme Court upholds ban on hormone therapy, puberty blockers for trans youth",
+          "url": "https://abcnews.com/Health/wireStory/ohio-supreme-court-upholds-state-ban-hormone-therapy-139066064"
         },
         {
-          "source": "Business Insider",
-          "sourceId": "businessinsider",
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
           "lean": "center-left",
-          "title": "Disney executives are taking an early victory lap as 'Avengers: Doomsday' makes its blockbuster debut",
-          "url": "https://www.businessinsider.com/disney-avengers-doomsday-movie-josh-damaro-alan-bergman-exec-memo-2026-12"
+          "title": "Ohio Supreme Court upholds state ban on hormone therapy, puberty blockers for trans youth",
+          "url": "https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth"
         },
         {
-          "source": "NYT Business",
-          "sourceId": "nyt_business",
-          "lean": "center-left",
-          "title": "What to Know About ‘Dunesday,’ the Parallel Releases of ‘Dune’ and ‘Avengers’",
-          "url": "https://www.nytimes.com/2026/12/18/movies/avengers-doomsday-dune-part-three-dunesday-release.html"
+          "source": "Washington Examiner",
+          "sourceId": "examiner",
+          "lean": "right",
+          "title": "Ohio Supreme Court upholds ban on puberty blockers and hormone therapy for transgender youth",
+          "url": "https://www.washingtonexaminer.com/policy/healthcare/4840807/ohio-supreme-court-upholds-ban-puberty-blockers-transgender-youth/"
         }
       ]
     }
