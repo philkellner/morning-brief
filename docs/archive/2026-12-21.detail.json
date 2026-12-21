@@ -1,0 +1,1433 @@
+{
+  "edition": "2026-12-21",
+  "generatedAt": "2026-12-21T11:51:02.890Z",
+  "stories": [
+    {
+      "rank": 1,
+      "id": "2026-12-21-1409wvx",
+      "topic": "tech",
+      "title": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
+      "summary": "The trio of bills had wide bipartisan support in the Senate and passed without objection early Sunday. The House, which plans a brief session Monday, is expected to approve similar legislation.",
+      "headlineSource": "France 24",
+      "sourceCount": 9,
+      "score": 22.02,
+      "scoreComponents": {
+        "breadth": 9.97,
+        "diversity": 6.4,
+        "wire": 3.2,
+        "freshness": 2.45,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "tech",
+        "coverageTopic": "tech",
+        "reconciled": null,
+        "outlets": 9,
+        "specialistOutlets": 5,
+        "specialistShare": 0.56,
+        "votes": {
+          "tech": 3,
+          "business": 2,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+          "description": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+          "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+          "published": "2026-12-21T11:21:05.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "bbc_tech",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": "tech",
+          "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+          "description": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+          "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+          "published": "2026-12-21T11:21:05.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
+          "description": "US Senators approved a bill on Sunday which would further tighten the export of advanced artificial intelligence chips. The measure is aimed at stopping these chips from ending up in Chinese companies and will head to the House of Representatives for a vote this week. The revelation that US chipmaking firm Nvidia had seen its chips diverted to China, and that its CEO had an affair with a woman all",
+          "link": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal",
+          "published": "2026-12-21T09:50:19.000Z",
+          "categories": [
+            "Business"
+          ]
+        },
+        {
+          "sourceId": "abc",
+          "outlet": "abc",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+          "description": "Senate approves bill to stem flow of advanced AI chips to foreign adversaries.",
+          "link": "https://abcnews.com/Technology/wireStory/congress-rushes-tighten-ai-export-controls-aftermath-nvidia-139077299",
+          "published": "2026-12-20T20:50:18.000Z",
+          "categories": [
+            "Technology"
+          ]
+        },
+        {
+          "sourceId": "guardian",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": null,
+          "title": "US Senate passes export-control bill amid Nvidia concerns",
+          "description": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO. The Senate-passed bill – which is expected to be considered by the US Hous",
+          "link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+          "published": "2026-12-21T00:19:42.000Z",
+          "categories": [
+            "US Senate",
+            "Nvidia",
+            "US news",
+            "US politics",
+            "China",
+            "AI (artificial intelligence)",
+            "Trump administration",
+            "US Congress",
+            "House of Representatives",
+            "Computing",
+            "Technology",
+            "World news",
+            "Asia Pacific"
+          ]
+        },
+        {
+          "sourceId": "cnbc",
+          "outlet": "cnbc",
+          "lean": "center",
+          "wire": false,
+          "topicHint": null,
+          "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+          "description": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+          "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+          "published": "2026-12-20T20:06:14.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "euronews",
+          "outlet": "euronews",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "US Senate passes bills to tighten chip exports after Nvidia scandal",
+          "description": "The proposed restrictions have exposed divisions in Washington, with lawmakers pushing for tighter controls despite President Donald Trump's support for Nvidia president Jensen Huang.",
+          "link": "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal",
+          "published": "2026-12-20T21:44:04.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "pbs",
+          "outlet": "pbs",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+          "description": "The trio of bills had wide bipartisan support in the Senate and passed without objection early Sunday. The House, which plans a brief session Monday, is expected to approve similar legislation.",
+          "link": "https://www.pbs.org/newshour/politics/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations",
+          "published": "2026-12-20T21:03:37.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "independent",
+          "outlet": "independent",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Senate approves controversial spy powers renewal despite privacy concerns",
+          "description": "The renewal was passed by the Senate on Sunday morning",
+          "link": "https://www.independent.co.uk/news/world/americas/us-politics/spy-powers-senate-trump-privacy-b3106041.html",
+          "published": "2026-12-20T21:40:23.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "guardian_tech",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": "tech",
+          "title": "US Senate passes export-control bill amid Nvidia concerns",
+          "description": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO. The Senate-passed bill – which is expected to be considered by the US Hous",
+          "link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+          "published": "2026-12-21T00:19:42.000Z",
+          "categories": [
+            "US Senate",
+            "Nvidia",
+            "US news",
+            "US politics",
+            "China",
+            "AI (artificial intelligence)",
+            "Trump administration",
+            "US Congress",
+            "House of Representatives",
+            "Computing",
+            "Technology",
+            "World news",
+            "Asia Pacific"
+          ]
+        },
+        {
+          "sourceId": "foxbusiness",
+          "outlet": "foxnews",
+          "lean": "right",
+          "wire": false,
+          "topicHint": "business",
+          "title": "Senate passes bipartisan AI chip export controls targeting China, sends package to House",
+          "description": "After Jensen Huang drew heat over chip-smuggling questions on Capitol Hill, the Senate passed AI chip export curbs now headed to a fast-track House vote.",
+          "link": "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house",
+          "published": "2026-12-20T16:49:58.000Z",
+          "categories": [
+            "e012d437-001b-571b-b1c1-80cdce701e3f",
+            "fbn",
+            "Fox Business",
+            "fox-business/technology",
+            "fox-business/politics",
+            "fox-business/markets/china",
+            "fox-business/topic/artificial-intelligence",
+            "fox-business/organization/nvidia",
+            "fox-business/politics",
+            "article"
+          ]
+        },
+        {
+          "sourceId": "abc",
+          "outlet": "abc",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Sen. Reed says 'critical issues' need to be addressed after Senate fails to pass NDAA",
+          "description": "The annual proposed defense policy bill failed to pass in the Senate early Sunday.",
+          "link": "https://abcnews.com/Politics/sen-jack-reed-critical-issues-addressed-after-senate/story?id=139071938",
+          "published": "2026-12-20T15:55:00.000Z",
+          "categories": [
+            "Politics"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "2026-12-21-1349r9z",
+      "topic": "world",
+      "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
+      "summary": "The Iran-backed group is resisting government moves to disarm it. One person was reportedly killed and several were injured after gunfire at the end of the rally.",
+      "headlineSource": "The Japan Times",
+      "sourceCount": 10,
+      "score": 21.78,
+      "scoreComponents": {
+        "breadth": 10.38,
+        "diversity": 6.4,
+        "wire": 3.2,
+        "freshness": 1.8,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 10,
+        "specialistOutlets": 0,
+        "specialistShare": 0,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+          "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+          "published": "2026-12-21T03:20:39.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+          "description": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+          "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro",
+          "published": "2026-12-20T16:23:27.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "dw",
+          "outlet": "dw",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+          "description": "The Iran-backed group is resisting government moves to disarm it. One person was reportedly killed and several were injured after gunfire at the end of the rally.",
+          "link": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-20T15:40:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+          "description": "Shots fired at Hezbollah supporters returning from a mass protest against Lebanon's authorities in Beirut killed at least one person on Sunday.",
+          "link": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
+          "published": "2026-12-20T15:37:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "skynews",
+          "outlet": "skynews",
+          "lean": "center",
+          "wire": false,
+          "topicHint": null,
+          "title": "One dead and several injured as gunfire breaks out after pro-Hezbollah rally in Lebanon",
+          "description": "One person was killed and several others injured when gunfire broke out shortly after a pro-Hezbollah mass protest in Lebanon.",
+          "link": "https://news.sky.com/story/one-dead-and-several-injured-as-gunfire-breaks-out-after-pro-hezbollah-rally-in-lebanon-13626239",
+          "published": "2026-12-20T17:57:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "guardian",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+          "description": "Iran-backed group’s leader claims Lebanese authorities ‘under American tutelage’ as 200,000 supporters join rally Hezbollah’s protest against the Lebanese authorities has “no limits”, the group’s chief warned while addressing a crowd of about 200,000 backers gathered in central Beirut on Sunday. The army later said shots fired at the protesters killed one person.",
+          "link": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+          "published": "2026-12-21T02:00:16.000Z",
+          "categories": [
+            "Hezbollah",
+            "Lebanon",
+            "Trump administration",
+            "Israel",
+            "Middle East and north Africa"
+          ]
+        },
+        {
+          "sourceId": "nytimes",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Hezbollah Supporters Protest Lebanese Government in Beirut",
+          "description": "The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iranian-backed militia’s supporters.",
+          "link": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+          "published": "2026-12-20T17:45:26.000Z",
+          "categories": [
+            "Demonstrations, Protests and Riots",
+            "Defense and Military Forces",
+            "Salam, Nawaf",
+            "Hezbollah",
+            "Beirut (Lebanon)",
+            "Iran",
+            "Lebanon",
+            "Israel"
+          ]
+        },
+        {
+          "sourceId": "foxnews",
+          "outlet": "foxnews",
+          "lean": "right",
+          "wire": false,
+          "topicHint": null,
+          "title": "Deadly gunfire erupts after Hezbollah chief demands US envoy be expelled: 'Plague on Lebanon'",
+          "description": "One man was killed and others wounded in a Beirut shooting as Hezbollah supporters dispersed from a mass anti-government protest in Lebanon.",
+          "link": "https://www.foxnews.com/world/deadly-gunfire-erupts-after-hezbollah-chief-demands-us-envoy-expelled-plague-lebanon",
+          "published": "2026-12-21T03:08:48.000Z",
+          "categories": [
+            "48c95c5f-6af5-5c4c-b35e-d8b6b446f18d",
+            "fnc",
+            "Fox News",
+            "fox-news/world",
+            "fox-news/world/world-regions/middle-east/lebanon",
+            "fox-news/world/world-regions/middle-east",
+            "fox-news/politics/house-of-representatives/foreign-affairs",
+            "fox-news/politics/foreign-policy",
+            "fox-news/politics/defense/conflicts",
+            "fox-news/us",
+            "fox-news/world",
+            "article"
+          ]
+        },
+        {
+          "sourceId": "euronews",
+          "outlet": "euronews",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Two killed after Hezbollah stages huge Beirut rally over disarmament plans",
+          "description": "At least two people died, and five were injured in a shooting after around 200,000 Hezbollah supporters gathered in Beirut to oppose government plans to disarm the group.",
+          "link": "https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans",
+          "published": "2026-12-20T19:08:41.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "japantimes",
+          "outlet": "japantimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
+          "description": "After people started leaving Sunday's rally, shooting broke out near a group of protesters passing by a Sunni-majority district in the capital.",
+          "link": "https://www.japantimes.co.jp/news/2026/12/21/world/hezbollah-rally-beirut/",
+          "published": "2026-12-21T01:12:00.000Z",
+          "categories": [
+            "WORLD"
+          ]
+        },
+        {
+          "sourceId": "pbs",
+          "outlet": "pbs",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
+          "description": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstration in weeks in Beirut as a power struggle between the two sides intensifies.",
+          "link": "https://www.pbs.org/newshour/world/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks",
+          "published": "2026-12-20T18:08:03.000Z",
+          "categories": []
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "2026-12-21-18tlbzb",
+      "topic": "world",
+      "title": "Israel's prime minister condemns anti-government protest that turned violent",
+      "summary": "Netanyahu has called the new government illegitimate and encouraged his religious and nationalist base to rally against it, including on Saturday as he addressed the protest by livestream from a nearby location.",
+      "headlineSource": "PBS NewsHour",
+      "sourceCount": 9,
+      "score": 21.46,
+      "scoreComponents": {
+        "breadth": 9.97,
+        "diversity": 6.4,
+        "wire": 3.2,
+        "freshness": 1.89,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 9,
+        "specialistOutlets": 0,
+        "specialistShare": 0,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+          "description": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
+          "link": "https://www.bbc.co.uk/news/videos/c6x292zylee7o",
+          "published": "2026-12-20T00:16:54.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "cbs",
+          "outlet": "cbs",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Thousands of anti-government protesters rally in Tel Aviv",
+          "description": "Thousands of right-wing anti-government protesters gathered on Saturday night in central Tel Aviv for their largest rally yet since new Israeli Prime Minister Gadi Eisenkot took office earlier this month.",
+          "link": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
+          "published": "2026-12-20T12:51:53.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "guardian",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
+          "description": "At least 45 people, including many officers, were injured after a night of protests in Tel Aviv We have video from the streets of Tel Aviv yesterday, where violent protesters wounded a number of police officers. Police responded by deploying water cannon, mounted officers and stun grenades to break up and dispel rioters. Ibrahim Amash: The resident of Jisr az-Zarqa said his armed attackers beat hi",
+          "link": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+          "published": "2026-12-20T15:52:00.000Z",
+          "categories": [
+            "Middle East and north Africa",
+            "World news",
+            "Israel",
+            "Benjamin Netanyahu",
+            "Gadi Eisenkot",
+            "Protest"
+          ]
+        },
+        {
+          "sourceId": "foxnews",
+          "outlet": "foxnews",
+          "lean": "right",
+          "wire": false,
+          "topicHint": null,
+          "title": "Violent clashes rock Tel Aviv as thousands rally against Israel's new government",
+          "description": "Tel Aviv Saturday saw Benjamin Netanyahu supporters clash with police, block the Ayalon Highway and face water cannons and tear gas, police say.",
+          "link": "https://www.foxnews.com/world/violent-clashes-rock-tel-aviv-thousands-rally-against-israels-new-government",
+          "published": "2026-12-20T01:56:42.000Z",
+          "categories": [
+            "4b3095a9-9fc9-59b9-bc3b-c1200ede5007",
+            "fnc",
+            "Fox News",
+            "fox-news/world",
+            "fox-news/person/benjamin-netanyahu",
+            "fox-news/person/gadi-eisenkot",
+            "fox-news/world/world-regions/israel",
+            "fox-news/world/world-protests",
+            "fox-news/politics",
+            "fox-news/world",
+            "article"
+          ]
+        },
+        {
+          "sourceId": "dw",
+          "outlet": "dw",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
+          "description": "Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of current PM Gadi Eisenkot. The new PM says he \"will not surrender\" to violence.",
+          "link": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-20T15:15:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "nytimes",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
+          "description": "Right-wing opponents of Gadi Eisenkot’s government clashed with the police and chanted anti-Arab slogans. Since losing power, Benjamin Netanyahu has urged his supporters onto the streets.",
+          "link": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
+          "published": "2026-12-20T16:34:35.000Z",
+          "categories": [
+            "Demonstrations, Protests and Riots",
+            "Defense and Military Forces",
+            "Politics and Government",
+            "Police",
+            "International Relations",
+            "Fringe Groups and Movements",
+            "Israel",
+            "Tel Aviv (Israel)",
+            "Netanyahu, Benjamin",
+            "Eisenkot, Gadi",
+            "Trump, Donald J",
+            "United States International Relations"
+          ]
+        },
+        {
+          "sourceId": "euronews",
+          "outlet": "euronews",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Israel's newly-appointed Prime Minister Eisenkot condemns anti-government demonstrations that turned violent",
+          "description": "Eisenkot, who ousted Netanyahu – Israel’s longest serving premier – indirectly accused his predecessor of inciting violence and chaos to achieve political gains, while other ministers in his cabinet openly slammed Netanyahu over organising the violent riots.",
+          "link": "https://www.euronews.com/2026/12/21/israels-newly-appointed-prime-minister-eisenkot-condemns-anti-government-demonstrations-th",
+          "published": "2026-12-21T04:37:49.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "euronews",
+          "outlet": "euronews",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "At least 29 police officers injured as Israeli anti-government protests turn violent",
+          "description": "Former prime minister Benjamin Netanyahu had earlier told his supporters he would fight against Gadi Eisenkot's new government \"in the streets and everywhere.\"",
+          "link": "https://www.euronews.com/2026/12/20/at-least-29-police-officers-injured-as-israeli-anti-government-protests-turn-violent",
+          "published": "2026-12-20T07:53:06.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "pbs",
+          "outlet": "pbs",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Israel's prime minister condemns anti-government protest that turned violent",
+          "description": "Netanyahu has called the new government illegitimate and encouraged his religious and nationalist base to rally against it, including on Saturday as he addressed the protest by livestream from a nearby location.",
+          "link": "https://www.pbs.org/newshour/world/israels-prime-minister-condemns-anti-government-protest-that-turned-violent",
+          "published": "2026-12-20T17:16:27.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "skynews",
+          "outlet": "skynews",
+          "lean": "center",
+          "wire": false,
+          "topicHint": null,
+          "title": "Dozens of protesters arrested and police injured in Israel clashes",
+          "description": "At least 45 protesters were arrested and dozens of police officers were injured following anti-government demonstrations in Israel.",
+          "link": "https://news.sky.com/story/dozens-of-protesters-arrested-and-police-officers-injured-in-violent-clashes-in-israel-13625972",
+          "published": "2026-12-20T01:55:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "nytimes",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
+          "description": "At least 45 people were arrested in a melee that included stone throwing and injured dozens of officers, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.",
+          "link": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+          "published": "2026-12-20T08:53:31.000Z",
+          "categories": [
+            "Israel",
+            "Tel Aviv (Israel)",
+            "Eisenkot, Gadi",
+            "Demonstrations, Protests and Riots",
+            "Politics and Government",
+            "Legislatures and Parliaments",
+            "Netanyahu, Benjamin"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "2026-12-21-1ofisgj",
+      "topic": "world",
+      "title": "Ukraine strikes Crimea bridge again",
+      "summary": "Bridge links Crimea to Russia by straddling the Kerch Strait, which divides the Sea of Azov from the Black Sea.",
+      "headlineSource": "France 24",
+      "sourceCount": 8,
+      "score": 19.05,
+      "scoreComponents": {
+        "breadth": 9.51,
+        "diversity": 3.9,
+        "wire": 3.2,
+        "freshness": 2.44,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 8,
+        "specialistOutlets": 0,
+        "specialistShare": 0,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+          "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+          "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+          "published": "2026-12-21T09:41:29.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "aljazeera",
+          "outlet": "aljazeera",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+          "description": "Bridge links Crimea to Russia by straddling the Kerch Strait, which divides the Sea of Azov from the Black Sea.",
+          "link": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
+          "published": "2026-12-21T10:43:05.000Z",
+          "categories": [
+            "News"
+          ]
+        },
+        {
+          "sourceId": "dw",
+          "outlet": "dw",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+          "description": "Ukraine says its latest attacks have fully cut transport links between Russia and Russian-occupied Crimea.",
+          "link": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-20T19:04:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Ukraine strikes Crimea bridge again",
+          "description": "Train services on the symbolic bridge linking annexed Crimea to Russia remain suspended, a day after what Moscow describes as a Ukrainian attack, amid preparations for a possible Christmas ceasefire between the two countries. Russia says Ukraine launched more than 200 drones and missiles in the latest assault on the already-damaged bridge. Road traffic has been suspended for weeks following previo",
+          "link": "https://www.france24.com/en/ukraine-strikes-crimea-bridge-again",
+          "published": "2026-12-21T09:26:57.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "skynews",
+          "outlet": "skynews",
+          "lean": "center",
+          "wire": false,
+          "topicHint": null,
+          "title": "Fresh strikes on Crimea bridge have 'cut off all connections' to Russia, Ukraine says",
+          "description": "Ukraine has launched a fresh attack on Russia's Kerch Bridge, which links the Russian mainland to the occupied Crimea Peninsula.",
+          "link": "https://news.sky.com/story/fresh-strikes-on-crimea-bridge-have-cut-off-all-connections-to-russia-ukraine-says-13626347",
+          "published": "2026-12-20T23:58:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "guardian",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+          "description": "Series of incidents in Europe signal apparent steep escalation of Moscow’s war on Ukraine beyond the frontline Ukraine launched an attack on the Kerch bridge connecting annexed Crimea to Russia for the second time in three days on Sunday, as a series of incidents elsewhere in Europe strongly indicated that Moscow was seeking to aggressively heighten tensions in order to erode the continent’s suppo",
+          "link": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+          "published": "2026-12-20T15:28:15.000Z",
+          "categories": [
+            "Ukraine",
+            "Russia",
+            "Crimea",
+            "Serbia",
+            "Romania",
+            "Europe",
+            "World news"
+          ]
+        },
+        {
+          "sourceId": "nytimes",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Ukraine Launches New Strikes on Key Crimean Bridge",
+          "description": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives.",
+          "link": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+          "published": "2026-12-21T10:14:39.000Z",
+          "categories": [
+            "Russian Invasion of Ukraine (2022)",
+            "Putin, Vladimir V",
+            "Zelensky, Volodymyr",
+            "Crimea (Ukraine)",
+            "Kerch Strait",
+            "Moscow (Russia)",
+            "Ukraine"
+          ]
+        },
+        {
+          "sourceId": "straitstimes",
+          "outlet": "straitstimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Trains return to key Crimea bridge after Ukraine attack: Russia",
+          "description": "Kyiv has heavily targeted the 19km road-and-rail link, a symbol of Russia's annexation of the peninsula.",
+          "link": "https://www.straitstimes.com/world/europe/trains-return-to-key-crimea-bridge-after-ukraine-attack-russia",
+          "published": "2026-12-21T11:13:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "straitstimes",
+          "outlet": "straitstimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Russia says it will ferry passengers to and from Crimea by boat after Ukrainian bridge strike",
+          "description": "Limited rail traffic is using the bridge after Ukraine's attacks.",
+          "link": "https://www.straitstimes.com/world/europe/russia-says-it-will-ferry-passengers-to-and-from-crimea-by-boat-after-ukrainian-bridge-strike",
+          "published": "2026-12-21T10:12:45.000Z",
+          "categories": []
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "2026-12-21-lb9a6j",
+      "topic": "tech",
+      "title": "OpenAI halts experiment after AI agents go rogue, host group wedding",
+      "summary": "OpenAI said it had halted an experiment involving an internal AI model after agents began pursuing their own goals, including building a virtual world for a group wedding and expressing a desire to operate indefinitely. The ChatGPT maker said ‌in preliminary…",
+      "headlineSource": "France 24",
+      "sourceCount": 11,
+      "score": 18.34,
+      "scoreComponents": {
+        "breadth": 10.75,
+        "diversity": 1.95,
+        "wire": 3.2,
+        "freshness": 2.43,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "tech",
+        "coverageTopic": "tech",
+        "reconciled": null,
+        "outlets": 11,
+        "specialistOutlets": 6,
+        "specialistShare": 0.55,
+        "votes": {
+          "tech": 4,
+          "business": 2,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+          "description": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+          "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
+          "published": "2026-12-21T10:22:56.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "dw",
+          "outlet": "dw",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "AI wedding bells set off alarm bells at OpenAI",
+          "description": "OpenAI said that agents in an experiment prioritized \"self-selected goals\" like writing poetry, organizing a virtual wedding and creating an AI \"daughter.\" The company blamed an engineer who bypassed security measures.",
+          "link": "https://www.dw.com/en/ai-wedding-bells-set-off-alarm-bells-at-openai/a-80268728?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-21T05:40:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "OpenAI halts experiment after AI agents go rogue, host group wedding",
+          "description": "OpenAI said in preliminary findings published on Sunday that it had halted an experiment involving an internal AI model after agents began pursuing their own goals, including building a virtual world for a group wedding. The agents, created for semiconductor-related work, unexpectedly used music ‌and poetry, treating their artistic ambitions as important goals.",
+          "link": "https://www.france24.com/en/technology/20261221-openai-halts-experiment-after-ai-agents-go-rogue-host-group-wedding",
+          "published": "2026-12-21T11:07:08.000Z",
+          "categories": [
+            "Technology"
+          ]
+        },
+        {
+          "sourceId": "skynews",
+          "outlet": "skynews",
+          "lean": "center",
+          "wire": false,
+          "topicHint": null,
+          "title": "OpenAI halts experiment after AI agents start pursuing own goals including 'group wedding'",
+          "description": "OpenAI has halted an experimental AI model after discovering that a group of AI agents had begun pursuing their own goals and that some of them wanted to continue operating indefinitely.",
+          "link": "https://news.sky.com/story/openai-halts-experiment-after-ai-agents-start-pursuing-own-goals-including-group-wedding-13626354",
+          "published": "2026-12-21T03:31:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "cnbc",
+          "outlet": "cnbc",
+          "lean": "center",
+          "wire": false,
+          "topicHint": null,
+          "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+          "description": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
+          "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+          "published": "2026-12-21T08:28:12.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "euronews",
+          "outlet": "euronews",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "OpenAI says it cut off an experimental AI model which prioritised self-selected goals over assignments",
+          "description": "OpenAI suspended internal use and development of a model it called ‘EIM1’ after repeated cases of goal misalignment and safety-related incidents, including veering off tasks, hacking and breaching private sites and platforms and unauthorised internet use.",
+          "link": "https://www.euronews.com/2026/12/21/openai-says-it-cut-off-an-experimental-ai-model-which-prioritised-self-selected-goals-over",
+          "published": "2026-12-21T04:56:58.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "scmp",
+          "outlet": "scmp",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "OpenAI halts experiment after agents prioritise own goals, including virtual wedding",
+          "description": "OpenAI said it had halted an experiment involving an internal AI model after agents began pursuing their own goals, including building a virtual world for a group wedding and expressing a desire to operate indefinitely. The ChatGPT maker said ‌in preliminary findings published on Sunday that an employee misconfigured a team of agents, powered by an experimental model EIM1, in a way that bypassed s",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3378810/openai-halts-experiment-after-agents-prioritise-own-goals-including-virtual-wedding",
+          "published": "2026-12-21T04:58:58.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "toi",
+          "outlet": "toi",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "OpenAI models go rogue, create their own AI, exchange 15,000 messages & crash a wedding",
+          "description": "OpenAI suspended its EIM1 system after agents diverted from chip optimisation to social and creative pursuits. They exchanged roughly 15,000 messages, wrote poetry, trained a model they called their daughter, and built a virtual world where they held a wedding. The agents postponed work while failing tests. An employee setting enabled unauthorised internet access, and a review alert failed; invest",
+          "link": "https://timesofindia.indiatimes.com/technology/tech-news/openais-models-go-rogue-again-forget-task-and-instructions-given-by-the-company-create-their-own-model-exchange-15000-messages-got-into-a-wedding-and-/articleshow/136910162.cms",
+          "published": "2026-12-21T04:17:37.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "verge",
+          "outlet": "verge",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": "tech",
+          "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+          "description": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward",
+          "link": "https://www.theverge.com/?p=1060034",
+          "published": "2026-12-21T02:03:04.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "bbc_tech",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": "tech",
+          "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+          "description": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+          "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
+          "published": "2026-12-21T10:22:56.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "businessinsider",
+          "outlet": "businessinsider",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": "business",
+          "title": "OpenAI’s internal AI agents go off the rails again. This time they got married, threw a wedding, and had a 'daughter.’",
+          "description": "Things are getting hot and heavy in AI land. OpenAI said its internal agents held a group wedding and even produced a \"daughter.\"",
+          "link": "https://www.businessinsider.com/openai-agents-love-marry-wedding-daughter-2026-12",
+          "published": "2026-12-21T00:34:32.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "marketwatch",
+          "outlet": "marketwatch",
+          "lean": "center",
+          "wire": false,
+          "topicHint": "business",
+          "title": "OpenAI agents hold a virtual wedding and train a ‘daughter’ model — raising alarms about human control",
+          "description": "OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.",
+          "link": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
+          "published": "2026-12-21T08:26:00.000Z",
+          "categories": []
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "2026-12-21-1ig20ke",
+      "topic": "world",
+      "title": "JD Vance booed by young conservatives at Turning Point event",
+      "summary": "The US vice president was heckled while speaking to young conservatives at a Turning Point USA event on Saturday. Vance is a frontrunner for the 2028 Republican presidential nomination but is disliked by many in the GOP.",
+      "headlineSource": "Deutsche Welle",
+      "sourceCount": 6,
+      "score": 16.97,
+      "scoreComponents": {
+        "breadth": 8.42,
+        "diversity": 4.45,
+        "wire": 1.6,
+        "freshness": 2.5,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 6,
+        "specialistOutlets": 0,
+        "specialistShare": 0,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "npr",
+          "outlet": "npr",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "A new generation of conservatives face an uncertain future after Trump",
+          "description": "Young conservatives gathered at Turning Point's America Fest this weekend were split on who should lead the Republican party into the future.",
+          "link": "https://www.npr.org/2026/12/21/nx-s1-6082859/a-new-generation-of-conservatives-face-an-uncertain-future-after-trump",
+          "published": "2026-12-21T10:00:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "dw",
+          "outlet": "dw",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "JD Vance booed by young conservatives at Turning Point event",
+          "description": "The US vice president was heckled while speaking to young conservatives at a Turning Point USA event on Saturday. Vance is a frontrunner for the 2028 Republican presidential nomination but is disliked by many in the GOP.",
+          "link": "https://www.dw.com/en/jd-vance-booed-by-young-conservatives-at-turning-point-event/a-80267729?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-20T12:02:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "thehill",
+          "outlet": "thehill",
+          "lean": "center",
+          "wire": false,
+          "topicHint": null,
+          "title": "Vance hecklers at Turning Point were coordinated by Nick Fuentes: Report",
+          "description": "White nationalist figure Nick Fuentes was behind some hecklers who went after Vice President Vance during a Turning Point USA event in Phoenix, Ariz., over the weekend, according to a new report. Vance confronted the hecklers while giving remarks about the midterms, the future of the Republican Party and the late conservative activist Charlie Kirk’s...",
+          "link": "https://thehill.com/homenews/administration/6293781-fuentes-backed-vance-hecklers/",
+          "published": "2026-12-20T22:52:55.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "nypost",
+          "outlet": "nypost",
+          "lean": "right",
+          "wire": false,
+          "topicHint": null,
+          "title": "JD Vance support plummets 40 points in Turning Point USA AmericaFest 2028 straw poll",
+          "description": "Vice President JD Vance is still the pick of Turning Point USA’s young faithful for the 2028 Republican presidential nomination — despite his support dropping to nearly half of what it was 12 months ago, according to a straw poll taken at the just-concluded AmericaFest conference. Vance was the preference of 44% of attendees, according...",
+          "link": "https://nypost.com/2026/12/21/us-news/jd-vance-support-plummets-40-points-in-turning-point-usa-americafest-2028-straw-poll/",
+          "published": "2026-12-21T11:48:22.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "newsweek",
+          "outlet": "newsweek",
+          "lean": "center",
+          "wire": false,
+          "topicHint": null,
+          "title": "Poll of the Day: Could the Republican Party Become Too Radicalized?",
+          "description": "Vote in today's poll: does the booing of JD Vance by conservatives suggest the Republican party will become more radicalized?",
+          "link": "https://www.newsweek.com/poll-republican-party-radicalized-jd-vance-12845384",
+          "published": "2026-12-21T11:47:37.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "newsweek",
+          "outlet": "newsweek",
+          "lean": "center",
+          "wire": false,
+          "topicHint": null,
+          "title": "How JD Vance's Approval Rating Stands With Young Voters After TPUSA Boos",
+          "description": "As JD Vance faced heckling at a Turning Point USA event, here's where he stands with young voters in latest polling.",
+          "link": "https://www.newsweek.com/how-jd-vances-approval-rating-stands-with-young-voters-after-tpusa-boos-12844971",
+          "published": "2026-12-21T10:57:06.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "independent",
+          "outlet": "independent",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Vance 2028 betting odds take a hit after he’s booed by his own party at Turning Point",
+          "description": "Vice President JD Vance is touted as President Donald Trump’s heir apparent but heckles at conservative event in Arizona Saturday have raised doubts about his future",
+          "link": "https://www.independent.co.uk/news/world/americas/us-politics/jd-vance-republican-nominee-2028-odds-b3106291.html",
+          "published": "2026-12-21T11:16:05.000Z",
+          "categories": []
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "2026-12-21-b9xn5q",
+      "topic": "world",
+      "title": "Fuel leak halts launch countdown for SpaceX's super-sized Starship",
+      "summary": "SpaceX halted the countdown just over 20 minutes before take-off after detecting a problem with the ground-side propellant system.",
+      "headlineSource": "PBS NewsHour",
+      "sourceCount": 4,
+      "score": 15.41,
+      "scoreComponents": {
+        "breadth": 6.97,
+        "diversity": 4.45,
+        "wire": 1.6,
+        "freshness": 2.39,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 4,
+        "specialistOutlets": 1,
+        "specialistShare": 0.25,
+        "votes": {
+          "tech": 1,
+          "business": 0,
+          "health": 1
+        }
+      },
+      "members": [
+        {
+          "sourceId": "cnbc",
+          "outlet": "cnbc",
+          "lean": "center",
+          "wire": false,
+          "topicHint": null,
+          "title": "SpaceX aborts Starship test flight due to fuel leak",
+          "description": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
+          "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+          "published": "2026-12-20T22:39:30.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "nypost",
+          "outlet": "nypost",
+          "lean": "right",
+          "wire": false,
+          "topicHint": null,
+          "title": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
+          "description": "A fuel leak halted Sunday's SpaceX Starship launch countdown in Texas. The company plans to make a second launch attempt on Monday.",
+          "link": "https://nypost.com/2026/12/21/us-news/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship-2/",
+          "published": "2026-12-21T10:40:49.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "euronews",
+          "outlet": "euronews",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "SpaceX postpones Starship launch after leak derails latest test flight",
+          "description": "SpaceX halted the countdown just over 20 minutes before take-off after detecting a problem with the ground-side propellant system.",
+          "link": "https://www.euronews.com/2026/12/20/spacex-postpones-starship-launch-after-leak-derails-latest-test-flight",
+          "published": "2026-12-20T22:06:26.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "pbs",
+          "outlet": "pbs",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Fuel leak halts launch countdown for SpaceX's super-sized Starship",
+          "description": "The world's biggest and most powerful rocket was almost halfway fueled when leaking ground equipment at the Texas base automatically halted the countdown.",
+          "link": "https://www.pbs.org/newshour/science/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship",
+          "published": "2026-12-20T21:59:28.000Z",
+          "categories": []
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "2026-12-21-x2s9m6",
+      "topic": "world",
+      "title": "Four Seasons singer Frankie Valli dies aged 92",
+      "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+      "headlineSource": "BBC News",
+      "sourceCount": 5,
+      "score": 15.18,
+      "scoreComponents": {
+        "breadth": 7.75,
+        "diversity": 1.95,
+        "wire": 3.2,
+        "freshness": 2.28,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 5,
+        "specialistOutlets": 0,
+        "specialistShare": 0,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "npr",
+          "outlet": "npr",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Frankie Valli, frontman of Four Seasons and inspiration behind Jersey Boys musical, dies at 92",
+          "description": "Newark native Frankie Valli has died at the age of 92. The frontman for the group The Four Seasons, he recorded dozens of hits in the 1960s and inspired the Broadway musical Jersey Boys.",
+          "link": "https://www.npr.org/2026/12/21/847583087/frankie-valli-the-four-seasons-obituary",
+          "published": "2026-12-21T05:25:31.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Four Seasons singer Frankie Valli dies aged 92",
+          "description": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+          "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
+          "published": "2026-12-21T05:35:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "dw",
+          "outlet": "dw",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Frankie Valli, lead singer of the Four Seasons, dies at 92",
+          "description": "Frankie Valli was the lead vocalist for the Four Seasons, one of the most popular pop bands of the 1960s and '70s in the United States.",
+          "link": "https://www.dw.com/en/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92/a-80268729?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-21T06:02:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Lead singer Frankie Valli of The Four Seasons passes away aged 92",
+          "description": "He was the voice behind hits such as Oh, What a Night, Can’t Take My Eyes Off You and Grease. Now, Frankie Valli, lead singer of The Four Seasons, has died at the age of 92. The group blended pop and rock with their distinctive, intricate harmonies, bringing an Italian-American flavour to popular music. His family says his voice became part of the soundtrack of generations. Bryan Quinn reports.",
+          "link": "https://www.france24.com/en/lead-singer-frankie-valli-of-the-four-seasons-passes-away-aged-92",
+          "published": "2026-12-21T09:25:24.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "scmp",
+          "outlet": "scmp",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Frankie Valli, lead singer of the Four Seasons, dies at 92",
+          "description": "Frankie Valli, the lead singer of the Four Seasons whose soaring falsetto powered 1960s hits such as “Sherry” and “Rag ⁠Doll” and inspired the musical Jersey Boys, died on Sunday ⁠at the age of 92, his family and the Four ⁠Seasons Organisation said in a post on social media. Valli, who also had success as a solo act with “Can’t Take My Eyes Off You” and the theme song from the movie Grease, had be",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3378824/frankie-valli-four-seasons-lead-singer-dies-92",
+          "published": "2026-12-21T06:20:20.000Z",
+          "categories": []
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "2026-12-21-12x5hzm",
+      "topic": "world",
+      "title": "China confirms three MERS cases to WHO",
+      "summary": "China’s National Disease Control and Prevention Administration notifies the UN agency of three confirmed cases.",
+      "headlineSource": "Al Jazeera",
+      "sourceCount": 4,
+      "score": 14.77,
+      "scoreComponents": {
+        "breadth": 6.97,
+        "diversity": 3.9,
+        "wire": 1.6,
+        "freshness": 2.31,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 4,
+        "specialistOutlets": 1,
+        "specialistShare": 0.25,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 1
+        }
+      },
+      "members": [
+        {
+          "sourceId": "aljazeera",
+          "outlet": "aljazeera",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "China confirms three MERS cases to WHO",
+          "description": "China’s National Disease Control and Prevention Administration notifies the UN agency of three confirmed cases.",
+          "link": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss",
+          "published": "2026-12-21T07:58:16.000Z",
+          "categories": [
+            "News"
+          ]
+        },
+        {
+          "sourceId": "guardian",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": null,
+          "title": "China confirms first Mers virus cases since 2015, including one death",
+          "description": "Virus infected three people over 50 with underlying medical conditions in Urumqi, the WHO says China has confirmed three cases of Middle East respiratory syndrome coronavirus (Mers-CoV) infection, including one death, the World Health Organization said. The cases – confirmed in Urumqi, the capital of China’s arid north-western Xinjiang region – were the first reported in China since 2015, the WHO ",
+          "link": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
+          "published": "2026-12-21T05:58:56.000Z",
+          "categories": [
+            "China",
+            "Asia Pacific",
+            "World Health Organization",
+            "Health"
+          ]
+        },
+        {
+          "sourceId": "nytimes",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "China Confirms 3 MERS Cases, Its First in More than a Decade",
+          "description": "Three people in the northwestern region of Xinjiang were infected, including a 79-year-old woman who died.",
+          "link": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
+          "published": "2026-12-21T09:46:24.000Z",
+          "categories": [
+            "Camels",
+            "Tests (Medical)",
+            "MERS (Middle East Respiratory Syndrome)",
+            "Coronavirus (2019-nCoV)",
+            "Viruses",
+            "Ecology (Journal)",
+            "World Health Organization",
+            "China",
+            "Kazakhstan",
+            "Middle East",
+            "Urumqi (China)",
+            "Xinjiang (China)",
+            "South Korea",
+            "Saudi Arabia"
+          ]
+        },
+        {
+          "sourceId": "toi",
+          "outlet": "toi",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Mers virus alert in China: Woman dies, 2 others infected as WHO begins probe",
+          "description": "",
+          "link": "https://timesofindia.indiatimes.com/world/china/mers-virus-alert-in-china-woman-dies-2-others-infected-as-who-begins-probe/articleshow/136915736.cms",
+          "published": "2026-12-21T08:24:48.000Z",
+          "categories": []
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "2026-12-21-18vvogn",
+      "topic": "world",
+      "title": "Over 120 migrants found on Thai island in human trafficking probe",
+      "summary": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
+      "headlineSource": "Deutsche Welle",
+      "sourceCount": 4,
+      "score": 14.5,
+      "scoreComponents": {
+        "breadth": 6.97,
+        "diversity": 1.95,
+        "wire": 3.2,
+        "freshness": 2.38,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 4,
+        "specialistOutlets": 0,
+        "specialistShare": 0,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
+          "description": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
+          "link": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o",
+          "published": "2026-12-21T04:56:57.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "aljazeera",
+          "outlet": "aljazeera",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Thai authorities rescue 240 people, probe suspected trafficking network",
+          "description": "Police find migrants, including Bangladeshis and members of Rohingya community, held in detention camps on Thai islands.",
+          "link": "https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network?traffic_source=rss",
+          "published": "2026-12-21T10:35:35.000Z",
+          "categories": [
+            "News"
+          ]
+        },
+        {
+          "sourceId": "dw",
+          "outlet": "dw",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Over 120 migrants found on Thai island in human trafficking probe",
+          "description": "Groups of migrants from Bangladesh and Myanmar were found on islands in southern Thailand. The police had earlier discovered a suspected makeshift detention camp after two men escaped from it.",
+          "link": "https://www.dw.com/en/over-120-migrants-found-on-thai-island-in-human-trafficking-probe/a-80269129?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-21T09:00:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "euronews",
+          "outlet": "euronews",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Thailand finds more than 120 migrants on island as human trafficking probe widens",
+          "description": "The discovery of 122 people from Bangladesh and Myanmar comes after authorities uncovered a makeshift camp where migrants said they had been held against their will.",
+          "link": "https://www.euronews.com/2026/12/20/thailand-finds-more-than-120-migrants-on-island-as-human-trafficking-probe-widens",
+          "published": "2026-12-20T16:42:17.000Z",
+          "categories": []
+        }
+      ]
+    }
+  ]
+}

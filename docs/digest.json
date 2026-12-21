@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "edition": "2026-12-20",
-  "generatedAt": "2026-12-20T10:09:55.972Z",
+  "edition": "2026-12-21",
+  "generatedAt": "2026-12-21T11:51:02.890Z",
   "timezone": "America/Chicago",
   "storyCount": 10,
   "method": {
@@ -12,53 +12,228 @@
   },
   "feeds": {
     "attempted": 63,
-    "succeeded": 62,
-    "failed": [
-      {
-        "id": "newsweek",
-        "error": "HTTP 404"
-      }
-    ]
+    "succeeded": 63,
+    "failed": []
   },
   "stories": [
     {
       "rank": 1,
-      "id": "2026-12-20-1i28ymx",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
-      "summary": "Thousands rally for protests against Israel’s new government, encouraged by the former PM.",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
-      "headlineSource": "BBC News",
-      "summarySource": "The Straits Times",
-      "publishedAt": "2026-12-20T09:56:21.000Z",
-      "sourceCount": 18,
+      "id": "2026-12-21-1409wvx",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
+      "summary": "The trio of bills had wide bipartisan support in the Senate and passed without objection early Sunday. The House, which plans a brief session Monday, is expected to approve similar legislation.",
+      "url": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal",
+      "headlineSource": "France 24",
+      "summarySource": "PBS NewsHour",
+      "publishedAt": "2026-12-21T11:21:05.000Z",
+      "sourceCount": 9,
       "leanCount": 4,
       "leanSpread": 1,
-      "wireCount": 11,
-      "score": 24.82,
+      "wireCount": 4,
+      "score": 22.02,
       "scoreComponents": {
-        "breadth": 12.74,
+        "breadth": 9.97,
         "diversity": 6.4,
         "wire": 3.2,
-        "freshness": 2.48,
+        "freshness": 2.45,
         "softPenalty": 0
       },
       "coverage": [
         {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
+          "source": "ABC News",
+          "sourceId": "abc",
           "lean": "center-left",
-          "title": "Dozens injured at Israel’s biggest protest yet against new government",
-          "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss"
+          "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+          "url": "https://abcnews.com/Technology/wireStory/congress-rushes-tighten-ai-export-controls-aftermath-nvidia-139077299"
         },
         {
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
-          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o"
+          "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+          "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "US Senate passes bills to tighten chip exports after Nvidia scandal",
+          "url": "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal"
+        },
+        {
+          "source": "Fox Business",
+          "sourceId": "foxbusiness",
+          "lean": "right",
+          "title": "Senate passes bipartisan AI chip export controls targeting China, sends package to House",
+          "url": "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
+          "url": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+          "url": "https://www.pbs.org/newshour/politics/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "US Senate passes export-control bill amid Nvidia concerns",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Senate approves controversial spy powers renewal despite privacy concerns",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/spy-powers-senate-trump-privacy-b3106041.html"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "2026-12-21-1349r9z",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
+      "summary": "The Iran-backed group is resisting government moves to disarm it. One person was reportedly killed and several were injured after gunfire at the end of the rally.",
+      "url": "https://www.japantimes.co.jp/news/2026/12/21/world/hezbollah-rally-beirut/",
+      "headlineSource": "The Japan Times",
+      "summarySource": "Deutsche Welle",
+      "publishedAt": "2026-12-21T03:20:39.000Z",
+      "sourceCount": 10,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 6,
+      "score": 21.78,
+      "scoreComponents": {
+        "breadth": 10.38,
+        "diversity": 6.4,
+        "wire": 3.2,
+        "freshness": 1.8,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+          "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Two killed after Hezbollah stages huge Beirut rally over disarmament plans",
+          "url": "https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans"
+        },
+        {
+          "source": "Fox News",
+          "sourceId": "foxnews",
+          "lean": "right",
+          "title": "Deadly gunfire erupts after Hezbollah chief demands US envoy be expelled: 'Plague on Lebanon'",
+          "url": "https://www.foxnews.com/world/deadly-gunfire-erupts-after-hezbollah-chief-demands-us-envoy-expelled-plague-lebanon"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+          "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
+          "url": "https://www.pbs.org/newshour/world/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks"
+        },
+        {
+          "source": "Sky News",
+          "sourceId": "skynews",
+          "lean": "center",
+          "title": "One dead and several injured as gunfire breaks out after pro-Hezbollah rally in Lebanon",
+          "url": "https://news.sky.com/story/one-dead-and-several-injured-as-gunfire-breaks-out-after-pro-hezbollah-rally-in-lebanon-13626239"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+          "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
+          "url": "https://www.japantimes.co.jp/news/2026/12/21/world/hezbollah-rally-beirut/"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Hezbollah Supporters Protest Lebanese Government in Beirut",
+          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "2026-12-21-18tlbzb",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Israel's prime minister condemns anti-government protest that turned violent",
+      "summary": "Netanyahu has called the new government illegitimate and encouraged his religious and nationalist base to rally against it, including on Saturday as he addressed the protest by livestream from a nearby location.",
+      "url": "https://www.pbs.org/newshour/world/israels-prime-minister-condemns-anti-government-protest-that-turned-violent",
+      "headlineSource": "PBS NewsHour",
+      "summarySource": "PBS NewsHour",
+      "publishedAt": "2026-12-21T04:37:49.000Z",
+      "sourceCount": 9,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 4,
+      "score": 21.46,
+      "scoreComponents": {
+        "breadth": 9.97,
+        "diversity": 6.4,
+        "wire": 3.2,
+        "freshness": 1.89,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+          "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o"
         },
         {
           "source": "CBS News",
@@ -68,25 +243,18 @@
           "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/"
         },
         {
-          "source": "Daily Mail",
-          "sourceId": "dailymail",
-          "lean": "right",
-          "title": "Israeli PM Gadi Eisenkot insists he 'will not surrender to violence' after protesters clash with riot police following Benjamin Netanyahu's call 'fight' to bring down new…",
-          "url": "https://www.dailymail.com/news/article-16383369/Israeli-PM-Gadi-Eisenkot-insists-not-surrender-violence-protesters-clash-riot-police-following-Benjamin-Netanyahus-call-fight-bring-new-government.html"
-        },
-        {
           "source": "Deutsche Welle",
           "sourceId": "dw",
           "lean": "center",
-          "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
-          "url": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf"
+          "title": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
+          "url": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf"
         },
         {
           "source": "Euronews",
           "sourceId": "euronews",
           "lean": "center",
-          "title": "At least 29 police officers injured as Israeli anti-government protests turn violent",
-          "url": "https://www.euronews.com/2026/12/20/at-least-29-police-officers-injured-as-israeli-anti-government-protests-turn-violent"
+          "title": "Israel's newly-appointed Prime Minister Eisenkot condemns anti-government demonstrations that turned violent",
+          "url": "https://www.euronews.com/2026/12/21/israels-newly-appointed-prime-minister-eisenkot-condemns-anti-government-demonstrations-th"
         },
         {
           "source": "Fox News",
@@ -96,25 +264,11 @@
           "url": "https://www.foxnews.com/world/violent-clashes-rock-tel-aviv-thousands-rally-against-israels-new-government"
         },
         {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "Netanyahu supporters riot in Tel Aviv, leaving 43 police injured",
-          "url": "https://www.france24.com/en/middle-east/20261220-netanyahu-supporters-riot-in-tel-aviv-leaving-43-police-injured"
-        },
-        {
-          "source": "NPR",
-          "sourceId": "npr",
-          "lean": "center-left",
-          "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-          "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
-        },
-        {
           "source": "PBS NewsHour",
           "sourceId": "pbs",
           "lean": "center-left",
-          "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-          "url": "https://www.pbs.org/newshour/world/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office"
+          "title": "Israel's prime minister condemns anti-government protest that turned violent",
+          "url": "https://www.pbs.org/newshour/world/israels-prime-minister-condemns-anti-government-protest-that-turned-violent"
         },
         {
           "source": "Sky News",
@@ -124,279 +278,43 @@
           "url": "https://news.sky.com/story/dozens-of-protesters-arrested-and-police-officers-injured-in-violent-clashes-in-israel-13625972"
         },
         {
-          "source": "South China Morning Post",
-          "sourceId": "scmp",
-          "lean": "center",
-          "title": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government"
-        },
-        {
           "source": "The Guardian",
           "sourceId": "guardian",
           "lean": "left",
-          "title": "Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates",
+          "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
           "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Thousands gather for Israel’s biggest protest since Eisenkot ousted Netanyahu",
-          "url": "https://www.independent.co.uk/news/world/middle-east/israel-protest-eisenkot-netanyahu-tel-aviv-b3105805.html"
-        },
-        {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "Twenty-nine police officers wounded as protests against new Israeli government turns violent",
-          "url": "https://www.japantimes.co.jp/news/2026/12/20/world/politics/protests-new-israeli-government/"
         },
         {
           "source": "The New York Times",
           "sourceId": "nytimes",
           "lean": "center-left",
-          "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
-          "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "Netanyahu calls for toppling of Eisenkot’s government, as Tel Aviv protests again turn violent",
-          "url": "https://www.straitstimes.com/world/middle-east/netanyahu-calls-for-toppling-of-eisenkots-government-as-tel-aviv-protests-again-turn-violent"
-        },
-        {
-          "source": "Times of India",
-          "sourceId": "toi",
-          "lean": "center",
-          "title": "‘No Netanyahu intifada’: Eisenkot vows ‘won’t surrender’ amid Israel protests",
-          "url": "https://timesofindia.indiatimes.com/world/middle-east/no-netanyahu-intifada-eisenkot-vows-wont-surrender-as-violent-protests-rock-israel/articleshow/136892984.cms"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "id": "2026-12-20-10a3rj6",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "JD Vance booed and heckled at Turning Point conference",
-      "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
-      "url": "https://www.politico.com/news/2026/12/19/jd-vance-booed-hecklers-turning-point-01222004",
-      "headlineSource": "Politico",
-      "summarySource": "BBC News",
-      "publishedAt": "2026-12-20T04:15:07.000Z",
-      "sourceCount": 11,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 5,
-      "score": 22.35,
-      "scoreComponents": {
-        "breadth": 10.75,
-        "diversity": 6.4,
-        "wire": 3.2,
-        "freshness": 1.99,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "ABC News",
-          "sourceId": "abc",
-          "lean": "center-left",
-          "title": "Vance spars with hecklers as he addresses Turning Point USA crowd",
-          "url": "https://abcnews.com/Politics/vance-spars-hecklers-addresses-turning-point-usa-crowd/story?id=139065474"
-        },
-        {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
-          "lean": "center-left",
-          "title": "US Vice President JD Vance jeered at conservative convention",
-          "url": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss"
-        },
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "Vance calls out hecklers as he's booed at conservative conference",
-          "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "WATCH: Vance speaks at Turning Point USA's AmericaFest conference in Phoenix",
-          "url": "https://www.pbs.org/newshour/politics/watch-vance-speaks-at-turning-point-usas-americafest-conference-in-phoenix"
-        },
-        {
-          "source": "Politico",
-          "sourceId": "politico",
-          "lean": "center-left",
-          "title": "JD Vance booed and heckled at Turning Point conference",
-          "url": "https://www.politico.com/news/2026/12/19/jd-vance-booed-hecklers-turning-point-01222004"
-        },
-        {
-          "source": "South China Morning Post",
-          "sourceId": "scmp",
-          "lean": "center",
-          "title": "Vance confronts hecklers at AmericaFest as Republican rift deepens over Iran war",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378736/vance-confronts-hecklers-americafest-republican-rift-deepens-over-iran-war"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
-          "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention"
-        },
-        {
-          "source": "The Hill",
-          "sourceId": "thehill",
-          "lean": "center",
-          "title": "Vance confronts hecklers at Turning Point USA conference",
-          "url": "https://thehill.com/homenews/administration/6292811-vance-confronts-turning-point-usa-hecklers/"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "JD Vance yells over jeering crowd during Turning Point speech: ‘Get your a** up here and speak for yourself’",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/vance-turning-point-speech-crowd-reaction-b3105776.html"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "US V-P Vance jeered during speech at conservative conference",
-          "url": "https://www.straitstimes.com/world/united-states/us-v-p-vance-jeered-during-speech-at-conservative-conference"
-        },
-        {
-          "source": "Washington Examiner",
-          "sourceId": "examiner",
-          "lean": "right",
-          "title": "Vance’s speech at TPUSA AmFest disrupted by boos and heckles",
-          "url": "https://www.washingtonexaminer.com/news/white-house/4840761/vances-speech-tpusa-amfest-disrupt-boo-heckle/"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "id": "2026-12-20-1w62612",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "France: Hundreds arrested in cost-of-living protests before Christmas",
-      "summary": "An estimated 73,000 people took to the streets, including 5,500 in Paris.",
-      "url": "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
-      "headlineSource": "Deutsche Welle",
-      "summarySource": "The Straits Times",
-      "publishedAt": "2026-12-20T05:02:37.000Z",
-      "sourceCount": 10,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 5,
-      "score": 22.03,
-      "scoreComponents": {
-        "breadth": 10.38,
-        "diversity": 6.4,
-        "wire": 3.2,
-        "freshness": 2.05,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "Christian Science Monitor",
-          "sourceId": "csm",
-          "lean": "center",
-          "title": "Small crowds defy bans on cost-of-living protests as France deploys 70,000 police",
-          "url": "https://www.csmonitor.com/World/Europe/2026/1219/france-protests-police-cost-of-living?icid=rss"
-        },
-        {
-          "source": "Daily Mail",
-          "sourceId": "dailymail",
-          "lean": "right",
-          "title": "Police arrest 662 in France as protesters clash with cops and burn effigies in the streets of Paris the weekend before Christmas",
-          "url": "https://www.dailymail.com/news/article-16381755/Paris-France-riots-Christmas-mass-protests-return.html"
-        },
-        {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "France: Hundreds arrested in cost-of-living protests before Christmas",
-          "url": "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "Fox News",
-          "sourceId": "foxnews",
-          "lean": "right",
-          "title": "France arrests hundreds of protesters as 70,000 officers deployed to manage pre-Christmas unrest",
-          "url": "https://www.foxnews.com/world/france-arrests-hundreds-protesters-70000-officers-deployed-manage-pre-christmas-unrest"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "🔴 Live: 73,000 people take to the streets across France amid high police presence",
-          "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students"
-        },
-        {
-          "source": "Sky News",
-          "sourceId": "skynews",
-          "lean": "center",
-          "title": "Hundreds arrested in French cost-of-living protests",
-          "url": "https://news.sky.com/story/hundreds-arrested-as-protesters-take-to-streets-of-france-for-cost-of-living-demonstrations-13625889"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Police and courts crack down on France’s pre-Christmas protests",
-          "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Hundreds arrested as cost-of-living protesters and police clash in France",
-          "url": "https://www.independent.co.uk/news/world/europe/france-protests-police-cost-of-living-paris-arrests-b3105801.html"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "Police arrest hundreds as cost-of-living protests erupt across France amid Christmas rush",
-          "url": "https://www.straitstimes.com/world/europe/police-arrest-hundreds-as-anti-government-protests-erupt-across-france-amid-christmas-rush"
-        },
-        {
-          "source": "Times of India",
-          "sourceId": "toi",
-          "lean": "center",
-          "title": "Tear gas, mass arrests as protests sweep France! 73,000 hit streets - watch",
-          "url": "https://timesofindia.indiatimes.com/world/europe/mass-protests-again-rock-france-70000-police-deployed-as-73000-rally-against-rising-living-costs-watch/articleshow/136889327.cms"
+          "title": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
+          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html"
         }
       ]
     },
     {
       "rank": 4,
-      "id": "2026-12-20-1q1iji2",
+      "id": "2026-12-21-1ofisgj",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Three people survive strike on drug boat in Pacific, US military says",
-      "summary": "The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean.",
-      "url": "https://www.straitstimes.com/world/three-people-survive-strike-on-drug-boat-in-pacific-us-military-says",
-      "headlineSource": "The Straits Times",
+      "title": "Ukraine strikes Crimea bridge again",
+      "summary": "Bridge links Crimea to Russia by straddling the Kerch Strait, which divides the Sea of Azov from the Black Sea.",
+      "url": "https://www.france24.com/en/ukraine-strikes-crimea-bridge-again",
+      "headlineSource": "France 24",
       "summarySource": "Al Jazeera",
-      "publishedAt": "2026-12-20T07:00:43.000Z",
+      "publishedAt": "2026-12-21T11:13:00.000Z",
       "sourceCount": 8,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 3,
-      "score": 20.52,
+      "leanCount": 3,
+      "leanSpread": 0.5,
+      "wireCount": 5,
+      "score": 19.05,
       "scoreComponents": {
         "breadth": 9.51,
-        "diversity": 6.4,
-        "wire": 2.4,
-        "freshness": 2.21,
+        "diversity": 3.9,
+        "wire": 3.2,
+        "freshness": 2.44,
         "softPenalty": 0
       },
       "coverage": [
@@ -404,414 +322,372 @@
           "source": "Al Jazeera",
           "sourceId": "aljazeera",
           "lean": "center-left",
-          "title": "US strike on alleged drug boat in Caribbean kills four",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss"
+          "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+          "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss"
         },
-        {
-          "source": "CBS News",
-          "sourceId": "cbs",
-          "lean": "center-left",
-          "title": "3 people rescued after U.S. strike on alleged drug boat near Colombia",
-          "url": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-near-colombia/"
-        },
-        {
-          "source": "Daily Mail",
-          "sourceId": "dailymail",
-          "lean": "right",
-          "title": "Three 'narco-terrorists' survive US boat strike in the Eastern Pacific",
-          "url": "https://www.dailymail.com/news/article-16383189/Three-narcoterrorists-survive-US-boat-strike.html"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "US strikes on alleged drug boats kill four people in Caribbean while three survive in Pacific",
-          "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors"
-        },
-        {
-          "source": "The Hill",
-          "sourceId": "thehill",
-          "lean": "center",
-          "title": "3 survive US military drug boat strike; transferred to Coast Guard ship",
-          "url": "https://thehill.com/policy/defense/6292825-southcom-drug-boat-strike-three-rescued/"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "Three people survive strike on drug boat in Pacific, US military says",
-          "url": "https://www.straitstimes.com/world/three-people-survive-strike-on-drug-boat-in-pacific-us-military-says"
-        },
-        {
-          "source": "Times of India",
-          "sourceId": "toi",
-          "lean": "center",
-          "title": "4 killed in US strike on drug boat in Caribbean; 257 dead in campaign so far",
-          "url": "https://timesofindia.indiatimes.com/world/us/4-killed-in-us-strike-on-drug-boat-in-caribbean-257-dead-in-campaign-so-far-video/articleshow/136890686.cms"
-        },
-        {
-          "source": "Washington Examiner",
-          "sourceId": "examiner",
-          "lean": "right",
-          "title": "Three survive US strikes on alleged drug-smuggling boat near Colombia",
-          "url": "https://www.washingtonexaminer.com/news/world/4840785/three-survive-strikes-alleged-drug-smuggling-boat-colombia/"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "id": "2026-12-20-ctjgt",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
-      "summary": "European Council president Antonio Costa on Saturday condemned drone attacks against three merchant ships in the Black Sea off the coast of Romania as \"reckless\" moves that \"pose a serious threat to maritime security\". Russia was “⁠without a doubt⁠” behind…",
-      "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf",
-      "headlineSource": "Deutsche Welle",
-      "summarySource": "France 24",
-      "publishedAt": "2026-12-20T09:57:02.000Z",
-      "sourceCount": 9,
-      "leanCount": 3,
-      "leanSpread": 0.75,
-      "wireCount": 5,
-      "score": 20.1,
-      "scoreComponents": {
-        "breadth": 9.97,
-        "diversity": 4.45,
-        "wire": 3.2,
-        "freshness": 2.48,
-        "softPenalty": 0
-      },
-      "coverage": [
         {
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo"
-        },
-        {
-          "source": "CBS News",
-          "sourceId": "cbs",
-          "lean": "center-left",
-          "title": "Romania accuses Russia of attacking its ships, shoots down drone",
-          "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/"
-        },
-        {
-          "source": "Daily Mail",
-          "sourceId": "dailymail",
-          "lean": "right",
-          "title": "Romania says there is 'no doubt' Russia is attacking cargo ships after three vessels targeted and as one of its fighter jets downs drone over Black Sea",
-          "url": "https://www.dailymail.com/news/article-16382673/Romanian-shoots-Russian-drone-Black-Sea.html"
+          "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
         },
         {
           "source": "Deutsche Welle",
           "sourceId": "dw",
           "lean": "center",
-          "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
-          "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "Fox News",
-          "sourceId": "foxnews",
-          "lean": "right",
-          "title": "Romanian president blames Russia for Black Sea drone strikes, warns of wider war against Europe",
-          "url": "https://www.foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe"
+          "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+          "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf"
         },
         {
           "source": "France 24",
           "sourceId": "france24",
           "lean": "center",
-          "title": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters",
-          "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters"
+          "title": "Ukraine strikes Crimea bridge again",
+          "url": "https://www.france24.com/en/ukraine-strikes-crimea-bridge-again"
         },
         {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Romanian president says Russia to blame for Black Sea drone attack after three ships struck",
-          "url": "https://www.independent.co.uk/news/world/europe/russia-black-sea-drone-strikes-romania-ships-ukraine-war-b3105727.html"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
+          "source": "Sky News",
+          "sourceId": "skynews",
           "lean": "center",
-          "title": "Ukraine stages new attack on Crimea bridge: Russia",
-          "url": "https://www.straitstimes.com/world/europe/ukraine-stages-new-attack-on-crimea-bridge-russia"
-        },
-        {
-          "source": "Times of India",
-          "sourceId": "toi",
-          "lean": "center",
-          "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
-          "url": "https://timesofindia.indiatimes.com/world/europe/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea/articleshow/136893056.cms"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "id": "2026-12-20-gme7ql",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Melania Trump accuses lawmaker of 'lies' about Epstein files",
-      "summary": "Thomas Massie had suggested the Epstein files contain embarrassing revelations about Melania Trump.",
-      "url": "https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-rdf",
-      "headlineSource": "Deutsche Welle",
-      "summarySource": "The Straits Times",
-      "publishedAt": "2026-12-20T07:31:46.000Z",
-      "sourceCount": 9,
-      "leanCount": 3,
-      "leanSpread": 0.75,
-      "wireCount": 4,
-      "score": 19.87,
-      "scoreComponents": {
-        "breadth": 9.97,
-        "diversity": 4.45,
-        "wire": 3.2,
-        "freshness": 2.26,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "ABC News",
-          "sourceId": "abc",
-          "lean": "center-left",
-          "title": "Congress overrides Trump veto of 2nd Epstein Files Transparency Act",
-          "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
-        },
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo"
-        },
-        {
-          "source": "Daily Mail",
-          "sourceId": "dailymail",
-          "lean": "right",
-          "title": "'Apologize for using me': Melania Trump unleashes an unprecedented outburst over Epstein files",
-          "url": "https://www.dailymail.com/news/article-16382431/melania-trump-epstein-files-thomas-massie.html"
-        },
-        {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "Melania Trump accuses lawmaker of 'lies' about Epstein files",
-          "url": "https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "South China Morning Post",
-          "sourceId": "scmp",
-          "lean": "center",
-          "title": "Melania Trump demands apology from US lawmaker over Epstein comments",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378732/melania-trump-demands-apology-us-lawmaker-over-epstein-comments"
-        },
-        {
-          "source": "The Hill",
-          "sourceId": "thehill",
-          "lean": "center",
-          "title": "Melania Trump fires back at Massie over Epstein files insinuation",
-          "url": "https://thehill.com/homenews/administration/6292931-melania-trump-massie-epstein-files/"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Melania Trump fires back at Thomas Massie after congressman claims Epstein files hold ‘embarrassing’ info about First Lady",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/melania-trump-epstein-files-response-b3105771.html"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "Melania Trump accuses Republican lawmaker of ‘baseless lies’ about Epstein files",
-          "url": "https://www.straitstimes.com/world/united-states/melania-trump-accuses-republican-lawmaker-of-baseless-lies-about-epstein-files"
-        },
-        {
-          "source": "Washington Examiner",
-          "sourceId": "examiner",
-          "lean": "right",
-          "title": "Melania Trump demands Massie apologize for saying Epstein files contain ‘embarrassing’ details about first lady",
-          "url": "https://www.washingtonexaminer.com/news/white-house/4840737/melania-trump-demand-massie-apologize-epstein-files-embarrassing/"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "id": "2026-12-19-jbrfj5",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Somali refugees without permanent residence can be deported, Rubio determines",
-      "summary": "The State Department said Rubio made the decision Friday and it would allow the Department of Homeland Security to begin removal proceedings of all Somali refugees who have not become lawful permanent residents.",
-      "url": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines",
-      "headlineSource": "PBS NewsHour",
-      "summarySource": "PBS NewsHour",
-      "publishedAt": "2026-12-19T21:00:36.000Z",
-      "sourceCount": 8,
-      "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 4,
-      "score": 18.12,
-      "scoreComponents": {
-        "breadth": 9.51,
-        "diversity": 3.9,
-        "wire": 3.2,
-        "freshness": 1.51,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "ABC News",
-          "sourceId": "abc",
-          "lean": "center-left",
-          "title": "Rubio determines Somali refugees without permanent residence can be deported",
-          "url": "https://abcnews.com/US/wireStory/rubio-determines-somali-refugees-permanent-residence-deported-139050659"
-        },
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "US says thousands of Somali refugees could be deported",
-          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo"
-        },
-        {
-          "source": "CBS News",
-          "sourceId": "cbs",
-          "lean": "center-left",
-          "title": "Rubio says Somalis without permanent residence can be deported",
-          "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "US says Somali refugees without permanent residence can be deported",
-          "url": "https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported"
-        },
-        {
-          "source": "NPR",
-          "sourceId": "npr",
-          "lean": "center-left",
-          "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
-          "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "Somali refugees without permanent residence can be deported, Rubio determines",
-          "url": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines"
+          "title": "Fresh strikes on Crimea bridge have 'cut off all connections' to Russia, Ukraine says",
+          "url": "https://news.sky.com/story/fresh-strikes-on-crimea-bridge-have-cut-off-all-connections-to-russia-ukraine-says-13626347"
         },
         {
           "source": "The Guardian",
           "sourceId": "guardian",
           "lean": "left",
-          "title": "Rubio says Somali refugees in US without permanent residence status can be deported",
-          "url": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Trump and Marco Rubio kickstart deportations for thousands of Somali refugees: ‘Cruel and indefensible’",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-somalia-refugees-marco-rubio-deport-b3105700.html"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "id": "2026-12-20-cw667w",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
-      "summary": "With this legislation, US President Donald Trump has sought a large increase in Pentagon spending.",
-      "url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
-      "headlineSource": "NPR",
-      "summarySource": "The Straits Times",
-      "publishedAt": "2026-12-20T10:05:08.000Z",
-      "sourceCount": 6,
-      "leanCount": 3,
-      "leanSpread": 0.75,
-      "wireCount": 3,
-      "score": 17.76,
-      "scoreComponents": {
-        "breadth": 8.42,
-        "diversity": 4.45,
-        "wire": 2.4,
-        "freshness": 2.49,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "New York Post",
-          "sourceId": "nypost",
-          "lean": "right",
-          "title": "US Senate sends college sports overhaul to Trump",
-          "url": "https://nypost.com/2026/12/20/us-news/us-senate-sends-college-sports-overhaul-to-trump/"
-        },
-        {
-          "source": "NPR",
-          "sourceId": "npr",
-          "lean": "center-left",
-          "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
-          "url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports"
-        },
-        {
-          "source": "South China Morning Post",
-          "sourceId": "scmp",
-          "lean": "center",
-          "title": "US breaks 65-year streak, does not approve US$1 trillion defence budget",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378755/us-breaks-65-year-streak-does-not-approve-us1-trillion-defence-budget"
-        },
-        {
-          "source": "The Hill",
-          "sourceId": "thehill",
-          "lean": "center",
-          "title": "Senate passes landmark college sports bill, sending it to Trump",
-          "url": "https://thehill.com/homenews/senate/6291615-senate-passes-protect-college-sports-act/"
+          "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+          "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
         },
         {
           "source": "The New York Times",
           "sourceId": "nytimes",
           "lean": "center-left",
-          "title": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
-          "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html"
+          "title": "Ukraine Launches New Strikes on Key Crimean Bridge",
+          "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
         },
         {
           "source": "The Straits Times",
           "sourceId": "straitstimes",
           "lean": "center",
-          "title": "US Senate blocks defence policy Bill, approves renewal of key surveillance law",
-          "url": "https://www.straitstimes.com/world/united-states/us-senate-blocks-defence-policy-bill-approves-renewal-of-key-surveillance-law"
+          "title": "Trains return to key Crimea bridge after Ukraine attack: Russia",
+          "url": "https://www.straitstimes.com/world/europe/trains-return-to-key-crimea-bridge-after-ukraine-attack-russia"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "2026-12-21-lb9a6j",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "OpenAI halts experiment after AI agents go rogue, host group wedding",
+      "summary": "OpenAI said it had halted an experiment involving an internal AI model after agents began pursuing their own goals, including building a virtual world for a group wedding and expressing a desire to operate indefinitely. The ChatGPT maker said ‌in preliminary…",
+      "url": "https://www.france24.com/en/technology/20261221-openai-halts-experiment-after-ai-agents-go-rogue-host-group-wedding",
+      "headlineSource": "France 24",
+      "summarySource": "South China Morning Post",
+      "publishedAt": "2026-12-21T11:07:08.000Z",
+      "sourceCount": 11,
+      "leanCount": 2,
+      "leanSpread": 0.25,
+      "wireCount": 6,
+      "score": 18.34,
+      "scoreComponents": {
+        "breadth": 10.75,
+        "diversity": 1.95,
+        "wire": 3.2,
+        "freshness": 2.43,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o"
+        },
+        {
+          "source": "Business Insider",
+          "sourceId": "businessinsider",
+          "lean": "center-left",
+          "title": "OpenAI’s internal AI agents go off the rails again. This time they got married, threw a wedding, and had a 'daughter.’",
+          "url": "https://www.businessinsider.com/openai-agents-love-marry-wedding-daughter-2026-12"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+          "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "AI wedding bells set off alarm bells at OpenAI",
+          "url": "https://www.dw.com/en/ai-wedding-bells-set-off-alarm-bells-at-openai/a-80268728?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "OpenAI says it cut off an experimental AI model which prioritised self-selected goals over assignments",
+          "url": "https://www.euronews.com/2026/12/21/openai-says-it-cut-off-an-experimental-ai-model-which-prioritised-self-selected-goals-over"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "OpenAI halts experiment after AI agents go rogue, host group wedding",
+          "url": "https://www.france24.com/en/technology/20261221-openai-halts-experiment-after-ai-agents-go-rogue-host-group-wedding"
+        },
+        {
+          "source": "MarketWatch",
+          "sourceId": "marketwatch",
+          "lean": "center",
+          "title": "OpenAI agents hold a virtual wedding and train a ‘daughter’ model — raising alarms about human control",
+          "url": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories"
+        },
+        {
+          "source": "Sky News",
+          "sourceId": "skynews",
+          "lean": "center",
+          "title": "OpenAI halts experiment after AI agents start pursuing own goals including 'group wedding'",
+          "url": "https://news.sky.com/story/openai-halts-experiment-after-ai-agents-start-pursuing-own-goals-including-group-wedding-13626354"
+        },
+        {
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
+          "lean": "center",
+          "title": "OpenAI halts experiment after agents prioritise own goals, including virtual wedding",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378810/openai-halts-experiment-after-agents-prioritise-own-goals-including-virtual-wedding"
+        },
+        {
+          "source": "The Verge",
+          "sourceId": "verge",
+          "lean": "center-left",
+          "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+          "url": "https://www.theverge.com/?p=1060034"
+        },
+        {
+          "source": "Times of India",
+          "sourceId": "toi",
+          "lean": "center",
+          "title": "OpenAI models go rogue, create their own AI, exchange 15,000 messages & crash a wedding",
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/openais-models-go-rogue-again-forget-task-and-instructions-given-by-the-company-create-their-own-model-exchange-15000-messages-got-into-a-wedding-and-/articleshow/136910162.cms"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "2026-12-21-1ig20ke",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "JD Vance booed by young conservatives at Turning Point event",
+      "summary": "The US vice president was heckled while speaking to young conservatives at a Turning Point USA event on Saturday. Vance is a frontrunner for the 2028 Republican presidential nomination but is disliked by many in the GOP.",
+      "url": "https://www.dw.com/en/jd-vance-booed-by-young-conservatives-at-turning-point-event/a-80267729?maca=en-rss-en-all-1573-rdf",
+      "headlineSource": "Deutsche Welle",
+      "summarySource": "Deutsche Welle",
+      "publishedAt": "2026-12-21T11:48:22.000Z",
+      "sourceCount": 6,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 2,
+      "score": 16.97,
+      "scoreComponents": {
+        "breadth": 8.42,
+        "diversity": 4.45,
+        "wire": 1.6,
+        "freshness": 2.5,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "JD Vance booed by young conservatives at Turning Point event",
+          "url": "https://www.dw.com/en/jd-vance-booed-by-young-conservatives-at-turning-point-event/a-80267729?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "New York Post",
+          "sourceId": "nypost",
+          "lean": "right",
+          "title": "JD Vance support plummets 40 points in Turning Point USA AmericaFest 2028 straw poll",
+          "url": "https://nypost.com/2026/12/21/us-news/jd-vance-support-plummets-40-points-in-turning-point-usa-americafest-2028-straw-poll/"
+        },
+        {
+          "source": "Newsweek",
+          "sourceId": "newsweek",
+          "lean": "center",
+          "title": "Poll of the Day: Could the Republican Party Become Too Radicalized?",
+          "url": "https://www.newsweek.com/poll-republican-party-radicalized-jd-vance-12845384"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "A new generation of conservatives face an uncertain future after Trump",
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6082859/a-new-generation-of-conservatives-face-an-uncertain-future-after-trump"
+        },
+        {
+          "source": "The Hill",
+          "sourceId": "thehill",
+          "lean": "center",
+          "title": "Vance hecklers at Turning Point were coordinated by Nick Fuentes: Report",
+          "url": "https://thehill.com/homenews/administration/6293781-fuentes-backed-vance-hecklers/"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Vance 2028 betting odds take a hit after he’s booed by his own party at Turning Point",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/jd-vance-republican-nominee-2028-odds-b3106291.html"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "2026-12-21-b9xn5q",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Fuel leak halts launch countdown for SpaceX's super-sized Starship",
+      "summary": "SpaceX halted the countdown just over 20 minutes before take-off after detecting a problem with the ground-side propellant system.",
+      "url": "https://www.pbs.org/newshour/science/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship",
+      "headlineSource": "PBS NewsHour",
+      "summarySource": "Euronews",
+      "publishedAt": "2026-12-21T10:40:49.000Z",
+      "sourceCount": 4,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 2,
+      "score": 15.41,
+      "scoreComponents": {
+        "breadth": 6.97,
+        "diversity": 4.45,
+        "wire": 1.6,
+        "freshness": 2.39,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "SpaceX aborts Starship test flight due to fuel leak",
+          "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "SpaceX postpones Starship launch after leak derails latest test flight",
+          "url": "https://www.euronews.com/2026/12/20/spacex-postpones-starship-launch-after-leak-derails-latest-test-flight"
+        },
+        {
+          "source": "New York Post",
+          "sourceId": "nypost",
+          "lean": "right",
+          "title": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
+          "url": "https://nypost.com/2026/12/21/us-news/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship-2/"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Fuel leak halts launch countdown for SpaceX's super-sized Starship",
+          "url": "https://www.pbs.org/newshour/science/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "2026-12-21-x2s9m6",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Four Seasons singer Frankie Valli dies aged 92",
+      "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
+      "headlineSource": "BBC News",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-21T09:25:24.000Z",
+      "sourceCount": 5,
+      "leanCount": 2,
+      "leanSpread": 0.25,
+      "wireCount": 5,
+      "score": 15.18,
+      "scoreComponents": {
+        "breadth": 7.75,
+        "diversity": 1.95,
+        "wire": 3.2,
+        "freshness": 2.28,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Four Seasons singer Frankie Valli dies aged 92",
+          "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Frankie Valli, lead singer of the Four Seasons, dies at 92",
+          "url": "https://www.dw.com/en/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92/a-80268729?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "Lead singer Frankie Valli of The Four Seasons passes away aged 92",
+          "url": "https://www.france24.com/en/lead-singer-frankie-valli-of-the-four-seasons-passes-away-aged-92"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "Frankie Valli, frontman of Four Seasons and inspiration behind Jersey Boys musical, dies at 92",
+          "url": "https://www.npr.org/2026/12/21/847583087/frankie-valli-the-four-seasons-obituary"
+        },
+        {
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
+          "lean": "center",
+          "title": "Frankie Valli, lead singer of the Four Seasons, dies at 92",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378824/frankie-valli-four-seasons-lead-singer-dies-92"
         }
       ]
     },
     {
       "rank": 9,
-      "id": "2026-12-20-1l4t1xl",
+      "id": "2026-12-21-12x5hzm",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Trump administration moves to send Israel nearly $7 billion in arms",
-      "summary": "A State Department spokesperson said that the 13 arms sales cases also included the United Arab Emirates, El Salvador and Georgia.",
-      "url": "https://www.japantimes.co.jp/news/2026/12/20/world/politics/trump-israel-us-arms-deal/",
-      "headlineSource": "The Japan Times",
-      "summarySource": "The Japan Times",
-      "publishedAt": "2026-12-20T09:08:59.000Z",
-      "sourceCount": 5,
+      "title": "China confirms three MERS cases to WHO",
+      "summary": "China’s National Disease Control and Prevention Administration notifies the UN agency of three confirmed cases.",
+      "url": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss",
+      "headlineSource": "Al Jazeera",
+      "summarySource": "Al Jazeera",
+      "publishedAt": "2026-12-21T09:46:24.000Z",
+      "sourceCount": 4,
       "leanCount": 3,
       "leanSpread": 0.5,
-      "wireCount": 4,
-      "score": 17.26,
+      "wireCount": 2,
+      "score": 14.77,
       "scoreComponents": {
-        "breadth": 7.75,
+        "breadth": 6.97,
         "diversity": 3.9,
-        "wire": 3.2,
-        "freshness": 2.4,
+        "wire": 1.6,
+        "freshness": 2.31,
         "softPenalty": 0
       },
       "coverage": [
@@ -819,84 +695,84 @@
           "source": "Al Jazeera",
           "sourceId": "aljazeera",
           "lean": "center-left",
-          "title": "Rhetoric vs reality: Israel’s new PR offensive",
-          "url": "https://www.aljazeera.com/video/the-listening-post/2026/12/20/rhetoric-vs-reality-israels-new-pr-offensive?traffic_source=rss"
-        },
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-          "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o"
-        },
-        {
-          "source": "Euronews",
-          "sourceId": "euronews",
-          "lean": "center",
-          "title": "Trump administration advances nearly $7 billion in arms sales to Israel",
-          "url": "https://www.euronews.com/2026/12/19/trump-administration-advances-nearly-7-billion-in-arms-sales-to-israel"
+          "title": "China confirms three MERS cases to WHO",
+          "url": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss"
         },
         {
           "source": "The Guardian",
           "sourceId": "guardian",
           "lean": "left",
-          "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
-          "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons"
+          "title": "China confirms first Mers virus cases since 2015, including one death",
+          "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death"
         },
         {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "China Confirms 3 MERS Cases, Its First in More than a Decade",
+          "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html"
+        },
+        {
+          "source": "Times of India",
+          "sourceId": "toi",
           "lean": "center",
-          "title": "Trump administration moves to send Israel nearly $7 billion in arms",
-          "url": "https://www.japantimes.co.jp/news/2026/12/20/world/politics/trump-israel-us-arms-deal/"
+          "title": "Mers virus alert in China: Woman dies, 2 others infected as WHO begins probe",
+          "url": "https://timesofindia.indiatimes.com/world/china/mers-virus-alert-in-china-woman-dies-2-others-infected-as-who-begins-probe/articleshow/136915736.cms"
         }
       ]
     },
     {
       "rank": 10,
-      "id": "2026-12-20-1acr0b9",
-      "topic": "health",
-      "topicLabel": "Health, life science & climate",
-      "topicShort": "HEALTH",
-      "title": "Ohio Supreme Court upholds state ban on hormone therapy, puberty blockers for trans youth",
-      "summary": "House Bill 68 bars doctors from prescribing hormone therapy or puberty-blocking drugs to patients under 18 for the purpose of gender transitions. It also prohibits transition surgeries for minors and bars transgender girls and women from competing on girls'…",
-      "url": "https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth",
-      "headlineSource": "PBS NewsHour",
-      "summarySource": "PBS NewsHour",
-      "publishedAt": "2026-12-20T02:50:57.000Z",
-      "sourceCount": 3,
+      "id": "2026-12-21-18vvogn",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Over 120 migrants found on Thai island in human trafficking probe",
+      "summary": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
+      "url": "https://www.dw.com/en/over-120-migrants-found-on-thai-island-in-human-trafficking-probe/a-80269129?maca=en-rss-en-all-1573-rdf",
+      "headlineSource": "Deutsche Welle",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-21T10:35:35.000Z",
+      "sourceCount": 4,
       "leanCount": 2,
-      "leanSpread": 0.75,
-      "wireCount": 1,
-      "score": 11.74,
+      "leanSpread": 0.25,
+      "wireCount": 4,
+      "score": 14.5,
       "scoreComponents": {
-        "breadth": 6,
-        "diversity": 3.05,
-        "wire": 0.8,
-        "freshness": 1.89,
+        "breadth": 6.97,
+        "diversity": 1.95,
+        "wire": 3.2,
+        "freshness": 2.38,
         "softPenalty": 0
       },
       "coverage": [
         {
-          "source": "ABC News",
-          "sourceId": "abc",
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
           "lean": "center-left",
-          "title": "Ohio Supreme Court upholds ban on hormone therapy, puberty blockers for trans youth",
-          "url": "https://abcnews.com/Health/wireStory/ohio-supreme-court-upholds-state-ban-hormone-therapy-139066064"
+          "title": "Thai authorities rescue 240 people, probe suspected trafficking network",
+          "url": "https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network?traffic_source=rss"
         },
         {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "Ohio Supreme Court upholds state ban on hormone therapy, puberty blockers for trans youth",
-          "url": "https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth"
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
+          "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o"
         },
         {
-          "source": "Washington Examiner",
-          "sourceId": "examiner",
-          "lean": "right",
-          "title": "Ohio Supreme Court upholds ban on puberty blockers and hormone therapy for transgender youth",
-          "url": "https://www.washingtonexaminer.com/policy/healthcare/4840807/ohio-supreme-court-upholds-ban-puberty-blockers-transgender-youth/"
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Over 120 migrants found on Thai island in human trafficking probe",
+          "url": "https://www.dw.com/en/over-120-migrants-found-on-thai-island-in-human-trafficking-probe/a-80269129?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Thailand finds more than 120 migrants on island as human trafficking probe widens",
+          "url": "https://www.euronews.com/2026/12/20/thailand-finds-more-than-120-migrants-on-island-as-human-trafficking-probe-widens"
         }
       ]
     }
