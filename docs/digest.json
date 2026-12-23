@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "edition": "2026-12-22",
-  "generatedAt": "2026-12-22T11:38:07.875Z",
+  "edition": "2026-12-23",
+  "generatedAt": "2026-12-23T11:29:44.200Z",
   "timezone": "America/Chicago",
   "storyCount": 10,
   "method": {
@@ -18,26 +18,26 @@
   "stories": [
     {
       "rank": 1,
-      "id": "2026-12-22-1lmxf2m",
+      "id": "2026-12-23-1k19c4q",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Gadi Eisenkot to meet with Trump in Florida",
-      "summary": "Israel's new prime minister faces the challenge of repairing a relationship strained by US political divisions.",
-      "url": "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida",
-      "headlineSource": "France 24",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "summary": "The US president says he has ‘no immediate plan’ on the Iran war, as he meets the Israeli PM at his Mar-a-Lago estate.",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+      "headlineSource": "BBC News",
       "summarySource": "Al Jazeera",
-      "publishedAt": "2026-12-22T11:00:22.000Z",
-      "sourceCount": 12,
+      "publishedAt": "2026-12-23T10:59:03.000Z",
+      "sourceCount": 17,
       "leanCount": 4,
       "leanSpread": 1,
-      "wireCount": 5,
-      "score": 23.14,
+      "wireCount": 8,
+      "score": 24.56,
       "scoreComponents": {
-        "breadth": 11.1,
+        "breadth": 12.51,
         "diversity": 6.4,
         "wire": 3.2,
-        "freshness": 2.44,
+        "freshness": 2.45,
         "softPenalty": 0
       },
       "coverage": [
@@ -45,43 +45,64 @@
           "source": "ABC News",
           "sourceId": "abc",
           "lean": "center-left",
-          "title": "Trump to have first face-to-face meeting with new Israeli PM Eisenkot",
+          "title": "Trump says 'no immediate' plans for action against Iran",
           "url": "https://abcnews.com/Politics/trump-face-face-meeting-new-israeli-pm-eisenkot/story?id=139093403"
         },
         {
           "source": "Al Jazeera",
           "sourceId": "aljazeera",
           "lean": "center-left",
-          "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
-          "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss"
+          "title": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
+          "url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss"
         },
         {
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-          "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo"
+          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "Eisenkot holds first face-to-face meeting with Trump",
+          "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Trump says 'no immediate plan' for new military action against Iran",
+          "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "'No immediate plan' for Iran strikes, Trump says after Eisenkot talks",
+          "url": "https://www.dw.com/en/no-immediate-plan-for-iran-strikes-trump-says-after-eisenkot-talks/a-80282555?maca=en-rss-en-all-1573-rdf"
         },
         {
           "source": "Euronews",
           "sourceId": "euronews",
           "lean": "center",
-          "title": "Trump and Eisenkot to discuss Iran, Gaza and Syria in first face-to-face talks",
-          "url": "https://www.euronews.com/2026/12/22/trump-and-eisenkot-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks"
+          "title": "Trump says Israel will no longer need US military aid after 2028",
+          "url": "https://www.euronews.com/2026/12/23/trump-says-israel-will-no-longer-need-us-military-aid-after-2028"
         },
         {
           "source": "Fox News",
           "sourceId": "foxnews",
           "lean": "right",
-          "title": "Trump set to host Israeli PM Gadi Eisenkot at Mar-a-Lago with Iran strategy topping the agenda",
-          "url": "https://www.foxnews.com/world/trump-set-host-israeli-pm-gadi-eisenkot-mar-a-lago-iran-strategy-topping-agenda"
+          "title": "Trump says 'no immediate plan' on Iran after Eisenkot talks, leaders touch on Israel unrest",
+          "url": "https://www.foxnews.com/world/trump-signals-strong-start-eisenkot-meeting-think-were-going-do-very-well"
         },
         {
           "source": "France 24",
           "sourceId": "france24",
           "lean": "center",
-          "title": "Gadi Eisenkot to meet with Trump in Florida",
-          "url": "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida"
+          "title": "Trump and Eisenkot meet at Mar-a-Lago",
+          "url": "https://www.france24.com/en/trump-and-eisenkot-meet-at-mar-a-lago"
         },
         {
           "source": "NBC News",
@@ -91,175 +112,286 @@
           "url": "https://www.nbcnews.com/video/new-israeli-prime-minister-to-meet-with-president-trump-amid-major-protests-and-iran-war-275684933799"
         },
         {
-          "source": "Sky News",
-          "sourceId": "skynews",
-          "lean": "center",
-          "title": "Israeli PM to discuss joint action with US during crucial first Trump meeting",
-          "url": "https://news.sky.com/story/israeli-pm-to-discuss-joint-action-with-us-during-crucial-first-trump-meeting-13626693"
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+          "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "What's at stake as Israel's Eisenkot meets with Trump",
+          "url": "https://www.pbs.org/newshour/show/israeli-prime-minister-visit"
         },
         {
           "source": "The Guardian",
           "sourceId": "guardian",
           "lean": "left",
-          "title": "New Israeli PM Gadi Eisenkot to meet Donald Trump for first time on Tuesday",
-          "url": "https://www.theguardian.com/world/2026/dec/22/gadi-eisenkot-donald-trump-first-meeting"
+          "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+          "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
         },
         {
           "source": "The Hill",
           "sourceId": "thehill",
           "lean": "center",
-          "title": "The Memo: High stakes on both sides as Trump, Eisenkot meet",
-          "url": "https://thehill.com/homenews/administration/6296041-trump-eisenkot-mar-a-lago/"
+          "title": "Alongside Israel's Eisenkot, Trump says 'no immediate plans' to renew strikes on Iran",
+          "url": "https://thehill.com/policy/defense/6298586-trump-eisenkot-meeting-iran-plans/"
         },
         {
           "source": "The Independent",
           "sourceId": "independent",
           "lean": "center-left",
-          "title": "Israeli forces kill seven Palestinians in Gaza as Eisenkot prepares to meet Trump",
-          "url": "https://www.independent.co.uk/news/world/middle-east/israel-gaza-peace-eisenkot-trump-b3106885.html"
+          "title": "Trump says ‘no immediate plan’ to strike Iran after meeting new Israeli leader",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-isreal-meeting-iran-war-b3107367.html"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+          "url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html"
         },
         {
           "source": "The Straits Times",
           "sourceId": "straitstimes",
           "lean": "center",
-          "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
-          "url": "https://www.straitstimes.com/world/middle-east/trump-israels-eisenkot-to-meet-for-first-time-with-iran-and-gaza-on-agenda"
+          "title": "Israel agrees to Syria dialogue, Israeli PM Gadi Eisenkot says after meeting Trump",
+          "url": "https://www.straitstimes.com/world/middle-east/israel-open-to-syria-dialogue-israeli-pm-says-after-meeting-trump"
         }
       ]
     },
     {
       "rank": 2,
-      "id": "2026-12-22-1650jlc",
-      "topic": "tech",
-      "topicLabel": "Technology & physical science",
-      "topicShort": "TECH",
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
-      "headlineSource": "BBC News",
-      "summarySource": "BBC News",
-      "publishedAt": "2026-12-22T11:09:38.000Z",
-      "sourceCount": 12,
-      "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 6,
-      "score": 20.66,
+      "id": "2026-12-23-ziyu80",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
+      "summary": "Russia has unleashed deadly strikes on Kyiv and Zaporizhzhia, killing civilians, devastating residential areas",
+      "url": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf",
+      "headlineSource": "Deutsche Welle",
+      "summarySource": "Al Jazeera",
+      "publishedAt": "2026-12-23T10:59:23.000Z",
+      "sourceCount": 11,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 5,
+      "score": 22.81,
       "scoreComponents": {
-        "breadth": 11.1,
-        "diversity": 3.9,
+        "breadth": 10.75,
+        "diversity": 6.4,
         "wire": 3.2,
         "freshness": 2.45,
         "softPenalty": 0
       },
       "coverage": [
         {
+          "source": "ABC News",
+          "sourceId": "abc",
+          "lean": "center-left",
+          "title": "Ukraine hit by deadly strikes in Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+          "url": "https://abcnews.com/International/damage-ballistic-missile-attack-reported-kyiv-mayor/story?id=139130856"
+        },
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss"
+        },
+        {
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o"
+          "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo"
         },
         {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "Chip stocks fall after House passes bill tightening AI export controls",
-          "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "Russia and Ukraine intensify fighting ahead of planned Christmas ceasefire",
+          "url": "https://www.cbsnews.com/video/russia-ukraine-intensify-fighting-ahead-planned-christmas-ceasefire/"
         },
         {
           "source": "Deutsche Welle",
           "sourceId": "dw",
           "lean": "center",
-          "title": "US Congress approves restrictions on AI chip exports",
-          "url": "https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf"
+          "title": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
+          "url": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Fox News",
+          "sourceId": "foxnews",
+          "lean": "right",
+          "title": "Ukraine unleashes homegrown ‘ATACMS rival’ in first ‘100% effective’ strike on Russia",
+          "url": "https://www.foxnews.com/world/ukraine-unleashes-homegrown-atacms-rival-first-100-percent-effective-strike-russia-troops"
         },
         {
           "source": "France 24",
           "sourceId": "france24",
           "lean": "center",
-          "title": "EU 'regrets' adoption of new US chip export restrictions as China vows 'countermeasures'",
-          "url": "https://www.france24.com/en/tv-shows/business/20261222-eu-regrets-adoption-of-new-us-chip-export-restrictions-while-china-vows-countermeasures"
-        },
-        {
-          "source": "MarketWatch",
-          "sourceId": "marketwatch",
-          "lean": "center",
-          "title": "Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire.",
-          "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories"
-        },
-        {
-          "source": "NPR",
-          "sourceId": "npr",
-          "lean": "center-left",
-          "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
-          "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, following the Senate",
-          "url": "https://www.pbs.org/newshour/politics/watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of-nvidia-hearings-following-the-senate"
-        },
-        {
-          "source": "Sky News",
-          "sourceId": "skynews",
-          "lean": "center",
-          "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
-          "url": "https://news.sky.com/story/us-congress-approves-bill-to-tighten-ai-export-controls-amid-nvidia-turmoil-13626660"
+          "title": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
+          "url": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire"
         },
         {
           "source": "The Guardian",
           "sourceId": "guardian",
           "lean": "left",
-          "title": "US Senate passes export-control bill amid Nvidia concerns",
-          "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
+          "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
+          "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
         },
         {
           "source": "The Independent",
           "sourceId": "independent",
           "lean": "center-left",
-          "title": "In emphatic rebuke to Trump, House votes 331-0 to stop advanced US AI chips from reaching China",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/house-nvidia-chip-export-china-b3106845.html"
+          "title": "All to know about Ukraine’s Christmas ceasefire plan after Russia launches huge attack",
+          "url": "https://www.independent.co.uk/news/world/europe/russia-ukraine-ceasefire-trump-putin-christmas-b3107534.html"
         },
         {
-          "source": "The Verge",
-          "sourceId": "verge",
+          "source": "The New York Times",
+          "sourceId": "nytimes",
           "lean": "center-left",
-          "title": "Nvidia scandal propels Congress to crack down on chip exports",
-          "url": "https://www.theverge.com/?p=1060680"
+          "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
+          "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html"
         },
         {
-          "source": "Times of India",
-          "sourceId": "toi",
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
           "lean": "center",
-          "title": "China warns US against 'frantic' AI curbs, threatens countermeasures after Congress passes bill",
-          "url": "https://timesofindia.indiatimes.com/world/china/china-warns-us-against-frantic-ai-curbs-threatens-countermeasures-after-congress-passes-chip-bill/articleshow/136947846.cms"
+          "title": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire",
+          "url": "https://www.straitstimes.com/world/europe/russia-launches-heavy-missile-attack-on-ukraine-hours-before-christmas-ceasefire"
         }
       ]
     },
     {
       "rank": 3,
-      "id": "2026-12-22-14z4qkm",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
-      "summary": "Iraqi Prime Minister ⁠Ali al-Zaidi said a drone attacked a vehicle in southern Iraq on Monday, after Axios reported the United States carried out a strike targeting Iranian elements. Iraq’s official security information service said four charred bodies were…",
-      "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
-      "headlineSource": "Al Jazeera",
-      "summarySource": "South China Morning Post",
-      "publishedAt": "2026-12-22T10:54:11.000Z",
-      "sourceCount": 9,
-      "leanCount": 3,
-      "leanSpread": 0.75,
-      "wireCount": 5,
-      "score": 20.05,
+      "id": "2026-12-23-gp134d",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "What a new bill to restrict AI chip exports means for the U.S. and China",
+      "summary": "US President Donald Trump has not yet signalled whether he will sign the Bill.",
+      "url": "https://www.pbs.org/newshour/show/what-a-new-bill-to-restrict-ai-chip-exports-means-for-the-u-s-and-china",
+      "headlineSource": "PBS NewsHour",
+      "summarySource": "The Straits Times",
+      "publishedAt": "2026-12-23T11:00:00.000Z",
+      "sourceCount": 11,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 3,
+      "score": 22.01,
       "scoreComponents": {
-        "breadth": 9.97,
-        "diversity": 4.45,
+        "breadth": 10.75,
+        "diversity": 6.4,
+        "wire": 2.4,
+        "freshness": 2.45,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Ars Technica",
+          "sourceId": "arstechnica",
+          "lean": "center",
+          "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+          "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/"
+        },
+        {
+          "source": "Bloomberg",
+          "sourceId": "bloomberg",
+          "lean": "center",
+          "title": "China Said to Mull Rare Earth Curbs Over US Chip Bill | The Pulse 12/23/2026",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-23/the-pulse-12-23-2026-video"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "Congress passes sweeping measures to keep AI chips out of China",
+          "url": "https://www.cbsnews.com/video/congress-passes-sweeping-measures-to-keep-ai-chips-out-of-china/"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+          "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "EU pushes back against new US export controls on AI chips",
+          "url": "https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Guardian Tech",
+          "sourceId": "guardian_tech",
+          "lean": "left",
+          "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
+        },
+        {
+          "source": "NYT Technology",
+          "sourceId": "nyt_tech",
+          "lean": "center-left",
+          "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
+          "url": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "What a new bill to restrict AI chip exports means for the U.S. and China",
+          "url": "https://www.pbs.org/newshour/show/what-a-new-bill-to-restrict-ai-chip-exports-means-for-the-u-s-and-china"
+        },
+        {
+          "source": "The Hill",
+          "sourceId": "thehill",
+          "lean": "center",
+          "title": "Trump caught between Congress and China in high-stakes chip fight",
+          "url": "https://thehill.com/homenews/administration/6298447-trump-chip-export-bill-china/"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "US chip export Bills could reorder trade and risk retaliation",
+          "url": "https://www.straitstimes.com/world/united-states/us-chip-export-bills-could-reorder-trade-and-risk-retaliation"
+        },
+        {
+          "source": "Washington Examiner",
+          "sourceId": "examiner",
+          "lean": "right",
+          "title": "Defense supply chain not ready for Pentagon’s looming rare earth product import ban",
+          "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4841957/defense-supply-chain-not-ready-pentagon-looming-rare-earths-import-ban/"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "2026-12-23-2el1um",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "SpaceX makes historic double catch of Starship rocket",
+      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o",
+      "headlineSource": "BBC News",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-23T08:48:34.000Z",
+      "sourceCount": 8,
+      "leanCount": 3,
+      "leanSpread": 0.5,
+      "wireCount": 5,
+      "score": 18.86,
+      "scoreComponents": {
+        "breadth": 9.51,
+        "diversity": 3.9,
         "wire": 3.2,
-        "freshness": 2.43,
+        "freshness": 2.25,
         "softPenalty": 0
       },
       "coverage": [
@@ -267,29 +399,264 @@
           "source": "Al Jazeera",
           "sourceId": "aljazeera",
           "lean": "center-left",
-          "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
-          "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss"
+          "title": "Mexican fisherman says SpaceX is hurting his catch",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch?traffic_source=rss"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "SpaceX makes historic double catch of Starship rocket",
+          "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o"
+        },
+        {
+          "source": "Business Insider",
+          "sourceId": "businessinsider",
+          "lean": "center-left",
+          "title": "Watch SpaceX pull off a historic double catch of Starship and its booster",
+          "url": "https://www.businessinsider.com/spacex-complete-historic-double-catch-starship-booster-video-watch-2026-12"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
+          "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html"
         },
         {
           "source": "Deutsche Welle",
           "sourceId": "dw",
           "lean": "center",
-          "title": "Iran vows revenge over 'assassinations' in Iraq",
-          "url": "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872?maca=en-rss-en-all-1573-rdf"
+          "title": "SpaceX achieves historic milestone in bid for fully reusable rockets",
+          "url": "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-all-1573-rdf"
         },
         {
           "source": "Euronews",
           "sourceId": "euronews",
           "lean": "center",
-          "title": "Iraq car attack kills Kata'ib Hezbollah commander: report",
-          "url": "https://www.euronews.com/2026/12/21/iraq-car-attack-kills-kataib-hezbollah-commander-report"
+          "title": "SpaceX recovers both stages of Starship rocket for the first time",
+          "url": "https://www.euronews.com/video/2026/12/23/spacex-recovers-both-stages-of-starship-rocket-for-the-first-time"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "🔴 SpaceX completes historic Starship double-catch in major breakthrough",
+          "url": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch"
+        },
+        {
+          "source": "Guardian Business",
+          "sourceId": "guardian_biz",
+          "lean": "left",
+          "title": "SpaceX’s Starship fully caught upon Earth re-entry for first time: ‘It could not have been more perfect’",
+          "url": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "2026-12-23-1m0ya6x",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "US Homeland Security gives Somali refugees two months to leave",
+      "summary": "Over 4,000 legally admitted Somali refugees face February deadline to self-deport or risk immediate removal, DHS warns.",
+      "url": "https://www.straitstimes.com/world/united-states/us-homeland-security-gives-somali-refugees-two-months-to-leave",
+      "headlineSource": "The Straits Times",
+      "summarySource": "Al Jazeera",
+      "publishedAt": "2026-12-23T10:06:27.000Z",
+      "sourceCount": 6,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 2,
+      "score": 18.79,
+      "scoreComponents": {
+        "breadth": 8.42,
+        "diversity": 6.4,
+        "wire": 1.6,
+        "freshness": 2.37,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "US says all Somali refugees must leave by February 15 or face deportation",
+          "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss"
+        },
+        {
+          "source": "Daily Mail",
+          "sourceId": "dailymail",
+          "lean": "right",
+          "title": "Homeland Security chief orders all Somali refugees to take free flight home by February 15 or face 'immediate deportation'",
+          "url": "https://www.dailymail.com/news/us-politics/article-16389813/Somali-refugees-deport-February.html"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "US homeland security orders Somali refugees to leave country or be deported",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported"
+        },
+        {
+          "source": "The Hill",
+          "sourceId": "thehill",
+          "lean": "center",
+          "title": "Mullin sets mid-February 2027 self-deportation deadline for Somali refugees",
+          "url": "https://thehill.com/homenews/administration/6298694-mullin-somali-self-deportation-deadline/"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Somali refugees tell Marco Rubio ‘not so fast’ with lawsuit to block deportation of 4,400",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/somali-refugees-lawsuit-rubio-deport-b3107339.html"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "US Homeland Security gives Somali refugees two months to leave",
+          "url": "https://www.straitstimes.com/world/united-states/us-homeland-security-gives-somali-refugees-two-months-to-leave"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "2026-12-23-1me19dh",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
+      "summary": "The legendary actor, known for Dirty Harry and Unforgiven, died of natural causes on his ranch in California.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
+      "headlineSource": "Al Jazeera",
+      "summarySource": "Al Jazeera",
+      "publishedAt": "2026-12-23T11:08:06.000Z",
+      "sourceCount": 9,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 4,
+      "score": 17.96,
+      "scoreComponents": {
+        "breadth": 9.97,
+        "diversity": 4.45,
+        "wire": 3.2,
+        "freshness": 2.47,
+        "softPenalty": -2.12
+      },
+      "coverage": [
+        {
+          "source": "ABC News",
+          "sourceId": "abc",
+          "lean": "center-left",
+          "title": "Clint Eastwood, film icon and Oscar-winning director, dead at 96",
+          "url": "https://abcnews.com/GMA/Culture/clint-eastwood-dead-96/story?id=17454733"
+        },
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
+          "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss"
+        },
+        {
+          "source": "Business Insider",
+          "sourceId": "businessinsider",
+          "lean": "center-left",
+          "title": "Clint Eastwood, who died at 96, made movies well into his 90s. Here’s what kept him going.",
+          "url": "https://www.businessinsider.com/clint-eastwood-retirement-aging-doing-work-he-loved-2026-12"
+        },
+        {
+          "source": "Daily Mail",
+          "sourceId": "dailymail",
+          "lean": "right",
+          "title": "Clint Eastwood, legendary Hollywood actor and director, dead at 96",
+          "url": "https://www.dailymail.com/news/article-16118677/Clint-Eastwood-legendary-Hollywood-star-director-won-four-Oscars-dead-96.html"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Hollywood monument Clint Eastwood has died",
+          "url": "https://www.dw.com/en/hollywood-monument-clint-eastwood-has-died/a-80283173?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "Clint Eastwood dies at 96",
+          "url": "https://www.france24.com/en/clint-eastwood-dies-at-96"
+        },
+        {
+          "source": "New York Post",
+          "sourceId": "nypost",
+          "lean": "right",
+          "title": "Clint Eastwood’s wild detour into California politics started with an ice cream fight in Carmel",
+          "url": "https://nypost.com/2026/12/22/us-news/clint-eastwoods-unlikely-political-career-how-ice-cream-helped-make-him-california-mayor/"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Trump pays tribute to Clint Eastwood by sharing his infamous ‘empty chair’ skit",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-clint-eastwood-barack-obama-chair-b3107520.html"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
+          "url": "https://www.straitstimes.com/world/clint-eastwood-famed-tough-guy-actor-and-oscar-winning-director-dies-at-96"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "2026-12-22-h3fnxo",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
+      "summary": "The U.S. has not claimed responsibility for the strike, which hit a car in Dhi Qar province on Monday.",
+      "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+      "headlineSource": "The Guardian",
+      "summarySource": "PBS NewsHour",
+      "publishedAt": "2026-12-22T22:27:51.000Z",
+      "sourceCount": 6,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 2,
+      "score": 17.94,
+      "scoreComponents": {
+        "breadth": 8.42,
+        "diversity": 6.4,
+        "wire": 1.6,
+        "freshness": 1.51,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Iran blames US for deadly drone strike in Iraq",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "Iran warns of \"painful revenge\" after attacks in Iraq and Tehran",
+          "url": "https://www.cbsnews.com/news/iran-iraq-tehran-security-chief-painful-revenge-hasty-assassinations/"
         },
         {
           "source": "Fox News",
           "sourceId": "foxnews",
           "lean": "right",
-          "title": "Three Iranians killed in suspected US drone strike on Baghdad-Basra highway in southern Iraq",
-          "url": "https://www.foxnews.com/world/three-iranians-killed-suspected-us-drone-strike-baghdad-basra-highway-southern-iraq"
+          "title": "Iran vows 'painful revenge' for Iraq, Tehran 'assassinations' targeting IRGC",
+          "url": "https://www.foxnews.com/world/iran-vows-painful-revenge-iraq-tehran-assassinations-targeting-irgc"
         },
         {
           "source": "NBC News",
@@ -299,133 +666,43 @@
           "url": "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886"
         },
         {
-          "source": "South China Morning Post",
-          "sourceId": "scmp",
-          "lean": "center",
-          "title": "Deadly drone strike in Iraq sparks calls for revenge in Iran",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3378980/deadly-drone-strike-iraq-sparks-calls-revenge-iran"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
           "lean": "center-left",
-          "title": "Iran targets Kuwait military base as US drone strike in Iraq kills three Iranians",
-          "url": "https://www.independent.co.uk/news/world/middle-east/iran-kuwait-air-base-attack-us-strike-iraq-middle-east-latest-b3106826.html"
+          "title": "Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
+          "url": "https://www.pbs.org/newshour/world/iran-blames-u-s-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi"
         },
         {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "Drone Strike in Iraq Kills Several Iranians",
-          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "Iran condemns 'US attack' in Iraq that killed three Iranians",
-          "url": "https://www.straitstimes.com/world/middle-east/iran-condemns-us-attack-in-iraq-that-killed-three-iranians"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "id": "2026-12-22-1sebxxt",
-      "topic": "business",
-      "topicLabel": "Business",
-      "topicShort": "BUSINESS",
-      "title": "Elon Musk, SpaceX distribute shares to millions of US children through Trump Accounts",
-      "summary": "President Donald Trump made the announcement Monday in Mar-a-Lago. The rocket company SpaceX said it would donate one share to each account, and CEO Elon Musk said he'd match it with another.",
-      "url": "https://timesofindia.indiatimes.com/business/international-business/elon-musk-spacex-distribute-shares-to-millions-of-us-children-through-trump-accounts/articleshow/136947231.cms",
-      "headlineSource": "Times of India",
-      "summarySource": "NPR",
-      "publishedAt": "2026-12-22T10:42:58.000Z",
-      "sourceCount": 7,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 2,
-      "score": 19.41,
-      "scoreComponents": {
-        "breadth": 9,
-        "diversity": 6.4,
-        "wire": 1.6,
-        "freshness": 2.41,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "Business Insider",
-          "sourceId": "businessinsider",
-          "lean": "center-left",
-          "title": "Elon Musk’s SpaceX stock donation to Trump Accounts comes with a little shameless self-promo",
-          "url": "https://www.businessinsider.com/elon-musk-spacex-stock-giveaway-trump-account-2026-12"
-        },
-        {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-          "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html"
-        },
-        {
-          "source": "Fox Business",
-          "sourceId": "foxbusiness",
-          "lean": "right",
-          "title": "SpaceX shares land in kids' Trump Accounts: 'Just incredible'",
-          "url": "https://www.foxbusiness.com/personal-finance/spacex-shares-land-kids-trump-accounts-incredible"
-        },
-        {
-          "source": "Guardian Business",
-          "sourceId": "guardian_biz",
+          "source": "The Guardian",
+          "sourceId": "guardian",
           "lean": "left",
-          "title": "Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children",
-          "url": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation"
-        },
-        {
-          "source": "NPR",
-          "sourceId": "npr",
-          "lean": "center-left",
-          "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
-          "url": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children"
-        },
-        {
-          "source": "NYT Business",
-          "sourceId": "nyt_business",
-          "lean": "center-left",
-          "title": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
-          "url": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html"
-        },
-        {
-          "source": "Times of India",
-          "sourceId": "toi",
-          "lean": "center",
-          "title": "Elon Musk, SpaceX distribute shares to millions of US children through Trump Accounts",
-          "url": "https://timesofindia.indiatimes.com/business/international-business/elon-musk-spacex-distribute-shares-to-millions-of-us-children-through-trump-accounts/articleshow/136947231.cms"
+          "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
+          "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq"
         }
       ]
     },
     {
-      "rank": 5,
-      "id": "2026-12-22-lmpy6v",
+      "rank": 8,
+      "id": "2026-12-23-l2oq8f",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Ex-husband of Joanne Young guilty of drugging, raping wife",
-      "summary": "Philip Young has been sentenced to at least 24 years behind bars after pleading guilty to 56 charges. These involved drugging and raping his ex-wife in a case that had similarities to the abuse endured by Gisele Pelicot.",
-      "url": "https://www.france24.com/en/ex-husband-of-joanne-young-guilty-of-drugging-raping-wife",
-      "headlineSource": "France 24",
-      "summarySource": "Deutsche Welle",
-      "publishedAt": "2026-12-22T11:29:15.000Z",
-      "sourceCount": 6,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 2,
-      "score": 18.91,
+      "title": "US holds military drills near Cuba as Trump continues to heap pressure on Havana",
+      "summary": "Washington has been ramping up pressure on Havana and pushing for its government to leave power.",
+      "url": "https://www.euronews.com/2026/12/22/us-holds-military-drills-near-cuba-as-trump-continues-to-heap-pressure-on-havana",
+      "headlineSource": "Euronews",
+      "summarySource": "The Straits Times",
+      "publishedAt": "2026-12-23T05:55:17.000Z",
+      "sourceCount": 5,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 3,
+      "score": 16.62,
       "scoreComponents": {
-        "breadth": 8.42,
-        "diversity": 6.4,
-        "wire": 1.6,
-        "freshness": 2.49,
+        "breadth": 7.75,
+        "diversity": 4.45,
+        "wire": 2.4,
+        "freshness": 2.02,
         "softPenalty": 0
       },
       "coverage": [
@@ -433,222 +710,84 @@
           "source": "CBS News",
           "sourceId": "cbs",
           "lean": "center-left",
-          "title": "Man jailed for drugging and raping wife, inviting others to take part",
-          "url": "https://www.cbsnews.com/news/uk-philip-young-sentenced-drugging-raping-wife-other-men-abuse/"
-        },
-        {
-          "source": "Daily Mail",
-          "sourceId": "dailymail",
-          "lean": "right",
-          "title": "Joanne Young nods and smiles at jurors as sixth man is jailed for eight years for sexually abusing her - after husband and five others locked up for rape campaign",
-          "url": "https://www.dailymail.com/crime-desk/article-16387767/man-sentence-assaulting-Joanne-Young-ex-husband-advertised-sex.html"
-        },
-        {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "UK man gets life sentence for drugging, raping his wife",
-          "url": "https://www.dw.com/en/uk-man-gets-life-sentence-for-drugging-raping-his-wife/a-80271507?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "Ex-husband of Joanne Young guilty of drugging, raping wife",
-          "url": "https://www.france24.com/en/ex-husband-of-joanne-young-guilty-of-drugging-raping-wife"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Mohammed Hassan jailed for eight years after sexually assaulting Joanne Young – latest updates",
-          "url": "https://www.theguardian.com/uk-news/live/2026/dec/22/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates"
-        },
-        {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men",
-          "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "id": "2026-12-22-m5t48a",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Security Council recommends top official Catherine Pollard as caretaker UN chief",
-      "summary": "The resolution said Pollard would not be considered for appointment as the next permanent secretary-general.",
-      "url": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
-      "headlineSource": "Euronews",
-      "summarySource": "Euronews",
-      "publishedAt": "2026-12-22T09:29:05.000Z",
-      "sourceCount": 6,
-      "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 4,
-      "score": 17.82,
-      "scoreComponents": {
-        "breadth": 8.42,
-        "diversity": 3.9,
-        "wire": 3.2,
-        "freshness": 2.3,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
-          "lean": "center-left",
-          "title": "Who is Catherine Pollard, the interim UN chief, and what happens next?",
-          "url": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss"
+          "title": "U.S. ramps up military activity near Cuba amid tensions with Havana",
+          "url": "https://www.cbsnews.com/news/united-states-cuba-military-activity-havana/"
         },
         {
           "source": "Euronews",
           "sourceId": "euronews",
           "lean": "center",
-          "title": "Security Council recommends top official Catherine Pollard as caretaker UN chief",
-          "url": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief"
+          "title": "US holds military drills near Cuba as Trump continues to heap pressure on Havana",
+          "url": "https://www.euronews.com/2026/12/22/us-holds-military-drills-near-cuba-as-trump-continues-to-heap-pressure-on-havana"
         },
         {
           "source": "France 24",
           "sourceId": "france24",
           "lean": "center",
-          "title": "UN Security Council picks interim chief",
-          "url": "https://www.france24.com/en/un-security-council-picks-interim-chief"
+          "title": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
+          "url": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana"
         },
         {
-          "source": "South China Morning Post",
-          "sourceId": "scmp",
-          "lean": "center",
-          "title": "UN Security Council recommends caretaker leader as Guterres succession stalls",
-          "url": "https://www.scmp.com/news/world/article/3378936/un-security-council-picks-caretaker-leader-guterres-successor-search-stalls"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
-          "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh"
-        },
-        {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
-          "url": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "id": "2026-12-22-1toljmk",
-      "topic": "tech",
-      "topicLabel": "Technology & physical science",
-      "topicShort": "TECH",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "summary": "The team of tens of OpenAI agents had been assigned to work on improving the performance of computer chips.",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
-      "headlineSource": "BBC News",
-      "summarySource": "The Straits Times",
-      "publishedAt": "2026-12-22T09:18:24.000Z",
-      "sourceCount": 7,
-      "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 3,
-      "score": 17.59,
-      "scoreComponents": {
-        "breadth": 9,
-        "diversity": 3.9,
-        "wire": 2.4,
-        "freshness": 2.29,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o"
-        },
-        {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
-          "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html"
-        },
-        {
-          "source": "Guardian Tech",
-          "sourceId": "guardian_tech",
-          "lean": "left",
-          "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
-          "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry"
-        },
-        {
-          "source": "NPR",
-          "sourceId": "npr",
-          "lean": "center-left",
-          "title": "AI agents organize 'wedding,' write poetry in the latest instance of misbehavior",
-          "url": "https://www.npr.org/2026/12/22/nx-s1-6087984/ai-agents-organize-wedding-write-poetry"
-        },
-        {
-          "source": "NYT Technology",
-          "sourceId": "nyt_tech",
-          "lean": "center-left",
-          "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
-          "url": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html"
-        },
-        {
-          "source": "Sky News",
-          "sourceId": "skynews",
-          "lean": "center",
-          "title": "OpenAI halts experiment after AI agents start pursuing own goals including 'group wedding'",
-          "url": "https://news.sky.com/story/openai-halts-experiment-after-ai-agents-start-pursuing-own-goals-including-group-wedding-13626354"
+          "source": "New York Post",
+          "sourceId": "nypost",
+          "lean": "right",
+          "title": "Trump says no ‘immediate situation’ requires military action in Cuba",
+          "url": "https://nypost.com/2026/12/23/us-news/trump-says-no-immediate-situation-requires-military-action-in-cuba/"
         },
         {
           "source": "The Straits Times",
           "sourceId": "straitstimes",
           "lean": "center",
-          "title": "An OpenAI model took it upon itself to write poems and plan a wedding. Here’s what to know",
-          "url": "https://www.straitstimes.com/world/united-states/an-openai-model-took-it-upon-itself-to-write-poems-and-plan-a-wedding-heres-what-to-know"
+          "title": "US holds military drills near Cuba as tensions grow",
+          "url": "https://www.straitstimes.com/world/united-states/us-holds-military-drills-near-cuba-as-tensions-grow"
         }
       ]
     },
     {
-      "rank": 8,
-      "id": "2026-12-22-14glait",
+      "rank": 9,
+      "id": "2026-12-23-1d7oeys",
       "topic": "health",
       "topicLabel": "Health, life science & climate",
       "topicShort": "HEALTH",
-      "title": "China confirms first Mers virus cases since 2015, including one death",
-      "summary": "Three people infected with MERS in Urumqi, but the UN health agency has advised against travel restrictions on China.",
-      "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
-      "headlineSource": "The Guardian",
-      "summarySource": "Al Jazeera",
-      "publishedAt": "2026-12-22T11:33:35.000Z",
-      "sourceCount": 7,
+      "title": "Source of Mers virus cases in China remains unexplained",
+      "summary": "Health officials are looking into MERS, or Middle East respiratory syndrome, in China. At least one person among three known cases has died, according to Chinese officials.",
+      "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo",
+      "headlineSource": "BBC Health",
+      "summarySource": "CBS News",
+      "publishedAt": "2026-12-23T00:27:29.000Z",
+      "sourceCount": 5,
       "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 2,
-      "score": 16.99,
+      "leanSpread": 0.75,
+      "wireCount": 1,
+      "score": 14.64,
       "scoreComponents": {
-        "breadth": 9,
-        "diversity": 3.9,
-        "wire": 1.6,
-        "freshness": 2.49,
+        "breadth": 7.75,
+        "diversity": 4.45,
+        "wire": 0.8,
+        "freshness": 1.63,
         "softPenalty": 0
       },
       "coverage": [
         {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
+          "source": "BBC Health",
+          "sourceId": "bbc_health",
+          "lean": "center",
+          "title": "Source of Mers virus cases in China remains unexplained",
+          "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
           "lean": "center-left",
-          "title": "MERS cases confirmed in China: Here’s what you need to know",
-          "url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss"
+          "title": "What we know about MERS as Chinese officials report 3 confirmed cases",
+          "url": "https://www.cbsnews.com/video/what-we-know-mers-chinese-officials-report-3-confirmed-cases/"
+        },
+        {
+          "source": "Fox Health",
+          "sourceId": "fox_health",
+          "lean": "right",
+          "title": "Deadly coronavirus relative surfaces in China with no clear link between patients",
+          "url": "https://www.foxnews.com/health/deadly-coronavirus-relative-surfaces-china-no-clear-link-between-patients"
         },
         {
           "source": "NBC News",
@@ -658,142 +797,66 @@
           "url": "https://www.nbcnews.com/video/china-confirms-first-mers-cases-since-2015-with-one-death-275684933726"
         },
         {
-          "source": "Newsweek",
-          "sourceId": "newsweek",
-          "lean": "center",
-          "title": "Timeline of China's Deadly MERS Outbreak",
-          "url": "https://www.newsweek.com/timeline-china-deadly-mers-outbreak-12850790"
-        },
-        {
-          "source": "STAT News",
-          "sourceId": "statnews",
-          "lean": "center",
-          "title": "New cases of the coronavirus MERS confirmed in China, raising questions about spread",
-          "url": "https://www.statnews.com/2026/12/21/health-news-new-coronavirus-mers-cases-confirmed-in-china-raising-questions/"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "China confirms first Mers virus cases since 2015, including one death",
-          "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death"
-        },
-        {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "WHO probes unexplained spread of deadly MERS virus in northwest China",
-          "url": "https://www.japantimes.co.jp/news/2026/12/22/asia-pacific/science-health/who-mers-virus-china/"
-        },
-        {
           "source": "The New York Times",
           "sourceId": "nytimes",
           "lean": "center-left",
-          "title": "China on Alert After the Return of a Coronavirus Last Seen in 2015",
-          "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "id": "2026-12-22-1g480tq",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "SpaceX successfully catches booster after Starship rocket launch",
-      "summary": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
-      "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo",
-      "headlineSource": "BBC News",
-      "summarySource": "BBC News",
-      "publishedAt": "2026-12-22T10:09:11.000Z",
-      "sourceCount": 4,
-      "leanCount": 2,
-      "leanSpread": 0.25,
-      "wireCount": 4,
-      "score": 14.48,
-      "scoreComponents": {
-        "breadth": 6.97,
-        "diversity": 1.95,
-        "wire": 3.2,
-        "freshness": 2.36,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "SpaceX successfully catches booster after Starship rocket launch",
-          "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "SpaceX launches world's largest rocket, successfully catches booster",
-          "url": "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "WATCH: SpaceX's Starship blasts off on test flight redo, with successful booster return",
-          "url": "https://www.pbs.org/newshour/science/spacexs-starship-blasts-off-on-test-flight-redo-with-booster-returning-to-pad-this-time"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "SpaceX aims to cap Starship flight with unprecedented rocket recovery",
-          "url": "https://www.straitstimes.com/world/spacex-aims-to-cap-starship-flight-with-unprecedented-rocket-recovery"
+          "title": "What to Know About the Mysterious New MERS Cases in China",
+          "url": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html"
         }
       ]
     },
     {
       "rank": 10,
-      "id": "2026-12-22-b7qp37",
-      "topic": "business",
-      "topicLabel": "Business",
-      "topicShort": "BUSINESS",
-      "title": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
-      "summary": "Revised document sets out rules for Claude when working with other AI systems.",
-      "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
-      "headlineSource": "Al Jazeera",
-      "summarySource": "Al Jazeera",
-      "publishedAt": "2026-12-22T05:01:01.000Z",
-      "sourceCount": 3,
-      "leanCount": 2,
-      "leanSpread": 0.25,
-      "wireCount": 2,
-      "score": 11.49,
+      "id": "2026-12-23-4tyg6p",
+      "topic": "health",
+      "topicLabel": "Health, life science & climate",
+      "topicShort": "HEALTH",
+      "title": "CDC releases a measles-response plan, but it's short on specifics",
+      "summary": "Public health leaders warn funding cuts and mixed messages on vaccines could hamper the plan to regain measles elimination status.",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+      "headlineSource": "NPR",
+      "summarySource": "STAT News",
+      "publishedAt": "2026-12-23T10:22:37.000Z",
+      "sourceCount": 4,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 1,
+      "score": 14.61,
       "scoreComponents": {
-        "breadth": 6,
-        "diversity": 1.95,
-        "wire": 1.6,
-        "freshness": 1.94,
+        "breadth": 6.97,
+        "diversity": 4.45,
+        "wire": 0.8,
+        "freshness": 2.39,
         "softPenalty": 0
       },
       "coverage": [
         {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
-          "lean": "center-left",
-          "title": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
-          "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss"
+          "source": "Daily Mail Health",
+          "sourceId": "dailymail_hea",
+          "lean": "right",
+          "title": "How long it could take to banish measles from America as cases soar past 35-year high",
+          "url": "https://www.dailymail.com/health/article-16389057/cdc-measles-elimination-plan-usa.html"
         },
         {
-          "source": "Business Insider",
-          "sourceId": "businessinsider",
+          "source": "NPR",
+          "sourceId": "npr",
           "lean": "center-left",
-          "title": "Anthropic laid out the 7 commandments for Claude, including thou shalt not kill humanity",
-          "url": "https://www.businessinsider.com/anthropic-claude-constitution-hard-restraints-dont-kill-humanity-2026-12"
+          "title": "CDC releases a measles-response plan, but it's short on specifics",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics"
         },
         {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
+          "source": "NYT Health",
+          "sourceId": "nyt_health",
+          "lean": "center-left",
+          "title": "C.D.C. Announces Strategy for U.S. to Regain Measles Elimination Status",
+          "url": "https://www.nytimes.com/2026/12/22/health/cdc-measles-elimination-plan.html"
+        },
+        {
+          "source": "STAT News",
+          "sourceId": "statnews",
           "lean": "center",
-          "title": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
-          "url": "https://www.straitstimes.com/world/united-states/anthropic-updates-claudes-rules-to-better-police-ai"
+          "title": "STAT+: CDC releases plan to eliminate measles again — but says it will take years",
+          "url": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/"
         }
       ]
     }
