@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "edition": "2026-12-24",
-  "generatedAt": "2026-12-24T11:29:29.821Z",
+  "edition": "2026-12-25",
+  "generatedAt": "2026-12-25T11:32:48.095Z",
   "timezone": "America/Chicago",
   "storyCount": 10,
   "method": {
@@ -12,41 +12,53 @@
   },
   "feeds": {
     "attempted": 63,
-    "succeeded": 63,
-    "failed": []
+    "succeeded": 62,
+    "failed": [
+      {
+        "id": "nature",
+        "error": "HTTP 503"
+      }
+    ]
   },
   "stories": [
     {
       "rank": 1,
-      "id": "2026-12-24-dcedip",
-      "topic": "tech",
-      "topicLabel": "Technology & physical science",
-      "topicShort": "TECH",
-      "title": "US, China extend trade truce by six months amid AI chip tensions",
-      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "url": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
-      "headlineSource": "Deutsche Welle",
-      "summarySource": "BBC News",
-      "publishedAt": "2026-12-24T11:09:31.000Z",
-      "sourceCount": 17,
+      "id": "2026-12-25-1qeijj2",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+      "summary": "The move raised the prospect of renewed trade tensions between the world’s two biggest economies.",
+      "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+      "headlineSource": "Al Jazeera",
+      "summarySource": "The Straits Times",
+      "publishedAt": "2026-12-25T10:56:42.000Z",
+      "sourceCount": 16,
       "leanCount": 4,
       "leanSpread": 1,
-      "wireCount": 8,
-      "score": 24.58,
+      "wireCount": 9,
+      "score": 24.31,
       "scoreComponents": {
-        "breadth": 12.51,
+        "breadth": 12.26,
         "diversity": 6.4,
         "wire": 3.2,
-        "freshness": 2.47,
+        "freshness": 2.44,
         "softPenalty": 0
       },
       "coverage": [
         {
-          "source": "Ars Technica",
-          "sourceId": "arstechnica",
-          "lean": "center",
-          "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-          "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/"
+          "source": "ABC News",
+          "sourceId": "abc",
+          "lean": "center-left",
+          "title": "Trump says he'll sign chip export control bill that Congress passed unanimously",
+          "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+        },
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+          "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss"
         },
         {
           "source": "BBC News",
@@ -63,13 +75,6 @@
           "url": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended"
         },
         {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-          "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
-        },
-        {
           "source": "Deutsche Welle",
           "sourceId": "dw",
           "lean": "center",
@@ -77,39 +82,25 @@
           "url": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf"
         },
         {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "US and China extend trade truce until July 2027 despite tensions over chip restrictions",
+          "url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"
+        },
+        {
           "source": "Fox Business",
           "sourceId": "foxbusiness",
           "lean": "right",
-          "title": "Trump extends China trade truce by 6 months as he weighs chip export curbs",
-          "url": "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "US and China extend trade truce by six months, freezing tariffs until July",
-          "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july"
-        },
-        {
-          "source": "MarketWatch",
-          "sourceId": "marketwatch",
-          "lean": "center",
-          "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-          "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories"
-        },
-        {
-          "source": "NBC News",
-          "sourceId": "nbc",
-          "lean": "center-left",
-          "title": "U.S. and China extend trade truce by 6 months in surprise announcement",
-          "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200"
+          "title": "Trump plans to sign sweeping AI chip export bill as China threatens countermeasures",
+          "url": "https://www.foxbusiness.com/politics/trump-ai-chip-export-bill-china-retaliation"
         },
         {
           "source": "NPR",
           "sourceId": "npr",
           "lean": "center-left",
-          "title": "U.S. and China agree to extend their trade truce for 6 months",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
+          "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
         },
         {
           "source": "NYT Business",
@@ -122,65 +113,72 @@
           "source": "PBS NewsHour",
           "sourceId": "pbs",
           "lean": "center-left",
-          "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
-          "url": "https://www.pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months"
+          "title": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
+          "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china"
+        },
+        {
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
+          "lean": "center",
+          "title": "Trump signals selective China chip curbs by saying only ‘elite’ tech is off limits",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3379308/trump-signals-selective-china-chip-curbs-saying-only-elite-tech-limits"
         },
         {
           "source": "The Guardian",
           "sourceId": "guardian",
           "lean": "left",
-          "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-          "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+          "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+        },
+        {
+          "source": "The Hill",
+          "sourceId": "thehill",
+          "lean": "center",
+          "title": "Trump says he'll sign chip export bill, but 'details' are up to him",
+          "url": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/"
         },
         {
           "source": "The Independent",
           "sourceId": "independent",
           "lean": "center-left",
-          "title": "US and China extend trade truce by six months amid fresh tensions over AI chip curbs",
-          "url": "https://www.independent.co.uk/news/world/americas/us-china-trade-truce-extension-chip-curbs-b3108001.html"
+          "title": "Trump says he will sign law restricting China’s AI chip access despite doubts",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-restricting-china-ai-chip-access-b3108260.html"
         },
         {
           "source": "The Japan Times",
           "sourceId": "japantimes",
           "lean": "center",
-          "title": "U.S. and China agree to extend trade truce by another six months",
-          "url": "https://www.japantimes.co.jp/business/2026/12/24/us-china-trade-truce-six-months/"
+          "title": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation",
+          "url": "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/"
         },
         {
           "source": "The Straits Times",
           "sourceId": "straitstimes",
           "lean": "center",
-          "title": "US, China agree to extend trade truce for six months until July 10",
-          "url": "https://www.straitstimes.com/world/united-states/us-and-china-agree-on-6-month-extension-of-busan-trade-pact"
-        },
-        {
-          "source": "Times of India",
-          "sourceId": "toi",
-          "lean": "center",
-          "title": "What are America’s new chip rules that have brought China, Japan & Europe together",
-          "url": "https://timesofindia.indiatimes.com/technology/tech-news/what-are-americas-new-chip-rules-that-have-brought-china-japan-and-europe-together/articleshow/137012886.cms"
+          "title": "Trump to sign Bill restricting China’s access to AI chips; Beijing threatens retaliation",
+          "url": "https://www.straitstimes.com/world/united-states/trump-says-will-not-veto-us-chip-export-control-bill-reports-nbc-news"
         }
       ]
     },
     {
       "rank": 2,
-      "id": "2026-12-24-vmsqca",
+      "id": "2026-12-25-1rj4a6p",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Russia bombards Ukraine ahead of Christmas ceasefire",
-      "summary": "Ukraine and European allies have called on Russia to prolong the two-day truce that took effect on Wednesday. Two more ceasefires are to coincide with the new year and Orthodox Christmas celebrations.",
-      "url": "https://www.pbs.org/newshour/show/russia-bombards-ukraine-ahead-of-christmas-ceasefire",
-      "headlineSource": "PBS NewsHour",
-      "summarySource": "Deutsche Welle",
-      "publishedAt": "2026-12-24T11:19:09.000Z",
-      "sourceCount": 16,
+      "title": "Russia and Ukraine swap accusations over Christmas ceasefire",
+      "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+      "url": "https://www.straitstimes.com/world/europe/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say",
+      "headlineSource": "The Straits Times",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-25T11:20:31.000Z",
+      "sourceCount": 14,
       "leanCount": 4,
       "leanSpread": 1,
-      "wireCount": 8,
-      "score": 24.35,
+      "wireCount": 7,
+      "score": 23.8,
       "scoreComponents": {
-        "breadth": 12.26,
+        "breadth": 11.72,
         "diversity": 6.4,
         "wire": 3.2,
         "freshness": 2.48,
@@ -191,92 +189,85 @@
           "source": "Al Jazeera",
           "sourceId": "aljazeera",
           "lean": "center-left",
-          "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
-          "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss"
+          "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+          "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss"
         },
         {
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno"
+          "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo"
         },
         {
           "source": "CBS News",
           "sourceId": "cbs",
           "lean": "center-left",
-          "title": "Russian missiles slam Ukraine before Christmas ceasefire",
-          "url": "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/"
+          "title": "Ukraine and Russia accuse each other of violating holiday truce",
+          "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+        },
+        {
+          "source": "Daily Mail",
+          "sourceId": "dailymail",
+          "lean": "right",
+          "title": "Pope prays for 'peace of Christmas' all over the world as Ukraine and Russia's 48-hour ceasefire holds despite both sides claiming violations",
+          "url": "https://www.dailymail.com/news/article-16393821/Pope-prays-peace-Christmas-world-Ukraine-Russias-48-hour-ceasefire-holds.html"
         },
         {
           "source": "Deutsche Welle",
           "sourceId": "dw",
           "lean": "center",
-          "title": "Ukraine war: Kyiv and European allies call for extending two-day truce",
-          "url": "https://www.dw.com/en/ukraine-war-kyiv-and-european-allies-call-for-extending-two-day-truce/live-80289926?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "Euronews",
-          "sourceId": "euronews",
-          "lean": "center",
-          "title": "Ukraine: Firefighters battle blaze at ICRC offices in Kyiv after Russian attack",
-          "url": "https://www.euronews.com/video/2026/12/23/ukraine-firefighters-battle-blaze-at-icrc-offices-in-kyiv-after-russian-attack"
+          "title": "Ukraine: Christmas ceasefire largely holding despite minor violations",
+          "url": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-rdf"
         },
         {
           "source": "Fox News",
           "sourceId": "foxnews",
           "lean": "right",
-          "title": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
-          "url": "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire"
+          "title": "Trump says Russia-Ukraine Christmas ceasefire is 'in effect NOW,' calls it 'step forward toward PEACE'",
+          "url": "https://www.foxnews.com/world/trump-says-russia-ukraine-christmas-ceasefire-in-effect-now-calls-step-forward-toward-peace"
         },
         {
           "source": "France 24",
           "sourceId": "france24",
           "lean": "center",
-          "title": "Live: EU, European leaders back Ukraine's call for continuous truce until January 8",
-          "url": "https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors"
+          "title": "Ukraine war live: Four wounded in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
+          "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce"
         },
         {
-          "source": "New York Post",
-          "sourceId": "nypost",
-          "lean": "right",
-          "title": "Zelensky warned Trump of massive Russian attack before Christmas cease-fire as strikes kill at least 19",
-          "url": "https://nypost.com/2026/12/23/us-news/zelensky-warned-trump-of-massive-russian-attack-ahead-of-christmas-cease-fire/"
+          "source": "NBC News",
+          "sourceId": "nbc",
+          "lean": "center-left",
+          "title": "Russia-Ukraine Christmas truce holds, but an extension is elusive",
+          "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385"
         },
         {
-          "source": "Newsweek",
-          "sourceId": "newsweek",
-          "lean": "center",
-          "title": "Poll of the Day: Has Donald Trump Handled Ukraine and Russia Well?",
-          "url": "https://www.newsweek.com/poll-donald-trump-handled-ukraine-russia-well-ceasefire-12867212"
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
         },
         {
           "source": "PBS NewsHour",
           "sourceId": "pbs",
           "lean": "center-left",
-          "title": "Russia bombards Ukraine ahead of Christmas ceasefire",
-          "url": "https://www.pbs.org/newshour/show/russia-bombards-ukraine-ahead-of-christmas-ceasefire"
+          "title": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
+          "url": "https://www.pbs.org/newshour/show/as-christmas-ceasefire-holds-a-look-at-where-the-ukraine-war-stands"
         },
         {
           "source": "Sky News",
           "sourceId": "skynews",
           "lean": "center",
-          "title": "Two-day Ukraine-Russia ceasefire begins - as both sides warn they will 'respond' to violations",
-          "url": "https://news.sky.com/story/two-day-ukraine-russia-ceasefire-begins-as-both-sides-warn-they-will-respond-to-violations-13627170"
+          "title": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations",
+          "url": "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326"
         },
         {
           "source": "The Guardian",
           "sourceId": "guardian",
           "lean": "left",
-          "title": "Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce – Europe live",
-          "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Ukraine-Russia war latest: Zelensky calls for two week Christmas ceasefire after Trump warns both sides to stick to truce",
-          "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-truce-ceasefire-strikes-trump-putin-zelensky-b3107939.html"
+          "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+          "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
         },
         {
           "source": "The New York Times",
@@ -289,40 +280,33 @@
           "source": "The Straits Times",
           "sourceId": "straitstimes",
           "lean": "center",
-          "title": "Christmas truce takes effect in war-weary Ukraine a day after air strikes kill at least 20 people",
-          "url": "https://www.straitstimes.com/world/europe/christmas-truce-takes-effect-in-war-weary-ukraine"
-        },
-        {
-          "source": "Times of India",
-          "sourceId": "toi",
-          "lean": "center",
-          "title": "Russia says Ukraine violated US-brokered Christmas ceasefire 346 times",
-          "url": "https://timesofindia.indiatimes.com/world/europe/russia-says-ukraine-violated-us-brokered-christmas-ceasefire-346-times/articleshow/137010433.cms"
+          "title": "Russia and Ukraine swap accusations over Christmas ceasefire",
+          "url": "https://www.straitstimes.com/world/europe/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say"
         }
       ]
     },
     {
       "rank": 3,
-      "id": "2026-12-24-1k19c4q",
+      "id": "2026-12-25-t2xy2p",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
-      "headlineSource": "BBC News",
+      "title": "Major winter storm disrupts US Christmas travel as hundereds of flights cancelled",
+      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "url": "https://www.euronews.com/2026/12/25/major-winter-storm-disrupts-us-christmas-travel-as-hundereds-of-flights-cancelled",
+      "headlineSource": "Euronews",
       "summarySource": "BBC News",
-      "publishedAt": "2026-12-24T01:15:00.000Z",
-      "sourceCount": 10,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 4,
-      "score": 21.66,
+      "publishedAt": "2026-12-25T11:25:10.000Z",
+      "sourceCount": 9,
+      "leanCount": 3,
+      "leanSpread": 0.5,
+      "wireCount": 6,
+      "score": 19.55,
       "scoreComponents": {
-        "breadth": 10.38,
-        "diversity": 6.4,
+        "breadth": 9.97,
+        "diversity": 3.9,
         "wire": 3.2,
-        "freshness": 1.69,
+        "freshness": 2.49,
         "softPenalty": 0
       },
       "coverage": [
@@ -330,215 +314,249 @@
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"
+          "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o"
         },
         {
-          "source": "CBS News",
-          "sourceId": "cbs",
+          "source": "Business Insider",
+          "sourceId": "businessinsider",
           "lean": "center-left",
-          "title": "Eisenkot holds first face-to-face meeting with Trump",
-          "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"
+          "title": "Photos show flooding and travel disruption as powerful winter storms batter the Northeast over Christmas",
+          "url": "https://www.businessinsider.com/photos-show-flooding-storms-disrupting-christmas-travel-us-2026-12"
         },
         {
-          "source": "CNBC",
-          "sourceId": "cnbc",
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
           "lean": "center",
-          "title": "Trump says 'no immediate plan' for new military action against Iran",
-          "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html"
+          "title": "Storms spark US holiday travel chaos",
+          "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-rdf"
         },
         {
           "source": "Euronews",
           "sourceId": "euronews",
           "lean": "center",
-          "title": "Trump rules out immediate joint Iran offensive after meeting Israeli PM Eisenkot",
-          "url": "https://www.euronews.com/2026/12/23/trump-rules-out-immediate-joint-iran-offensive-after-meeting-israeli-pm-eisenkot"
+          "title": "Major winter storm disrupts US Christmas travel as hundereds of flights cancelled",
+          "url": "https://www.euronews.com/2026/12/25/major-winter-storm-disrupts-us-christmas-travel-as-hundereds-of-flights-cancelled"
         },
         {
-          "source": "Fox News",
-          "sourceId": "foxnews",
-          "lean": "right",
-          "title": "Eisenkot advisor reveals new strategy to counter Iran beyond military strikes",
-          "url": "https://www.foxnews.com/world/eisenkot-advisor-reveals-new-strategy-counter-iran-beyond-military-strikes"
-        },
-        {
-          "source": "NBC News",
-          "sourceId": "nbc",
+          "source": "NPR",
+          "sourceId": "npr",
           "lean": "center-left",
-          "title": "How Trump and Eisenkot's wartime partnership could affect relations in the Middle East",
-          "url": "https://www.nbcnews.com/video/how-trump-and-eisenkot-s-wartime-partnership-could-affect-relations-in-the-middle-east-275754053998"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-          "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran"
-        },
-        {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump",
-          "url": "https://www.japantimes.co.jp/news/2026/12/24/world/politics/israel-syria-dialogue-eisenkot-trump/"
-        },
-        {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
-          "url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "BBC files UN appeal against Iran after being called ‘military target’",
-          "url": "https://www.straitstimes.com/world/europe/bbc-files-un-appeal-against-iran-after-being-called-military-target"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "id": "2026-12-24-1551hjg",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Trump signs $1.4 trillion farm bill into law",
-      "summary": "US President Donald Trump signed a nearly $1.4 trillion farm bill into law.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
-      "headlineSource": "Al Jazeera",
-      "summarySource": "Al Jazeera",
-      "publishedAt": "2026-12-24T04:52:33.000Z",
-      "sourceCount": 11,
-      "leanCount": 3,
-      "leanSpread": 0.75,
-      "wireCount": 3,
-      "score": 19.54,
-      "scoreComponents": {
-        "breadth": 10.75,
-        "diversity": 4.45,
-        "wire": 2.4,
-        "freshness": 1.94,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "ABC News",
-          "sourceId": "abc",
-          "lean": "center-left",
-          "title": "'We'll see': Trump noncommittal on signing chip export control bill",
-          "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
-        },
-        {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
-          "lean": "center-left",
-          "title": "Trump signs $1.4 trillion farm bill into law",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss"
-        },
-        {
-          "source": "CBS News",
-          "sourceId": "cbs",
-          "lean": "center-left",
-          "title": "Trump signs farm bill, thanking Democrats and Republicans for its passage",
-          "url": "https://www.cbsnews.com/video/trump-signs-farm-bill-thanking-democrats-republicans-passage/"
-        },
-        {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-          "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html"
-        },
-        {
-          "source": "MarketWatch",
-          "sourceId": "marketwatch",
-          "lean": "center",
-          "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
-          "url": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories"
-        },
-        {
-          "source": "New York Post",
-          "sourceId": "nypost",
-          "lean": "right",
-          "title": "Trump targets food stamp fraud after bipartisan farm bill gave NY a $2.3B reprieve",
-          "url": "https://nypost.com/2026/12/23/us-news/trump-targets-food-stamp-fraud-after-bipartisan-farm-bill-gave-ny-a-2-3b-reprieve/"
-        },
-        {
-          "source": "Newsweek",
-          "sourceId": "newsweek",
-          "lean": "center",
-          "title": "What the Trump SNAP Crackdown Could Mean for Food Stamp Recipients",
-          "url": "https://www.newsweek.com/what-the-trump-snap-crackdown-could-mean-for-food-stamp-recipients-12866504"
+          "title": "Morning news brief",
+          "url": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief"
         },
         {
           "source": "PBS NewsHour",
           "sourceId": "pbs",
           "lean": "center-left",
-          "title": "WATCH: Trump signs 5-year farm bill to expand ethanol in gasoline and delay SNAP changes",
-          "url": "https://www.pbs.org/newshour/politics/watch-live-trump-expected-to-sign-farm-bill-at-mar-a-lago"
+          "title": "Winter weather and heavy rain threaten Christmas Eve travels across eastern U.S.",
+          "url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
         },
         {
-          "source": "The Hill",
-          "sourceId": "thehill",
-          "lean": "center",
-          "title": "Trump signs farm bill into law",
-          "url": "https://thehill.com/newsletters/energy-environment/6300677-trump-signs-farm-bill-into-law/"
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us"
         },
         {
           "source": "The Independent",
           "sourceId": "independent",
           "lean": "center-left",
-          "title": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law",
-          "url": "https://www.independent.co.uk/news/world/americas/donald-trump-palm-beach-iowa-congress-usa-b3107901.html"
+          "title": "Winter storm causes Christmas Day travel chaos and Delta plane slides off runway",
+          "url": "https://www.independent.co.uk/news/world/americas/ground-stops-us-airports-weather-delays-updates-b3108228.html"
         },
         {
           "source": "The Straits Times",
           "sourceId": "straitstimes",
           "lean": "center",
-          "title": "Trump signs first US farm Bill since 2018 as growers struggle with high costs",
-          "url": "https://www.straitstimes.com/world/united-states/trump-signs-first-us-farm-bill-since-2018-as-growers-struggle-with-high-costs"
+          "title": "Wretched weather in US prompts holiday travel chaos",
+          "url": "https://www.straitstimes.com/world/united-states/wretched-weather-in-us-prompts-holiday-travel-chaos"
         }
       ]
     },
     {
-      "rank": 5,
-      "id": "2026-12-24-3emosf",
-      "topic": "tech",
-      "topicLabel": "Technology & physical science",
-      "topicShort": "TECH",
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "summary": "SpaceX's move disrupted Ukraine's military operations against invader Russia, officials say.",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
-      "headlineSource": "BBC News",
-      "summarySource": "The Straits Times",
-      "publishedAt": "2026-12-24T11:09:16.000Z",
-      "sourceCount": 11,
+      "rank": 4,
+      "id": "2026-12-25-1mbcwrn",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+      "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+      "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
+      "headlineSource": "Al Jazeera",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-25T10:48:41.000Z",
+      "sourceCount": 6,
       "leanCount": 3,
       "leanSpread": 0.5,
-      "wireCount": 3,
-      "score": 19.52,
+      "wireCount": 4,
+      "score": 17.95,
       "scoreComponents": {
-        "breadth": 10.75,
+        "breadth": 8.42,
         "diversity": 3.9,
-        "wire": 2.4,
-        "freshness": 2.47,
+        "wire": 3.2,
+        "freshness": 2.43,
         "softPenalty": 0
       },
       "coverage": [
         {
-          "source": "Ars Technica",
-          "sourceId": "arstechnica",
-          "lean": "center",
-          "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-          "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+          "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss"
         },
         {
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+          "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+          "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "What to know as ex-PM Hasina defies death sentence to plan return to Bangladesh",
+          "url": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
+          "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
+          "url": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html"
+        },
+        {
+          "source": "Times of India",
+          "sourceId": "toi",
+          "lean": "center",
+          "title": "'This is laughable': Hasina aide accuses Dhaka of withholding travel passes",
+          "url": "https://timesofindia.indiatimes.com/india/this-is-laughable-hasina-aide-accuses-dhaka-of-holding-travel-passes/articleshow/137037723.cms"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "2026-12-25-rts5cn",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Trump doesn't rule out US military action against Cuba",
+      "summary": "Tensions between the United States and Cuba are escalating, as President Donald Trump has refused to rule out military action against the Caribbean island. ” He also told NBC he would decide within the “next couple of weeks” whether military operations were…",
+      "url": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf",
+      "headlineSource": "Deutsche Welle",
+      "summarySource": "France 24",
+      "publishedAt": "2026-12-25T09:37:54.000Z",
+      "sourceCount": 8,
+      "leanCount": 2,
+      "leanSpread": 0.5,
+      "wireCount": 4,
+      "score": 17.53,
+      "scoreComponents": {
+        "breadth": 9.51,
+        "diversity": 2.5,
+        "wire": 3.2,
+        "freshness": 2.32,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Why talk of US military action against Cuba is growing",
+          "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o"
+        },
+        {
+          "source": "Daily Mail",
+          "sourceId": "dailymail",
+          "lean": "right",
+          "title": "Trump warns Iran might not be around much longer while admitting it's a 'terrible thing to say at Christmastime'",
+          "url": "https://www.dailymail.com/news/article-16393593/Trump-Iran-soon-annihilated-Christmas.html"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Trump doesn't rule out US military action against Cuba",
+          "url": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Fox News",
+          "sourceId": "foxnews",
+          "lean": "right",
+          "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
+          "url": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "Trump refuses to rule out military action against Cuba",
+          "url": "https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba"
+        },
+        {
+          "source": "The Hill",
+          "sourceId": "thehill",
+          "lean": "center",
+          "title": "Trump on Cuba's leadership: 'If they don't behave, they're not going to be around too long'",
+          "url": "https://thehill.com/homenews/administration/6302035-trump-warns-cuba-military-action/"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "China says US should ‘cease threats of force’ against Cuba",
+          "url": "https://www.straitstimes.com/world/united-states/china-says-us-should-cease-threats-of-force-against-cuba"
+        },
+        {
+          "source": "Washington Examiner",
+          "sourceId": "examiner",
+          "lean": "right",
+          "title": "Trump plans to ‘figure out’ need for military action against Cuba over next few weeks",
+          "url": "https://www.washingtonexaminer.com/policy/defense/4844511/trump-plans-figure-out-need-military-action-cuba-next-few-weeks/"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "2026-12-25-1kojba1",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
+      "headlineSource": "BBC Technology",
+      "summarySource": "BBC Technology",
+      "publishedAt": "2026-12-25T04:10:08.000Z",
+      "sourceCount": 6,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 1,
+      "score": 17.5,
+      "scoreComponents": {
+        "breadth": 8.42,
+        "diversity": 6.4,
+        "wire": 0.8,
+        "freshness": 1.88,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC Technology",
+          "sourceId": "bbc_tech",
+          "lean": "center",
+          "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
           "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo"
         },
         {
@@ -549,11 +567,11 @@
           "url": "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/"
         },
         {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-          "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html"
+          "source": "Guardian Business",
+          "sourceId": "guardian_biz",
+          "lean": "left",
+          "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+          "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
         },
         {
           "source": "NYT Business",
@@ -563,71 +581,43 @@
           "url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html"
         },
         {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-          "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
-        },
-        {
           "source": "The Hill",
           "sourceId": "thehill",
           "lean": "center",
-          "title": "SpaceX responsible for Ukraine Starlink restrictions",
-          "url": "https://thehill.com/newsletters/defense-national-security/6300629-spacex-responsible-for-ukraine-starlink-restrictions/"
+          "title": "Musk blasts House Democrat as 'traitor to the United States' over Starlink probe",
+          "url": "https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/"
         },
         {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "SpaceX says unauthorized drone use led to Starlink slowdown in Ukraine",
-          "url": "https://www.independent.co.uk/news/world/europe/spacex-starlink-russia-ukraine-war-drones-b3107942.html"
-        },
-        {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "SpaceX acknowledges throttling Starlink over Ukrainian drone use",
-          "url": "https://www.japantimes.co.jp/business/2026/12/24/tech/spacex-starlink-ukraine-drone/"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-          "url": "https://www.straitstimes.com/world/europe/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorised-drone-use"
-        },
-        {
-          "source": "The Verge",
-          "sourceId": "verge",
-          "lean": "center-left",
-          "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-          "url": "https://www.theverge.com/?p=1062395"
+          "source": "Washington Examiner",
+          "sourceId": "examiner",
+          "lean": "right",
+          "title": "Musk calls Democrat a ‘traitor’ over inquiry into Starlink slowdown in Ukraine",
+          "url": "https://www.washingtonexaminer.com/policy/technology/4844617/elon-musk-calls-jimmy-panetta-traitor-inquiry-ukraine-starlink-disruptions/"
         }
       ]
     },
     {
-      "rank": 6,
-      "id": "2026-12-24-1pzcgve",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "UK calls for release of Jimmy Lai after pro-democracy activist 'taken to hospital in Hong Kong'",
-      "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
-      "url": "https://news.sky.com/story/uk-calls-for-release-of-jimmy-lai-after-pro-democracy-activist-taken-to-hospital-in-hong-kong-13626962",
-      "headlineSource": "Sky News",
-      "summarySource": "BBC News",
-      "publishedAt": "2026-12-24T09:17:46.000Z",
-      "sourceCount": 7,
+      "rank": 7,
+      "id": "2026-12-24-1paeuv6",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "summary": "The court also prohibits Meta from using recordings of Dutch residents to train AI models.",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+      "headlineSource": "BBC News",
+      "summarySource": "PBS NewsHour",
+      "publishedAt": "2026-12-24T19:21:07.000Z",
+      "sourceCount": 6,
       "leanCount": 3,
       "leanSpread": 0.5,
       "wireCount": 3,
-      "score": 17.6,
+      "score": 16.06,
       "scoreComponents": {
-        "breadth": 9,
+        "breadth": 8.42,
         "diversity": 3.9,
         "wire": 2.4,
-        "freshness": 2.3,
+        "freshness": 1.34,
         "softPenalty": 0
       },
       "coverage": [
@@ -635,291 +625,236 @@
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-          "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo"
+          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o"
         },
-        {
-          "source": "Sky News",
-          "sourceId": "skynews",
-          "lean": "center",
-          "title": "UK calls for release of Jimmy Lai after pro-democracy activist 'taken to hospital in Hong Kong'",
-          "url": "https://news.sky.com/story/uk-calls-for-release-of-jimmy-lai-after-pro-democracy-activist-taken-to-hospital-in-hong-kong-13626962"
-        },
-        {
-          "source": "South China Morning Post",
-          "sourceId": "scmp",
-          "lean": "center",
-          "title": "Top court to review 4 legal issues in subversion case, rejects injustice claims",
-          "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379259/top-court-review-4-legal-issues-subversion-case-rejects-injustice-claims"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
-          "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "US urges Hong Kong to release jailed activist Jimmy Lai on humanitarian grounds",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/hong-kong-jimmy-lai-us-state-department-latest-update-b3107931.html"
-        },
-        {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "Hong Kong democracy activists get top court approval to appeal convictions",
-          "url": "https://www.japantimes.co.jp/news/2026/12/24/asia-pacific/politics/hong-kong-democracy-activists-appeal/"
-        },
-        {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
-          "url": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "id": "2026-12-24-t3f1bx",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Nvidia chips found in Iranian drones used in attacks on US forces: Report",
-      "summary": "US intelligence agencies reportedly found Nvidia chips in Iranian drones used against American forces and regional allies. Officials said intermediaries routed Jetson Orin and Jetson Thor processors through Malaysia, China, and Southeast Asian countries.",
-      "url": "https://timesofindia.indiatimes.com/world/us/nvidia-chips-found-in-iranian-drones-used-in-attacks-on-us-forces-report/articleshow/137006822.cms",
-      "headlineSource": "Times of India",
-      "summarySource": "Times of India",
-      "publishedAt": "2026-12-24T10:01:13.000Z",
-      "sourceCount": 5,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 1,
-      "score": 17.32,
-      "scoreComponents": {
-        "breadth": 7.75,
-        "diversity": 6.4,
-        "wire": 0.8,
-        "freshness": 2.36,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "CBS News",
-          "sourceId": "cbs",
-          "lean": "center-left",
-          "title": "China's pursuit of Nvidia chips hid in plain sight, filings reveal",
-          "url": "https://www.cbsnews.com/news/china-pursuit-nvidia-chips-corporate-filings-reveal/"
-        },
-        {
-          "source": "Fox News",
-          "sourceId": "foxnews",
-          "lean": "right",
-          "title": "Nvidia chips found inside Iranian drones used to attack US forces in Middle East: report",
-          "url": "https://www.foxnews.com/world/nvidia-chips-found-inside-iranian-drones-used-attack-us-forces-middle-east-report"
-        },
-        {
-          "source": "Guardian Tech",
-          "sourceId": "guardian_tech",
-          "lean": "left",
-          "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
-          "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market"
-        },
-        {
-          "source": "NYT Technology",
-          "sourceId": "nyt_tech",
-          "lean": "center-left",
-          "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
-          "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html"
-        },
-        {
-          "source": "Times of India",
-          "sourceId": "toi",
-          "lean": "center",
-          "title": "Nvidia chips found in Iranian drones used in attacks on US forces: Report",
-          "url": "https://timesofindia.indiatimes.com/world/us/nvidia-chips-found-in-iranian-drones-used-in-attacks-on-us-forces-report/articleshow/137006822.cms"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "id": "2026-12-23-zueinm",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
-      "summary": "U.S. District Judge Myong Joun granted an administrative stay of the plan through Jan. 8. The ruling comes a day after several refugee organizations filed a lawsuit to block the plan, which was announced Friday.",
-      "url": "https://www.straitstimes.com/world/united-states/us-judge-temporarily-blocks-trump-effort-to-deport-somali-refugees",
-      "headlineSource": "The Straits Times",
-      "summarySource": "PBS NewsHour",
-      "publishedAt": "2026-12-23T21:00:35.000Z",
-      "sourceCount": 5,
-      "leanCount": 4,
-      "leanSpread": 0.75,
-      "wireCount": 2,
-      "score": 16.64,
-      "scoreComponents": {
-        "breadth": 7.75,
-        "diversity": 5.85,
-        "wire": 1.6,
-        "freshness": 1.43,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
-          "url": "https://www.pbs.org/newshour/politics/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees"
-        },
-        {
-          "source": "Reason",
-          "sourceId": "reason",
-          "lean": "center-right",
-          "title": "Trump Is Trying To Deport Somali Refugees for a Problem His Administration Created",
-          "url": "https://reason.com/2026/12/23/trump-is-trying-to-deport-somali-refugees-for-a-problem-his-administration-created/"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-          "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Trump-Rubio threat to Somali refugees stopped by judge, for now",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/somali-refugees-lawsuit-rubio-deport-b3107819.html"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
-          "url": "https://www.straitstimes.com/world/united-states/us-judge-temporarily-blocks-trump-effort-to-deport-somali-refugees"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "id": "2026-12-24-1hx76ph",
-      "topic": "tech",
-      "topicLabel": "Technology & physical science",
-      "topicShort": "TECH",
-      "title": "See the first photos from the wedding of OpenAI's AI agents",
-      "summary": "Fears around out-of-control AI systems have fuelled a global debate over how to regulate the technology.",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/first-photos-of-the-ai-wedding-are-here-openai-shares-pictures-of-the-lakeside-marriage-ceremony-its-agents-planned-themselves-with-red-and-gold-robes-an-opera-and-its-chief-scientist-on-the-guest-list/articleshow/137009700.cms",
-      "headlineSource": "Times of India",
-      "summarySource": "The Straits Times",
-      "publishedAt": "2026-12-24T10:50:37.000Z",
-      "sourceCount": 5,
-      "leanCount": 3,
-      "leanSpread": 0.75,
-      "wireCount": 2,
-      "score": 16.24,
-      "scoreComponents": {
-        "breadth": 7.75,
-        "diversity": 4.45,
-        "wire": 1.6,
-        "freshness": 2.44,
-        "softPenalty": 0
-      },
-      "coverage": [
         {
           "source": "CNBC",
           "sourceId": "cnbc",
           "lean": "center",
-          "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
-          "url": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html"
+          "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
+          "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html"
         },
         {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
           "lean": "center",
-          "title": "OpenAI reveals details on virtual wedding arranged by agents",
-          "url": "https://www.straitstimes.com/world/openai-reveals-details-on-virtual-wedding-arranged-by-agents"
+          "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+          "url": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Dutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns",
+          "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+          "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
         },
         {
           "source": "The Verge",
           "sourceId": "verge",
           "lean": "center-left",
-          "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-          "url": "https://www.theverge.com/?p=1062640"
-        },
-        {
-          "source": "Times of India",
-          "sourceId": "toi",
-          "lean": "center",
-          "title": "See the first photos from the wedding of OpenAI's AI agents",
-          "url": "https://timesofindia.indiatimes.com/technology/tech-news/first-photos-of-the-ai-wedding-are-here-openai-shares-pictures-of-the-lakeside-marriage-ceremony-its-agents-planned-themselves-with-red-and-gold-robes-an-opera-and-its-chief-scientist-on-the-guest-list/articleshow/137009700.cms"
-        },
-        {
-          "source": "Washington Examiner",
-          "sourceId": "examiner",
-          "lean": "right",
-          "title": "OpenAI finds ‘broader’ creative behavior among AI agents but no signs of malice",
-          "url": "https://www.washingtonexaminer.com/policy/technology/4844221/openai-incident-creative-behavior-wedding-poetry/"
+          "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+          "url": "https://www.theverge.com/?p=1062676"
         }
       ]
     },
     {
-      "rank": 10,
-      "id": "2026-12-24-1xh566p",
-      "topic": "health",
-      "topicLabel": "Health, life science & climate",
-      "topicShort": "HEALTH",
-      "title": "CDC unveils plan to regain measles eliminations status in the U.S.",
-      "summary": "CDC announced a plan to regain measles elimination status in the U.S. Public health experts say the plan is encouraging but comes a little late in the resurgence of the virus.",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6089087/cdc-unveils-plan-to-regain-measles-eliminations-status-in-the-u-s",
-      "headlineSource": "NPR Health",
-      "summarySource": "NPR Health",
-      "publishedAt": "2026-12-24T11:00:00.000Z",
-      "sourceCount": 4,
-      "leanCount": 3,
-      "leanSpread": 0.75,
-      "wireCount": 1,
-      "score": 14.67,
+      "rank": 8,
+      "id": "2026-12-24-lczj4n",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "summary": "A suicide bomber blew himself up among mourners attending a funeral in the restive Khyber-Pakhtunkhwa province in northwestern Pakistan, in one of the deadliest attacks in the country in recent years.",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo",
+      "headlineSource": "BBC News",
+      "summarySource": "Deutsche Welle",
+      "publishedAt": "2026-12-24T23:55:22.000Z",
+      "sourceCount": 6,
+      "leanCount": 2,
+      "leanSpread": 0.25,
+      "wireCount": 5,
+      "score": 15.17,
       "scoreComponents": {
-        "breadth": 6.97,
-        "diversity": 4.45,
-        "wire": 0.8,
-        "freshness": 2.45,
+        "breadth": 8.42,
+        "diversity": 1.95,
+        "wire": 3.2,
+        "freshness": 1.6,
         "softPenalty": 0
       },
       "coverage": [
         {
-          "source": "Daily Mail Health",
-          "sourceId": "dailymail_hea",
-          "lean": "right",
-          "title": "How long it could take to banish measles from America as cases soar past 35-year high",
-          "url": "https://www.dailymail.com/health/article-16389057/cdc-measles-elimination-plan-usa.html"
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo"
         },
         {
-          "source": "NPR Health",
-          "sourceId": "npr_health",
-          "lean": "center-left",
-          "title": "CDC unveils plan to regain measles eliminations status in the U.S.",
-          "url": "https://www.npr.org/2026/12/23/nx-s1-6089087/cdc-unveils-plan-to-regain-measles-eliminations-status-in-the-u-s"
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
+          "url": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf"
         },
         {
-          "source": "NYT Health",
-          "sourceId": "nyt_health",
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Suicide bomber kills at least 27, wounds dozens at funeral in northwestern Pakistan",
+          "url": "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
           "lean": "center-left",
-          "title": "C.D.C. Announces Strategy for U.S. to Regain Measles Elimination Status",
-          "url": "https://www.nytimes.com/2026/12/22/health/cdc-measles-elimination-plan.html"
+          "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+          "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "News Wrap: Suicide bomber kills 27 at funeral in Pakistan",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-suicide-bomber-kills-27-at-funeral-in-pakistan"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
+          "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "2026-12-25-qygqgm",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+      "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o",
+      "headlineSource": "BBC News",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-25T11:16:59.000Z",
+      "sourceCount": 6,
+      "leanCount": 2,
+      "leanSpread": 0.25,
+      "wireCount": 2,
+      "score": 14.45,
+      "scoreComponents": {
+        "breadth": 8.42,
+        "diversity": 1.95,
+        "wire": 1.6,
+        "freshness": 2.47,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "ABC News",
+          "sourceId": "abc",
+          "lean": "center-left",
+          "title": "WATCH: NORAD gearing up to track Santa",
+          "url": "https://abcnews.com/video/139165895/"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+          "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Norad’s Santa tracker follows Father Christmas delivering billions of gifts",
+          "url": "https://www.euronews.com/video/2026/12/25/norads-santa-tracker-follows-father-christmas-delivering-billions-of-gifts"
+        },
+        {
+          "source": "Newsweek",
+          "sourceId": "newsweek",
+          "lean": "center",
+          "title": "From Santa to War: Trump's Christmas Eve Calls Take a Turn",
+          "url": "https://www.newsweek.com/from-santa-to-war-trumps-christmas-eve-calls-take-a-turn-12872010"
         },
         {
           "source": "The Hill",
           "sourceId": "thehill",
           "lean": "center",
-          "title": "CDC's measles plan gets cautious praise, but key questions remain",
-          "url": "https://thehill.com/policy/healthcare/6299836-public-health-officials-support-framework/"
+          "title": "Trump, first lady field NORAD Santa Tracker calls from Mar-a-Lago",
+          "url": "https://thehill.com/homenews/administration/6301880-trump-melania-santa-tracker-calls/"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Trump brags about America on Santa Claus call to confused child: ‘Nobody plays games with us’",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-christmas-call-child-santa-norad-b3108313.html"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "2026-12-25-w8hwyg",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Peru landslide death toll jumps as rescue efforts continue",
+      "summary": "The landslide is the second in as many weeks to strike the country, following heavy rains linked to El Nino phenomenon.",
+      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo",
+      "headlineSource": "BBC News",
+      "summarySource": "Al Jazeera",
+      "publishedAt": "2026-12-25T06:55:02.000Z",
+      "sourceCount": 4,
+      "leanCount": 2,
+      "leanSpread": 0.25,
+      "wireCount": 4,
+      "score": 14.21,
+      "scoreComponents": {
+        "breadth": 6.97,
+        "diversity": 1.95,
+        "wire": 3.2,
+        "freshness": 2.09,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
+          "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Peru landslide death toll jumps as rescue efforts continue",
+          "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Peru: Rescuers search for 60 missing after landslide kills 61",
+          "url": "https://www.euronews.com/video/2026/12/24/peru-rescuers-search-for-60-missing-after-landslide-kills-61"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "Peru: Death toll rises to 61 in mudslide linked to El Nino",
+          "url": "https://www.france24.com/en/video/20261224-peru-death-toll-rises-to-61-in-mudslide-linked-to-el-nino"
         }
       ]
     }
