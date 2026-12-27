@@ -1,0 +1,1787 @@
+{
+  "edition": "2026-12-27",
+  "generatedAt": "2026-12-27T11:10:40.346Z",
+  "stories": [
+    {
+      "rank": 1,
+      "id": "2026-12-27-8q09eb",
+      "topic": "world",
+      "title": "Senior Hezbollah commander killed in Israeli strike on Lebanon",
+      "summary": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut.",
+      "headlineSource": "Euronews",
+      "sourceCount": 14,
+      "score": 23.79,
+      "scoreComponents": {
+        "breadth": 11.72,
+        "diversity": 6.4,
+        "wire": 3.2,
+        "freshness": 2.47,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 14,
+        "specialistOutlets": 0,
+        "specialistShare": 0,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Hezbollah's top military commander killed in Israeli air strike",
+          "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+          "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+          "published": "2026-12-27T06:48:17.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "aljazeera",
+          "outlet": "aljazeera",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+          "description": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon’s fragile truce.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+          "published": "2026-12-27T03:21:40.000Z",
+          "categories": [
+            "News"
+          ]
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Hezbollah confirms death of chief of staff in Israeli strike",
+          "description": "The Israeli military says it has killed Hezbollah’s top military commander in an air strike south of Beirut. The IDF said it targeted Bilal Abu Issa, the Iran-backed group’s chief of staff, at a hideout in the Mount Lebanon area, describing him as an immediate threat. Hezbollah confirmed the death of its senior commander, condemning what it called a “treacherous Israeli attack”, and said a funeral",
+          "link": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike",
+          "published": "2026-12-27T09:31:58.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Live: Lebanese authorities report series of Israeli strikes in east, outside warning are",
+          "description": "Lebanese authorities reported a series of Israeli strikes in the east of the country on Sunday, outside the area named in an Israeli military evacuation warning issued before an attack on a building in the town of Nabi Sheet. The strikes follow an earlier attack near the capital, Beirut, that killed a senior Hezbollah military commander. Follow our liveblog for the latest updates.",
+          "link": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut",
+          "published": "2026-12-27T06:03:18.000Z",
+          "categories": [
+            "Middle East"
+          ]
+        },
+        {
+          "sourceId": "cbs",
+          "outlet": "cbs",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Israel says it targeted Hezbollah's chief of staff in strike",
+          "description": "The Israeli army said Saturday that it targeted the head of the militant group Hezbollah's military wing in an airstrike south of the Lebanese capital Beirut.",
+          "link": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
+          "published": "2026-12-27T04:50:12.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "nytimes",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
+          "description": "The Israeli military said it had carried out a strike against Bilal Abu Issa, Hezbollah’s chief of staff. The militant group did not immediately comment.",
+          "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+          "published": "2026-12-26T22:26:50.000Z",
+          "categories": [
+            "Defense and Military Forces",
+            "War and Armed Conflicts",
+            "Hezbollah",
+            "Eisenkot, Gadi",
+            "Netanyahu, Benjamin",
+            "Israel",
+            "Lebanon"
+          ]
+        },
+        {
+          "sourceId": "foxnews",
+          "outlet": "foxnews",
+          "lean": "right",
+          "wire": false,
+          "topicHint": null,
+          "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
+          "description": "The IDF targeted Hezbollah chief of staff Bilal Abu Issa near Mount Lebanon, its first strike on a senior figure since Gadi Eisenkot became prime minister.",
+          "link": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut",
+          "published": "2026-12-27T02:42:33.000Z",
+          "categories": [
+            "18fe31ab-f557-581a-a83e-cb9764ea1ce0",
+            "fnc",
+            "Fox News",
+            "fox-news/world/world-regions/israel",
+            "fox-news/world/world-regions/middle-east/lebanon",
+            "fox-news/world/world-regions/middle-east",
+            "fox-news/person/gadi-eisenkot",
+            "fox-news/world",
+            "fox-news/world",
+            "article"
+          ]
+        },
+        {
+          "sourceId": "straitstimes",
+          "outlet": "straitstimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Israeli military kills Hezbollah commander, group says",
+          "description": "Hezbollah’s chief of staff was targeted, the Israeli military said.",
+          "link": "https://www.straitstimes.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member",
+          "published": "2026-12-26T20:23:21.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "euronews",
+          "outlet": "euronews",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Senior Hezbollah commander killed in Israeli strike on Lebanon",
+          "description": "Hezbollah confirmed Abu Issa was killed in an attack on the Doha al-Hoss area south of Beirut and that a funeral would take place at 2:30 pm local time.",
+          "link": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
+          "published": "2026-12-27T07:00:36.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "scmp",
+          "outlet": "scmp",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Israel says it killed Hezbollah chief of staff in Lebanon",
+          "description": "The Israeli army said on Saturday it had killed Hezbollah’s chief of staff, Bilal Abu Issa, in an air strike in Lebanon. Lebanese security sources reported that at least one person was killed in the strike, with the possibility of further casualties. The army identified the target as Abu Issa, saying he “assumed the position of Hezbollah’s Chief of Staff approximately one year ago”. The statement ",
+          "link": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon",
+          "published": "2026-12-26T22:40:34.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "pbs",
+          "outlet": "pbs",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Israel says it struck a Hezbollah official in the first attack near Lebanon's capital in months",
+          "description": "The Israeli strike comes during growing domestic unrest in Lebanon, where Hezbollah has been engaged in an escalating power struggle with the government.",
+          "link": "https://www.pbs.org/newshour/world/israel-says-it-struck-a-hezbollah-official-in-the-first-attack-near-lebanons-capital-in-months",
+          "published": "2026-12-26T21:09:18.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "independent",
+          "outlet": "independent",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Israeli military says it has ‘struck and eliminated’ Hezbollah’s chief of staff in strikes on Lebanon",
+          "description": "Lebanon’s Hezbollah confirms killing of its chief of staff Abu Issa",
+          "link": "https://www.independent.co.uk/news/world/middle-east/lebabon-israel-strikes-hezbollah-beirut-b3108719.html",
+          "published": "2026-12-27T04:14:47.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "aljazeera",
+          "outlet": "aljazeera",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+          "description": "The killing of Hajj Abu Issa comes amid the group's widespread protests against the Lebanese government.",
+          "link": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+          "published": "2026-12-27T09:15:20.000Z",
+          "categories": [
+            "News"
+          ]
+        },
+        {
+          "sourceId": "aljazeera",
+          "outlet": "aljazeera",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Israeli strike kills Hezbollah’s chief of staff near Beirut",
+          "description": "Hezbollah says a public funeral would be held in southern Lebanon after Mohammad Ali Sharaf, or Hajj Abu Issa killed.",
+          "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+          "published": "2026-12-27T03:11:59.000Z",
+          "categories": [
+            "News"
+          ]
+        },
+        {
+          "sourceId": "aljazeera",
+          "outlet": "aljazeera",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Hezbollah suspends longest sit-in after Beirut airport halts flights",
+          "description": "Lebanon’s national carrier cancels 36 flights after Hezbollah supporters blocked roads to airport.",
+          "link": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+          "published": "2026-12-27T01:53:44.000Z",
+          "categories": [
+            "News"
+          ]
+        },
+        {
+          "sourceId": "dw",
+          "outlet": "dw",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+          "description": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut.",
+          "link": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-27T10:53:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "dw",
+          "outlet": "dw",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Israel kills Hezbollah chief of staff in strike south of Beirut",
+          "description": "In the first such strike under Prime Minister Gadi Eisenkot, Israel struck Hezbollah's Abu Issa in the south of Beirut. Hezbollah confirmed his death early Sunday.",
+          "link": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-27T06:17:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "dw",
+          "outlet": "dw",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Hezbollah blocks roads to Beirut airport, flights canceled",
+          "description": "The Iran-backed Shiite militant group has been holding demonstrations for weeks to reverse Lebanese government decisions banning its ​military activities.",
+          "link": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-26T23:28:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
+          "description": "Hezbollah supporters blocked roads to Beirut's airport Saturday as the group demanded the release of people detained over seized explosives and the reversal of a March ban on its military and security activities. The blockade is the longest demonstration yet in weeks of protests against Lebanese authorities, who are seeking to disarm the Iran-backed group.",
+          "link": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
+          "published": "2026-12-26T19:35:39.000Z",
+          "categories": [
+            "Middle East"
+          ]
+        },
+        {
+          "sourceId": "guardian",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
+          "description": "Abu Issa killed in first such strike on a senior Hezbollah figure under Israel’s new leadership The Israeli military killed Hezbollah’s military ⁠commander south of Beirut, the Iran-backed militant group said on Sunday, the first such strike on a senior Hezbollah figure under Israel’s new leadership. Saturday’s ⁠strike in the Mount ⁠Lebanon area ​was the closest to the capital, Beirut, since Israe",
+          "link": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+          "published": "2026-12-27T05:40:00.000Z",
+          "categories": [
+            "Lebanon",
+            "Israel",
+            "Hezbollah",
+            "Middle East and north Africa",
+            "World news"
+          ]
+        },
+        {
+          "sourceId": "dailymail",
+          "outlet": "dailymail",
+          "lean": "right",
+          "wire": false,
+          "topicHint": null,
+          "title": "Israel kills Hezbollah commander in Beirut: IDF vows further strikes with 'iron fist and without mercy' as Lebanon condemns 'dangerous escalation'",
+          "description": "Bilal Abu Issa, the Iran-backed Islamist group's chief of staff, died on Saturday following the strike 'on a hideout' in the Mount Lebanon region, around 10 miles south of the country's capital city.",
+          "link": "https://www.dailymail.com/news/article-16395829/Israel-kills-Hezbollah-commander-Beirut.html",
+          "published": "2026-12-27T10:53:51.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "straitstimes",
+          "outlet": "straitstimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Israel launches wave of strikes on eastern Lebanon in escalating attacks on Hezbollah",
+          "description": "Lebanese President Joseph Aoun said the strikes constituted “a dangerous escalation\".",
+          "link": "https://www.straitstimes.com/world/middle-east/israeli-airstrikes-hit-lebanons-eastern-bekaa-valley-security-sources-say",
+          "published": "2026-12-27T09:05:14.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "straitstimes",
+          "outlet": "straitstimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Hezbollah supporters suspend airport blockade after Israel kills commander",
+          "description": "The move is intended to allow mourners to attend the funeral of a senior commander killed in an Israeli strike.",
+          "link": "https://www.straitstimes.com/world/middle-east/hezbollah-supporters-to-suspend-beirut-airport-road-blockade",
+          "published": "2026-12-27T07:14:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "straitstimes",
+          "outlet": "straitstimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Beirut airport suspends flights as Hezbollah supporters blockade roads",
+          "description": "Trucks dumped rubble and dirt to block airport roads as tyres burned near the entrance of Beirut’s main commercial airport.",
+          "link": "https://www.straitstimes.com/world/middle-east/beirut-airport-suspends-flights-as-hezbollah-supporters-blockade-roads",
+          "published": "2026-12-27T02:13:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "straitstimes",
+          "outlet": "straitstimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights",
+          "description": "BEIRUT, Dec 26 - Hezbollah on Saturday staged its longest sit-in yet outside Lebanon’s main airport, blocking travelers’ access for hours and forcing the airport to cancel more than 30 flights scheduled for Sunday.",
+          "link": "https://www.straitstimes.com/world/middle-east/hezbollah-stages-longest-sit-in-yet-outside-beirut-airport-disrupting-travelers-access",
+          "published": "2026-12-26T16:54:47.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "aljazeera",
+          "outlet": "aljazeera",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Photos: Chaos lingers at Beirut airport despite road reopening efforts",
+          "description": "Travellers navigate dusty roadsides while volunteers offer help during chaos near Beirut airport after road closures.",
+          "link": "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss",
+          "published": "2026-12-27T09:00:30.000Z",
+          "categories": [
+            "News"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "2026-12-27-1dk0f1w",
+      "topic": "world",
+      "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+      "summary": "Russian missile attacks on Kyiv killed one person and wounded 13 after a 48-hour US-backed Christmas ceasefire ended late Friday, Ukrainian authorities said. Two more holiday truces are planned, although President Volodymyr Zelensky claimed Saturday that…",
+      "headlineSource": "France 24",
+      "sourceCount": 10,
+      "score": 22.45,
+      "scoreComponents": {
+        "breadth": 10.38,
+        "diversity": 6.4,
+        "wire": 3.2,
+        "freshness": 2.47,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 10,
+        "specialistOutlets": 0,
+        "specialistShare": 0,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+          "description": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+          "published": "2026-12-26T13:05:14.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "dw",
+          "outlet": "dw",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+          "description": "The Ukrainian president warned that \"massive\" Russian strikes are possible before New Year's Eve. Overnight missile strikes have cut off the heating supply to more than 3,000 apartment buildings in Kyiv.",
+          "link": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-26T17:10:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+          "description": "Russian missile attacks on Kyiv killed one person and wounded 13 after a 48-hour US-backed Christmas ceasefire ended late Friday, Ukrainian authorities said. Two more holiday truces are planned, although President Volodymyr Zelensky claimed Saturday that Moscow is preparing a \"massive\" new strike.",
+          "link": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
+          "published": "2026-12-26T21:11:33.000Z",
+          "categories": [
+            "Europe"
+          ]
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+          "description": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian capital and residents were urged to take shelter, Kyiv Mayor Vitali Klitschko said. Jack Pownall reports.",
+          "link": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
+          "published": "2026-12-26T16:58:49.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Russia restarts strikes across Ukraine",
+          "description": "The brief Christmas ceasefire between Russia and Ukraine has come to an end, with fresh Russian attacks reported on Kyiv. Ukrainian authorities say at least one person has been killed and 13 wounded in overnight strikes on the capital. The 48-hour truce had raised hopes of a temporary pause in the fighting, with President Volodymyr Zelensky calling for it to be extended throughout the festive peri",
+          "link": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
+          "published": "2026-12-26T14:18:37.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Ukraine: Several Russian strikes reported after Christmas truce ends",
+          "description": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian capital and residents were urged to take shelter, Kyiv Mayor Vitali Klitschko said. Ukraine's former ambassador to France and the US in Belgium, Oleh Shamshur, shares further insights.",
+          "link": "https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends",
+          "published": "2026-12-26T12:55:31.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "cbs",
+          "outlet": "cbs",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
+          "description": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.",
+          "link": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+          "published": "2026-12-27T02:05:49.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "cbs",
+          "outlet": "cbs",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Russia resumes strikes on Ukraine as holiday truce ends",
+          "description": "Russia attacked Kyiv soon after a brief 48-hour holiday ceasefire came to an end, Ukrainian authorities said.",
+          "link": "https://www.cbsnews.com/video/russia-resumes-strikes-on-ukraine-as-holiday-truce-ends/",
+          "published": "2026-12-26T15:43:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "nbc",
+          "outlet": "nbc",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+          "description": "Russian drones and missiles pummeled Ukraine after a 48-hour ceasefire ended late Friday, prompting urgent warnings across the country and dashing faint hopes that the first of three Christmas truces would be extended. NBC News’ Raf Sanchez reports.",
+          "link": "https://www.nbcnews.com/nightly-news/video/russian-strikes-pummel-ukraine-as-christmas-ceasefire-expires-275915845617",
+          "published": "2026-12-26T23:44:34.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "guardian",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+          "description": "One killed and at least 12 reported injured as hostilities resume after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injured at least 12 shortly after a 48-hour Christmas ceasefire ended with Moscow ignoring calls to extend a Christmas truce that had led to a lull in fighting. The first ⁠of three ​planned holiday pauses in fighting between ",
+          "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+          "published": "2026-12-26T14:39:23.000Z",
+          "categories": [
+            "Ukraine",
+            "Russia",
+            "Europe",
+            "World news",
+            "Volodymyr Zelenskyy"
+          ]
+        },
+        {
+          "sourceId": "nytimes",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "How Ukraine Is Fighting Russia Around the World",
+          "description": "Dispatching special forces, drone teams and technology, Ukraine has opened multiple fronts against Russia from Africa to the Middle East.",
+          "link": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
+          "published": "2026-12-27T10:00:59.000Z",
+          "categories": [
+            "Russian Invasion of Ukraine (2022)",
+            "Drones (Pilotless Planes)",
+            "Budanov, Kyrylo",
+            "Zelensky, Volodymyr",
+            "Russia",
+            "Ukraine",
+            "Africa",
+            "International Relations",
+            "Defense and Military Forces",
+            "Mercenaries and Private Military Contractors",
+            "United States International Relations",
+            "Wagner Group",
+            "Syrsky, Oleksandr",
+            "Trump, Donald J",
+            "Mali",
+            "Iran",
+            "Europe",
+            "Sudan",
+            "Syria",
+            "al-Burhan, Abdel Fattah",
+            "Assad, Bashar al-"
+          ]
+        },
+        {
+          "sourceId": "nytimes",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
+          "description": "In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.",
+          "link": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
+          "published": "2026-12-26T14:20:05.000Z",
+          "categories": [
+            "Russian Invasion of Ukraine (2022)",
+            "Defense and Military Forces",
+            "Deaths (Fatalities)",
+            "Rural Areas",
+            "Putin, Vladimir V",
+            "Russia",
+            "Ukraine",
+            "Siberia",
+            "Ulan-Ude (Russia)",
+            "Buryatia (Russia)",
+            "Zaigrayevo (Russia)",
+            "Mediazona (Web Site)",
+            "Meduza (Medusa Project SIA)"
+          ]
+        },
+        {
+          "sourceId": "foxnews",
+          "outlet": "foxnews",
+          "lean": "right",
+          "wire": false,
+          "topicHint": null,
+          "title": "Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends",
+          "description": "Kyiv Mayor Vitali Klitschko says a deadly Russian ballistic missile attack struck the capital an hour after the Trump-brokered Christmas ceasefire ended.",
+          "link": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends",
+          "published": "2026-12-26T13:06:43.000Z",
+          "categories": [
+            "fc25f7e0-e793-51d1-b568-38ceac1e1ad7",
+            "fnc",
+            "Fox News",
+            "fox-news/world/conflicts/ukraine",
+            "fox-news/world/world-regions/russia",
+            "fox-news/politics/defense/wars",
+            "fox-news/world/conflicts",
+            "fox-news/person/donald-trump",
+            "fox-news/world",
+            "fox-news/world",
+            "article"
+          ]
+        },
+        {
+          "sourceId": "pbs",
+          "outlet": "pbs",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+          "description": "The 48-hour truce, the first of three planned with U.S. backing over the holidays, officially ended at 21:01 GMT on Friday. Mayor Vitali Klitschko reported the attack on Kyiv an hour later.",
+          "link": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
+          "published": "2026-12-26T19:14:07.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "nytimes",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+          "description": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
+          "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+          "published": "2026-12-26T17:51:00.000Z",
+          "categories": [
+            "Russian Invasion of Ukraine (2022)",
+            "Missiles and Missile Defense Systems",
+            "Defense and Military Forces",
+            "Kyiv (Ukraine)",
+            "Civilian Casualties",
+            "Russia",
+            "Ukraine",
+            "Peace Process"
+          ]
+        },
+        {
+          "sourceId": "independent",
+          "outlet": "independent",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Ukraine-Russia war latest: Zelensky says Putin used North Korean missiles to hit Kyiv and warns of ‘massive’ attacks",
+          "description": "The Russian strikes left thousands without heating in Kyiv in cold temperatures, Zelensky said",
+          "link": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-ceasefire-missiles-b3108793.html",
+          "published": "2026-12-27T10:51:41.000Z",
+          "categories": []
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "2026-12-27-xzgn14",
+      "topic": "world",
+      "title": "At least 31 police officers injured as anti-government protests continue in Israel",
+      "summary": "Thousands joined anti-government protests in Tel Aviv on Saturday.",
+      "headlineSource": "Euronews",
+      "sourceCount": 12,
+      "score": 20.65,
+      "scoreComponents": {
+        "breadth": 11.1,
+        "diversity": 3.9,
+        "wire": 3.2,
+        "freshness": 2.45,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 12,
+        "specialistOutlets": 0,
+        "specialistShare": 0,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "npr",
+          "outlet": "npr",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+          "description": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat",
+          "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+          "published": "2026-12-27T04:25:20.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Israel: Gadi Eisenkot holds emergency meeting",
+          "description": "Israeli Prime Minister Gadi Eisenkot is holding a special meeting this Sunday to address what he described as “violence and incitement of hatred in Israeli society”. The meeting comes after supporters of former prime minister Benjamin Netanyahu clashed with police during demonstrations in Tel Aviv, leaving dozens injured, including at least 31 security personnel. Netanyahu has accused his successo",
+          "link": "https://www.france24.com/en/israel-gadi-eisenkot-holds-emergency-meeting",
+          "published": "2026-12-27T09:52:58.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Pro-Netanyahu supporters clash with police, set fires",
+          "description": "Israeli Prime Minister Gadi Eisenkot is holding a special meeting this Sunday to address what he described as “violence and incitement of hatred in Israeli society”. The meeting comes after supporters of former prime minister Benjamin Netanyahu clashed with police during demonstrations in Tel Aviv, leaving dozens injured, including at least 31 security personnel. Netanyahu has accused his successo",
+          "link": "https://www.france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires",
+          "published": "2026-12-27T09:51:51.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "guardian",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Israeli minister to hold emergency meeting with PM after latest night of violent protests",
+          "description": "Crowds in Tel Aviv lit fireworks and threw metal barricades at mounted police on Saturday night, after speech by former leader Benjamin Netanyahu Israel’s national security minister, Yair Golan, will ​hold an emergency meeting with ‌the country’s new prime minister, Gadi Eisenkot, on Sunday, after a night of violent protests in Tel Aviv by supporters of Benjamin Netanyahu. Netanyahu, who lost powe",
+          "link": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+          "published": "2026-12-27T09:45:53.000Z",
+          "categories": [
+            "Israel",
+            "Gadi Eisenkot",
+            "Benjamin Netanyahu",
+            "Gaza",
+            "Palestine",
+            "Middle East and north Africa",
+            "World news"
+          ]
+        },
+        {
+          "sourceId": "nytimes",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "What to Know About the Anti-Government Protests in Israel",
+          "description": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.",
+          "link": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+          "published": "2026-12-26T13:32:54.000Z",
+          "categories": [
+            "Israel",
+            "Demonstrations, Protests and Riots",
+            "Eisenkot, Gadi",
+            "Netanyahu, Benjamin",
+            "Politics and Government",
+            "Legislatures and Parliaments",
+            "Elections",
+            "Israeli Settlements",
+            "Arabs",
+            "Tel Aviv (Israel)",
+            "Jerusalem (Israel)"
+          ]
+        },
+        {
+          "sourceId": "straitstimes",
+          "outlet": "straitstimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+          "description": "Ousted Israeli prime minister Benjamin Netanyahu has urged protests against the country's new government.",
+          "link": "https://www.straitstimes.com/world/middle-east/pro-netanyahu-protesters-clash-with-israeli-police-set-fires",
+          "published": "2026-12-26T20:39:05.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "euronews",
+          "outlet": "euronews",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "At least 31 police officers injured as anti-government protests continue in Israel",
+          "description": "New Israeli Prime Minister Gadi Eisenkot said it was a \"duty of our leadership to draw a clear line between legitimate and appropriate protest and dangerous and false incitement.\"",
+          "link": "https://www.euronews.com/2026/12/27/at-least-31-police-officers-injured-as-anti-government-protests-continue-in-israel",
+          "published": "2026-12-27T09:39:34.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "pbs",
+          "outlet": "pbs",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Israel's latest anti-government protest turns violent as new leader warns against incitement",
+          "description": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as previous premier Benjamin Netanyahu and his allies have sought to portray Israel's Palestinian citizens as an internal threat.",
+          "link": "https://www.pbs.org/newshour/world/israeli-leader-warns-against-immediate-threat-as-latest-anti-government-protest-begins",
+          "published": "2026-12-26T20:01:29.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "independent",
+          "outlet": "independent",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Pro-Netanyahu protest in Israel erupts into ‘severe violence’",
+          "description": "The demonstrations against prime minister Gadi Eisenkot’s government have included strong anti-Arab sentiments",
+          "link": "https://www.independent.co.uk/news/world/middle-east/israel-anti-arab-protests-eisenkot-netanyahu-tel-aviv-b3108754.html",
+          "published": "2026-12-27T10:38:34.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "aljazeera",
+          "outlet": "aljazeera",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Clashes erupt at anti-government protests in Israel",
+          "description": "Thousands joined anti-government protests in Tel Aviv on Saturday.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+          "published": "2026-12-27T01:37:04.000Z",
+          "categories": [
+            "Show Types"
+          ]
+        },
+        {
+          "sourceId": "dw",
+          "outlet": "dw",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+          "description": "Another protest against the new Israeli government has turned violent, with several police officers hurt in clashes. Former Prime Minister Benjamin Netanyahu has urged nonviolence but appealed for further rallies.",
+          "link": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-27T08:44:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "cbs",
+          "outlet": "cbs",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "100 arrested, 74 injured in anti-government protests in Tel Aviv",
+          "description": "It was the third consecutive weekly protest called by former prime minister Benjamin Netanyahu since Eisenkot's government took office on December 10.",
+          "link": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/",
+          "published": "2026-12-27T10:20:13.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "nytimes",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+          "description": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called on supporters to resist his rivals’ government.",
+          "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+          "published": "2026-12-27T07:17:21.000Z",
+          "categories": [
+            "Israel",
+            "Netanyahu, Benjamin",
+            "Eisenkot, Gadi",
+            "Tel Aviv (Israel)",
+            "Demonstrations, Protests and Riots",
+            "Arabs",
+            "Politics and Government",
+            "Discrimination",
+            "Elections"
+          ]
+        },
+        {
+          "sourceId": "japantimes",
+          "outlet": "japantimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Thousands rally against Israel’s new government, sparking clashes with police",
+          "description": "Police said that 31 officers were wounded and 29 protesters had been arrested during the altercations as protests turned violent.",
+          "link": "https://www.japantimes.co.jp/news/2026/12/27/world/politics/israel-government-rally-clashes/",
+          "published": "2026-12-27T01:12:00.000Z",
+          "categories": [
+            "WORLD"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "2026-12-27-15h85sn",
+      "topic": "world",
+      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "summary": "A fire broke out at a retirement home in southern Brazil on Christmas Day, killing at least 14 people.",
+      "headlineSource": "BBC News",
+      "sourceCount": 5,
+      "score": 18.2,
+      "scoreComponents": {
+        "breadth": 7.75,
+        "diversity": 6.4,
+        "wire": 1.6,
+        "freshness": 2.44,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 5,
+        "specialistOutlets": 1,
+        "specialistShare": 0.2,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 1
+        }
+      },
+      "members": [
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+          "description": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+          "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo",
+          "published": "2026-12-26T12:10:29.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "aljazeera",
+          "outlet": "aljazeera",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
+          "description": "A fire broke out at a retirement home in southern Brazil on Christmas Day, killing at least 14 people.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss",
+          "published": "2026-12-27T10:33:45.000Z",
+          "categories": [
+            "Show Types"
+          ]
+        },
+        {
+          "sourceId": "guardian",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": null,
+          "title": "At least 14 die in retirement home fire in Brazil",
+          "description": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa Catarina military fire department said it responded to the Christmas Day fire in the municipality of Porto Belo at 7.24pm local time (2224 GMT), adding the fir",
+          "link": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+          "published": "2026-12-26T05:27:33.000Z",
+          "categories": [
+            "Brazil",
+            "World news",
+            "Americas"
+          ]
+        },
+        {
+          "sourceId": "foxnews",
+          "outlet": "foxnews",
+          "lean": "right",
+          "wire": false,
+          "topicHint": null,
+          "title": "Fire rips through retirement home, killing 14 on Christmas Day: report",
+          "description": "A Christmas Day fire tore through a Porto Belo retirement home in southern Brazil, killing 14 people after oxygen cylinders for oxygen therapy fueled the spread.",
+          "link": "https://www.foxnews.com/world/fire-rips-through-retirement-home-killing-14-christmas-day",
+          "published": "2026-12-26T21:17:32.000Z",
+          "categories": [
+            "27c436ae-c045-5569-ac25-70aeb543036c",
+            "fnc",
+            "Fox News",
+            "fox-news/fires",
+            "fox-news/world/world-regions/brazil",
+            "fox-news/travel/regions/south-america",
+            "fox-news/lifestyle/occasions/christmas",
+            "fox-news/aftermath",
+            "fox-news/travel",
+            "fox-news/world",
+            "fox-news/world",
+            "article"
+          ]
+        },
+        {
+          "sourceId": "independent",
+          "outlet": "independent",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Brazilian care home fire leaves at least 14 dead on Christmas Day",
+          "description": "Santa Catarina Governor Jorginho Mello said authorities were working to determine the cause of the blaze",
+          "link": "https://www.independent.co.uk/news/world/americas/porto-belo-brazil-fire-lirios-do-campo-b3108694.html",
+          "published": "2026-12-26T18:50:06.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "bbc_health",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": "health",
+          "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+          "description": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+          "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo",
+          "published": "2026-12-26T12:10:29.000Z",
+          "categories": []
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "2026-12-27-g2flvd",
+      "topic": "world",
+      "title": "Poland says Russian drone crashed in its territory",
+      "summary": "Airspace incursions from Finland to Romania have stoked fears that Russia's war in Ukraine could spill over onto NATO territory.",
+      "headlineSource": "The Straits Times",
+      "sourceCount": 6,
+      "score": 17.73,
+      "scoreComponents": {
+        "breadth": 8.42,
+        "diversity": 4.45,
+        "wire": 2.4,
+        "freshness": 2.46,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 6,
+        "specialistOutlets": 0,
+        "specialistShare": 0,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "examiner",
+          "outlet": "examiner",
+          "lean": "right",
+          "wire": false,
+          "topicHint": null,
+          "title": "Another Russian drone enters NATO airspace, Poland says",
+          "description": "A Russian drone entered Polish airspace on Saturday, according to Polish officials. “A drone, probably Russian, violated Polish airspace near Hrubieszow,” Polish Prime Minister Donald Tusk said on social media. “I am in constant contact with the ministers of defence and the Territorial Defence Forces are working on the ground.” Defense Minister Wladyslaw Kosiniak-Kamysz said",
+          "link": "https://www.washingtonexaminer.com/news/world/4844942/another-russian-drone-enters-nato-airspace-poland-says/",
+          "published": "2026-12-26T23:06:33.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "dailymail",
+          "outlet": "dailymail",
+          "lean": "right",
+          "wire": false,
+          "topicHint": null,
+          "title": "Russia breaches Poland's airspace: Drone crashes in village amid growing fears of conflict on Nato territory",
+          "description": "The drone struck the southeastern border village of Mietkie-Kolonia after its flight path was 'likely disrupted' by the Ukrainian military's electronic warfare, Polish intelligence believes.",
+          "link": "https://www.dailymail.com/news/article-16395845/Russia-drone-breaches-Polands-airspace.html",
+          "published": "2026-12-27T10:47:05.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "straitstimes",
+          "outlet": "straitstimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Poland says Russian drone crashed in its territory",
+          "description": "",
+          "link": "https://www.straitstimes.com/world/europe/polands-army-says-airspace-breached-by-russian-drone",
+          "published": "2026-12-26T20:26:50.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "japantimes",
+          "outlet": "japantimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Poland says Russian drone crashed on its territory",
+          "description": "Airspace incursions from Finland to Romania have stoked fears that Russia's war in Ukraine could spill over onto NATO territory.",
+          "link": "https://www.japantimes.co.jp/news/2026/12/27/world/poland-russian-drone-crash/",
+          "published": "2026-12-26T23:04:00.000Z",
+          "categories": [
+            "WORLD"
+          ]
+        },
+        {
+          "sourceId": "scmp",
+          "outlet": "scmp",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Poland says Russian drone crashed on its territory",
+          "description": "A Russian drone breached Polish airspace on Saturday, the Polish army said, amid rising tensions on Nato’s eastern flank after a series of similar incidents. Airspace incursions from Finland to Romania have stoked fears that Russia’s war ‌in Ukraine could spill over on to Nato territory. These worries were exacerbated on Friday when Finland said an object it shot down in its airspace two days earl",
+          "link": "https://www.scmp.com/news/world/russia-central-asia/article/3379423/poland-says-russian-drone-crashed-its-territory",
+          "published": "2026-12-26T22:15:27.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "independent",
+          "outlet": "independent",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Poland says another Russian drone breached airspace as NATO watches borders",
+          "description": "Object found 13 km (8 miles) south of Hrubieszow in southeastern Poland on Saturday",
+          "link": "https://www.independent.co.uk/news/world/europe/poland-drone-russian-ukraine-war-nato-finland-b3108769.html",
+          "published": "2026-12-27T08:31:02.000Z",
+          "categories": []
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "2026-12-27-18u1ul5",
+      "topic": "world",
+      "title": "US raises pressure on Cuba amid signs of possible military action",
+      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "headlineSource": "The Hill",
+      "sourceCount": 7,
+      "score": 17.48,
+      "scoreComponents": {
+        "breadth": 9,
+        "diversity": 4.45,
+        "wire": 1.6,
+        "freshness": 2.43,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 7,
+        "specialistOutlets": 0,
+        "specialistShare": 0,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+          "description": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+          "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
+          "published": "2026-12-27T08:33:11.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "aljazeera",
+          "outlet": "aljazeera",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
+          "description": "US Ambassador to the UN Mike Waltz said Cuba is ‘the most diplomatically isolated it has ever been’.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
+          "published": "2026-12-27T05:06:12.000Z",
+          "categories": [
+            "Show Types"
+          ]
+        },
+        {
+          "sourceId": "cbs",
+          "outlet": "cbs",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Trump says he'll sign bill restricting chip exports to China; Pentagon weighs action in Cuba",
+          "description": "President Trump says he plans to sign a bill that would further restrict China's access to advanced computer chips. This comes as the Trump administration considers possible military action in Cuba. Olivia Rinaldi has more.",
+          "link": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/",
+          "published": "2026-12-26T15:50:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "nbc",
+          "outlet": "nbc",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
+          "description": "Lawmakers have urged President Donald Trump not to launch military action against Cuba, amid a growing show of American military strength including a U.S. warship spotted off the island’s coast and a wave of military aircraft deployed to Florida.",
+          "link": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
+          "published": "2026-12-27T10:23:45.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "nbc",
+          "outlet": "nbc",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "U.S. warship spotted near Cuba as Trump weighs military action",
+          "description": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area.",
+          "link": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469",
+          "published": "2026-12-26T16:37:42.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "thehill",
+          "outlet": "thehill",
+          "lean": "center",
+          "wire": false,
+          "topicHint": null,
+          "title": "US raises pressure on Cuba amid signs of possible military action",
+          "description": "The United States is increasing pressure on Cuba, as President Trump and his administration continue to signal intent to carry out possible military action against the island nation in the coming days. Over a dozen U.S. Air Force tankers flew to Florida on Friday and Saturday, according to a report by the Miami Herald. This...",
+          "link": "https://thehill.com/policy/defense/6302868-trump-signals-cuba-military-action/",
+          "published": "2026-12-27T03:34:16.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "thehill",
+          "outlet": "thehill",
+          "lean": "center",
+          "wire": false,
+          "topicHint": null,
+          "title": "Sunday shows preview: lawmakers speak out as Trump weighs Cuba intervention, Congress prepares for changing leadership",
+          "description": "Lawmakers are sounding the alarm amid escalating threats from the Trump administration to launch a military intervention against Cuba. President Trump has repeatedly threatened to intervene in the country’s communist leadership, and his administration cut off the island’s fuel supply earlier this year. On Saturday morning, U.S. Ambassador to the United Nations Mike Waltz issued...",
+          "link": "https://thehill.com/homenews/sunday-talk-shows/6302783-sunday-shows-cuba-trump-congress/",
+          "published": "2026-12-26T21:36:10.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "foxnews",
+          "outlet": "foxnews",
+          "lean": "right",
+          "wire": false,
+          "topicHint": null,
+          "title": "Cuba braces for possible US military strike with air-raid drills, school exercises",
+          "description": "Cuba is reportedly conducting air-raid drills and deploying troops as President Donald Trump weighs possible U.S. military action against the island.",
+          "link": "https://www.foxnews.com/world/cuba-braces-possible-us-military-strike-air-raid-drills-school-exercises",
+          "published": "2026-12-26T01:09:36.000Z",
+          "categories": [
+            "69c5882f-e2b3-5c48-80de-1589a1340c4e",
+            "fnc",
+            "Fox News",
+            "fox-news/world/world-regions/cuba",
+            "fox-news/world/world-regions/caribbean-region",
+            "fox-news/person/donald-trump",
+            "fox-news/politics/defense",
+            "fox-news/world",
+            "article"
+          ]
+        },
+        {
+          "sourceId": "newsweek",
+          "outlet": "newsweek",
+          "lean": "center",
+          "wire": false,
+          "topicHint": null,
+          "title": "Map Shows US Military Presence Around Cuba",
+          "description": "A map shows existing U.S. military presence near Cuba as Donald Trump's threats of an invasion escalate.",
+          "link": "https://www.newsweek.com/map-shows-us-military-presence-around-cuba-12876267",
+          "published": "2026-12-27T04:43:03.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "foxnews",
+          "outlet": "foxnews",
+          "lean": "right",
+          "wire": false,
+          "topicHint": null,
+          "title": "Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount",
+          "description": "The Caribbean nation is withdrawing its diplomats from Havana and downgrading more than 50 years of ties with Cuba amid mounting U.S. military tensions.",
+          "link": "https://www.foxnews.com/world/caribbean-nation-downgrades-diplomatic-ties-cuba-us-military-tensions-mount",
+          "published": "2026-12-25T23:15:50.000Z",
+          "categories": [
+            "164f0500-827e-5d0e-8f6e-23a997ace655",
+            "fnc",
+            "Fox News",
+            "fox-news/world/world-regions/caribbean-region",
+            "fox-news/world/world-regions/cuba",
+            "fox-news/us",
+            "fox-news/politics/defense",
+            "fox-news/world",
+            "article"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "2026-12-27-9e4lxm",
+      "topic": "world",
+      "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
+      "summary": "The stampedes happened during a food distribution on Dec 25 and a Christmas charity event on Dec 26.",
+      "headlineSource": "PBS NewsHour",
+      "sourceCount": 8,
+      "score": 16.92,
+      "scoreComponents": {
+        "breadth": 9.51,
+        "diversity": 1.95,
+        "wire": 3.2,
+        "freshness": 2.26,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 8,
+        "specialistOutlets": 0,
+        "specialistShare": 0,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+          "description": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+          "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o",
+          "published": "2026-12-26T20:45:16.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "aljazeera",
+          "outlet": "aljazeera",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
+          "description": "Crowd crushes at Christmas charity events in Nigeria have killed at least 39 people in two days.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
+          "published": "2026-12-27T08:36:45.000Z",
+          "categories": [
+            "Show Types"
+          ]
+        },
+        {
+          "sourceId": "dw",
+          "outlet": "dw",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Nigeria: At least 20 women killed in second Christmas stampede",
+          "description": "At least 20 women were killed in a stampede during a Christmas food distribution in Nigeria's Bauchi State. This is the second deadly incident in Nigeria in two days, following the death of 19 people in Calabar.",
+          "link": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-26T19:00:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "skynews",
+          "outlet": "skynews",
+          "lean": "center",
+          "wire": false,
+          "topicHint": null,
+          "title": "Almost 40 people killed in crushes in Nigeria",
+          "description": "Almost 40 people have been killed in two crushes in Nigeria over the Christmas period.",
+          "link": "https://news.sky.com/story/almost-40-people-killed-in-crushes-in-nigeria-13627546",
+          "published": "2026-12-26T16:32:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "cbs",
+          "outlet": "cbs",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "20 women killed in Nigeria stampede during Christmas food distribution",
+          "description": "Nineteen people died on Friday during a stampede at a Christmas charity event in the southern city of Calabar.",
+          "link": "https://www.cbsnews.com/news/women-killed-second-nigeria-stampede-christmas-food-distribution/",
+          "published": "2026-12-26T16:20:44.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "nytimes",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+          "description": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and holiday packages.",
+          "link": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+          "published": "2026-12-26T15:45:54.000Z",
+          "categories": [
+            "Nigeria",
+            "Stampedes",
+            "Deaths (Fatalities)",
+            "Food Insecurity",
+            "Humanitarian Aid",
+            "Shortages",
+            "Tinubu, Bola Ahmed",
+            "Amnesty International",
+            "City Boy Movement"
+          ]
+        },
+        {
+          "sourceId": "straitstimes",
+          "outlet": "straitstimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Back-to-back holiday stampedes kill dozens in Nigeria",
+          "description": "The stampedes happened during a food distribution on Dec 25 and a Christmas charity event on Dec 26.",
+          "link": "https://www.straitstimes.com/world/christmas-crowd-crush-kills-at-least-20-in-northern-nigeria-governor-says",
+          "published": "2026-12-26T13:24:03.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "pbs",
+          "outlet": "pbs",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
+          "description": "This is the second stampede involving the distribution of Christmas food in Nigeria, after 19 people died on Friday during a stampede at a Christmas charity event in the southern city of Calabar.",
+          "link": "https://www.pbs.org/newshour/world/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution",
+          "published": "2026-12-26T17:49:14.000Z",
+          "categories": []
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "2026-12-27-1va2fr4",
+      "topic": "world",
+      "title": "North-east US faces heavy rain and some snow on heels of holiday storm",
+      "summary": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country.",
+      "headlineSource": "The Straits Times",
+      "sourceCount": 5,
+      "score": 16.85,
+      "scoreComponents": {
+        "breadth": 7.75,
+        "diversity": 4.45,
+        "wire": 2.4,
+        "freshness": 2.24,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 5,
+        "specialistOutlets": 0,
+        "specialistShare": 0,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "npr",
+          "outlet": "npr",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Nor'easter could disrupt travel as millions head home after Christmas",
+          "description": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country.",
+          "link": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+          "published": "2026-12-26T23:30:51.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "US storm continues to disrupt holiday travel",
+          "description": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
+          "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
+          "published": "2026-12-26T15:12:08.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "newsweek",
+          "outlet": "newsweek",
+          "lean": "center",
+          "wire": false,
+          "topicHint": null,
+          "title": "New Year's Eve Weather Map: Where Rain, Snow Could Disrupt Celebrations",
+          "description": "Heavy rain and snow could disrupt New Year's celebrations for million of Americans across the Western United States.",
+          "link": "https://www.newsweek.com/new-years-eve-weather-map-where-rain-snow-could-disrupt-celebrations-12876449",
+          "published": "2026-12-27T04:55:31.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "dailymail",
+          "outlet": "dailymail",
+          "lean": "right",
+          "wire": false,
+          "topicHint": null,
+          "title": "Powerful storm set to batter 14 states as 60 million Americans face heavy rain, fierce winds and snow... threatening fresh travel chaos after Christmas",
+          "description": "The National Weather Service predicted that the storm would develop 'explosively' with dangerous rain and winds in store that are likely to disrupt travel for millions of Americans.",
+          "link": "https://www.dailymail.com/news/article-16395767/storm-noreaster-travel-chaos-rain-winds-snow.html",
+          "published": "2026-12-27T08:20:41.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "straitstimes",
+          "outlet": "straitstimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "North-east US faces heavy rain and some snow on heels of holiday storm",
+          "description": "Heavy rain could affect some areas in US still recovering from flooding this week.",
+          "link": "https://www.straitstimes.com/world/united-states/north-east-us-faces-heavy-rain-and-some-snow-on-heels-of-holiday-storm",
+          "published": "2026-12-27T03:15:00.000Z",
+          "categories": []
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "2026-12-26-klekth",
+      "topic": "world",
+      "title": "Boko Haram attack kills dozens of Chadian soldiers",
+      "summary": "More than 200 Boko Haram fighters were killed in the clash, including four senior officers, and dozens were wounded.",
+      "headlineSource": "NPR",
+      "sourceCount": 6,
+      "score": 16.76,
+      "scoreComponents": {
+        "breadth": 8.42,
+        "diversity": 3.9,
+        "wire": 3.2,
+        "freshness": 1.24,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 6,
+        "specialistOutlets": 0,
+        "specialistShare": 0,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "npr",
+          "outlet": "npr",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Boko Haram attack kills dozens of Chadian soldiers",
+          "description": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
+          "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+          "published": "2026-12-26T11:32:03.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "description": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+          "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
+          "published": "2026-12-26T15:19:58.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Boko Haram attacks kill 56 in Chad",
+          "description": "Chad says 56 of its soldiers have been killed and another 145 wounded in an assault blamed on Boko Haram. Hundreds of attackers were also reportedly killed. The latest violence underscores the continued threat posed by jihadist groups operating around the Lake Chad basin, despite years of joint regional military operations aimed at curbing their activities. Maya-Anais Yagathène reports.",
+          "link": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
+          "published": "2026-12-26T16:56:53.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "cbs",
+          "outlet": "cbs",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
+          "description": "The assault happened Thursday in the Lake Chad region when the armed group stormed a military patrol.",
+          "link": "https://www.cbsnews.com/news/boko-haram-attack-chad/",
+          "published": "2026-12-26T10:49:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "guardian",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+          "description": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash. The heavy toll comes amid a resurgence of jihadist attacks in the Lake Chad basin, a vast, marshy expanse between Nigeria, Came",
+          "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+          "published": "2026-12-26T07:15:27.000Z",
+          "categories": [
+            "Boko Haram",
+            "Chad",
+            "Islamic State",
+            "Africa"
+          ]
+        },
+        {
+          "sourceId": "euronews",
+          "outlet": "euronews",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
+          "description": "More than 200 Boko Haram fighters were killed in the clash, including four senior officers, and dozens were wounded.",
+          "link": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
+          "published": "2026-12-26T13:09:31.000Z",
+          "categories": []
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "2026-12-26-13519go",
+      "topic": "world",
+      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+      "summary": "The US warship Hershel “Woody” Williams was spotted off the Cuban coast over the Christmas holidays by cruise ship passengers, as tensions between Washington and Havana continue to mount. The sighting comes after US President Donald Trump said on Thursday…",
+      "headlineSource": "CNBC",
+      "sourceCount": 6,
+      "score": 16.07,
+      "scoreComponents": {
+        "breadth": 8.42,
+        "diversity": 4.45,
+        "wire": 1.6,
+        "freshness": 1.6,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 6,
+        "specialistOutlets": 0,
+        "specialistShare": 0,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Why are tensions high between the US and Cuba right now?",
+          "description": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+          "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
+          "published": "2026-12-26T17:10:46.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "US warship spotted off the coast of Cuba amid mounting tensions",
+          "description": "The US warship Hershel “Woody” Williams was spotted off the Cuban coast over the Christmas holidays by cruise ship passengers, as tensions between Washington and Havana continue to mount. The sighting comes after US President Donald Trump said on Thursday that he would decide “in the next couple of weeks” whether to launch military operations against the communist-run island.",
+          "link": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
+          "published": "2026-12-26T11:11:43.000Z",
+          "categories": [
+            "Americas"
+          ]
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "US warship spotted off Cuban coast",
+          "description": "A US warship has been spotted off the coast of Cuba, fuelling speculation about a possible military intervention on the communist-run island. The Navy vessel, the Hershel “Woody” Williams, was seen by passengers aboard a cruise ship around 12 kilometres from the Cuban coast. President Donald Trump's administration has repeatedly hinted at possible military action, but has yet to outline how it wou",
+          "link": "https://www.france24.com/en/us-warship-spotted-off-cuban-coast",
+          "published": "2026-12-26T10:48:12.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "abc",
+          "outlet": "abc",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "US Navy warship spotted near Cuba",
+          "description": "The Pentagon said the U.S. is conducting \"training events\" in the area.",
+          "link": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
+          "published": "2026-12-26T23:01:29.000Z",
+          "categories": [
+            "International"
+          ]
+        },
+        {
+          "sourceId": "cnbc",
+          "outlet": "cnbc",
+          "lean": "center",
+          "wire": false,
+          "topicHint": null,
+          "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+          "description": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
+          "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+          "published": "2026-12-26T21:04:40.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "foxnews",
+          "outlet": "foxnews",
+          "lean": "right",
+          "wire": false,
+          "topicHint": null,
+          "title": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
+          "description": "The USS Hershel \"Woody\" Williams was filmed off Cuba near Playa Covarrubias carrying at least four MH-60 helicopters, fueling invasion fears.",
+          "link": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount",
+          "published": "2026-12-26T13:32:25.000Z",
+          "categories": [
+            "27c9f62b-d9d1-5597-a873-ad806a74c1b2",
+            "fnc",
+            "Fox News",
+            "fox-news/us",
+            "fox-news/world/world-regions/cuba",
+            "fox-news/tech/topics/us-navy",
+            "fox-news/us/military",
+            "fox-news/person/donald-trump",
+            "fox-news/world",
+            "article"
+          ]
+        },
+        {
+          "sourceId": "independent",
+          "outlet": "independent",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "US warship spotted off Cuba coast sparks military strike fears",
+          "description": "Tensions have escalated for months since Washington cut off fuel supplies to Cuba",
+          "link": "https://www.independent.co.uk/news/world/americas/cuba-us-hersel-warship-trump-b3108673.html",
+          "published": "2026-12-26T23:31:05.000Z",
+          "categories": []
+        }
+      ]
+    }
+  ]
+}
