@@ -1,0 +1,967 @@
+{
+  "version": 1,
+  "edition": "2026-12-28",
+  "generatedAt": "2026-12-28T13:08:37.786Z",
+  "timezone": "America/Chicago",
+  "storyCount": 10,
+  "method": {
+    "summary": "Stories are ranked by how many independent outlets across the political spectrum covered them, not by any one newsroom's judgement.",
+    "ranking": "breadth (distinct outlets) + diversity (spread of editorial lean) + wire presence + recency",
+    "headlineChoice": "least sensational phrasing among covering outlets, wire desks preferred",
+    "caveat": "Cross-source consensus reduces single-outlet slant. It cannot remove shared blind spots, and it favours widely-covered stories over important but under-reported ones."
+  },
+  "feeds": {
+    "attempted": 63,
+    "succeeded": 62,
+    "failed": [
+      {
+        "id": "nature",
+        "error": "HTTP 503"
+      }
+    ]
+  },
+  "stories": [
+    {
+      "rank": 1,
+      "id": "2026-12-28-134u5pr",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Trump says U.S. has launched strikes on Cuba after months of rising tensions",
+      "summary": "Cuba's President says it seeks to avoid military escalation, but vowed to defend it.",
+      "url": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions",
+      "headlineSource": "PBS NewsHour",
+      "summarySource": "NPR",
+      "publishedAt": "2026-12-28T13:08:03.000Z",
+      "sourceCount": 23,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 10,
+      "score": 25.85,
+      "scoreComponents": {
+        "breadth": 13.75,
+        "diversity": 6.4,
+        "wire": 3.2,
+        "freshness": 2.5,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "ABC News",
+          "sourceId": "abc",
+          "lean": "center-left",
+          "title": "US launches 'precision strike against Cuba,' Trump says",
+          "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
+        },
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "US strikes Cuba: What we know so far",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/us-strikes-cuba-what-we-know-so-far?traffic_source=rss"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Why has the US struck Cuba and what do we know so far?",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "U.S. launches military strikes on Cuba after months of threats",
+          "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+          "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "US strikes Cuba drone facility, Havana denies posing a threat",
+          "url": "https://www.dw.com/en/us-strikes-cuba-drone-facility-havana-denies-posing-a-threat/live-80303551?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Fox News",
+          "sourceId": "foxnews",
+          "lean": "right",
+          "title": "US launches military operation in Cuba after months of Trump pressure on communist regime",
+          "url": "https://www.foxnews.com/world/us-launches-military-operation-cuba-after-months-trump-pressure-communist-regime"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "US strikes on Cuba: The situation on the ground",
+          "url": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-the-situation-on-the-ground"
+        },
+        {
+          "source": "NBC News",
+          "sourceId": "nbc",
+          "lean": "center-left",
+          "title": "U.S. launches military strike on Cuba",
+          "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
+        },
+        {
+          "source": "New York Post",
+          "sourceId": "nypost",
+          "lean": "right",
+          "title": "Cuba’s ‘very powerful weapons’ targeted in US strike revealed in photos",
+          "url": "https://nypost.com/2026/12/28/us-news/pete-hegseth-shows-off-cubas-offensive-weapons-destroyed-in-us-military-strikes/"
+        },
+        {
+          "source": "Newsweek",
+          "sourceId": "newsweek",
+          "lean": "center",
+          "title": "Can Trump Strike Cuba Without Congress? What the Law Says",
+          "url": "https://www.newsweek.com/trump-strike-cuba-congress-law-12879562"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "Trump says U.S. launched 'precision strike' against Cuba, Cuba calls the attack 'unjustified'",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Trump says U.S. has launched strikes on Cuba after months of rising tensions",
+          "url": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions"
+        },
+        {
+          "source": "Sky News",
+          "sourceId": "skynews",
+          "lean": "center",
+          "title": "'A war is not the answer': Trump urged not to invade Cuba as opposition grows",
+          "url": "https://news.sky.com/story/trump-urged-not-to-invade-cuba-as-several-republicans-join-opposition-13627988"
+        },
+        {
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
+          "lean": "center",
+          "title": "China condemns US strikes on Cuba as military hits out at ‘naked imperial ambitions’",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3379571/chinas-military-condemns-naked-imperial-ambitions-after-us-strikes-cuba"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Why has the US attacked Cuba, and what might happen next?",
+          "url": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next"
+        },
+        {
+          "source": "The Hill",
+          "sourceId": "thehill",
+          "lean": "center",
+          "title": "Trump strikes Cuba, 'locked and loaded' for wider war",
+          "url": "https://thehill.com/newsletters/morning-report/6303585-trump-strikes-cuba-locked-and-loaded-for-wider-war/"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "World reacts after Donald Trump announces US strikes against Cuba",
+          "url": "https://www.independent.co.uk/news/world/americas/donald-trump-cuba-us-miguel-diaz-canel-b3109114.html"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "Trump says U.S. launched airstrike on military sites in Cuba",
+          "url": "https://www.japantimes.co.jp/news/2026/12/28/world/trump-cuba-drone-missile/"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Cuba’s president says the U.S. rationale for the attack is ‘slanderous and false.’",
+          "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/cubas-president-says-the-us-rationale-for-the-attack-is-slanderous-and-false"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "How Trump has increased pressure on Cuba since ousting Maduro in Venezuela",
+          "url": "https://www.straitstimes.com/world/how-trump-has-increased-pressure-on-cuba-since-ousting-maduro-in-venezuela"
+        },
+        {
+          "source": "Times of India",
+          "sourceId": "toi",
+          "lean": "center",
+          "title": "US strikes Cuba: Trump shares pictures of 'weapons buildup' - what we know so far",
+          "url": "https://timesofindia.indiatimes.com/world/us/us-strikes-cuba-trump-shares-pictures-of-alleged-weapons-buildup-what-we-know-so-far/articleshow/137102021.cms"
+        },
+        {
+          "source": "Washington Examiner",
+          "sourceId": "examiner",
+          "lean": "right",
+          "title": "What is Cuba planning on doing with 300 military drones?",
+          "url": "https://www.washingtonexaminer.com/op-eds/4844795/cuba-drone-threat-us-security/"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "2026-12-28-1ghxsbb",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "Trump will not sign China AI chip bill but will let it become law",
+      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/",
+      "headlineSource": "The Japan Times",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-28T12:36:22.000Z",
+      "sourceCount": 14,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 8,
+      "score": 23.77,
+      "scoreComponents": {
+        "breadth": 11.72,
+        "diversity": 6.4,
+        "wire": 3.2,
+        "freshness": 2.45,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
+          "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Trump says he will let export-control bill become law without his signature",
+          "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "US: Trump rejects export controls bill on AI chips, but allows passage",
+          "url": "https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Trump refuses to sign chip export controls but lets them become law",
+          "url": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill"
+        },
+        {
+          "source": "Fox Business",
+          "sourceId": "foxbusiness",
+          "lean": "right",
+          "title": "Trump says he won't sign AI chip export bill, cites damage to farmers and China ties",
+          "url": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "Trump says he will not sign bill tightening AI chip export restrictions",
+          "url": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions"
+        },
+        {
+          "source": "Guardian Tech",
+          "sourceId": "guardian_tech",
+          "lean": "left",
+          "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+          "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation"
+        },
+        {
+          "source": "NBC News",
+          "sourceId": "nbc",
+          "lean": "center-left",
+          "title": "Trump calls Taiwan part of China, and is met with pushback by the island",
+          "url": "https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Trump says he won't sign AI chips export control bill but it will become law without him",
+          "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
+        },
+        {
+          "source": "Sky News",
+          "sourceId": "skynews",
+          "lean": "center",
+          "title": "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China",
+          "url": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "Trump will not sign China AI chip bill but will let it become law",
+          "url": "https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Taiwan Rejects Trump’s Claim that Island is Part of China",
+          "url": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Trump calls Taiwan part of China in social media post",
+          "url": "https://www.straitstimes.com/world/united-states/trump-calls-taiwan-part-of-china-in-social-media-post"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "2026-12-28-1o837r2",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/singapore-megaspeed-financial-crime-charge/",
+      "headlineSource": "The Japan Times",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-28T12:24:34.000Z",
+      "sourceCount": 11,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 3,
+      "score": 21.99,
+      "scoreComponents": {
+        "breadth": 10.75,
+        "diversity": 6.4,
+        "wire": 2.4,
+        "freshness": 2.43,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo"
+        },
+        {
+          "source": "Bloomberg",
+          "sourceId": "bloomberg",
+          "lean": "center",
+          "title": "Megaspeed Charged in Singapore Probe of Nvidia Diversion",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-28/megaspeed-charged-in-singapore-probe-of-nvidia-diversion-video"
+        },
+        {
+          "source": "Business Insider",
+          "sourceId": "businessinsider",
+          "lean": "center-left",
+          "title": "Nvidia reshuffles a key organization for testing its AI chips",
+          "url": "https://www.businessinsider.com/nvidia-reshuffles-chip-testing-team-gpu-designs-more-complex-2026-12"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "Megaspeed charged with alleged illegal transfers of Nvidia AI chips",
+          "url": "https://www.cbsnews.com/news/singapore-megapseed-nvidia-charged-ai-chips/"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+          "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+        },
+        {
+          "source": "Fox Business",
+          "sourceId": "foxbusiness",
+          "lean": "right",
+          "title": "Singapore charges Megaspeed with conspiring to illegally transfer $161M in servers with Nvidia chips",
+          "url": "https://www.foxbusiness.com/fox-news-tech/singapore-charges-megaspeed-conspiring-illegally-transfer-161m-servers-nvidia-chips"
+        },
+        {
+          "source": "Guardian Tech",
+          "sourceId": "guardian_tech",
+          "lean": "left",
+          "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+          "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china"
+        },
+        {
+          "source": "NBC News",
+          "sourceId": "nbc",
+          "lean": "center-left",
+          "title": "Singapore charges Megaspeed with conspiring to illegally transfer Nvidia chips",
+          "url": "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+          "url": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel"
+        },
+        {
+          "source": "NYT Business",
+          "sourceId": "nyt_business",
+          "lean": "center-left",
+          "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+          "url": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+          "url": "https://www.japantimes.co.jp/business/2026/12/28/singapore-megaspeed-financial-crime-charge/"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "2026-12-28-k5aamh",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Israel strikes civilian homes in Lebanon after senior Hezbollah commander killed in Israeli attack",
+      "summary": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut.",
+      "url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
+      "headlineSource": "Euronews",
+      "summarySource": "Deutsche Welle",
+      "publishedAt": "2026-12-28T07:12:14.000Z",
+      "sourceCount": 8,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 3,
+      "score": 20.3,
+      "scoreComponents": {
+        "breadth": 9.51,
+        "diversity": 6.4,
+        "wire": 2.4,
+        "freshness": 1.99,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Israeli air strike interrupts live report in eastern Lebanon",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "Israel says it targeted Hezbollah's chief of staff in strike",
+          "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+          "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Israel strikes civilian homes in Lebanon after senior Hezbollah commander killed in Israeli attack",
+          "url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon"
+        },
+        {
+          "source": "Fox News",
+          "sourceId": "foxnews",
+          "lean": "right",
+          "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
+          "url": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut"
+        },
+        {
+          "source": "Sky News",
+          "sourceId": "skynews",
+          "lean": "center",
+          "title": "Israel warns it will strike 'without mercy' after killing Hezbollah commander in Lebanon",
+          "url": "https://news.sky.com/story/israel-warns-it-will-strike-without-mercy-after-killing-hezbollah-commander-in-lebanon-13627948"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+          "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Hezbollah holds funeral for top military commander killed in Israeli strike",
+          "url": "https://www.independent.co.uk/tv/news/israel-lebanon-hezbollah-strike-funeral-eisenkot-netanyahu-video-b3108921.html"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "2026-12-28-1y7qdbp",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Serbia's student movement says its candidate Radomir Saicic won the presidential election",
+      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "url": "https://www.pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure",
+      "headlineSource": "PBS NewsHour",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-28T11:48:35.000Z",
+      "sourceCount": 11,
+      "leanCount": 3,
+      "leanSpread": 0.5,
+      "wireCount": 9,
+      "score": 20.23,
+      "scoreComponents": {
+        "breadth": 10.75,
+        "diversity": 3.9,
+        "wire": 3.2,
+        "freshness": 2.37,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Who is Radomir Saicic, Serbia’s new president?",
+          "url": "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president?traffic_source=rss"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Serbia's student-led movement declares victory in presidential election",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Serbia's student movement declares victory in presidential election",
+          "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Student movement-backed Saicic wins Serbian presidency, vows to be president for all",
+          "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+          "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Serbia's student movement says its candidate Radomir Saicic won the presidential election",
+          "url": "https://www.pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+          "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "Student-backed professor Radomir Saicic wins Serbia presidential vote",
+          "url": "https://www.japantimes.co.jp/news/2026/12/28/world/serbia-president-election/"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Will Serbia’s New Government Take On Russia?",
+          "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Landslide win in Serbia's presidential vote underlines student movement's ascendancy",
+          "url": "https://www.straitstimes.com/world/europe/landslide-win-in-serbias-presidential-vote-underlines-student-movements-ascendancy"
+        },
+        {
+          "source": "Times of India",
+          "sourceId": "toi",
+          "lean": "center",
+          "title": "Serbia presidential election: Student candidate Radomir Saicic wins",
+          "url": "https://timesofindia.indiatimes.com/world/europe/serbia-presidential-election-student-candidate-radomir-saicic-wins-84-7-of-votes-in-early-count/articleshow/137109051.cms"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "2026-12-28-11cuqr8",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo",
+      "headlineSource": "BBC News",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-28T12:45:08.000Z",
+      "sourceCount": 9,
+      "leanCount": 3,
+      "leanSpread": 0.5,
+      "wireCount": 6,
+      "score": 19.53,
+      "scoreComponents": {
+        "breadth": 9.97,
+        "diversity": 3.9,
+        "wire": 3.2,
+        "freshness": 2.46,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+          "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Ousted PM Sheikh Hasina fails to cross into Bangladesh",
+          "url": "https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "Bangladesh: Who is Sheikh Hasina, the former PM barred from returning to her own country?",
+          "url": "https://www.france24.com/en/video/20261228-bangladesh-who-is-sheikh-hasina-the-former-pm-barred-from-returning-to-her-own-country"
+        },
+        {
+          "source": "Sky News",
+          "sourceId": "skynews",
+          "lean": "center",
+          "title": "Ousted PM vows to try again after failed attempt to return to Bangladesh",
+          "url": "https://news.sky.com/story/ousted-bangladeshi-leader-threatened-with-death-penalty-blocked-from-crossing-border-to-home-country-13627998"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+          "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "Sheikh Hasina unlikely to attempt return to Bangladesh until government changes, son says",
+          "url": "https://www.japantimes.co.jp/news/2026/12/28/asia-pacific/society/sheikh-hasina-bangladesh-india/"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
+          "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html"
+        },
+        {
+          "source": "Times of India",
+          "sourceId": "toi",
+          "lean": "center",
+          "title": "A homecoming bid & a U-turn: How Sheikh Hasina drama unfolded at Bangladesh border",
+          "url": "https://timesofindia.indiatimes.com/world/south-asia/from-a-homecoming-bid-to-a-u-turn-how-the-sheikh-hasina-drama-unfolded-at-the-border/articleshow/137101991.cms"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "2026-12-28-11vskxu",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+      "summary": "Russian attacks across Ukraine killed at least 12 people, officials said Sunday, while neighbouring Moldova and Poland reported drones crashing on their territory. Both Moscow and Kyiv have increasingly relied on long-range aerial strikes as movement along…",
+      "url": "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions",
+      "headlineSource": "PBS NewsHour",
+      "summarySource": "France 24",
+      "publishedAt": "2026-12-28T02:41:00.000Z",
+      "sourceCount": 6,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 4,
+      "score": 17.74,
+      "scoreComponents": {
+        "breadth": 8.42,
+        "diversity": 4.45,
+        "wire": 3.2,
+        "freshness": 1.67,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "Russian attacks kill 10 in Ukraine",
+          "url": "https://www.cbsnews.com/news/ukraine-russia-attacks-donetsk-kharkiv-christmas-ceasefire-over/"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Zelenskyy warns of potential 'massive' Russian attack before New Year",
+          "url": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year"
+        },
+        {
+          "source": "Fox News",
+          "sourceId": "foxnews",
+          "lean": "right",
+          "title": "Zelenskyy accuses Russia of deadly overnight strikes on energy and residential targets, looks to 'response'",
+          "url": "https://www.foxnews.com/world/zelenskyy-accuses-russia-deadly-overnight-strikes-energy-residential-targets-looks-response"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
+          "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+          "url": "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "Russia resumes Ukraine attacks after two-day Christmas truce",
+          "url": "https://www.japantimes.co.jp/news/2026/12/28/world/russia-ukraine-resume-attacks/"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "2026-12-28-1g4sx9c",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+      "summary": "The stampede happened late Saturday evening as thousands of fans headed for the Ngoa-Ekelle Military Stadium for the concert, part of Tiakola's African tour to promote his latest album.",
+      "url": "https://www.pbs.org/newshour/world/at-least-21-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon",
+      "headlineSource": "PBS NewsHour",
+      "summarySource": "PBS NewsHour",
+      "publishedAt": "2026-12-28T11:02:00.000Z",
+      "sourceCount": 8,
+      "leanCount": 2,
+      "leanSpread": 0.25,
+      "wireCount": 4,
+      "score": 16.96,
+      "scoreComponents": {
+        "breadth": 9.51,
+        "diversity": 1.95,
+        "wire": 3.2,
+        "freshness": 2.3,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "At least 21 dead in stampede ahead of French rapper's concert",
+          "url": "https://www.cbsnews.com/news/ngoa-ekelle-military-stadium-stampede-tiakola-concert/"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Cameroon: Many killed in Tiakola concert crush",
+          "url": "https://www.dw.com/en/cameroon-many-killed-in-tiakola-concert-crush/a-80301642?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+          "url": "https://www.pbs.org/newshour/world/at-least-21-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon"
+        },
+        {
+          "source": "Sky News",
+          "sourceId": "skynews",
+          "lean": "center",
+          "title": "At least 21 die in stampede before rapper's concert, say authorities",
+          "url": "https://news.sky.com/story/at-least-21-die-in-stampede-before-rapper-tiakolas-stadium-concert-in-cameroon-authorities-say-13627876"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Cameroon detains rap concert organisers after 21 killed in crowd crush",
+          "url": "https://www.independent.co.uk/news/world/africa/cameroon-tiakola-concert-deaths-sadi-b3109067.html"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
+          "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Cameroon detains rap concert organizers after crowd crush kills 21",
+          "url": "https://www.straitstimes.com/world/cameroon-detains-rap-concert-organizers-after-crowd-crush-kills-21"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "2026-12-27-usbpjc",
+      "topic": "health",
+      "topicLabel": "Health, life science & climate",
+      "topicShort": "HEALTH",
+      "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+      "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+      "url": "https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+      "headlineSource": "PBS NewsHour",
+      "summarySource": "NPR Health",
+      "publishedAt": "2026-12-27T19:08:05.000Z",
+      "sourceCount": 3,
+      "leanCount": 2,
+      "leanSpread": 0.25,
+      "wireCount": 3,
+      "score": 11.6,
+      "scoreComponents": {
+        "breadth": 6,
+        "diversity": 1.95,
+        "wire": 2.4,
+        "freshness": 1.25,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Ebola epidemic claims over 7,000 lives from nearly 14,000 cases in DR Congo",
+          "url": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo"
+        },
+        {
+          "source": "NPR Health",
+          "sourceId": "npr_health",
+          "lean": "center-left",
+          "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+          "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+          "url": "https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "2026-12-28-h0ngaw",
+      "topic": "business",
+      "topicLabel": "Business",
+      "topicShort": "BUSINESS",
+      "title": "Elizabeth Holmes has new lawyers, including one who represented Trump",
+      "summary": "Longtime attorneys of the embattled Theranos founder have withdrawn from her case, handing it over to former Trump lawyer Marc Kasowitz.",
+      "url": "https://www.businessinsider.com/elizabeth-holmes-new-lawyers-kasowitz-represented-trump-2026-12",
+      "headlineSource": "Business Insider",
+      "summarySource": "Business Insider",
+      "publishedAt": "2026-12-28T05:48:46.000Z",
+      "sourceCount": 3,
+      "leanCount": 2,
+      "leanSpread": 0.75,
+      "wireCount": 0,
+      "score": 10.94,
+      "scoreComponents": {
+        "breadth": 6,
+        "diversity": 3.05,
+        "wire": 0,
+        "freshness": 1.89,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Business Insider",
+          "sourceId": "businessinsider",
+          "lean": "center-left",
+          "title": "Elizabeth Holmes has new lawyers, including one who represented Trump",
+          "url": "https://www.businessinsider.com/elizabeth-holmes-new-lawyers-kasowitz-represented-trump-2026-12"
+        },
+        {
+          "source": "New York Post",
+          "sourceId": "nypost",
+          "lean": "right",
+          "title": "Major shake-up in Elizabeth Holmes’ fight to get out of prison",
+          "url": "https://nypost.com/2026/12/27/us-news/major-shake-up-in-elizabeth-holmes-fight-to-get-out-of-prison/"
+        },
+        {
+          "source": "NYT Business",
+          "sourceId": "nyt_business",
+          "lean": "center-left",
+          "title": "Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her",
+          "url": "https://www.nytimes.com/2026/12/27/business/elizabeth-holmes-legal-team.html"
+        }
+      ]
+    }
+  ]
+}

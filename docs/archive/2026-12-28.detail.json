@@ -1,0 +1,2071 @@
+{
+  "edition": "2026-12-28",
+  "generatedAt": "2026-12-28T13:08:37.786Z",
+  "stories": [
+    {
+      "rank": 1,
+      "id": "2026-12-28-134u5pr",
+      "topic": "world",
+      "title": "Trump says U.S. has launched strikes on Cuba after months of rising tensions",
+      "summary": "Cuba's President says it seeks to avoid military escalation, but vowed to defend it.",
+      "headlineSource": "PBS NewsHour",
+      "sourceCount": 23,
+      "score": 25.85,
+      "scoreComponents": {
+        "breadth": 13.75,
+        "diversity": 6.4,
+        "wire": 3.2,
+        "freshness": 2.5,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 19,
+        "specialistOutlets": 1,
+        "specialistShare": 0.05,
+        "votes": {
+          "tech": 0,
+          "business": 1,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "npr",
+          "outlet": "npr",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Trump says U.S. launched 'precision strike' against Cuba, Cuba calls the attack 'unjustified'",
+          "description": "Trump said the U.S. struck the military facility in Havana to \"eliminate its offensive drone and missile program.\" Cuba's President says it seeks to avoid military escalation, but vowed to defend it.",
+          "link": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+          "published": "2026-12-28T08:20:42.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Why has the US struck Cuba and what do we know so far?",
+          "description": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+          "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+          "published": "2026-12-28T12:28:29.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "aljazeera",
+          "outlet": "aljazeera",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "US strikes Cuba: What we know so far",
+          "description": "US strikes Cuba: What we know so far",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/us-strikes-cuba-what-we-know-so-far?traffic_source=rss",
+          "published": "2026-12-28T12:30:11.000Z",
+          "categories": [
+            "News"
+          ]
+        },
+        {
+          "sourceId": "aljazeera",
+          "outlet": "aljazeera",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "US strikes Cuba live: Trump hails Havana port attack as criticism rolls in",
+          "description": "US fighter jets pound Havana port and military site with 32 strikes as condemnation pours in from around the world.",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+          "published": "2026-12-28T07:15:58.000Z",
+          "categories": [
+            "News"
+          ]
+        },
+        {
+          "sourceId": "aljazeera",
+          "outlet": "aljazeera",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "US launches strike against Cuba, Trump says",
+          "description": "Cuban President Miguel Diaz-Canel says assault wounds one person as gov't says 'aggression violates international law'.",
+          "link": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+          "published": "2026-12-28T07:14:26.000Z",
+          "categories": [
+            "News"
+          ]
+        },
+        {
+          "sourceId": "dw",
+          "outlet": "dw",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "US strikes Cuba drone facility, Havana denies posing a threat",
+          "description": "Donald Trump said he had ordered a \"precision strike\" to destroy Cuba's offensive weapons. Cuba insists it 'poses no threat whatsoever to the United States or to any other country.' DW has more.",
+          "link": "https://www.dw.com/en/us-strikes-cuba-drone-facility-havana-denies-posing-a-threat/live-80303551?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-28T08:42:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "dw",
+          "outlet": "dw",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Trump says US military launched strike on Cuba",
+          "description": "The US president said he had authorized a 'precision' strike on a key Cuban naval yard. He has threatened further military action if Cuba retaliates.",
+          "link": "https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-28T07:36:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "US strikes on Cuba: The situation on the ground",
+          "description": "President Donald Trump said December 28 that the US launched military strikes on Cuba, a dramatic escalation after threatening its government for months and tightening an economic stranglehold on the island that has dramatically worsened living conditions for ordinary Cubans.",
+          "link": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-the-situation-on-the-ground",
+          "published": "2026-12-28T12:05:32.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "🔴 Live: Cuba poses 'no threat' to US, island's foreign ministry says after strikes",
+          "description": "",
+          "link": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
+          "published": "2026-12-28T10:35:17.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Havana port strikes: Trump talks of 'freeing Cuba'",
+          "description": "President Donald Trump said on December 28 that the US had launched military strikes on Cuba, a dramatic escalation after months of threats against its government and an economic stranglehold on the island that has dramatically worsened living conditions for ordinary Cubans. The Guardian's bureau chief, David Smith, tells us more.",
+          "link": "https://www.france24.com/en/video/20261228-havana-port-strikes-trump-talks-of-freeing-cuba",
+          "published": "2026-12-28T09:41:04.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "'Chance to free Cuba': Trump announces US 'precision' strike on the Port of Havana",
+          "description": "President Donald Trump said Monday the United States launched a \"precision\" strike against Cuba to destroy its offensive weapons, as his administration pushes for the communist government to leave power.",
+          "link": "https://www.france24.com/en/americas/20261228-chance-to-free-cuba-trump-announces-us-precision-strike-on-the-port-of-havana",
+          "published": "2026-12-28T08:35:39.000Z",
+          "categories": [
+            "Americas"
+          ]
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "🔴 Trump announces US military launched 'precision' strike against Cuba",
+          "description": "",
+          "link": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
+          "published": "2026-12-28T07:18:32.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "US lawmakers warn against military action in Cuba as fears of attack grow",
+          "description": "US lawmakers warned on Sunday against military action in Cuba as a US military buildup in the region fuelled concerns about a possible attack. President Donald Trump told Fox News that Washington had “a chance to free Cuba” and expressed concern over the country's growing arsenal of drones and missiles.",
+          "link": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action",
+          "published": "2026-12-28T00:31:23.000Z",
+          "categories": [
+            "Americas"
+          ]
+        },
+        {
+          "sourceId": "skynews",
+          "outlet": "skynews",
+          "lean": "center",
+          "wire": false,
+          "topicHint": null,
+          "title": "'A war is not the answer': Trump urged not to invade Cuba as opposition grows",
+          "description": "President Donald Trump has been warned \"a war of aggression is not the answer\" amid growing concerns he could launch military action in Cuba.",
+          "link": "https://news.sky.com/story/trump-urged-not-to-invade-cuba-as-several-republicans-join-opposition-13627988",
+          "published": "2026-12-28T03:07:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "abc",
+          "outlet": "abc",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "US launches 'precision strike against Cuba,' Trump says",
+          "description": "President Donald Trump said in a post to social media early on Monday morning that the U.S. launched \"a precision strike against Cuba.\"",
+          "link": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
+          "published": "2026-12-28T12:49:46.000Z",
+          "categories": [
+            "International"
+          ]
+        },
+        {
+          "sourceId": "abc",
+          "outlet": "abc",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "World shares are mixed and US futures slip after US launches strikes on Cuba",
+          "description": "U.S. futures have slipped and oil prices are higher after the United States announced it launched strikes on Cuba's drone and missile program",
+          "link": "https://abcnews.com/Business/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204696",
+          "published": "2026-12-28T12:51:02.000Z",
+          "categories": [
+            "Business"
+          ]
+        },
+        {
+          "sourceId": "cbs",
+          "outlet": "cbs",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "U.S. launches military strikes on Cuba after months of threats",
+          "description": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard.",
+          "link": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+          "published": "2026-12-28T13:08:03.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "cbs",
+          "outlet": "cbs",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "U.S. launches strikes against Cuba, Trump announces",
+          "description": "U.S. officials told CBS News the military operation hit four warehouse units and targeted Cuban drones.",
+          "link": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+          "published": "2026-12-28T12:56:41.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "cbs",
+          "outlet": "cbs",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Lawmakers warn Trump against military action in Cuba",
+          "description": "A U.S. warship has been spotted off Cuba's coast, one of several recent military moves by U.S. forces. Many lawmakers are warning President Trump against military intervention on the island nation. Olivia Rinaldi reports.",
+          "link": "https://www.cbsnews.com/video/lawmakers-warn-trump-against-military-action-cuba/",
+          "published": "2026-12-28T00:10:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "nbc",
+          "outlet": "nbc",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "U.S. launches military strike on Cuba",
+          "description": "The United States launched military strikes against Cuba early Monday, one of the most dramatic escalations in more than six decades of hostility between Washington and the island’s communist leadership.",
+          "link": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710",
+          "published": "2026-12-28T07:24:25.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "nbc",
+          "outlet": "nbc",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
+          "description": "Lawmakers have urged President Donald Trump not to launch military action against Cuba amid a growing show of American military strength including a U.S. warship spotted off the island’s coast and a wave of military aircraft deployed to Florida.",
+          "link": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
+          "published": "2026-12-27T10:23:45.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "guardian",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Why has the US attacked Cuba, and what might happen next?",
+          "description": "US strike on a military facility in Havana follows year-long pressure campaign by Trump administration US attacks Cuba - live updates Donald Trump has said the US military launched a “precision strike” against Cuba, marking the most dramatic escalation between Washington and Havana in many decades. Here is what happened and why, and what could come next.",
+          "link": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
+          "published": "2026-12-28T12:15:53.000Z",
+          "categories": [
+            "Cuba",
+            "US foreign policy",
+            "Trump administration",
+            "Donald Trump",
+            "Americas",
+            "Caribbean",
+            "US politics",
+            "US news",
+            "World news"
+          ]
+        },
+        {
+          "sourceId": "guardian",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond",
+          "description": "Havana has signalled it will defy the US as Trump’s language lays the groundwork for a broader intervention US attacks Cuba – latest updates Donald Trump is ready for a war with Cuba, saying the US is “locked and loaded” after strikes on the port of Havana that marked the most direct attack on the island’s communist government since John F Kennedy backed the failed Bay of Pigs invasion of 1961. An",
+          "link": "https://www.theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond",
+          "published": "2026-12-28T11:09:04.000Z",
+          "categories": [
+            "Cuba",
+            "US foreign policy",
+            "Trump administration",
+            "Donald Trump",
+            "Americas",
+            "Caribbean",
+            "US politics",
+            "US news",
+            "World news"
+          ]
+        },
+        {
+          "sourceId": "guardian",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": null,
+          "title": "US launches ‘precision strike’ against Cuba, Trump says",
+          "description": "Washington previously imposed an oil blockade and sanctions, devastating Cuba’s health systems and public services US attacks Cuba – latest updates Donald Trump has said the ⁠US ​military launched a precision strike on Cuba to “eliminate” the country’s drone and missile programme. The president declared the attack a success and warned the Cuban government that any retaliation would be met with a f",
+          "link": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+          "published": "2026-12-28T10:49:45.000Z",
+          "categories": [
+            "Cuba",
+            "US foreign policy",
+            "US military",
+            "Trump administration",
+            "Donald Trump",
+            "Marco Rubio",
+            "US news",
+            "Caribbean",
+            "Americas",
+            "World news"
+          ]
+        },
+        {
+          "sourceId": "nytimes",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Cuba’s president says the U.S. rationale for the attack is ‘slanderous and false.’",
+          "description": "",
+          "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/cubas-president-says-the-us-rationale-for-the-attack-is-slanderous-and-false",
+          "published": "2026-12-28T12:29:08.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "thehill",
+          "outlet": "thehill",
+          "lean": "center",
+          "wire": false,
+          "topicHint": null,
+          "title": "Trump strikes Cuba, 'locked and loaded' for wider war",
+          "description": "In today’s issue: President Trump pulled the trigger on a strike against Cuba early this morning after weeks of building speculation, threatening additional action if the regime responds offensively. Trump said the \"precision\" strike destroyed a military facility and naval shipyard in the Port of Havana, where he said the Cuban government has been building and testing...",
+          "link": "https://thehill.com/newsletters/morning-report/6303585-trump-strikes-cuba-locked-and-loaded-for-wider-war/",
+          "published": "2026-12-28T12:31:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "cnbc",
+          "outlet": "cnbc",
+          "lean": "center",
+          "wire": false,
+          "topicHint": null,
+          "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+          "description": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
+          "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+          "published": "2026-12-28T12:48:41.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "cnbc",
+          "outlet": "cnbc",
+          "lean": "center",
+          "wire": false,
+          "topicHint": null,
+          "title": "U.S. closes Cuba airspace to commercial flights after attack",
+          "description": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
+          "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+          "published": "2026-12-28T13:00:02.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "nypost",
+          "outlet": "nypost",
+          "lean": "right",
+          "wire": false,
+          "topicHint": null,
+          "title": "Cuba’s ‘very powerful weapons’ targeted in US strike revealed in photos",
+          "description": "The Trump administration released photos of attack drones destroyed in a U.S. F-35 strike on Havana Port, 100 miles from Florida.",
+          "link": "https://nypost.com/2026/12/28/us-news/pete-hegseth-shows-off-cubas-offensive-weapons-destroyed-in-us-military-strikes/",
+          "published": "2026-12-28T09:21:50.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "newsweek",
+          "outlet": "newsweek",
+          "lean": "center",
+          "wire": false,
+          "topicHint": null,
+          "title": "Can Trump Strike Cuba Without Congress? What the Law Says",
+          "description": "Democratic lawmakers have questioned the legality of U.S. military strikes on Cuba in the early hours of Monday.",
+          "link": "https://www.newsweek.com/trump-strike-cuba-congress-law-12879562",
+          "published": "2026-12-28T10:53:20.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "examiner",
+          "outlet": "examiner",
+          "lean": "right",
+          "wire": false,
+          "topicHint": null,
+          "title": "What is Cuba planning on doing with 300 military drones?",
+          "description": "EDITOR’S NOTE: In the early hours of Monday morning, the U.S. launched a “precision strike” against Cuban missile and drone targets. Read more HERE. Months ago, Axios reported a potential drone attack planned by Cuba against several U.S. targets, including Key West, Florida, just 90 miles north of Havana. An immediate question arises: Assuming it",
+          "link": "https://www.washingtonexaminer.com/op-eds/4844795/cuba-drone-threat-us-security/",
+          "published": "2026-12-28T11:00:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "japantimes",
+          "outlet": "japantimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Trump says U.S. launched airstrike on military sites in Cuba",
+          "description": "The U.S. president has repeatedly suggested Cuba would be next in line for attack after Iran, which he bombed along with Israel in late February.",
+          "link": "https://www.japantimes.co.jp/news/2026/12/28/world/trump-cuba-drone-missile/",
+          "published": "2026-12-28T08:15:00.000Z",
+          "categories": [
+            "WORLD"
+          ]
+        },
+        {
+          "sourceId": "pbs",
+          "outlet": "pbs",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Trump says U.S. has launched strikes on Cuba after months of rising tensions",
+          "description": "The U.S. military action is a dramatic escalation after an American economic stranglehold on the island that has turned ordinary Cubans' living conditions dramatically worse.",
+          "link": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions",
+          "published": "2026-12-28T08:35:41.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "pbs",
+          "outlet": "pbs",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "As tensions between the U.S. and Cuba escalate, group of Caribbean nations offers to mediate",
+          "description": "In a statement, the trade bloc known as CARICOM said its leadership was willing to act as an \"interlocutor\" to facilitate a \"constructive diplomatic process\" that would seek to de-escalate tensions.",
+          "link": "https://www.pbs.org/newshour/world/as-tensions-between-the-u-s-and-cuba-escalate-group-of-caribbean-nations-offers-to-mediate",
+          "published": "2026-12-27T17:19:05.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "nytimes",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Why Trump has Struggled to Find a Compliant New Leader in Cuba",
+          "description": "Administration officials have pressed spy agencies to identify a potential leader who could take power.",
+          "link": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-leader.html",
+          "published": "2026-12-28T11:50:04.000Z",
+          "categories": [
+            "Cuba",
+            "Trump, Donald J",
+            "Rodriguez, Delcy (1969-)"
+          ]
+        },
+        {
+          "sourceId": "nytimes",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Trump officials have been pressuring Cuba’s leaders to go into exile.",
+          "description": "",
+          "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/trump-officials-have-been-pressuring-cubas-leaders-to-go-into-exile",
+          "published": "2026-12-28T07:54:17.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "thehill",
+          "outlet": "thehill",
+          "lean": "center",
+          "wire": false,
+          "topicHint": null,
+          "title": "Trump says US struck Cuba, drastically escalating pressure campaign",
+          "description": "President Trump said early Monday morning that the U.S. military destroyed a military facility and naval shipyard in the Port of Havana, Cuba, after weeks of signaling intent to carry out an attack against the communist regime. The move drastically escalates a pressure campaign that started with an energy blockade launched early this year, and...",
+          "link": "https://thehill.com/policy/defense/6303450-us-military-strikes-cuba-facility/",
+          "published": "2026-12-28T10:00:38.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "foxnews",
+          "outlet": "foxnews",
+          "lean": "right",
+          "wire": false,
+          "topicHint": null,
+          "title": "US launches military operation in Cuba after months of Trump pressure on communist regime",
+          "description": "President Donald Trump ordered a U.S. military operation against Cuba as opposition figures described a population desperate for change amid blackouts.",
+          "link": "https://www.foxnews.com/world/us-launches-military-operation-cuba-after-months-trump-pressure-communist-regime",
+          "published": "2026-12-28T07:17:38.000Z",
+          "categories": [
+            "61862a13-24c6-591b-8574-9758c9050f3b",
+            "fnc",
+            "Fox News",
+            "fox-news/world/world-regions/cuba",
+            "fox-news/person/donald-trump",
+            "fox-news/person/marco-rubio",
+            "fox-news/politics/executive/national-security",
+            "fox-news/politics/foreign-policy",
+            "fox-news/politics/finance/sanctions",
+            "fox-news/world",
+            "article"
+          ]
+        },
+        {
+          "sourceId": "nypost",
+          "outlet": "nypost",
+          "lean": "right",
+          "wire": false,
+          "topicHint": null,
+          "title": "Trump says Cuba ‘badly’ wants to talk following US military strikes on Havana",
+          "description": "President Trump says Cuba wants to negotiate after US fighter jets dropped 32 bombs on Havana, targeting the island's drone program.",
+          "link": "https://nypost.com/2026/12/28/us-news/trump-says-cuba-badly-wants-to-talk-following-us-military-strikes-on-havana/",
+          "published": "2026-12-28T11:40:37.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "newsweek",
+          "outlet": "newsweek",
+          "lean": "center",
+          "wire": false,
+          "topicHint": null,
+          "title": "Could Cuba's Drone Program Threaten US Military?",
+          "description": "President Donald Trump said the U.S. operations early on Monday targeted Cuba's \"offensive drone and missile program.\"",
+          "link": "https://www.newsweek.com/cuba-drone-program-threat-us-military-12879294",
+          "published": "2026-12-28T12:04:20.000Z",
+          "categories": []
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "2026-12-28-1ghxsbb",
+      "topic": "tech",
+      "title": "Trump will not sign China AI chip bill but will let it become law",
+      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "headlineSource": "The Japan Times",
+      "sourceCount": 14,
+      "score": 23.77,
+      "scoreComponents": {
+        "breadth": 11.72,
+        "diversity": 6.4,
+        "wire": 3.2,
+        "freshness": 2.45,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "tech",
+        "coverageTopic": "tech",
+        "reconciled": null,
+        "outlets": 14,
+        "specialistOutlets": 5,
+        "specialistShare": 0.36,
+        "votes": {
+          "tech": 4,
+          "business": 2,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "description": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+          "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+          "published": "2026-12-28T08:29:23.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "dw",
+          "outlet": "dw",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "US: Trump rejects export controls bill on AI chips, but allows passage",
+          "description": "Trump said the new legislation aimed at restricting China's access to advanced microchips was \"bad and dangerous\" for the US and its national security.",
+          "link": "https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-28T04:52:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Trump says he will not sign bill tightening AI chip export restrictions",
+          "description": "US President Donald Trump said on Sunday he would allow legislation tightening chip export controls to become law without his signature, citing national security concerns and risks to relations with China. Congress overwhelmingly passed the bill earlier this month, drawing condemnation from Beijing, which threatened countermeasures and warned of deteriorating ties.",
+          "link": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions",
+          "published": "2026-12-27T22:38:00.000Z",
+          "categories": [
+            "Technology"
+          ]
+        },
+        {
+          "sourceId": "cnbc",
+          "outlet": "cnbc",
+          "lean": "center",
+          "wire": false,
+          "topicHint": null,
+          "title": "Trump says he will let export-control bill become law without his signature",
+          "description": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
+          "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+          "published": "2026-12-27T22:58:31.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "euronews",
+          "outlet": "euronews",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Trump refuses to sign chip export controls but lets them become law",
+          "description": "Trump had indicated as recently as Thursday that he would sign it, and has not explained why he changed his mind.",
+          "link": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill",
+          "published": "2026-12-28T05:39:33.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "japantimes",
+          "outlet": "japantimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Trump will not sign China AI chip bill but will let it become law",
+          "description": "The bill will require companies to track chips to prevent smuggling and tighten restrictions on chipmaking equipment ⁠exports to China by U.S. allies.",
+          "link": "https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/",
+          "published": "2026-12-28T08:32:00.000Z",
+          "categories": [
+            "BUSINESS"
+          ]
+        },
+        {
+          "sourceId": "pbs",
+          "outlet": "pbs",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Trump says he won't sign AI chips export control bill but it will become law without him",
+          "description": "The measure had passed Congress unanimously, spurred by bipartisan anger over the Nvidia scandal and the Trump administration's handling of the chipmaker's technology making its way into China.",
+          "link": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
+          "published": "2026-12-27T22:11:32.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "guardian_tech",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": "tech",
+          "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+          "description": "President says he will allow ‘misguided legislation’ to advance but will not sign it because it is ‘dangerous’ for US Donald Trump said on Sunday that he will not sign new chip export control legislation, a reversal of his previous position, but will also not veto it, allowing the measure to become law. “I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessa",
+          "link": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+          "published": "2026-12-28T00:39:46.000Z",
+          "categories": [
+            "Donald Trump",
+            "US news",
+            "Trump administration",
+            "China",
+            "Nvidia",
+            "Taiwan",
+            "US politics",
+            "US Congress",
+            "AI (artificial intelligence)",
+            "Technology",
+            "Computing",
+            "World news"
+          ]
+        },
+        {
+          "sourceId": "foxbusiness",
+          "outlet": "foxnews",
+          "lean": "right",
+          "wire": false,
+          "topicHint": "business",
+          "title": "Trump says he won't sign AI chip export bill, cites damage to farmers and China ties",
+          "description": "Trump reversed course on Sunday, saying he will not sign the bipartisan AI chip export bill and warning it hurts U.S. farmers and relations with China.",
+          "link": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties",
+          "published": "2026-12-27T21:54:53.000Z",
+          "categories": [
+            "029850b3-d817-5ddc-8a45-0ac9e6e02d94",
+            "fbn",
+            "Fox Business",
+            "fox-business/person/donald-trump",
+            "fox-news/fox-news-world/fox-news-global-economy/fox-news-trade",
+            "fox-business/politics",
+            "fox-business/markets/china",
+            "fox-news/fox-news-world",
+            "fox-business/topic/artificial-intelligence",
+            "fox-business/politics",
+            "article"
+          ]
+        },
+        {
+          "sourceId": "aljazeera",
+          "outlet": "aljazeera",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
+          "description": "Foreign Ministry insists Taiwan's identity is separate to China, emphasising 'made in Taiwan means made in Taiwan.'",
+          "link": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
+          "published": "2026-12-28T09:06:26.000Z",
+          "categories": [
+            "News"
+          ]
+        },
+        {
+          "sourceId": "skynews",
+          "outlet": "skynews",
+          "lean": "center",
+          "wire": false,
+          "topicHint": null,
+          "title": "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China",
+          "description": "Donald Trump has said he won't sign a \"ridiculous\" law introducing tougher controls on exports of advanced computer chips.",
+          "link": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980",
+          "published": "2026-12-28T00:24:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "nbc",
+          "outlet": "nbc",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Trump calls Taiwan part of China, and is met with pushback by the island",
+          "description": "HONG KONG — President Donald Trump referred to Taiwan as part of China in a social media post, seemingly contradicting longtime U.S. policy on the Beijing-claimed island.",
+          "link": "https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707",
+          "published": "2026-12-28T12:36:22.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "nytimes",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Taiwan Rejects Trump’s Claim that Island is Part of China",
+          "description": "President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.I. chips to China would be dangerous.",
+          "link": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
+          "published": "2026-12-28T08:31:13.000Z",
+          "categories": [
+            "United States Politics and Government",
+            "United States International Relations",
+            "International Relations",
+            "Computer Chips",
+            "Artificial Intelligence",
+            "Territorial Disputes",
+            "Ministry of Commerce (China)",
+            "Trump, Donald J",
+            "Xi Jinping",
+            "China",
+            "Taiwan",
+            "United States"
+          ]
+        },
+        {
+          "sourceId": "straitstimes",
+          "outlet": "straitstimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Trump calls Taiwan part of China in social media post",
+          "description": "The US President made the reference in a post criticising a Bill aimed at keeping advanced AI chips from China.",
+          "link": "https://www.straitstimes.com/world/united-states/trump-calls-taiwan-part-of-china-in-social-media-post",
+          "published": "2026-12-28T04:18:06.000Z",
+          "categories": []
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "2026-12-28-1o837r2",
+      "topic": "tech",
+      "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "headlineSource": "The Japan Times",
+      "sourceCount": 11,
+      "score": 21.99,
+      "scoreComponents": {
+        "breadth": 10.75,
+        "diversity": 6.4,
+        "wire": 2.4,
+        "freshness": 2.43,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "tech",
+        "coverageTopic": "business",
+        "reconciled": "business -> tech by headline",
+        "outlets": 11,
+        "specialistOutlets": 7,
+        "specialistShare": 0.64,
+        "votes": {
+          "tech": 2,
+          "business": 6,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "npr",
+          "outlet": "npr",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+          "description": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.",
+          "link": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
+          "published": "2026-12-28T12:24:34.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "npr",
+          "outlet": "npr",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Morning news brief",
+          "description": "President Trump says the U.S. launched \"a precision strike\" against Cuba, Singapore charges Megaspeed over alleged transfers of AI chips, demonstrators protests against Israel's new prime minister.",
+          "link": "https://www.npr.org/2026/12/28/nx-s1-6088731/morning-news-brief",
+          "published": "2026-12-28T09:49:54.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "npr",
+          "outlet": "npr",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+          "description": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips.",
+          "link": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+          "published": "2026-12-28T06:31:56.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "description": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+          "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+          "published": "2026-12-28T03:37:58.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "cbs",
+          "outlet": "cbs",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Megaspeed charged with alleged illegal transfers of Nvidia AI chips",
+          "description": "Singapore has become the first country to charge Megaspeed, the company at the center of a U.S. investigation into the alleged transfer of AI chips.",
+          "link": "https://www.cbsnews.com/news/singapore-megapseed-nvidia-charged-ai-chips/",
+          "published": "2026-12-28T06:47:46.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "nbc",
+          "outlet": "nbc",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Singapore charges Megaspeed with conspiring to illegally transfer Nvidia chips",
+          "description": "Prosecutors in Singapore brought criminal charges Monday against Megaspeed International, accusing it of conspiring with another company to illegally transfer chips made by American tech giant Nvidia.",
+          "link": "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693",
+          "published": "2026-12-28T04:26:21.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "cnbc",
+          "outlet": "cnbc",
+          "lean": "center",
+          "wire": false,
+          "topicHint": null,
+          "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+          "description": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
+          "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+          "published": "2026-12-28T04:04:59.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "japantimes",
+          "outlet": "japantimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+          "description": "The ​case has drawn scrutiny in Washington, where Nvidia CEO Jensen Huang has faced questions over Megaspeed's links to ‌the chipmaker.",
+          "link": "https://www.japantimes.co.jp/business/2026/12/28/singapore-megaspeed-financial-crime-charge/",
+          "published": "2026-12-28T07:54:00.000Z",
+          "categories": [
+            "BUSINESS"
+          ]
+        },
+        {
+          "sourceId": "guardian_tech",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": "tech",
+          "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+          "description": "Megaspeed scrutinised after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy Alice Huang Singapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping smuggle advanced Nvidia AI chips to China. The spotlight has turned on Megaspeed after revelations former executive Alice Huang – who is alleged to be a Chinese spy – h",
+          "link": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+          "published": "2026-12-28T06:00:34.000Z",
+          "categories": [
+            "Nvidia",
+            "Singapore",
+            "China",
+            "Business",
+            "Technology",
+            "World news"
+          ]
+        },
+        {
+          "sourceId": "bbc_tech",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": "tech",
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "description": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+          "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+          "published": "2026-12-28T03:37:58.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "nyt_business",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": "business",
+          "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+          "description": "The city-state is under mounting pressure to demonstrate that it is not a conduit for advanced American technology that Washington is trying to keep out of China’s hands.",
+          "link": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
+          "published": "2026-12-28T10:11:59.000Z",
+          "categories": [
+            "Singapore",
+            "Megaspeed International Pte Ltd",
+            "Nvidia Security Controversy",
+            "NVIDIA Corporation",
+            "Huang, Alice (Technology Executive)",
+            "Huang, Jen-Hsun",
+            "United States",
+            "Money Laundering",
+            "Computer Chips",
+            "China"
+          ]
+        },
+        {
+          "sourceId": "guardian_biz",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": "business",
+          "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+          "description": "Megaspeed scrutinised after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy Alice Huang Singapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping smuggle advanced Nvidia AI chips to China. The spotlight has turned on Megaspeed after revelations former executive Alice Huang – who is alleged to be a Chinese spy – h",
+          "link": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+          "published": "2026-12-28T06:00:34.000Z",
+          "categories": [
+            "Nvidia",
+            "Singapore",
+            "China",
+            "Business",
+            "Technology",
+            "World news"
+          ]
+        },
+        {
+          "sourceId": "businessinsider",
+          "outlet": "businessinsider",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": "business",
+          "title": "Nvidia reshuffles a key organization for testing its AI chips",
+          "description": "Nvidia is restructuring its chip-testing team as its GPU designs grow more complex and the company bring new generations to market each year.",
+          "link": "https://www.businessinsider.com/nvidia-reshuffles-chip-testing-team-gpu-designs-more-complex-2026-12",
+          "published": "2026-12-28T10:00:01.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "foxbusiness",
+          "outlet": "foxnews",
+          "lean": "right",
+          "wire": false,
+          "topicHint": "business",
+          "title": "Singapore charges Megaspeed with conspiring to illegally transfer $161M in servers with Nvidia chips",
+          "description": "Megaspeed International faces two charges in Singapore after authorities allege it conspired to illegally transfer 576 Nvidia chip servers worth over $161M.",
+          "link": "https://www.foxbusiness.com/fox-news-tech/singapore-charges-megaspeed-conspiring-illegally-transfer-161m-servers-nvidia-chips",
+          "published": "2026-12-28T06:38:28.000Z",
+          "categories": [
+            "1cae384b-e398-5301-af90-9ec5a382a673",
+            "fbn",
+            "Fox Business",
+            "fox-business/tech",
+            "fox-business/organization/nvidia",
+            "fox-business/topic/artificial-intelligence",
+            "fox-news/fox-news-tech",
+            "article"
+          ]
+        },
+        {
+          "sourceId": "bloomberg",
+          "outlet": "bloomberg",
+          "lean": "center",
+          "wire": false,
+          "topicHint": "business",
+          "title": "Megaspeed Charged in Singapore Probe of Nvidia Diversion",
+          "description": "Singapore has brought criminal charges against Megaspeed and granted the company’s request for an eight-week extension before the next court hearing. (Source: Bloomberg)",
+          "link": "https://www.bloomberg.com/news/videos/2026-12-28/megaspeed-charged-in-singapore-probe-of-nvidia-diversion-video",
+          "published": "2026-12-28T09:37:49.000Z",
+          "categories": []
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "2026-12-28-k5aamh",
+      "topic": "world",
+      "title": "Israel strikes civilian homes in Lebanon after senior Hezbollah commander killed in Israeli attack",
+      "summary": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut.",
+      "headlineSource": "Euronews",
+      "sourceCount": 8,
+      "score": 20.3,
+      "scoreComponents": {
+        "breadth": 9.51,
+        "diversity": 6.4,
+        "wire": 2.4,
+        "freshness": 1.99,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 8,
+        "specialistOutlets": 0,
+        "specialistShare": 0,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "aljazeera",
+          "outlet": "aljazeera",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Israeli air strike interrupts live report in eastern Lebanon",
+          "description": "An Israeli air strike hit a building in Nabi Sheet, eastern Lebanon, interrupting a live television report.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
+          "published": "2026-12-28T07:12:14.000Z",
+          "categories": [
+            "Show Types"
+          ]
+        },
+        {
+          "sourceId": "dw",
+          "outlet": "dw",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+          "description": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut.",
+          "link": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-27T10:53:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "skynews",
+          "outlet": "skynews",
+          "lean": "center",
+          "wire": false,
+          "topicHint": null,
+          "title": "Israel warns it will strike 'without mercy' after killing Hezbollah commander in Lebanon",
+          "description": "Israel has warned it will strike its enemies \"with an iron fist and without mercy\" after killing Hezbollah's chief of staff in Lebanon.",
+          "link": "https://news.sky.com/story/israel-warns-it-will-strike-without-mercy-after-killing-hezbollah-commander-in-lebanon-13627948",
+          "published": "2026-12-27T21:11:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "cbs",
+          "outlet": "cbs",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Israel says it targeted Hezbollah's chief of staff in strike",
+          "description": "The Israeli army said Saturday that it targeted the head of the militant group Hezbollah's military wing in an airstrike south of the Lebanese capital Beirut.",
+          "link": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
+          "published": "2026-12-27T04:50:12.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "guardian",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+          "description": "Officials said arms store was among targets in Bekaa region, one day after killing of Hezbollah’s military commander Israel has launched a wave of airstrikes in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, in a further escalation of Israeli military action in Lebanon since Gadi Eisenkot took over as prime minister earlier this ⁠month. Two airstrikes targeted a building in the village ⁠o",
+          "link": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+          "published": "2026-12-27T18:18:58.000Z",
+          "categories": [
+            "Israel",
+            "Lebanon",
+            "Hezbollah",
+            "Middle East and north Africa",
+            "World news"
+          ]
+        },
+        {
+          "sourceId": "foxnews",
+          "outlet": "foxnews",
+          "lean": "right",
+          "wire": false,
+          "topicHint": null,
+          "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
+          "description": "The IDF targeted Hezbollah chief of staff Bilal Abu Issa near Mount Lebanon, its first strike on a senior figure since Gadi Eisenkot became prime minister.",
+          "link": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut",
+          "published": "2026-12-27T02:42:33.000Z",
+          "categories": [
+            "18fe31ab-f557-581a-a83e-cb9764ea1ce0",
+            "fnc",
+            "Fox News",
+            "fox-news/world/world-regions/israel",
+            "fox-news/world/world-regions/middle-east/lebanon",
+            "fox-news/world/world-regions/middle-east",
+            "fox-news/person/gadi-eisenkot",
+            "fox-news/world",
+            "fox-news/world",
+            "article"
+          ]
+        },
+        {
+          "sourceId": "euronews",
+          "outlet": "euronews",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Israel strikes civilian homes in Lebanon after senior Hezbollah commander killed in Israeli attack",
+          "description": "Hezbollah confirmed Abu Issa was killed in an attack on the Doha al-Hoss area south of Beirut, and that Israel had struck civilian homes in the town of Nabi Sheet.",
+          "link": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
+          "published": "2026-12-27T07:00:36.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "independent",
+          "outlet": "independent",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Hezbollah holds funeral for top military commander killed in Israeli strike",
+          "description": "Large crowds turned out in Beirut on Sunday for the funeral of Hezbollah's top military commander, who was killed in an Israeli air strike the previous evening.",
+          "link": "https://www.independent.co.uk/tv/news/israel-lebanon-hezbollah-strike-funeral-eisenkot-netanyahu-video-b3108921.html",
+          "published": "2026-12-27T22:16:28.000Z",
+          "categories": []
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "2026-12-28-1y7qdbp",
+      "topic": "world",
+      "title": "Serbia's student movement says its candidate Radomir Saicic won the presidential election",
+      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "headlineSource": "PBS NewsHour",
+      "sourceCount": 11,
+      "score": 20.23,
+      "scoreComponents": {
+        "breadth": 10.75,
+        "diversity": 3.9,
+        "wire": 3.2,
+        "freshness": 2.37,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 11,
+        "specialistOutlets": 0,
+        "specialistShare": 0,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Serbia's student-led movement declares victory in presidential election",
+          "description": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+          "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
+          "published": "2026-12-28T03:10:33.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "dw",
+          "outlet": "dw",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Serbia's student movement declares victory in presidential election",
+          "description": "Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic.",
+          "link": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-27T20:31:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+          "description": "",
+          "link": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
+          "published": "2026-12-27T20:41:01.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "straitstimes",
+          "outlet": "straitstimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Landslide win in Serbia's presidential vote underlines student movement's ascendancy",
+          "description": "BELGRADE, Dec 28 - Radomir Saicic's landslide win in Serbia's presidential election on Sunday has underscored the ascendancy of the country's student-led movement following its October parliamentary triumph, boosting supporters' hopes for reform and progress on EU accession.",
+          "link": "https://www.straitstimes.com/world/europe/landslide-win-in-serbias-presidential-vote-underlines-student-movements-ascendancy",
+          "published": "2026-12-28T11:07:16.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "euronews",
+          "outlet": "euronews",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Student movement-backed Saicic wins Serbian presidency, vows to be president for all",
+          "description": "Official preliminary results give the chemistry professor almost 85 percent of the vote",
+          "link": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al",
+          "published": "2026-12-28T04:51:20.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "aljazeera",
+          "outlet": "aljazeera",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Who is Radomir Saicic, Serbia’s new president?",
+          "description": "Chemistry professor's decisive first-round victory caps change of power in Serbia.",
+          "link": "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president?traffic_source=rss",
+          "published": "2026-12-28T11:40:55.000Z",
+          "categories": [
+            "News"
+          ]
+        },
+        {
+          "sourceId": "aljazeera",
+          "outlet": "aljazeera",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Political earthquake: Serbia elects student-backed professor as president",
+          "description": "Anticorruption candidate Radomir Saicic elected Serbia's president, ending Aleksandar Vucic’s long grip on power.",
+          "link": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
+          "published": "2026-12-28T07:51:47.000Z",
+          "categories": [
+            "News"
+          ]
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Student-backed professor Radomir Saicic wins Serbia presidential vote",
+          "description": "Chemistry professor and political newcomer Radomir Saicic declared victory on December 27 in Serbia's presidential election, cementing the student-led movement's historic October triumph over the long-ruling nationalists.",
+          "link": "https://www.france24.com/en/video/20261228-student-backed-professor-radomir-saicic-wins-serbia-presidential-vote",
+          "published": "2026-12-28T09:47:14.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "guardian",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+          "description": "Chemistry professor wins almost 85% of vote with nearly all polling stations counted in race boycotted by main ⁠opposition Radomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election, cementing the student-led movement’s historic October triumph over the long-ruling nationalists. The state election commission ⁠said Saičić won 84.75% of the v",
+          "link": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+          "published": "2026-12-27T22:33:48.000Z",
+          "categories": [
+            "Serbia",
+            "Europe",
+            "World news"
+          ]
+        },
+        {
+          "sourceId": "nytimes",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Will Serbia’s New Government Take On Russia?",
+          "description": "A Sunday election completed a tumultuous political transition, ushering in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
+          "link": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
+          "published": "2026-12-28T10:13:06.000Z",
+          "categories": [
+            "Politics and Government",
+            "Elections",
+            "International Relations",
+            "Bombs and Explosives",
+            "Factories and Manufacturing",
+            "Defense and Military Forces",
+            "Russian Invasion of Ukraine (2022)",
+            "Baric (Serbia)",
+            "Serbia",
+            "Russia",
+            "Europe",
+            "European Union",
+            "GRU (Russia)",
+            "Putin, Vladimir V",
+            "Vucic, Aleksandar",
+            "Popovic, Nenad (1966-)",
+            "Saicic, Radomir"
+          ]
+        },
+        {
+          "sourceId": "japantimes",
+          "outlet": "japantimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Student-backed professor Radomir Saicic wins Serbia presidential vote",
+          "description": "Radomir Saicic's victory cemented the student-led movement's historic October triumph over the long-ruling nationalists.",
+          "link": "https://www.japantimes.co.jp/news/2026/12/28/world/serbia-president-election/",
+          "published": "2026-12-28T04:25:00.000Z",
+          "categories": [
+            "WORLD"
+          ]
+        },
+        {
+          "sourceId": "toi",
+          "outlet": "toi",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Serbia presidential election: Student candidate Radomir Saicic wins",
+          "description": "",
+          "link": "https://timesofindia.indiatimes.com/world/europe/serbia-presidential-election-student-candidate-radomir-saicic-wins-84-7-of-votes-in-early-count/articleshow/137109051.cms",
+          "published": "2026-12-28T11:48:35.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "pbs",
+          "outlet": "pbs",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Serbia's student movement says its candidate Radomir Saicic won the presidential election",
+          "description": "Official results are yet to be released, but an early official tally of votes counted at fewer than half of the polling stations also gave Saicic an unsurmountable lead of around 82%.",
+          "link": "https://www.pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure",
+          "published": "2026-12-27T16:10:01.000Z",
+          "categories": []
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "2026-12-28-11cuqr8",
+      "topic": "world",
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+      "headlineSource": "BBC News",
+      "sourceCount": 9,
+      "score": 19.53,
+      "scoreComponents": {
+        "breadth": 9.97,
+        "diversity": 3.9,
+        "wire": 3.2,
+        "freshness": 2.46,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 9,
+        "specialistOutlets": 0,
+        "specialistShare": 0,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+          "description": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+          "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo",
+          "published": "2026-12-28T10:58:53.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "dw",
+          "outlet": "dw",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Ousted PM Sheikh Hasina fails to cross into Bangladesh",
+          "description": "Former Bangladeshi Prime Minister Sheikh Hasina arrived at the border but was turned back, she says. Dhaka insists she will be arrested if she enters the country.",
+          "link": "https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-28T02:53:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Bangladesh: Who is Sheikh Hasina, the former PM barred from returning to her own country?",
+          "description": "Ousted Bangladeshi Prime Minister Sheikh Hasina is unlikely to make another attempt ​to return home until the government changes, her son told Reuters on December 28, after she said she was turned back from a heavily fortified land border crossing by Bangladeshi authorities.",
+          "link": "https://www.france24.com/en/video/20261228-bangladesh-who-is-sheikh-hasina-the-former-pm-barred-from-returning-to-her-own-country",
+          "published": "2026-12-28T09:49:20.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Ousted PM Hasina says she was denied entry into Bangladesh",
+          "description": "Ousted Bangladesh Prime Minister Sheikh Hasina said Monday she was turned back while trying to enter the country from India, where she has been living in exile for more than two years. Hasina had announced she would return to Bangladesh despite facing a death sentence.",
+          "link": "https://www.france24.com/en/asia-pacific/20261228-ousted-bangladesh-pm-hasina-arrives-at-india-border-ahead-of-planned-return-home",
+          "published": "2026-12-28T06:10:21.000Z",
+          "categories": [
+            "Asia / Pacific"
+          ]
+        },
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence",
+          "description": "Bangladesh’s ousted prime minister Sheikh Hasina pressed ahead with plans to return from exile in India on Monday, despite facing a death sentence and threats of immediate arrest. Authorities tightened security at the Benapole border crossing as her Awami League party urged supporters to gather, raising fears of renewed unrest.",
+          "link": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence",
+          "published": "2026-12-27T23:43:00.000Z",
+          "categories": [
+            "Asia / Pacific"
+          ]
+        },
+        {
+          "sourceId": "skynews",
+          "outlet": "skynews",
+          "lean": "center",
+          "wire": false,
+          "topicHint": null,
+          "title": "Ousted PM vows to try again after failed attempt to return to Bangladesh",
+          "description": "Bangladesh's ousted prime minister Sheikh Hasina has failed to return home, where she faces the death penalty, after trying to enter from India.",
+          "link": "https://news.sky.com/story/ousted-bangladeshi-leader-threatened-with-death-penalty-blocked-from-crossing-border-to-home-country-13627998",
+          "published": "2026-12-28T06:25:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "guardian",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+          "description": "Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in Bangladesh Bangladesh’s deposed prime minister Sheikh Hasina has been denied entry into the country as she attempted to return from exile in India. Hasina made her first public appearance since 2024, at the border with India ⁠on Monday as violence flared across Bangladesh, leaving at le",
+          "link": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+          "published": "2026-12-28T08:24:07.000Z",
+          "categories": [
+            "Bangladesh",
+            "South and central Asia",
+            "Sheikh Hasina",
+            "World news",
+            "India"
+          ]
+        },
+        {
+          "sourceId": "guardian",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh",
+          "description": "Hasina fled to India in 2024 after a deadly student-led uprising toppled her government and plans to return despite facing a death sentence Bangladesh’s ousted prime minister Sheikh Hasina made her first public appearance since 2024 at the Indian border ⁠on Monday, ahead of a planned return home ⁠from self-imposed exile, as violence flared in ​her nation, leaving at least one dead and 20 injured. ",
+          "link": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
+          "published": "2026-12-28T06:27:01.000Z",
+          "categories": [
+            "Sheikh Hasina",
+            "Bangladesh",
+            "India",
+            "South and central Asia",
+            "World news"
+          ]
+        },
+        {
+          "sourceId": "guardian",
+          "outlet": "guardian",
+          "lean": "left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+          "description": "Hasina will attempt to enter Bangladesh on Monday, her Awami League party says, after living in exile in India since fleeing mass uprising in 2024 Ousted Bangladesh prime minister Sheikh Hasina faces immediate arrest if she returns from exile in India, the country’s chief prosecutor warned on Sunday, a day before her avowed homecoming. Hasina, who faces a death sentence for crimes against humanity",
+          "link": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+          "published": "2026-12-27T07:15:17.000Z",
+          "categories": [
+            "Sheikh Hasina",
+            "Bangladesh",
+            "India",
+            "South and central Asia"
+          ]
+        },
+        {
+          "sourceId": "nytimes",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
+          "description": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, arrived at a border town on Monday. She faces the death penalty in her homeland.",
+          "link": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
+          "published": "2026-12-28T06:39:55.000Z",
+          "categories": [
+            "Politics and Government",
+            "Demonstrations, Protests and Riots",
+            "Capital Punishment",
+            "International Relations",
+            "Human Rights and Human Rights Violations",
+            "War Crimes, Genocide and Crimes Against Humanity",
+            "Bangladesh",
+            "India",
+            "Wazed, Hasina",
+            "Bangladesh Awami League"
+          ]
+        },
+        {
+          "sourceId": "japantimes",
+          "outlet": "japantimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Sheikh Hasina unlikely to attempt return to Bangladesh until government changes, son says",
+          "description": "Ousted Bangladeshi Prime Minister Sheikh Hasina said she was turned back from a heavily fortified land border crossing by Bangladeshi authorities.",
+          "link": "https://www.japantimes.co.jp/news/2026/12/28/asia-pacific/society/sheikh-hasina-bangladesh-india/",
+          "published": "2026-12-28T08:50:00.000Z",
+          "categories": [
+            "ASIA PACIFIC"
+          ]
+        },
+        {
+          "sourceId": "toi",
+          "outlet": "toi",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "A homecoming bid & a U-turn: How Sheikh Hasina drama unfolded at Bangladesh border",
+          "description": "",
+          "link": "https://timesofindia.indiatimes.com/world/south-asia/from-a-homecoming-bid-to-a-u-turn-how-the-sheikh-hasina-drama-unfolded-at-the-border/articleshow/137101991.cms",
+          "published": "2026-12-28T09:45:14.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "toi",
+          "outlet": "toi",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Sheikh Hasina staged a sinister drama, can only be extradited: Bangladesh",
+          "description": "",
+          "link": "https://timesofindia.indiatimes.com/world/south-asia/sheikh-hasina-staged-a-sinister-drama-can-only-be-extradited-bangladesh/articleshow/137110894.cms",
+          "published": "2026-12-28T12:45:08.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "aljazeera",
+          "outlet": "aljazeera",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
+          "description": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss",
+          "published": "2026-12-28T07:11:29.000Z",
+          "categories": [
+            "News"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "2026-12-28-11vskxu",
+      "topic": "world",
+      "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+      "summary": "Russian attacks across Ukraine killed at least 12 people, officials said Sunday, while neighbouring Moldova and Poland reported drones crashing on their territory. Both Moscow and Kyiv have increasingly relied on long-range aerial strikes as movement along…",
+      "headlineSource": "PBS NewsHour",
+      "sourceCount": 6,
+      "score": 17.74,
+      "scoreComponents": {
+        "breadth": 8.42,
+        "diversity": 4.45,
+        "wire": 3.2,
+        "freshness": 1.67,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 6,
+        "specialistOutlets": 0,
+        "specialistShare": 0,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "france24",
+          "outlet": "france24",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
+          "description": "Russian attacks across Ukraine killed at least 12 people, officials said Sunday, while neighbouring Moldova and Poland reported drones crashing on their territory. Both Moscow and Kyiv have increasingly relied on long-range aerial strikes as movement along the front line has stagnated.",
+          "link": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
+          "published": "2026-12-27T21:11:34.000Z",
+          "categories": [
+            "Europe"
+          ]
+        },
+        {
+          "sourceId": "cbs",
+          "outlet": "cbs",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Russian attacks kill 10 in Ukraine",
+          "description": "Ukrainian President Volodymyr Zelenskyy said Sunday that Russia had launched​ more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week.",
+          "link": "https://www.cbsnews.com/news/ukraine-russia-attacks-donetsk-kharkiv-christmas-ceasefire-over/",
+          "published": "2026-12-27T15:43:21.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "euronews",
+          "outlet": "euronews",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Zelenskyy warns of potential 'massive' Russian attack before New Year",
+          "description": "The second of three 48-hour ceasefires between Ukrainian and Russian forces is due to take place from 31 December to 2 January.",
+          "link": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year",
+          "published": "2026-12-27T08:14:37.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "pbs",
+          "outlet": "pbs",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+          "description": "Both Russia and Ukraine have increasingly relied on long-range aerial strikes as movement along the front line has stagnated.",
+          "link": "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions",
+          "published": "2026-12-27T16:42:46.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "foxnews",
+          "outlet": "foxnews",
+          "lean": "right",
+          "wire": false,
+          "topicHint": null,
+          "title": "Zelenskyy accuses Russia of deadly overnight strikes on energy and residential targets, looks to 'response'",
+          "description": "Volodymyr Zelenskyy says Russia's strikes on Ukraine's energy infrastructure killed four and wounded 12, hitting regions from Zaporizhzhia to Odesa.",
+          "link": "https://www.foxnews.com/world/zelenskyy-accuses-russia-deadly-overnight-strikes-energy-residential-targets-looks-response",
+          "published": "2026-12-27T12:43:23.000Z",
+          "categories": [
+            "9605dfa6-71a4-5cbe-90b1-363c3c275139",
+            "fnc",
+            "Fox News",
+            "fox-news/world/conflicts/ukraine",
+            "fox-news/world/volodymyr-zelenskyy",
+            "fox-news/world/world-regions/russia",
+            "fox-news/world",
+            "fox-news/politics/defense/wars",
+            "fox-news/world",
+            "article"
+          ]
+        },
+        {
+          "sourceId": "japantimes",
+          "outlet": "japantimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Russia resumes Ukraine attacks after two-day Christmas truce",
+          "description": "The main target was Ukraine's energy infrastructure, including thermal power plants and high-voltage substations.",
+          "link": "https://www.japantimes.co.jp/news/2026/12/28/world/russia-ukraine-resume-attacks/",
+          "published": "2026-12-28T02:41:00.000Z",
+          "categories": [
+            "WORLD"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "2026-12-28-1g4sx9c",
+      "topic": "world",
+      "title": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+      "summary": "The stampede happened late Saturday evening as thousands of fans headed for the Ngoa-Ekelle Military Stadium for the concert, part of Tiakola's African tour to promote his latest album.",
+      "headlineSource": "PBS NewsHour",
+      "sourceCount": 8,
+      "score": 16.96,
+      "scoreComponents": {
+        "breadth": 9.51,
+        "diversity": 1.95,
+        "wire": 3.2,
+        "freshness": 2.3,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "world",
+        "coverageTopic": "world",
+        "reconciled": null,
+        "outlets": 8,
+        "specialistOutlets": 0,
+        "specialistShare": 0,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "bbc",
+          "outlet": "bbc",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+          "description": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+          "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do",
+          "published": "2026-12-28T01:13:42.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "dw",
+          "outlet": "dw",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Cameroon: Many killed in Tiakola concert crush",
+          "description": "Over 20 people lost their lives in a crowd crush at a military stadium in the Cameroon's capital of Yaounde, where thousands had gathered to attend a concert by the French-Congolese rap artist Tiakola.",
+          "link": "https://www.dw.com/en/cameroon-many-killed-in-tiakola-concert-crush/a-80301642?maca=en-rss-en-all-1573-rdf",
+          "published": "2026-12-27T17:10:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "skynews",
+          "outlet": "skynews",
+          "lean": "center",
+          "wire": false,
+          "topicHint": null,
+          "title": "At least 21 die in stampede before rapper's concert, say authorities",
+          "description": "At least 21 people have been killed in a stampede ahead of a concert in Cameroon’s capital, the country's prime minister's office has said.",
+          "link": "https://news.sky.com/story/at-least-21-die-in-stampede-before-rapper-tiakolas-stadium-concert-in-cameroon-authorities-say-13627876",
+          "published": "2026-12-27T15:55:00.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "cbs",
+          "outlet": "cbs",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "At least 21 dead in stampede ahead of French rapper's concert",
+          "description": "A stampede in Cameroon's capital late Saturday ahead of a concert by French rapper Tiakola left at least 21 people dead, authorities said Sunday.",
+          "link": "https://www.cbsnews.com/news/ngoa-ekelle-military-stadium-stampede-tiakola-concert/",
+          "published": "2026-12-27T20:43:18.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "nytimes",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
+          "description": "Fans were lining up to see the rapper Tiakola at a stadium in the capital, Yaoundé, when chaos broke out.",
+          "link": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
+          "published": "2026-12-27T21:06:46.000Z",
+          "categories": [
+            "Yaounde (Cameroon)",
+            "Rap and Hip-Hop",
+            "Deaths (Fatalities)",
+            "Stadiums and Arenas",
+            "Stampedes"
+          ]
+        },
+        {
+          "sourceId": "straitstimes",
+          "outlet": "straitstimes",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Cameroon detains rap concert organizers after crowd crush kills 21",
+          "description": "YAOUNDE, Dec 28 - Cameroon authorities have detained the organisers of a concert by French-Congolese rap artist Tiakola after a crowd crush at the event killed at least 21 people, the Central African country's communications ministry said.",
+          "link": "https://www.straitstimes.com/world/cameroon-detains-rap-concert-organizers-after-crowd-crush-kills-21",
+          "published": "2026-12-28T10:50:52.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "pbs",
+          "outlet": "pbs",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+          "description": "The stampede happened late Saturday evening as thousands of fans headed for the Ngoa-Ekelle Military Stadium for the concert, part of Tiakola's African tour to promote his latest album.",
+          "link": "https://www.pbs.org/newshour/world/at-least-21-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon",
+          "published": "2026-12-27T16:22:19.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "independent",
+          "outlet": "independent",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": null,
+          "title": "Cameroon detains rap concert organisers after 21 killed in crowd crush",
+          "description": "Tiakola, ‌27, whose real name is William Mundala, cancelled the ​rest of his Africa tour",
+          "link": "https://www.independent.co.uk/news/world/africa/cameroon-tiakola-concert-deaths-sadi-b3109067.html",
+          "published": "2026-12-28T11:02:00.000Z",
+          "categories": []
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "2026-12-27-usbpjc",
+      "topic": "health",
+      "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+      "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+      "headlineSource": "PBS NewsHour",
+      "sourceCount": 3,
+      "score": 11.6,
+      "scoreComponents": {
+        "breadth": 6,
+        "diversity": 1.95,
+        "wire": 2.4,
+        "freshness": 1.25,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "health",
+        "coverageTopic": "health",
+        "reconciled": null,
+        "outlets": 3,
+        "specialistOutlets": 2,
+        "specialistShare": 0.67,
+        "votes": {
+          "tech": 0,
+          "business": 0,
+          "health": 2
+        }
+      },
+      "members": [
+        {
+          "sourceId": "euronews",
+          "outlet": "euronews",
+          "lean": "center",
+          "wire": true,
+          "topicHint": null,
+          "title": "Ebola epidemic claims over 7,000 lives from nearly 14,000 cases in DR Congo",
+          "description": "The epidemic is the deadliest in the country's history, with fighting and insecurity complicating efforts to contain the virus in the east.",
+          "link": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo",
+          "published": "2026-12-27T17:22:03.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "pbs",
+          "outlet": "pbs",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": null,
+          "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+          "description": "The outbreak is caused by the rare Bundibugyo virus, for which there is no approved vaccine or specific treatment, but trials are underway.",
+          "link": "https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+          "published": "2026-12-27T19:08:05.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "npr_health",
+          "outlet": "npr",
+          "lean": "center-left",
+          "wire": true,
+          "topicHint": "health",
+          "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+          "description": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+          "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+          "published": "2026-12-27T19:07:38.000Z",
+          "categories": []
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "2026-12-28-h0ngaw",
+      "topic": "business",
+      "title": "Elizabeth Holmes has new lawyers, including one who represented Trump",
+      "summary": "Longtime attorneys of the embattled Theranos founder have withdrawn from her case, handing it over to former Trump lawyer Marc Kasowitz.",
+      "headlineSource": "Business Insider",
+      "sourceCount": 3,
+      "score": 10.94,
+      "scoreComponents": {
+        "breadth": 6,
+        "diversity": 3.05,
+        "wire": 0,
+        "freshness": 1.89,
+        "softPenalty": 0
+      },
+      "topicGate": {
+        "topic": "business",
+        "coverageTopic": "business",
+        "reconciled": null,
+        "outlets": 3,
+        "specialistOutlets": 2,
+        "specialistShare": 0.67,
+        "votes": {
+          "tech": 0,
+          "business": 2,
+          "health": 0
+        }
+      },
+      "members": [
+        {
+          "sourceId": "nypost",
+          "outlet": "nypost",
+          "lean": "right",
+          "wire": false,
+          "topicHint": null,
+          "title": "Major shake-up in Elizabeth Holmes’ fight to get out of prison",
+          "description": "The move comes just days before a crucial court hearing.",
+          "link": "https://nypost.com/2026/12/27/us-news/major-shake-up-in-elizabeth-holmes-fight-to-get-out-of-prison/",
+          "published": "2026-12-28T02:35:19.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "businessinsider",
+          "outlet": "businessinsider",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": "business",
+          "title": "Elizabeth Holmes has new lawyers, including one who represented Trump",
+          "description": "Longtime attorneys of the embattled Theranos founder have withdrawn from her case, handing it over to former Trump lawyer Marc Kasowitz.",
+          "link": "https://www.businessinsider.com/elizabeth-holmes-new-lawyers-kasowitz-represented-trump-2026-12",
+          "published": "2026-12-28T05:48:46.000Z",
+          "categories": []
+        },
+        {
+          "sourceId": "nyt_business",
+          "outlet": "nytimes",
+          "lean": "center-left",
+          "wire": false,
+          "topicHint": "business",
+          "title": "Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her",
+          "description": "The legal team withdrew counsel for the Theranos founder days before a scheduled hearing over her claim that the government hid evidence in her fraud conviction.",
+          "link": "https://www.nytimes.com/2026/12/27/business/elizabeth-holmes-legal-team.html",
+          "published": "2026-12-27T19:07:38.000Z",
+          "categories": [
+            "Frauds and Swindling",
+            "Tests (Medical)",
+            "Decisions and Verdicts",
+            "Legal Profession",
+            "Suits and Litigation (Civil)",
+            "Holmes, Elizabeth (1984-)",
+            "Theranos Inc",
+            "Williams & Connolly LLP",
+            "Kasowitz LLP"
+          ]
+        }
+      ]
+    }
+  ]
+}
