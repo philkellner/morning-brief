@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "edition": "2026-12-28",
-  "generatedAt": "2026-12-28T13:08:37.786Z",
+  "edition": "2026-12-29",
+  "generatedAt": "2026-12-29T12:34:24.390Z",
   "timezone": "America/Chicago",
   "storyCount": 10,
   "method": {
@@ -23,70 +23,63 @@
   "stories": [
     {
       "rank": 1,
-      "id": "2026-12-28-134u5pr",
+      "id": "2026-12-29-1oxsmnt",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Trump says U.S. has launched strikes on Cuba after months of rising tensions",
-      "summary": "Cuba's President says it seeks to avoid military escalation, but vowed to defend it.",
-      "url": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions",
-      "headlineSource": "PBS NewsHour",
-      "summarySource": "NPR",
-      "publishedAt": "2026-12-28T13:08:03.000Z",
-      "sourceCount": 23,
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "summary": "Lawmakers and experts question the claim that Cuba’s drone and missile programme posed a serious threat.",
+      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo",
+      "headlineSource": "BBC News",
+      "summarySource": "The Straits Times",
+      "publishedAt": "2026-12-29T12:27:01.000Z",
+      "sourceCount": 19,
       "leanCount": 4,
       "leanSpread": 1,
-      "wireCount": 10,
-      "score": 25.85,
+      "wireCount": 8,
+      "score": 25.05,
       "scoreComponents": {
-        "breadth": 13.75,
+        "breadth": 12.97,
         "diversity": 6.4,
         "wire": 3.2,
-        "freshness": 2.5,
+        "freshness": 2.49,
         "softPenalty": 0
       },
       "coverage": [
         {
-          "source": "ABC News",
-          "sourceId": "abc",
-          "lean": "center-left",
-          "title": "US launches 'precision strike against Cuba,' Trump says",
-          "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
-        },
-        {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
-          "lean": "center-left",
-          "title": "US strikes Cuba: What we know so far",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/us-strikes-cuba-what-we-know-so-far?traffic_source=rss"
-        },
-        {
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "Why has the US struck Cuba and what do we know so far?",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo"
+          "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo"
         },
         {
           "source": "CBS News",
           "sourceId": "cbs",
           "lean": "center-left",
-          "title": "U.S. launches military strikes on Cuba after months of threats",
-          "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+          "title": "Photos show scenes in Havana after U.S. strikes on Cuba",
+          "url": "https://www.cbsnews.com/news/us-strikes-cuba-havana-photos/"
         },
         {
           "source": "CNBC",
           "sourceId": "cnbc",
           "lean": "center",
-          "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-          "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
+          "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+          "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
         },
         {
           "source": "Deutsche Welle",
           "sourceId": "dw",
           "lean": "center",
-          "title": "US strikes Cuba drone facility, Havana denies posing a threat",
-          "url": "https://www.dw.com/en/us-strikes-cuba-drone-facility-havana-denies-posing-a-threat/live-80303551?maca=en-rss-en-all-1573-rdf"
+          "title": "World leaders condemn US strike on Cuba",
+          "url": "https://www.dw.com/en/world-leaders-condemn-us-strike-on-cuba/live-80303551?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Democrats vow to restrain Trump on Cuba once they take control of Congress in January",
+          "url": "https://www.euronews.com/2026/12/29/democrats-vow-to-restrain-trump-on-cuba-once-they-take-control-of-congress-in-january"
         },
         {
           "source": "Fox News",
@@ -99,8 +92,8 @@
           "source": "France 24",
           "sourceId": "france24",
           "lean": "center",
-          "title": "US strikes on Cuba: The situation on the ground",
-          "url": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-the-situation-on-the-ground"
+          "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
+          "url": "https://www.france24.com/en/video/20261229-democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress"
         },
         {
           "source": "NBC News",
@@ -110,32 +103,25 @@
           "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
         },
         {
-          "source": "New York Post",
-          "sourceId": "nypost",
-          "lean": "right",
-          "title": "Cuba’s ‘very powerful weapons’ targeted in US strike revealed in photos",
-          "url": "https://nypost.com/2026/12/28/us-news/pete-hegseth-shows-off-cubas-offensive-weapons-destroyed-in-us-military-strikes/"
-        },
-        {
           "source": "Newsweek",
           "sourceId": "newsweek",
           "lean": "center",
-          "title": "Can Trump Strike Cuba Without Congress? What the Law Says",
-          "url": "https://www.newsweek.com/trump-strike-cuba-congress-law-12879562"
-        },
-        {
-          "source": "NPR",
-          "sourceId": "npr",
-          "lean": "center-left",
-          "title": "Trump says U.S. launched 'precision strike' against Cuba, Cuba calls the attack 'unjustified'",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
+          "title": "List of Trump Policies Democrats May Target When They Take Congress in Days",
+          "url": "https://www.newsweek.com/list-donald-trump-policies-democrats-target-congress-12887293"
         },
         {
           "source": "PBS NewsHour",
           "sourceId": "pbs",
           "lean": "center-left",
-          "title": "Trump says U.S. has launched strikes on Cuba after months of rising tensions",
-          "url": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions"
+          "title": "Democrats vow to restrain Trump on Cuba once they take power in Congress",
+          "url": "https://www.pbs.org/newshour/politics/democrats-vow-to-restrain-trump-on-cuba-once-they-take-power-in-congress"
+        },
+        {
+          "source": "Politico",
+          "sourceId": "politico",
+          "lean": "center-left",
+          "title": "Potential 2028 Democrats seize on Trump’s Cuba strikes",
+          "url": "https://www.politico.com/news/2026/12/28/2028-democrats-seize-trump-cuba-strikes-01228993"
         },
         {
           "source": "Sky News",
@@ -145,240 +131,260 @@
           "url": "https://news.sky.com/story/trump-urged-not-to-invade-cuba-as-several-republicans-join-opposition-13627988"
         },
         {
-          "source": "South China Morning Post",
-          "sourceId": "scmp",
-          "lean": "center",
-          "title": "China condemns US strikes on Cuba as military hits out at ‘naked imperial ambitions’",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3379571/chinas-military-condemns-naked-imperial-ambitions-after-us-strikes-cuba"
-        },
-        {
           "source": "The Guardian",
           "sourceId": "guardian",
           "lean": "left",
-          "title": "Why has the US attacked Cuba, and what might happen next?",
-          "url": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next"
+          "title": "Cuba shows war is lame duck Trump’s hallmark – despite what US voters want",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/cuba-trump-war"
         },
         {
           "source": "The Hill",
           "sourceId": "thehill",
           "lean": "center",
-          "title": "Trump strikes Cuba, 'locked and loaded' for wider war",
-          "url": "https://thehill.com/newsletters/morning-report/6303585-trump-strikes-cuba-locked-and-loaded-for-wider-war/"
+          "title": "Democrats prepare to flex new congressional muscle over Trump's Cuba strikes",
+          "url": "https://thehill.com/homenews/6305054-democrats-limit-trump-cuba-strikes/"
         },
         {
           "source": "The Independent",
           "sourceId": "independent",
           "lean": "center-left",
-          "title": "World reacts after Donald Trump announces US strikes against Cuba",
-          "url": "https://www.independent.co.uk/news/world/americas/donald-trump-cuba-us-miguel-diaz-canel-b3109114.html"
+          "title": "World leaders react after Donald Trump orders US strikes against Cuba",
+          "url": "https://www.independent.co.uk/news/world/americas/donald-trump-cuba-strike-attack-uk-reaction-b3109498.html"
         },
         {
           "source": "The Japan Times",
           "sourceId": "japantimes",
           "lean": "center",
-          "title": "Trump says U.S. launched airstrike on military sites in Cuba",
-          "url": "https://www.japantimes.co.jp/news/2026/12/28/world/trump-cuba-drone-missile/"
+          "title": "Trump’s Cuba strikes test U.S. primacy and split the hemisphere",
+          "url": "https://www.japantimes.co.jp/news/2026/12/29/world/trump-cuba-strikes-news-analysis/"
         },
         {
           "source": "The New York Times",
           "sourceId": "nytimes",
           "lean": "center-left",
-          "title": "Cuba’s president says the U.S. rationale for the attack is ‘slanderous and false.’",
-          "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/cubas-president-says-the-us-rationale-for-the-attack-is-slanderous-and-false"
+          "title": "After U.S. Strikes Cuba, Trump Warns, ‘We’re Not Finished’",
+          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html"
         },
         {
           "source": "The Straits Times",
           "sourceId": "straitstimes",
           "lean": "center",
-          "title": "How Trump has increased pressure on Cuba since ousting Maduro in Venezuela",
-          "url": "https://www.straitstimes.com/world/how-trump-has-increased-pressure-on-cuba-since-ousting-maduro-in-venezuela"
+          "title": "Trump faces mounting questions over Cuba strikes as US weighs next steps",
+          "url": "https://www.straitstimes.com/world/trump-faces-mounting-questions-over-cuba-strikes-as-us-weighs-next-steps"
         },
         {
           "source": "Times of India",
           "sourceId": "toi",
           "lean": "center",
-          "title": "US strikes Cuba: Trump shares pictures of 'weapons buildup' - what we know so far",
-          "url": "https://timesofindia.indiatimes.com/world/us/us-strikes-cuba-trump-shares-pictures-of-alleged-weapons-buildup-what-we-know-so-far/articleshow/137102021.cms"
-        },
-        {
-          "source": "Washington Examiner",
-          "sourceId": "examiner",
-          "lean": "right",
-          "title": "What is Cuba planning on doing with 300 military drones?",
-          "url": "https://www.washingtonexaminer.com/op-eds/4844795/cuba-drone-threat-us-security/"
+          "title": "Are Cuba weapons really a threat to US? Visual analyses contradict Trump's claims",
+          "url": "https://timesofindia.indiatimes.com/world/us/are-cuba-weapons-really-a-threat-to-us-visual-analyses-contradicts-trump-claims-flags-gaps-in-evidence/articleshow/137134454.cms"
         }
       ]
     },
     {
       "rank": 2,
-      "id": "2026-12-28-1ghxsbb",
-      "topic": "tech",
-      "topicLabel": "Technology & physical science",
-      "topicShort": "TECH",
-      "title": "Trump will not sign China AI chip bill but will let it become law",
-      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-      "url": "https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/",
-      "headlineSource": "The Japan Times",
-      "summarySource": "BBC News",
-      "publishedAt": "2026-12-28T12:36:22.000Z",
-      "sourceCount": 14,
+      "id": "2026-12-29-so30e9",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+      "summary": "President Vladimir Putin took responsibility on Monday for a Russian cruise missile violating Finnish airspace last week, blaming a \"technical malfunction\" for the incident, which had alarmed Helsinki's NATO and EU partners. Putin, whose comments to a group…",
+      "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
+      "headlineSource": "NPR",
+      "summarySource": "France 24",
+      "publishedAt": "2026-12-29T12:08:45.000Z",
+      "sourceCount": 8,
       "leanCount": 4,
       "leanSpread": 1,
-      "wireCount": 8,
-      "score": 23.77,
+      "wireCount": 4,
+      "score": 21.57,
       "scoreComponents": {
-        "breadth": 11.72,
+        "breadth": 9.51,
         "diversity": 6.4,
         "wire": 3.2,
-        "freshness": 2.45,
+        "freshness": 2.46,
         "softPenalty": 0
       },
       "coverage": [
         {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
-          "lean": "center-left",
-          "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
-          "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss"
-        },
-        {
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"
+          "title": "Putin admits Russian cruise missile entered Finnish airspace",
+          "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po"
         },
         {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "Trump says he will let export-control bill become law without his signature",
-          "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "Putin says Russian missile crossed into Finland unintentionally",
+          "url": "https://www.cbsnews.com/news/russia-finland-vladimir-putin-missile-crossed-border/"
+        },
+        {
+          "source": "Daily Mail",
+          "sourceId": "dailymail",
+          "lean": "right",
+          "title": "Putin drops nuclear threat as he makes rare apology for 'unintentionally' firing cruise missile into NATO territory",
+          "url": "https://www.dailymail.com/news/article-16399049/Putin-nuclear-threat-rare-apology-cruise-missile-NATO-territory.html"
         },
         {
           "source": "Deutsche Welle",
           "sourceId": "dw",
           "lean": "center",
-          "title": "US: Trump rejects export controls bill on AI chips, but allows passage",
-          "url": "https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "Euronews",
-          "sourceId": "euronews",
-          "lean": "center",
-          "title": "Trump refuses to sign chip export controls but lets them become law",
-          "url": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill"
-        },
-        {
-          "source": "Fox Business",
-          "sourceId": "foxbusiness",
-          "lean": "right",
-          "title": "Trump says he won't sign AI chip export bill, cites damage to farmers and China ties",
-          "url": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties"
+          "title": "Putin 'apologizes' to Finland for Russian missile incursion",
+          "url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf"
         },
         {
           "source": "France 24",
           "sourceId": "france24",
           "lean": "center",
-          "title": "Trump says he will not sign bill tightening AI chip export restrictions",
-          "url": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions"
+          "title": "Putin admits 'responsibility' for missile entering Finland",
+          "url": "https://www.france24.com/en/video/20261229-putin-admits-responsibility-for-missile-entering-finland"
         },
         {
-          "source": "Guardian Tech",
-          "sourceId": "guardian_tech",
-          "lean": "left",
-          "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
-          "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation"
-        },
-        {
-          "source": "NBC News",
-          "sourceId": "nbc",
+          "source": "NPR",
+          "sourceId": "npr",
           "lean": "center-left",
-          "title": "Trump calls Taiwan part of China, and is met with pushback by the island",
-          "url": "https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "Trump says he won't sign AI chips export control bill but it will become law without him",
-          "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
+          "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+          "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile"
         },
         {
           "source": "Sky News",
           "sourceId": "skynews",
           "lean": "center",
-          "title": "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China",
-          "url": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980"
+          "title": "Putin admits Russian missile crossed into Finland",
+          "url": "https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188"
         },
         {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "Trump will not sign China AI chip bill but will let it become law",
-          "url": "https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/"
-        },
-        {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "Taiwan Rejects Trump’s Claim that Island is Part of China",
-          "url": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "Trump calls Taiwan part of China in social media post",
-          "url": "https://www.straitstimes.com/world/united-states/trump-calls-taiwan-part-of-china-in-social-media-post"
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+          "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia"
         }
       ]
     },
     {
       "rank": 3,
-      "id": "2026-12-28-1o837r2",
-      "topic": "tech",
-      "topicLabel": "Technology & physical science",
-      "topicShort": "TECH",
-      "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
-      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-      "url": "https://www.japantimes.co.jp/business/2026/12/28/singapore-megaspeed-financial-crime-charge/",
-      "headlineSource": "The Japan Times",
-      "summarySource": "BBC News",
-      "publishedAt": "2026-12-28T12:24:34.000Z",
-      "sourceCount": 11,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 3,
-      "score": 21.99,
+      "id": "2026-12-29-ofrr0x",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "‘Not really a surprise’: What a Havana resident saw as US strikes hit Cuba",
+      "summary": "US strikes hit a military facility in Havana, Cuba, early on December 28. The FRANCE 24 Observers team spoke to a resident of the Cuban capital and looked at the images released in the wake of the strikes.",
+      "url": "https://www.france24.com/en/americas/20261229-eyewitness-account-images-cuba-us-strikes",
+      "headlineSource": "France 24",
+      "summarySource": "Euronews",
+      "publishedAt": "2026-12-29T12:28:51.000Z",
+      "sourceCount": 9,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 5,
+      "score": 20.11,
       "scoreComponents": {
-        "breadth": 10.75,
-        "diversity": 6.4,
-        "wire": 2.4,
-        "freshness": 2.43,
+        "breadth": 9.97,
+        "diversity": 4.45,
+        "wire": 3.2,
+        "freshness": 2.49,
         "softPenalty": 0
       },
       "coverage": [
         {
+          "source": "ABC News",
+          "sourceId": "abc",
+          "lean": "center-left",
+          "title": "US strikes Cuba and Trump suggests 'we may go all the way'",
+          "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
+        },
+        {
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo"
-        },
-        {
-          "source": "Bloomberg",
-          "sourceId": "bloomberg",
-          "lean": "center",
-          "title": "Megaspeed Charged in Singapore Probe of Nvidia Diversion",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-28/megaspeed-charged-in-singapore-probe-of-nvidia-diversion-video"
+          "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+          "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro"
         },
         {
           "source": "Business Insider",
           "sourceId": "businessinsider",
           "lean": "center-left",
-          "title": "Nvidia reshuffles a key organization for testing its AI chips",
-          "url": "https://www.businessinsider.com/nvidia-reshuffles-chip-testing-team-gpu-designs-more-complex-2026-12"
+          "title": "US strikes in Cuba targeted crude-looking, seemingly cheap weapons",
+          "url": "https://www.businessinsider.com/us-strikes-cuba-targeted-crude-looking-seemingly-cheap-weapons-2026-12"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Why Cuba's economy is collapsing",
+          "url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Trump says Cuba has been a base for 'foreign powers' after US strikes on Havana",
+          "url": "https://www.euronews.com/2026/12/28/trump-says-cuba-has-been-a-base-for-foreign-powers-following-strikes-on-havana"
+        },
+        {
+          "source": "Fox Business",
+          "sourceId": "foxbusiness",
+          "lean": "right",
+          "title": "Cuba’s economic collapse: Inside the steepest plunge since 1993",
+          "url": "https://www.foxbusiness.com/economy/cubas-economic-collapse-inside-steepest-plunge-since-1993"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "‘Not really a surprise’: What a Havana resident saw as US strikes hit Cuba",
+          "url": "https://www.france24.com/en/americas/20261229-eyewitness-account-images-cuba-us-strikes"
+        },
+        {
+          "source": "NBC News",
+          "sourceId": "nbc",
+          "lean": "center-left",
+          "title": "Hegseth says decision to strike Cuba's weapons program was 'common sense'",
+          "url": "https://www.nbcnews.com/video/hegseth-says-decision-to-strike-cuba-s-weapons-program-was-common-sense-275954757836"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Trump warns US could go ‘all the way’ as Cuba’s leaders vow to fight",
+          "url": "https://www.straitstimes.com/world/trump-warns-us-could-go-all-the-way-as-cubas-leaders-vow-to-fight"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "2026-12-29-pw5scj",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+      "headlineSource": "BBC Technology",
+      "summarySource": "BBC Technology",
+      "publishedAt": "2026-12-29T12:00:35.000Z",
+      "sourceCount": 8,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 2,
+      "score": 19.96,
+      "scoreComponents": {
+        "breadth": 9.51,
+        "diversity": 6.4,
+        "wire": 1.6,
+        "freshness": 2.45,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC Technology",
+          "sourceId": "bbc_tech",
+          "lean": "center",
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo"
         },
         {
           "source": "CBS News",
@@ -416,133 +422,43 @@
           "url": "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693"
         },
         {
-          "source": "NPR",
-          "sourceId": "npr",
+          "source": "NYT Technology",
+          "sourceId": "nyt_tech",
           "lean": "center-left",
-          "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
-          "url": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel"
+          "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+          "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html"
         },
         {
-          "source": "NYT Business",
-          "sourceId": "nyt_business",
-          "lean": "center-left",
-          "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
-          "url": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html"
-        },
-        {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
           "lean": "center",
-          "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
-          "url": "https://www.japantimes.co.jp/business/2026/12/28/singapore-megaspeed-financial-crime-charge/"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "id": "2026-12-28-k5aamh",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Israel strikes civilian homes in Lebanon after senior Hezbollah commander killed in Israeli attack",
-      "summary": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut.",
-      "url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
-      "headlineSource": "Euronews",
-      "summarySource": "Deutsche Welle",
-      "publishedAt": "2026-12-28T07:12:14.000Z",
-      "sourceCount": 8,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 3,
-      "score": 20.3,
-      "scoreComponents": {
-        "breadth": 9.51,
-        "diversity": 6.4,
-        "wire": 2.4,
-        "freshness": 1.99,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
-          "lean": "center-left",
-          "title": "Israeli air strike interrupts live report in eastern Lebanon",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss"
-        },
-        {
-          "source": "CBS News",
-          "sourceId": "cbs",
-          "lean": "center-left",
-          "title": "Israel says it targeted Hezbollah's chief of staff in strike",
-          "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
-        },
-        {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
-          "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "Euronews",
-          "sourceId": "euronews",
-          "lean": "center",
-          "title": "Israel strikes civilian homes in Lebanon after senior Hezbollah commander killed in Israeli attack",
-          "url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon"
-        },
-        {
-          "source": "Fox News",
-          "sourceId": "foxnews",
-          "lean": "right",
-          "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
-          "url": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut"
-        },
-        {
-          "source": "Sky News",
-          "sourceId": "skynews",
-          "lean": "center",
-          "title": "Israel warns it will strike 'without mercy' after killing Hezbollah commander in Lebanon",
-          "url": "https://news.sky.com/story/israel-warns-it-will-strike-without-mercy-after-killing-hezbollah-commander-in-lebanon-13627948"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
-          "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Hezbollah holds funeral for top military commander killed in Israeli strike",
-          "url": "https://www.independent.co.uk/tv/news/israel-lebanon-hezbollah-strike-funeral-eisenkot-netanyahu-video-b3108921.html"
+          "title": "Man in Singapore to be charged over attack after stranger patted daughter’s head",
+          "url": "https://www.scmp.com/week-asia/people/article/3379700/man-singapore-be-charged-over-attack-after-stranger-patted-daughters-head"
         }
       ]
     },
     {
       "rank": 5,
-      "id": "2026-12-28-1y7qdbp",
+      "id": "2026-12-29-1tobn9e",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Serbia's student movement says its candidate Radomir Saicic won the presidential election",
-      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-      "url": "https://www.pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure",
-      "headlineSource": "PBS NewsHour",
-      "summarySource": "BBC News",
-      "publishedAt": "2026-12-28T11:48:35.000Z",
-      "sourceCount": 11,
-      "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 9,
-      "score": 20.23,
+      "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
+      "summary": "A storm knocked down trees and power lines, with falling trees killing two people in Virginia and one in New York.",
+      "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
+      "headlineSource": "Al Jazeera",
+      "summarySource": "Al Jazeera",
+      "publishedAt": "2026-12-29T09:50:14.000Z",
+      "sourceCount": 6,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 3,
+      "score": 19.47,
       "scoreComponents": {
-        "breadth": 10.75,
-        "diversity": 3.9,
-        "wire": 3.2,
-        "freshness": 2.37,
+        "breadth": 8.42,
+        "diversity": 6.4,
+        "wire": 2.4,
+        "freshness": 2.25,
         "softPenalty": 0
       },
       "coverage": [
@@ -550,103 +466,68 @@
           "source": "Al Jazeera",
           "sourceId": "aljazeera",
           "lean": "center-left",
-          "title": "Who is Radomir Saicic, Serbia’s new president?",
-          "url": "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president?traffic_source=rss"
-        },
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "Serbia's student-led movement declares victory in presidential election",
-          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro"
+          "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
+          "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss"
         },
         {
           "source": "Deutsche Welle",
           "sourceId": "dw",
           "lean": "center",
-          "title": "Serbia's student movement declares victory in presidential election",
-          "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-all-1573-rdf"
+          "title": "US: Powerful storm kills several people on East Coast",
+          "url": "https://www.dw.com/en/us-powerful-storm-kills-several-people-on-east-coast/a-80311250?maca=en-rss-en-all-1573-rdf"
         },
         {
-          "source": "Euronews",
-          "sourceId": "euronews",
-          "lean": "center",
-          "title": "Student movement-backed Saicic wins Serbian presidency, vows to be president for all",
-          "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
-          "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite"
+          "source": "New York Post",
+          "sourceId": "nypost",
+          "lean": "right",
+          "title": "Several dead as powerful storm hits East Coast with rain and snow",
+          "url": "https://nypost.com/2026/12/29/us-news/east-coast-storm-leaves-several-dead/"
         },
         {
           "source": "PBS NewsHour",
           "sourceId": "pbs",
           "lean": "center-left",
-          "title": "Serbia's student movement says its candidate Radomir Saicic won the presidential election",
-          "url": "https://www.pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure"
+          "title": "News Wrap: Powerful nor'easter batters East Coast",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-powerful-noreaster-batters-east-coast"
         },
         {
           "source": "The Guardian",
           "sourceId": "guardian",
           "lean": "left",
-          "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
-          "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
+          "title": "At least three killed as powerful storm batters US east coast",
+          "url": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow"
         },
         {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "Student-backed professor Radomir Saicic wins Serbia presidential vote",
-          "url": "https://www.japantimes.co.jp/news/2026/12/28/world/serbia-president-election/"
-        },
-        {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
+          "source": "The Independent",
+          "sourceId": "independent",
           "lean": "center-left",
-          "title": "Will Serbia’s New Government Take On Russia?",
-          "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "Landslide win in Serbia's presidential vote underlines student movement's ascendancy",
-          "url": "https://www.straitstimes.com/world/europe/landslide-win-in-serbias-presidential-vote-underlines-student-movements-ascendancy"
-        },
-        {
-          "source": "Times of India",
-          "sourceId": "toi",
-          "lean": "center",
-          "title": "Serbia presidential election: Student candidate Radomir Saicic wins",
-          "url": "https://timesofindia.indiatimes.com/world/europe/serbia-presidential-election-student-candidate-radomir-saicic-wins-84-7-of-votes-in-early-count/articleshow/137109051.cms"
+          "title": "Three dead and over 1,750 US flights canceled as monster storm batters East Coast with 20-foot waves and snow",
+          "url": "https://www.independent.co.uk/news/world/americas/east-coast-storm-virginia-snow-b3109481.html"
         }
       ]
     },
     {
       "rank": 6,
-      "id": "2026-12-28-11cuqr8",
+      "id": "2026-12-29-139tsu2",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo",
-      "headlineSource": "BBC News",
-      "summarySource": "BBC News",
-      "publishedAt": "2026-12-28T12:45:08.000Z",
-      "sourceCount": 9,
+      "title": "Bangladesh accuses Indian authorities of role in ousted leader Hasina's return bid",
+      "summary": "Questions being raised on whether her aborted homecoming was calculated gamble, and if it has deepened Delhi-Dhaka rift.",
+      "url": "https://www.france24.com/en/asia-pacific/20261229-bangladesh-accuses-indian-authorities-of-role-in-ousted-leader-hasina-s-return-bid",
+      "headlineSource": "France 24",
+      "summarySource": "Al Jazeera",
+      "publishedAt": "2026-12-29T12:24:00.000Z",
+      "sourceCount": 8,
       "leanCount": 3,
       "leanSpread": 0.5,
-      "wireCount": 6,
-      "score": 19.53,
+      "wireCount": 5,
+      "score": 19.09,
       "scoreComponents": {
-        "breadth": 9.97,
+        "breadth": 9.51,
         "diversity": 3.9,
         "wire": 3.2,
-        "freshness": 2.46,
+        "freshness": 2.48,
         "softPenalty": 0
       },
       "coverage": [
@@ -654,29 +535,29 @@
           "source": "Al Jazeera",
           "sourceId": "aljazeera",
           "lean": "center-left",
-          "title": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss"
+          "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
+          "url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss"
         },
         {
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-          "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo"
+          "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko"
         },
         {
           "source": "Deutsche Welle",
           "sourceId": "dw",
           "lean": "center",
-          "title": "Ousted PM Sheikh Hasina fails to cross into Bangladesh",
-          "url": "https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475?maca=en-rss-en-all-1573-rdf"
+          "title": "Hasina's failed return poses a dilemma for India",
+          "url": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-all-1573-rdf"
         },
         {
           "source": "France 24",
           "sourceId": "france24",
           "lean": "center",
-          "title": "Bangladesh: Who is Sheikh Hasina, the former PM barred from returning to her own country?",
-          "url": "https://www.france24.com/en/video/20261228-bangladesh-who-is-sheikh-hasina-the-former-pm-barred-from-returning-to-her-own-country"
+          "title": "Bangladesh accuses Indian authorities of role in ousted leader Hasina's return bid",
+          "url": "https://www.france24.com/en/asia-pacific/20261229-bangladesh-accuses-indian-authorities-of-role-in-ousted-leader-hasina-s-return-bid"
         },
         {
           "source": "Sky News",
@@ -693,13 +574,6 @@
           "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
         },
         {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "Sheikh Hasina unlikely to attempt return to Bangladesh until government changes, son says",
-          "url": "https://www.japantimes.co.jp/news/2026/12/28/asia-pacific/society/sheikh-hasina-bangladesh-india/"
-        },
-        {
           "source": "The New York Times",
           "sourceId": "nytimes",
           "lean": "center-left",
@@ -710,102 +584,171 @@
           "source": "Times of India",
           "sourceId": "toi",
           "lean": "center",
-          "title": "A homecoming bid & a U-turn: How Sheikh Hasina drama unfolded at Bangladesh border",
-          "url": "https://timesofindia.indiatimes.com/world/south-asia/from-a-homecoming-bid-to-a-u-turn-how-the-sheikh-hasina-drama-unfolded-at-the-border/articleshow/137101991.cms"
+          "title": "‘No one involved will be spared’: Sheikh Hasina condemns killing of 10 supporters",
+          "url": "https://timesofindia.indiatimes.com/world/south-asia/no-one-involved-will-be-spared-sheikh-hasina-condemns-killing-of-10-awami-league-activists-in-bangladesh/articleshow/137134763.cms"
         }
       ]
     },
     {
       "rank": 7,
-      "id": "2026-12-28-11vskxu",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
-      "summary": "Russian attacks across Ukraine killed at least 12 people, officials said Sunday, while neighbouring Moldova and Poland reported drones crashing on their territory. Both Moscow and Kyiv have increasingly relied on long-range aerial strikes as movement along…",
-      "url": "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions",
-      "headlineSource": "PBS NewsHour",
-      "summarySource": "France 24",
-      "publishedAt": "2026-12-28T02:41:00.000Z",
-      "sourceCount": 6,
+      "id": "2026-12-29-1basyag",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "Trump refuses to sign chip export controls but lets them become law",
+      "summary": "A sweeping US chip bill set to become law this week takes direct aim at China’s surging open-weight AI models, threatening to widen the technological gap with the US by up to nine months, even though analysts question how far Washington’s reach can extend. US…",
+      "url": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill",
+      "headlineSource": "Euronews",
+      "summarySource": "South China Morning Post",
+      "publishedAt": "2026-12-29T12:30:11.000Z",
+      "sourceCount": 7,
       "leanCount": 3,
-      "leanSpread": 0.75,
+      "leanSpread": 0.5,
       "wireCount": 4,
-      "score": 17.74,
+      "score": 18.59,
       "scoreComponents": {
-        "breadth": 8.42,
-        "diversity": 4.45,
+        "breadth": 9,
+        "diversity": 3.9,
         "wire": 3.2,
-        "freshness": 1.67,
+        "freshness": 2.49,
         "softPenalty": 0
       },
       "coverage": [
         {
-          "source": "CBS News",
-          "sourceId": "cbs",
-          "lean": "center-left",
-          "title": "Russian attacks kill 10 in Ukraine",
-          "url": "https://www.cbsnews.com/news/ukraine-russia-attacks-donetsk-kharkiv-christmas-ceasefire-over/"
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Trump says he will let export control bill become law without his signature",
+          "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
         },
         {
           "source": "Euronews",
           "sourceId": "euronews",
           "lean": "center",
-          "title": "Zelenskyy warns of potential 'massive' Russian attack before New Year",
-          "url": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year"
+          "title": "Trump refuses to sign chip export controls but lets them become law",
+          "url": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill"
         },
         {
-          "source": "Fox News",
-          "sourceId": "foxnews",
-          "lean": "right",
-          "title": "Zelenskyy accuses Russia of deadly overnight strikes on energy and residential targets, looks to 'response'",
-          "url": "https://www.foxnews.com/world/zelenskyy-accuses-russia-deadly-overnight-strikes-energy-residential-targets-looks-response"
+          "source": "Guardian Tech",
+          "sourceId": "guardian_tech",
+          "lean": "left",
+          "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+          "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation"
         },
         {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
-          "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions"
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response"
         },
         {
           "source": "PBS NewsHour",
           "sourceId": "pbs",
           "lean": "center-left",
-          "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
-          "url": "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions"
+          "title": "What to know about how new U.S. chip export controls may affect China and the world",
+          "url": "https://www.pbs.org/newshour/world/what-to-know-about-how-new-u-s-chip-export-controls-may-affect-china-and-the-world"
         },
         {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
           "lean": "center",
-          "title": "Russia resumes Ukraine attacks after two-day Christmas truce",
-          "url": "https://www.japantimes.co.jp/news/2026/12/28/world/russia-ukraine-resume-attacks/"
+          "title": "US chip bill targets China’s open-weight AI models, but can Washington curb their rise?",
+          "url": "https://www.scmp.com/tech/tech-war/article/3379673/us-chip-bill-targets-chinas-open-weight-ai-models-can-washington-curb-their-rise"
+        },
+        {
+          "source": "The Verge",
+          "sourceId": "verge",
+          "lean": "center-left",
+          "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+          "url": "https://www.theverge.com/?p=1062867"
         }
       ]
     },
     {
       "rank": 8,
-      "id": "2026-12-28-1g4sx9c",
+      "id": "2026-12-29-moiab1",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
-      "summary": "The stampede happened late Saturday evening as thousands of fans headed for the Ngoa-Ekelle Military Stadium for the concert, part of Tiakola's African tour to promote his latest album.",
-      "url": "https://www.pbs.org/newshour/world/at-least-21-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon",
+      "title": "Palestinian death toll from Israel-Hamas war has reached 75,000, Gaza's Health Ministry says",
+      "summary": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations.",
+      "url": "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says",
       "headlineSource": "PBS NewsHour",
-      "summarySource": "PBS NewsHour",
-      "publishedAt": "2026-12-28T11:02:00.000Z",
-      "sourceCount": 8,
-      "leanCount": 2,
-      "leanSpread": 0.25,
+      "summarySource": "NPR",
+      "publishedAt": "2026-12-29T12:14:48.000Z",
+      "sourceCount": 5,
+      "leanCount": 3,
+      "leanSpread": 0.5,
       "wireCount": 4,
-      "score": 16.96,
+      "score": 17.32,
       "scoreComponents": {
-        "breadth": 9.51,
-        "diversity": 1.95,
+        "breadth": 7.75,
+        "diversity": 3.9,
         "wire": 3.2,
-        "freshness": 2.3,
+        "freshness": 2.47,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Death toll reaches 75,000 in Gaza, Hamas-run health authority says",
+          "url": "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "Death toll in Gaza Strip reaches 75,000, health ministry says",
+          "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Palestinian death toll from Israel-Hamas war has reached 75,000, Gaza's Health Ministry says",
+          "url": "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
+          "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "2026-12-29-1co74n4",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "What’s next after the Cuba strikes",
+      "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
+      "url": "https://www.politico.com/video/2026/12/29/whats-next-after-the-cuba-strikes-2262478",
+      "headlineSource": "Politico",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-29T11:00:00.000Z",
+      "sourceCount": 4,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 1,
+      "score": 16.52,
+      "scoreComponents": {
+        "breadth": 6.97,
+        "diversity": 6.4,
+        "wire": 0.8,
+        "freshness": 2.35,
         "softPenalty": 0
       },
       "coverage": [
@@ -813,130 +756,54 @@
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do"
+          "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+          "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o"
         },
         {
-          "source": "CBS News",
-          "sourceId": "cbs",
+          "source": "National Review",
+          "sourceId": "nationalreview",
+          "lean": "right",
+          "title": "What’s Happened in Cuba — and What Happens Next",
+          "url": "https://www.nationalreview.com/article/what-s-happened-in-cuba-and-what-happens-next"
+        },
+        {
+          "source": "Politico",
+          "sourceId": "politico",
           "lean": "center-left",
-          "title": "At least 21 dead in stampede ahead of French rapper's concert",
-          "url": "https://www.cbsnews.com/news/ngoa-ekelle-military-stadium-stampede-tiakola-concert/"
+          "title": "What’s next after the Cuba strikes",
+          "url": "https://www.politico.com/video/2026/12/29/whats-next-after-the-cuba-strikes-2262478"
         },
         {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "Cameroon: Many killed in Tiakola concert crush",
-          "url": "https://www.dw.com/en/cameroon-many-killed-in-tiakola-concert-crush/a-80301642?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
-          "url": "https://www.pbs.org/newshour/world/at-least-21-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon"
-        },
-        {
-          "source": "Sky News",
-          "sourceId": "skynews",
-          "lean": "center",
-          "title": "At least 21 die in stampede before rapper's concert, say authorities",
-          "url": "https://news.sky.com/story/at-least-21-die-in-stampede-before-rapper-tiakolas-stadium-concert-in-cameroon-authorities-say-13627876"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Cameroon detains rap concert organisers after 21 killed in crowd crush",
-          "url": "https://www.independent.co.uk/news/world/africa/cameroon-tiakola-concert-deaths-sadi-b3109067.html"
-        },
-        {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
-          "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "Cameroon detains rap concert organizers after crowd crush kills 21",
-          "url": "https://www.straitstimes.com/world/cameroon-detains-rap-concert-organizers-after-crowd-crush-kills-21"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "id": "2026-12-27-usbpjc",
-      "topic": "health",
-      "topicLabel": "Health, life science & climate",
-      "topicShort": "HEALTH",
-      "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-      "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
-      "url": "https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
-      "headlineSource": "PBS NewsHour",
-      "summarySource": "NPR Health",
-      "publishedAt": "2026-12-27T19:08:05.000Z",
-      "sourceCount": 3,
-      "leanCount": 2,
-      "leanSpread": 0.25,
-      "wireCount": 3,
-      "score": 11.6,
-      "scoreComponents": {
-        "breadth": 6,
-        "diversity": 1.95,
-        "wire": 2.4,
-        "freshness": 1.25,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "Euronews",
-          "sourceId": "euronews",
-          "lean": "center",
-          "title": "Ebola epidemic claims over 7,000 lives from nearly 14,000 cases in DR Congo",
-          "url": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo"
-        },
-        {
-          "source": "NPR Health",
-          "sourceId": "npr_health",
-          "lean": "center-left",
-          "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-          "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-          "url": "https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Tuesday briefing: What happened in Cuba, and what comes next?",
+          "url": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next"
         }
       ]
     },
     {
       "rank": 10,
-      "id": "2026-12-28-h0ngaw",
+      "id": "2026-12-29-7u1f59",
       "topic": "business",
       "topicLabel": "Business",
       "topicShort": "BUSINESS",
-      "title": "Elizabeth Holmes has new lawyers, including one who represented Trump",
-      "summary": "Longtime attorneys of the embattled Theranos founder have withdrawn from her case, handing it over to former Trump lawyer Marc Kasowitz.",
-      "url": "https://www.businessinsider.com/elizabeth-holmes-new-lawyers-kasowitz-represented-trump-2026-12",
-      "headlineSource": "Business Insider",
-      "summarySource": "Business Insider",
-      "publishedAt": "2026-12-28T05:48:46.000Z",
-      "sourceCount": 3,
-      "leanCount": 2,
+      "title": "Here's when it may make sense to reduce your 401(k) contributions",
+      "summary": "Democrats are ramping up for a fight to enact sweeping healthcare reforms when they take control of Congress next year, but achieving some of those legislative goals could be an uphill battle. The incoming Democratic leaders of both chambers, House Minority…",
+      "url": "https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html",
+      "headlineSource": "CNBC",
+      "summarySource": "The Hill",
+      "publishedAt": "2026-12-29T11:07:01.000Z",
+      "sourceCount": 4,
+      "leanCount": 3,
       "leanSpread": 0.75,
       "wireCount": 0,
-      "score": 10.94,
+      "score": 13.78,
       "scoreComponents": {
-        "breadth": 6,
-        "diversity": 3.05,
+        "breadth": 6.97,
+        "diversity": 4.45,
         "wire": 0,
-        "freshness": 1.89,
+        "freshness": 2.36,
         "softPenalty": 0
       },
       "coverage": [
@@ -944,22 +811,29 @@
           "source": "Business Insider",
           "sourceId": "businessinsider",
           "lean": "center-left",
-          "title": "Elizabeth Holmes has new lawyers, including one who represented Trump",
-          "url": "https://www.businessinsider.com/elizabeth-holmes-new-lawyers-kasowitz-represented-trump-2026-12"
+          "title": "Congress hasn't gotten a pay raise since 2009. Here's how much House and Senate lawmakers make.",
+          "url": "https://www.businessinsider.com/congress-members-salaries-pay-house-senate-2026-12"
         },
         {
-          "source": "New York Post",
-          "sourceId": "nypost",
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Here's when it may make sense to reduce your 401(k) contributions",
+          "url": "https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html"
+        },
+        {
+          "source": "Daily Mail",
+          "sourceId": "dailymail",
           "lean": "right",
-          "title": "Major shake-up in Elizabeth Holmes’ fight to get out of prison",
-          "url": "https://nypost.com/2026/12/27/us-news/major-shake-up-in-elizabeth-holmes-fight-to-get-out-of-prison/"
+          "title": "House prices will crash 15% in 2027 says the man who has predicted previous slumps: Here's what five other experts forecast",
+          "url": "https://www.dailymail.com/money/mortgageshome/article-16371921/House-prices-crash-15-2027-says-man-predicted-previous-slumps-Heres-five-experts-forecast.html"
         },
         {
-          "source": "NYT Business",
-          "sourceId": "nyt_business",
-          "lean": "center-left",
-          "title": "Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her",
-          "url": "https://www.nytimes.com/2026/12/27/business/elizabeth-holmes-legal-team.html"
+          "source": "The Hill",
+          "sourceId": "thehill",
+          "lean": "center",
+          "title": "Democrats have big plans for healthcare. Here's what could stand in their way",
+          "url": "https://thehill.com/policy/healthcare/6301736-democrats-healthcare-reform-challenges/"
         }
       ]
     }
