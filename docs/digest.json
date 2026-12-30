@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "edition": "2026-12-29",
-  "generatedAt": "2026-12-29T12:34:24.390Z",
+  "edition": "2026-12-30",
+  "generatedAt": "2026-12-30T11:54:03.718Z",
   "timezone": "America/Chicago",
   "storyCount": 10,
   "method": {
@@ -12,37 +12,32 @@
   },
   "feeds": {
     "attempted": 63,
-    "succeeded": 62,
-    "failed": [
-      {
-        "id": "nature",
-        "error": "HTTP 503"
-      }
-    ]
+    "succeeded": 63,
+    "failed": []
   },
   "stories": [
     {
       "rank": 1,
-      "id": "2026-12-29-1oxsmnt",
+      "id": "2026-12-30-1oxsmnt",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
       "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-      "summary": "Lawmakers and experts question the claim that Cuba’s drone and missile programme posed a serious threat.",
+      "summary": "Washington insisted its attack had been justified and that Cuba posed a military threat to the United States.",
       "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo",
       "headlineSource": "BBC News",
       "summarySource": "The Straits Times",
-      "publishedAt": "2026-12-29T12:27:01.000Z",
-      "sourceCount": 19,
+      "publishedAt": "2026-12-30T11:00:38.000Z",
+      "sourceCount": 14,
       "leanCount": 4,
       "leanSpread": 1,
-      "wireCount": 8,
-      "score": 25.05,
+      "wireCount": 5,
+      "score": 23.74,
       "scoreComponents": {
-        "breadth": 12.97,
+        "breadth": 11.72,
         "diversity": 6.4,
         "wire": 3.2,
-        "freshness": 2.49,
+        "freshness": 2.42,
         "softPenalty": 0
       },
       "coverage": [
@@ -57,64 +52,43 @@
           "source": "CBS News",
           "sourceId": "cbs",
           "lean": "center-left",
-          "title": "Photos show scenes in Havana after U.S. strikes on Cuba",
-          "url": "https://www.cbsnews.com/news/us-strikes-cuba-havana-photos/"
+          "title": "Trump faces backlash for Cuba strikes",
+          "url": "https://www.cbsnews.com/video/trump-faces-backlash-for-cuba-strikes/"
         },
         {
           "source": "CNBC",
           "sourceId": "cnbc",
           "lean": "center",
-          "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-          "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
-        },
-        {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "World leaders condemn US strike on Cuba",
-          "url": "https://www.dw.com/en/world-leaders-condemn-us-strike-on-cuba/live-80303551?maca=en-rss-en-all-1573-rdf"
+          "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+          "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html"
         },
         {
           "source": "Euronews",
           "sourceId": "euronews",
           "lean": "center",
-          "title": "Democrats vow to restrain Trump on Cuba once they take control of Congress in January",
-          "url": "https://www.euronews.com/2026/12/29/democrats-vow-to-restrain-trump-on-cuba-once-they-take-control-of-congress-in-january"
+          "title": "Trump hails 'extremely good' Cuba talks, suggests Iran could have supplied some weaponry",
+          "url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry"
         },
         {
           "source": "Fox News",
           "sourceId": "foxnews",
           "lean": "right",
-          "title": "US launches military operation in Cuba after months of Trump pressure on communist regime",
-          "url": "https://www.foxnews.com/world/us-launches-military-operation-cuba-after-months-trump-pressure-communist-regime"
+          "title": "Trump’s warning shot: Will Cuba’s military turn against the reigning communist regime?",
+          "url": "https://www.foxnews.com/world/trumps-warning-shot-will-cubas-military-turn-against-communist-regime"
         },
         {
           "source": "France 24",
           "sourceId": "france24",
           "lean": "center",
-          "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
-          "url": "https://www.france24.com/en/video/20261229-democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress"
+          "title": "US strikes on Havana: What prompted the attack and why now?",
+          "url": "https://www.france24.com/en/video/20261229-us-strikes-on-havana-what-prompted-the-attack-and-why-now"
         },
         {
-          "source": "NBC News",
-          "sourceId": "nbc",
-          "lean": "center-left",
-          "title": "U.S. launches military strike on Cuba",
-          "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
-        },
-        {
-          "source": "Newsweek",
-          "sourceId": "newsweek",
-          "lean": "center",
-          "title": "List of Trump Policies Democrats May Target When They Take Congress in Days",
-          "url": "https://www.newsweek.com/list-donald-trump-policies-democrats-target-congress-12887293"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "Democrats vow to restrain Trump on Cuba once they take power in Congress",
-          "url": "https://www.pbs.org/newshour/politics/democrats-vow-to-restrain-trump-on-cuba-once-they-take-power-in-congress"
+          "source": "New York Post",
+          "sourceId": "nypost",
+          "lean": "right",
+          "title": "Cuban American slams socialists at NYC protest over Trump’s strikes on Havana: ‘They would kill you’ over there",
+          "url": "https://nypost.com/2026/12/30/us-news/cuban-american-slams-socialists-at-nyc-protest-over-havana-strikes-they-would-kill-you-over-there/"
         },
         {
           "source": "Politico",
@@ -124,168 +98,168 @@
           "url": "https://www.politico.com/news/2026/12/28/2028-democrats-seize-trump-cuba-strikes-01228993"
         },
         {
-          "source": "Sky News",
-          "sourceId": "skynews",
-          "lean": "center",
-          "title": "'A war is not the answer': Trump urged not to invade Cuba as opposition grows",
-          "url": "https://news.sky.com/story/trump-urged-not-to-invade-cuba-as-several-republicans-join-opposition-13627988"
-        },
-        {
           "source": "The Guardian",
           "sourceId": "guardian",
           "lean": "left",
-          "title": "Cuba shows war is lame duck Trump’s hallmark – despite what US voters want",
-          "url": "https://www.theguardian.com/us-news/2026/dec/29/cuba-trump-war"
+          "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike"
         },
         {
           "source": "The Hill",
           "sourceId": "thehill",
           "lean": "center",
-          "title": "Democrats prepare to flex new congressional muscle over Trump's Cuba strikes",
-          "url": "https://thehill.com/homenews/6305054-democrats-limit-trump-cuba-strikes/"
+          "title": "Haley criticizes President Trump for military strikes against Cuba",
+          "url": "https://thehill.com/homenews/administration/6307217-nikki-haley-criticizes-trump-cuba-strike/"
         },
         {
           "source": "The Independent",
           "sourceId": "independent",
           "lean": "center-left",
-          "title": "World leaders react after Donald Trump orders US strikes against Cuba",
-          "url": "https://www.independent.co.uk/news/world/americas/donald-trump-cuba-strike-attack-uk-reaction-b3109498.html"
+          "title": "UK government refuses to back Trump’s Cuba strikes as international backlash grows",
+          "url": "https://www.independent.co.uk/news/uk/politics/cuba-miliband-burnham-trump-uk-b3109499.html"
         },
         {
           "source": "The Japan Times",
           "sourceId": "japantimes",
           "lean": "center",
-          "title": "Trump’s Cuba strikes test U.S. primacy and split the hemisphere",
-          "url": "https://www.japantimes.co.jp/news/2026/12/29/world/trump-cuba-strikes-news-analysis/"
+          "title": "Trump hails ‘extremely good’ Cuba talks as world warns against more strikes",
+          "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/trump-cuba-talks-strikes/"
         },
         {
           "source": "The New York Times",
           "sourceId": "nytimes",
           "lean": "center-left",
-          "title": "After U.S. Strikes Cuba, Trump Warns, ‘We’re Not Finished’",
-          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html"
+          "title": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
+          "url": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html"
         },
         {
           "source": "The Straits Times",
           "sourceId": "straitstimes",
           "lean": "center",
-          "title": "Trump faces mounting questions over Cuba strikes as US weighs next steps",
-          "url": "https://www.straitstimes.com/world/trump-faces-mounting-questions-over-cuba-strikes-as-us-weighs-next-steps"
-        },
-        {
-          "source": "Times of India",
-          "sourceId": "toi",
-          "lean": "center",
-          "title": "Are Cuba weapons really a threat to US? Visual analyses contradict Trump's claims",
-          "url": "https://timesofindia.indiatimes.com/world/us/are-cuba-weapons-really-a-threat-to-us-visual-analyses-contradicts-trump-claims-flags-gaps-in-evidence/articleshow/137134454.cms"
+          "title": "Trump hails ‘extremely good’ Cuba talks as world warns against more strikes",
+          "url": "https://www.straitstimes.com/world/united-states/trump-hails-extremely-good-cuba-talks-as-world-warns-against-more-strikes"
         }
       ]
     },
     {
       "rank": 2,
-      "id": "2026-12-29-so30e9",
+      "id": "2026-12-30-1njbcrw",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
-      "summary": "President Vladimir Putin took responsibility on Monday for a Russian cruise missile violating Finnish airspace last week, blaming a \"technical malfunction\" for the incident, which had alarmed Helsinki's NATO and EU partners. Putin, whose comments to a group…",
-      "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
-      "headlineSource": "NPR",
-      "summarySource": "France 24",
-      "publishedAt": "2026-12-29T12:08:45.000Z",
-      "sourceCount": 8,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 4,
-      "score": 21.57,
+      "title": "News Wrap: Russia intensifies attacks on Ukraine ahead of 2nd holiday ceasefire",
+      "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+      "url": "https://www.pbs.org/newshour/show/news-wrap-russia-intensifies-attacks-on-ukraine-ahead-of-2nd-holiday-ceasefire",
+      "headlineSource": "PBS NewsHour",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-30T11:29:11.000Z",
+      "sourceCount": 10,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 7,
+      "score": 20.49,
       "scoreComponents": {
-        "breadth": 9.51,
-        "diversity": 6.4,
+        "breadth": 10.38,
+        "diversity": 4.45,
         "wire": 3.2,
         "freshness": 2.46,
         "softPenalty": 0
       },
       "coverage": [
         {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
+          "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss"
+        },
+        {
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "Putin admits Russian cruise missile entered Finnish airspace",
-          "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po"
-        },
-        {
-          "source": "CBS News",
-          "sourceId": "cbs",
-          "lean": "center-left",
-          "title": "Putin says Russian missile crossed into Finland unintentionally",
-          "url": "https://www.cbsnews.com/news/russia-finland-vladimir-putin-missile-crossed-border/"
-        },
-        {
-          "source": "Daily Mail",
-          "sourceId": "dailymail",
-          "lean": "right",
-          "title": "Putin drops nuclear threat as he makes rare apology for 'unintentionally' firing cruise missile into NATO territory",
-          "url": "https://www.dailymail.com/news/article-16399049/Putin-nuclear-threat-rare-apology-cruise-missile-NATO-territory.html"
+          "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo"
         },
         {
           "source": "Deutsche Welle",
           "sourceId": "dw",
           "lean": "center",
-          "title": "Putin 'apologizes' to Finland for Russian missile incursion",
-          "url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf"
+          "title": "Russia attacks Kyiv ahead of New Year ceasefire",
+          "url": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Russia planning massive attack before New Year truce, Zelenskyy warns",
+          "url": "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns"
+        },
+        {
+          "source": "Fox News",
+          "sourceId": "foxnews",
+          "lean": "right",
+          "title": "Russia, Ukraine to swap hundreds of prisoners despite unease before next ceasefire",
+          "url": "https://www.foxnews.com/world/russia-ukraine-swap-hundreds-prisoners-despite-unease-before-next-ceasefire"
         },
         {
           "source": "France 24",
           "sourceId": "france24",
           "lean": "center",
-          "title": "Putin admits 'responsibility' for missile entering Finland",
-          "url": "https://www.france24.com/en/video/20261229-putin-admits-responsibility-for-missile-entering-finland"
+          "title": "Widespread power cuts as Russia strikes ahead of truce",
+          "url": "https://www.france24.com/en/widespread-power-cuts-as-russia-strikes-ahead-of-truce"
         },
         {
-          "source": "NPR",
-          "sourceId": "npr",
+          "source": "NBC News",
+          "sourceId": "nbc",
           "lean": "center-left",
-          "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
-          "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile"
+          "title": "Massive prisoner swap begins as Russia batters Ukraine ahead of holiday truce",
+          "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-miners-trapped-us-christmas-ceasefire-prisoner-swap-rcna617019"
         },
         {
-          "source": "Sky News",
-          "sourceId": "skynews",
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "News Wrap: Russia intensifies attacks on Ukraine ahead of 2nd holiday ceasefire",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-russia-intensifies-attacks-on-ukraine-ahead-of-2nd-holiday-ceasefire"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Russia Strikes Ukrainian Cities Hours Before a Truce, Again",
+          "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-cease-fire.html"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
           "lean": "center",
-          "title": "Putin admits Russian missile crossed into Finland",
-          "url": "https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
-          "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia"
+          "title": "Russia pounds Ukraine on eve of US-backed New Year truce",
+          "url": "https://www.straitstimes.com/world/europe/russian-air-attack-strikes-buildings-in-kyiv-mayor-says"
         }
       ]
     },
     {
       "rank": 3,
-      "id": "2026-12-29-ofrr0x",
+      "id": "2026-12-30-4gcacc",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "‘Not really a surprise’: What a Havana resident saw as US strikes hit Cuba",
-      "summary": "US strikes hit a military facility in Havana, Cuba, early on December 28. The FRANCE 24 Observers team spoke to a resident of the Cuban capital and looked at the images released in the wake of the strikes.",
-      "url": "https://www.france24.com/en/americas/20261229-eyewitness-account-images-cuba-us-strikes",
-      "headlineSource": "France 24",
-      "summarySource": "Euronews",
-      "publishedAt": "2026-12-29T12:28:51.000Z",
-      "sourceCount": 9,
+      "title": "Cuba weighs ‘military strike against US’ with Iran backing after Trump attack on Havana",
+      "summary": "Donald Trump has defended the US strike on Cuba, saying he ordered the bombing partly to “drive communism out of our hemisphere”. His comments come after Monday’s attack on a Cuban shipyard sparked international condemnation.",
+      "url": "https://www.foxnews.com/world/cuba-weighs-military-strike-against-us-iran-backing-trump-havana",
+      "headlineSource": "Fox News",
+      "summarySource": "France 24",
+      "publishedAt": "2026-12-30T11:00:00.000Z",
+      "sourceCount": 10,
       "leanCount": 3,
       "leanSpread": 0.75,
-      "wireCount": 5,
-      "score": 20.11,
+      "wireCount": 3,
+      "score": 19.64,
       "scoreComponents": {
-        "breadth": 9.97,
+        "breadth": 10.38,
         "diversity": 4.45,
-        "wire": 3.2,
-        "freshness": 2.49,
+        "wire": 2.4,
+        "freshness": 2.41,
         "softPenalty": 0
       },
       "coverage": [
@@ -297,237 +271,175 @@
           "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
         },
         {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
-          "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro"
-        },
-        {
-          "source": "Business Insider",
-          "sourceId": "businessinsider",
-          "lean": "center-left",
-          "title": "US strikes in Cuba targeted crude-looking, seemingly cheap weapons",
-          "url": "https://www.businessinsider.com/us-strikes-cuba-targeted-crude-looking-seemingly-cheap-weapons-2026-12"
+          "source": "Daily Mail",
+          "sourceId": "dailymail",
+          "lean": "right",
+          "title": "Donald Trump says Iran 'could've been' behind Cuba's secret weapons arsenal - as it's revealed Israel warned of potential Mar-a-Lago attack last year",
+          "url": "https://www.dailymail.com/news/article-16400881/donald-trump-cuba-iran-drones-israel.html"
         },
         {
           "source": "Deutsche Welle",
           "sourceId": "dw",
           "lean": "center",
-          "title": "Why Cuba's economy is collapsing",
-          "url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-all-1573-rdf"
+          "title": "By attacking Cuba, what is Trump trying to achieve?",
+          "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-all-1573-rdf"
         },
         {
-          "source": "Euronews",
-          "sourceId": "euronews",
-          "lean": "center",
-          "title": "Trump says Cuba has been a base for 'foreign powers' after US strikes on Havana",
-          "url": "https://www.euronews.com/2026/12/28/trump-says-cuba-has-been-a-base-for-foreign-powers-following-strikes-on-havana"
-        },
-        {
-          "source": "Fox Business",
-          "sourceId": "foxbusiness",
+          "source": "Fox News",
+          "sourceId": "foxnews",
           "lean": "right",
-          "title": "Cuba’s economic collapse: Inside the steepest plunge since 1993",
-          "url": "https://www.foxbusiness.com/economy/cubas-economic-collapse-inside-steepest-plunge-since-1993"
+          "title": "Cuba weighs ‘military strike against US’ with Iran backing after Trump attack on Havana",
+          "url": "https://www.foxnews.com/world/cuba-weighs-military-strike-against-us-iran-backing-trump-havana"
         },
         {
           "source": "France 24",
           "sourceId": "france24",
           "lean": "center",
-          "title": "‘Not really a surprise’: What a Havana resident saw as US strikes hit Cuba",
-          "url": "https://www.france24.com/en/americas/20261229-eyewitness-account-images-cuba-us-strikes"
+          "title": "Donald Trump defends Cuba strikes at Summit",
+          "url": "https://www.france24.com/en/donald-trump-defends-cuba-strikes-at-summit"
         },
         {
           "source": "NBC News",
           "sourceId": "nbc",
           "lean": "center-left",
-          "title": "Hegseth says decision to strike Cuba's weapons program was 'common sense'",
-          "url": "https://www.nbcnews.com/video/hegseth-says-decision-to-strike-cuba-s-weapons-program-was-common-sense-275954757836"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "Trump warns US could go ‘all the way’ as Cuba’s leaders vow to fight",
-          "url": "https://www.straitstimes.com/world/trump-warns-us-could-go-all-the-way-as-cubas-leaders-vow-to-fight"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "id": "2026-12-29-pw5scj",
-      "topic": "tech",
-      "topicLabel": "Technology & physical science",
-      "topicShort": "TECH",
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
-      "headlineSource": "BBC Technology",
-      "summarySource": "BBC Technology",
-      "publishedAt": "2026-12-29T12:00:35.000Z",
-      "sourceCount": 8,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 2,
-      "score": 19.96,
-      "scoreComponents": {
-        "breadth": 9.51,
-        "diversity": 6.4,
-        "wire": 1.6,
-        "freshness": 2.45,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "BBC Technology",
-          "sourceId": "bbc_tech",
-          "lean": "center",
-          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo"
-        },
-        {
-          "source": "CBS News",
-          "sourceId": "cbs",
-          "lean": "center-left",
-          "title": "Megaspeed charged with alleged illegal transfers of Nvidia AI chips",
-          "url": "https://www.cbsnews.com/news/singapore-megapseed-nvidia-charged-ai-chips/"
-        },
-        {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-          "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
-        },
-        {
-          "source": "Fox Business",
-          "sourceId": "foxbusiness",
-          "lean": "right",
-          "title": "Singapore charges Megaspeed with conspiring to illegally transfer $161M in servers with Nvidia chips",
-          "url": "https://www.foxbusiness.com/fox-news-tech/singapore-charges-megaspeed-conspiring-illegally-transfer-161m-servers-nvidia-chips"
-        },
-        {
-          "source": "Guardian Tech",
-          "sourceId": "guardian_tech",
-          "lean": "left",
-          "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
-          "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china"
-        },
-        {
-          "source": "NBC News",
-          "sourceId": "nbc",
-          "lean": "center-left",
-          "title": "Singapore charges Megaspeed with conspiring to illegally transfer Nvidia chips",
-          "url": "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693"
-        },
-        {
-          "source": "NYT Technology",
-          "sourceId": "nyt_tech",
-          "lean": "center-left",
-          "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-          "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html"
-        },
-        {
-          "source": "South China Morning Post",
-          "sourceId": "scmp",
-          "lean": "center",
-          "title": "Man in Singapore to be charged over attack after stranger patted daughter’s head",
-          "url": "https://www.scmp.com/week-asia/people/article/3379700/man-singapore-be-charged-over-attack-after-stranger-patted-daughters-head"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "id": "2026-12-29-1tobn9e",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
-      "summary": "A storm knocked down trees and power lines, with falling trees killing two people in Virginia and one in New York.",
-      "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
-      "headlineSource": "Al Jazeera",
-      "summarySource": "Al Jazeera",
-      "publishedAt": "2026-12-29T09:50:14.000Z",
-      "sourceCount": 6,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 3,
-      "score": 19.47,
-      "scoreComponents": {
-        "breadth": 8.42,
-        "diversity": 6.4,
-        "wire": 2.4,
-        "freshness": 2.25,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
-          "lean": "center-left",
-          "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
-          "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss"
-        },
-        {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "US: Powerful storm kills several people on East Coast",
-          "url": "https://www.dw.com/en/us-powerful-storm-kills-several-people-on-east-coast/a-80311250?maca=en-rss-en-all-1573-rdf"
+          "title": "Trump says weapons in Cuba could have come from Iran",
+          "url": "https://www.nbcnews.com/video/trump-says-weapons-in-cuba-could-have-come-from-iran-276067909671"
         },
         {
           "source": "New York Post",
           "sourceId": "nypost",
           "lean": "right",
-          "title": "Several dead as powerful storm hits East Coast with rain and snow",
-          "url": "https://nypost.com/2026/12/29/us-news/east-coast-storm-leaves-several-dead/"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "News Wrap: Powerful nor'easter batters East Coast",
-          "url": "https://www.pbs.org/newshour/show/news-wrap-powerful-noreaster-batters-east-coast"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "At least three killed as powerful storm batters US east coast",
-          "url": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow"
+          "title": "Israelis told Trump that Iran sent drones to Cuba — and they could be used to target Mar-a-Lago",
+          "url": "https://nypost.com/2026/12/29/us-news/israelis-told-trump-that-iran-sent-drones-to-cuba-and-they-could-be-used-to-target-mar-a-lago/"
         },
         {
           "source": "The Independent",
           "sourceId": "independent",
           "lean": "center-left",
-          "title": "Three dead and over 1,750 US flights canceled as monster storm batters East Coast with 20-foot waves and snow",
-          "url": "https://www.independent.co.uk/news/world/americas/east-coast-storm-virginia-snow-b3109481.html"
+          "title": "Trump reportedly warned by Israeli intelligence of Iranian drones in Cuba that could attack Mar-a-Lago",
+          "url": "https://www.independent.co.uk/news/world/americas/trump-israeli-intelligence-iran-drones-cuba-attack-b3109842.html"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Trump saw Israeli intelligence suggesting Cuba threat, sources say",
+          "url": "https://www.straitstimes.com/world/united-states/trump-was-briefed-on-israeli-intelligence-asserting-a-cuba-drone-threat-sources-say1"
+        },
+        {
+          "source": "Washington Examiner",
+          "sourceId": "examiner",
+          "lean": "right",
+          "title": "Trump hit Cuba’s missiles. Now end the dictatorship",
+          "url": "https://www.washingtonexaminer.com/op-eds/4847089/us-strikes-cuba-free-cuba/"
         }
       ]
     },
     {
-      "rank": 6,
-      "id": "2026-12-29-139tsu2",
+      "rank": 4,
+      "id": "2026-12-30-tvpvf2",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Bangladesh accuses Indian authorities of role in ousted leader Hasina's return bid",
-      "summary": "Questions being raised on whether her aborted homecoming was calculated gamble, and if it has deepened Delhi-Dhaka rift.",
-      "url": "https://www.france24.com/en/asia-pacific/20261229-bangladesh-accuses-indian-authorities-of-role-in-ousted-leader-hasina-s-return-bid",
-      "headlineSource": "France 24",
-      "summarySource": "Al Jazeera",
-      "publishedAt": "2026-12-29T12:24:00.000Z",
+      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+      "summary": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+      "headlineSource": "BBC News",
+      "summarySource": "NPR",
+      "publishedAt": "2026-12-30T10:45:00.000Z",
       "sourceCount": 8,
       "leanCount": 3,
       "leanSpread": 0.5,
-      "wireCount": 5,
-      "score": 19.09,
+      "wireCount": 4,
+      "score": 19,
       "scoreComponents": {
         "breadth": 9.51,
         "diversity": 3.9,
         "wire": 3.2,
-        "freshness": 2.48,
+        "freshness": 2.39,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "Timeline of recent U.S.-Cuba relationship leading up to strikes",
+          "url": "https://www.cbsnews.com/video/timeline-of-recent-us-cuba-relationship-leading-up-to-strikes/"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+          "url": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "Live: Trump says Washington is having 'extremely good talks' with Cuba",
+          "url": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "Five moments that defined the U.S.-Cuba relationship",
+          "url": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "US isolated as UN security council members condemn attack on Cuba",
+          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "Japan urges deescalation on Cuba, but avoids singling out U.S. over strikes",
+          "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/politics/japan-us-cuba-trump-response/"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "The U.S. strike on Cuba is roundly criticized at an emergency meeting of the U.N. Security Council.",
+          "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "2026-12-30-cjw44i",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "Google says hackers stole code from Gemini AI models",
+      "summary": "Tech giant's announcement prompts calls for greater clarity about nature of the breach.",
+      "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
+      "headlineSource": "Al Jazeera",
+      "summarySource": "Al Jazeera",
+      "publishedAt": "2026-12-30T10:47:35.000Z",
+      "sourceCount": 7,
+      "leanCount": 3,
+      "leanSpread": 0.5,
+      "wireCount": 4,
+      "score": 18.5,
+      "scoreComponents": {
+        "breadth": 9,
+        "diversity": 3.9,
+        "wire": 3.2,
+        "freshness": 2.4,
         "softPenalty": 0
       },
       "coverage": [
@@ -535,158 +447,144 @@
           "source": "Al Jazeera",
           "sourceId": "aljazeera",
           "lean": "center-left",
-          "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
-          "url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss"
+          "title": "Google says hackers stole code from Gemini AI models",
+          "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss"
         },
         {
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko"
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+          "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
         },
         {
           "source": "Deutsche Welle",
           "sourceId": "dw",
           "lean": "center",
-          "title": "Hasina's failed return poses a dilemma for India",
-          "url": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-all-1573-rdf"
+          "title": "Google's Gemini AI code stolen by unknown hacker",
+          "url": "https://www.dw.com/en/google-s-gemini-ai-code-stolen-by-unknown-hacker/a-80318827?maca=en-rss-en-all-1573-rdf"
         },
         {
           "source": "France 24",
           "sourceId": "france24",
           "lean": "center",
-          "title": "Bangladesh accuses Indian authorities of role in ousted leader Hasina's return bid",
-          "url": "https://www.france24.com/en/asia-pacific/20261229-bangladesh-accuses-indian-authorities-of-role-in-ousted-leader-hasina-s-return-bid"
-        },
-        {
-          "source": "Sky News",
-          "sourceId": "skynews",
-          "lean": "center",
-          "title": "Ousted PM vows to try again after failed attempt to return to Bangladesh",
-          "url": "https://news.sky.com/story/ousted-bangladeshi-leader-threatened-with-death-penalty-blocked-from-crossing-border-to-home-country-13627998"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-          "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
-        },
-        {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
-          "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html"
-        },
-        {
-          "source": "Times of India",
-          "sourceId": "toi",
-          "lean": "center",
-          "title": "‘No one involved will be spared’: Sheikh Hasina condemns killing of 10 supporters",
-          "url": "https://timesofindia.indiatimes.com/world/south-asia/no-one-involved-will-be-spared-sheikh-hasina-condemns-killing-of-10-awami-league-activists-in-bangladesh/articleshow/137134763.cms"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "id": "2026-12-29-1basyag",
-      "topic": "tech",
-      "topicLabel": "Technology & physical science",
-      "topicShort": "TECH",
-      "title": "Trump refuses to sign chip export controls but lets them become law",
-      "summary": "A sweeping US chip bill set to become law this week takes direct aim at China’s surging open-weight AI models, threatening to widen the technological gap with the US by up to nine months, even though analysts question how far Washington’s reach can extend. US…",
-      "url": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill",
-      "headlineSource": "Euronews",
-      "summarySource": "South China Morning Post",
-      "publishedAt": "2026-12-29T12:30:11.000Z",
-      "sourceCount": 7,
-      "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 4,
-      "score": 18.59,
-      "scoreComponents": {
-        "breadth": 9,
-        "diversity": 3.9,
-        "wire": 3.2,
-        "freshness": 2.49,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "Trump says he will let export control bill become law without his signature",
-          "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
-        },
-        {
-          "source": "Euronews",
-          "sourceId": "euronews",
-          "lean": "center",
-          "title": "Trump refuses to sign chip export controls but lets them become law",
-          "url": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill"
+          "title": "Hacker copied code for two Gemini AI models, Google says",
+          "url": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says"
         },
         {
           "source": "Guardian Tech",
           "sourceId": "guardian_tech",
           "lean": "left",
-          "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
-          "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation"
+          "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+          "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
         },
         {
-          "source": "NPR",
-          "sourceId": "npr",
+          "source": "NYT Technology",
+          "sourceId": "nyt_tech",
           "lean": "center-left",
-          "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response"
+          "title": "Google Says Attacker Stole Code From Two Gemini A.I. Models",
+          "url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "2026-12-30-3pclum",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "US: F-16 fighter jets collide on tarmac of Arizona airport",
+      "summary": "Two F-16 fighter jets collided while taxiing at Tucson International Airport in Arizona.",
+      "url": "https://www.dw.com/en/us-f-16-fighter-jets-collide-on-tarmac-of-arizona-airport/a-80317757?maca=en-rss-en-all-1573-rdf",
+      "headlineSource": "Deutsche Welle",
+      "summarySource": "Al Jazeera",
+      "publishedAt": "2026-12-30T10:53:18.000Z",
+      "sourceCount": 6,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 4,
+      "score": 18.48,
+      "scoreComponents": {
+        "breadth": 8.42,
+        "diversity": 4.45,
+        "wire": 3.2,
+        "freshness": 2.4,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Two US fighter jets collide on airport runway",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/two-fighter-jets-collide-on-airport-runway?traffic_source=rss"
         },
         {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "What to know about how new U.S. chip export controls may affect China and the world",
-          "url": "https://www.pbs.org/newshour/world/what-to-know-about-how-new-u-s-chip-export-controls-may-affect-china-and-the-world"
+          "source": "Daily Mail",
+          "sourceId": "dailymail",
+          "lean": "right",
+          "title": "Two F-16 fighter jets erupt in flames after collision on tarmac at Arizona airport",
+          "url": "https://www.dailymail.com/news/article-16400667/Two-F-16-fighter-jets-erupt-flames-collision-tarmac-Arizona-airport.html"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "US: F-16 fighter jets collide on tarmac of Arizona airport",
+          "url": "https://www.dw.com/en/us-f-16-fighter-jets-collide-on-tarmac-of-arizona-airport/a-80317757?maca=en-rss-en-all-1573-rdf"
         },
         {
           "source": "South China Morning Post",
           "sourceId": "scmp",
           "lean": "center",
-          "title": "US chip bill targets China’s open-weight AI models, but can Washington curb their rise?",
-          "url": "https://www.scmp.com/tech/tech-war/article/3379673/us-chip-bill-targets-chinas-open-weight-ai-models-can-washington-curb-their-rise"
+          "title": "Taiwanese F-16 fighters collide during training mission in the US",
+          "url": "https://www.scmp.com/news/china/military/article/3379782/taiwanese-f-16-fighters-collide-during-training-mission-us"
         },
         {
-          "source": "The Verge",
-          "sourceId": "verge",
+          "source": "The Independent",
+          "sourceId": "independent",
           "lean": "center-left",
-          "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-          "url": "https://www.theverge.com/?p=1062867"
+          "title": "Two Taiwanese F-16 jets catch fire after collision at Arizona airport",
+          "url": "https://www.independent.co.uk/news/world/americas/taiwanese-f16-jets-fire-crash-tucson-airport-arizona-b3109947.html"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "2 Taiwanese military jets catch fire after colliding on the ground at Tucson International Airport",
+          "url": "https://www.straitstimes.com/world/united-states/2-taiwanese-military-jets-catch-fire-after-colliding-on-the-ground-at-tucson-international-airport"
         }
       ]
     },
     {
-      "rank": 8,
-      "id": "2026-12-29-moiab1",
+      "rank": 7,
+      "id": "2026-12-30-f2p9yg",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Palestinian death toll from Israel-Hamas war has reached 75,000, Gaza's Health Ministry says",
-      "summary": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations.",
-      "url": "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says",
+      "title": "Taiwan pushes back against Trump's suggestions the island is part of China",
+      "summary": "Taiwan has pushed back against U.S. President Donald Trump's repeated suggestions that the self-ruled island is part of China.",
+      "url": "https://www.pbs.org/newshour/world/taiwan-pushes-back-against-trumps-suggestions-the-island-is-part-of-china",
       "headlineSource": "PBS NewsHour",
-      "summarySource": "NPR",
-      "publishedAt": "2026-12-29T12:14:48.000Z",
-      "sourceCount": 5,
+      "summarySource": "PBS NewsHour",
+      "publishedAt": "2026-12-30T11:21:42.000Z",
+      "sourceCount": 6,
       "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 4,
-      "score": 17.32,
+      "leanSpread": 0.75,
+      "wireCount": 3,
+      "score": 17.72,
       "scoreComponents": {
-        "breadth": 7.75,
-        "diversity": 3.9,
-        "wire": 3.2,
-        "freshness": 2.47,
+        "breadth": 8.42,
+        "diversity": 4.45,
+        "wire": 2.4,
+        "freshness": 2.45,
         "softPenalty": 0
       },
       "coverage": [
@@ -694,116 +592,144 @@
           "source": "Euronews",
           "sourceId": "euronews",
           "lean": "center",
-          "title": "Death toll reaches 75,000 in Gaza, Hamas-run health authority says",
-          "url": "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "Death toll in Gaza Strip reaches 75,000, health ministry says",
-          "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says"
-        },
-        {
-          "source": "NPR",
-          "sourceId": "npr",
-          "lean": "center-left",
-          "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "Palestinian death toll from Israel-Hamas war has reached 75,000, Gaza's Health Ministry says",
-          "url": "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
-          "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "id": "2026-12-29-1co74n4",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "What’s next after the Cuba strikes",
-      "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
-      "url": "https://www.politico.com/video/2026/12/29/whats-next-after-the-cuba-strikes-2262478",
-      "headlineSource": "Politico",
-      "summarySource": "BBC News",
-      "publishedAt": "2026-12-29T11:00:00.000Z",
-      "sourceCount": 4,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 1,
-      "score": 16.52,
-      "scoreComponents": {
-        "breadth": 6.97,
-        "diversity": 6.4,
-        "wire": 0.8,
-        "freshness": 2.35,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
-          "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o"
+          "title": "Taiwan says Trump's repeated suggestions the island is part of China hurt chip supply chain efforts",
+          "url": "https://www.euronews.com/2026/12/30/taiwan-says-trumps-repeated-suggestions-the-island-is-part-of-china-hurt-chip-supply-chain"
         },
         {
           "source": "National Review",
           "sourceId": "nationalreview",
           "lean": "right",
-          "title": "What’s Happened in Cuba — and What Happens Next",
-          "url": "https://www.nationalreview.com/article/what-s-happened-in-cuba-and-what-happens-next"
+          "title": "Taiwan Is Not China",
+          "url": "https://www.nationalreview.com/article/taiwan-is-not-china"
         },
         {
-          "source": "Politico",
-          "sourceId": "politico",
+          "source": "NBC News",
+          "sourceId": "nbc",
           "lean": "center-left",
-          "title": "What’s next after the Cuba strikes",
-          "url": "https://www.politico.com/video/2026/12/29/whats-next-after-the-cuba-strikes-2262478"
+          "title": "China hails ‘historic’ year in U.S. ties despite Cuba tensions, as Trump signals possible shift on Taiwan",
+          "url": "https://www.nbcnews.com/world/asia/china-historic-year-us-ties-cuba-attack-trump-taiwan-xi-rcna616874"
         },
         {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Tuesday briefing: What happened in Cuba, and what comes next?",
-          "url": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next"
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Taiwan pushes back against Trump's suggestions the island is part of China",
+          "url": "https://www.pbs.org/newshour/world/taiwan-pushes-back-against-trumps-suggestions-the-island-is-part-of-china"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Stark Pentagon warning reveals China is actively training to crush Taiwan and keep the US military out",
+          "url": "https://www.independent.co.uk/asia/china/china-military-taiwan-pentagon-report-b3110062.html"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "China making strides in options for invading Taiwan, Pentagon report says",
+          "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026-taiwan/"
         }
       ]
     },
     {
-      "rank": 10,
-      "id": "2026-12-29-7u1f59",
-      "topic": "business",
-      "topicLabel": "Business",
-      "topicShort": "BUSINESS",
-      "title": "Here's when it may make sense to reduce your 401(k) contributions",
-      "summary": "Democrats are ramping up for a fight to enact sweeping healthcare reforms when they take control of Congress next year, but achieving some of those legislative goals could be an uphill battle. The incoming Democratic leaders of both chambers, House Minority…",
-      "url": "https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html",
-      "headlineSource": "CNBC",
-      "summarySource": "The Hill",
-      "publishedAt": "2026-12-29T11:07:01.000Z",
-      "sourceCount": 4,
+      "rank": 8,
+      "id": "2026-12-30-ix1bbd",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+      "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o",
+      "headlineSource": "BBC News",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-30T11:38:21.000Z",
+      "sourceCount": 7,
       "leanCount": 3,
       "leanSpread": 0.75,
-      "wireCount": 0,
-      "score": 13.78,
+      "wireCount": 2,
+      "score": 17.52,
       "scoreComponents": {
-        "breadth": 6.97,
+        "breadth": 9,
         "diversity": 4.45,
-        "wire": 0,
-        "freshness": 2.36,
+        "wire": 1.6,
+        "freshness": 2.47,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "ABC News",
+          "sourceId": "abc",
+          "lean": "center-left",
+          "title": "Pope urges urgent talks between US and Cuba and affirms respect of Cuban sovereignty",
+          "url": "https://abcnews.com/International/wireStory/pope-urges-urgent-talks-us-cuba-affirms-respect-139255588"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+          "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "Pope Leo welcomes new puppy Max into his household",
+          "url": "https://www.cbsnews.com/news/pope-leo-new-chow-chow-puppy-max/"
+        },
+        {
+          "source": "Fox News",
+          "sourceId": "foxnews",
+          "lean": "right",
+          "title": "Pope Leo XIV's Vatican household welcomes a 6-month-old Chow Chow puppy named Max",
+          "url": "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max"
+        },
+        {
+          "source": "NBC News",
+          "sourceId": "nbc",
+          "lean": "center-left",
+          "title": "Chowlelujah! Pope Leo welcomes a Chow Chow puppy, Max, to the Vatican",
+          "url": "https://www.nbcnews.com/world/pope-leo-xiv/chowlelujah-pope-leo-welcomes-chow-chow-puppy-max-vatican-household-rcna616879"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Pope Leo XIV breaks silence on US strikes in Cuba with urgent plea",
+          "url": "https://www.independent.co.uk/news/world/americas/pope-leo-cuba-us-strikes-b3110029.html"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Pope Leo calls for ‘sincere and constructive’ US-Cuba talks after air strikes",
+          "url": "https://www.straitstimes.com/world/pope-leo-calls-for-sincere-and-constructive-us-cuba-talks-after-airstrikes"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "2026-12-30-pdn2ke",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+      "summary": "Alexandr Wang apologised on Dec 29 for using an ableist slur and other “provocative” language.",
+      "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+      "headlineSource": "NYT Technology",
+      "summarySource": "The Straits Times",
+      "publishedAt": "2026-12-30T10:05:55.000Z",
+      "sourceCount": 8,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 1,
+      "score": 17.09,
+      "scoreComponents": {
+        "breadth": 9.51,
+        "diversity": 4.45,
+        "wire": 0.8,
+        "freshness": 2.33,
         "softPenalty": 0
       },
       "coverage": [
@@ -811,29 +737,105 @@
           "source": "Business Insider",
           "sourceId": "businessinsider",
           "lean": "center-left",
-          "title": "Congress hasn't gotten a pay raise since 2009. Here's how much House and Senate lawmakers make.",
-          "url": "https://www.businessinsider.com/congress-members-salaries-pay-house-senate-2026-12"
-        },
-        {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "Here's when it may make sense to reduce your 401(k) contributions",
-          "url": "https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html"
+          "title": "Alexandr Wang apologizes after report he used a slur to describe humans compared to AI",
+          "url": "https://www.businessinsider.com/alexandr-wang-meta-apology-slur-ai-impact-on-humanity-2026-12"
         },
         {
           "source": "Daily Mail",
           "sourceId": "dailymail",
           "lean": "right",
-          "title": "House prices will crash 15% in 2027 says the man who has predicted previous slumps: Here's what five other experts forecast",
-          "url": "https://www.dailymail.com/money/mortgageshome/article-16371921/House-prices-crash-15-2027-says-man-predicted-previous-slumps-Heres-five-experts-forecast.html"
+          "title": "Meta AI chief told secret gathering humans are 'retards' who will soon be replaced",
+          "url": "https://www.dailymail.com/news/article-16400521/Metas-AI-chief-humans-retards-replaced-tech.html"
+        },
+        {
+          "source": "Fox Business",
+          "sourceId": "foxbusiness",
+          "lean": "right",
+          "title": "Meta AI chief apologizes for 'dumb and wrong' language after leaked audio surfaces",
+          "url": "https://www.foxbusiness.com/technology/meta-ai-chief-apologizes-dumb-wrong-language-after-leaked-audio-surfaces"
+        },
+        {
+          "source": "Newsweek",
+          "sourceId": "newsweek",
+          "lean": "center",
+          "title": "What Alexandr Wang Said at Event as Meta AI Chief Issues Apology",
+          "url": "https://www.newsweek.com/what-alexandr-wang-said-at-event-as-meta-ai-chief-issues-apology-12893839"
+        },
+        {
+          "source": "NYT Technology",
+          "sourceId": "nyt_tech",
+          "lean": "center-left",
+          "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+          "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html"
         },
         {
           "source": "The Hill",
           "sourceId": "thehill",
           "lean": "center",
-          "title": "Democrats have big plans for healthcare. Here's what could stand in their way",
-          "url": "https://thehill.com/policy/healthcare/6301736-democrats-healthcare-reform-challenges/"
+          "title": "Meta exec said AI tech will slowly hollow out 'the entirety of human society': Report",
+          "url": "https://thehill.com/policy/technology/6307099-meta-executive-alexandr-wang-ai-comments/"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Meta AI chief apologises for using dehumanising slur",
+          "url": "https://www.straitstimes.com/world/united-states/meta-ai-chief-apologises-for-using-dehumanising-slur"
+        },
+        {
+          "source": "The Verge",
+          "sourceId": "verge",
+          "lean": "center-left",
+          "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+          "url": "https://www.theverge.com/?p=1063402"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "2026-12-30-ulntep",
+      "topic": "business",
+      "topicLabel": "Business",
+      "topicShort": "BUSINESS",
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "summary": "Rising tensions in the waterways around Cuba, which carry a large share of U.S. energy shipments, could increase insurance and freight costs, according to analysts.",
+      "url": "https://www.theverge.com/?p=1063453",
+      "headlineSource": "The Verge",
+      "summarySource": "The New York Times",
+      "publishedAt": "2026-12-30T11:00:00.000Z",
+      "sourceCount": 3,
+      "leanCount": 2,
+      "leanSpread": 0.25,
+      "wireCount": 0,
+      "score": 10.36,
+      "scoreComponents": {
+        "breadth": 6,
+        "diversity": 1.95,
+        "wire": 0,
+        "freshness": 2.41,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "The Hill",
+          "sourceId": "thehill",
+          "lean": "center",
+          "title": "Trump's shipping justification for Cuba strikes draws skepticism from energy experts",
+          "url": "https://thehill.com/policy/energy-environment/6306869-cuba-attack-oil-shipping-gulf-trump-strikes/"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
+          "url": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html"
+        },
+        {
+          "source": "The Verge",
+          "sourceId": "verge",
+          "lean": "center-left",
+          "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+          "url": "https://www.theverge.com/?p=1063453"
         }
       ]
     }
