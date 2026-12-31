@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "edition": "2026-12-30",
-  "generatedAt": "2026-12-30T11:54:03.718Z",
+  "edition": "2026-12-31",
+  "generatedAt": "2026-12-31T12:21:06.702Z",
   "timezone": "America/Chicago",
   "storyCount": 10,
   "method": {
@@ -18,26 +18,269 @@
   "stories": [
     {
       "rank": 1,
-      "id": "2026-12-30-1oxsmnt",
+      "id": "2026-12-31-cd3ffs",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-      "summary": "Washington insisted its attack had been justified and that Cuba posed a military threat to the United States.",
-      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo",
-      "headlineSource": "BBC News",
-      "summarySource": "The Straits Times",
-      "publishedAt": "2026-12-30T11:00:38.000Z",
-      "sourceCount": 14,
+      "title": "Avalanche in Indian Kashmir kills 28, 60 missing",
+      "summary": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3379961/more-60-feared-killed-avalanche-indian-kashmir",
+      "headlineSource": "South China Morning Post",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-31T12:16:10.000Z",
+      "sourceCount": 13,
       "leanCount": 4,
       "leanSpread": 1,
-      "wireCount": 5,
-      "score": 23.74,
+      "wireCount": 8,
+      "score": 23.51,
       "scoreComponents": {
-        "breadth": 11.72,
+        "breadth": 11.42,
         "diversity": 6.4,
         "wire": 3.2,
-        "freshness": 2.42,
+        "freshness": 2.49,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "ABC News",
+          "sourceId": "abc",
+          "lean": "center-left",
+          "title": "Dozens feared dead in 'massive avalanche' in Indian Kashmir after heavy snowfall",
+          "url": "https://abcnews.com/International/dozens-feared-dead-massive-avalanche-indian-kashmir-after/story?id=139277869"
+        },
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "LIVE: At least 65 people dead as avalanche hits India-administered Kashmir",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "Avalanche kills at least 65 people in India's Kashmir region",
+          "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+        },
+        {
+          "source": "Daily Mail",
+          "sourceId": "dailymail",
+          "lean": "right",
+          "title": "More than 60 people killed as avalanche buries village in Indian Kashmir",
+          "url": "https://www.dailymail.com/news/article-16403729/More-60-people-killed-avalanche-buries-village-Indian-Kashmir.html"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "India news: Scores feared dead after avalanche buries Kashmir village",
+          "url": "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Avalanche in Indian Kashmir kills at least 28, deputy chief minister says",
+          "url": "https://www.euronews.com/2026/12/31/at-least-60-feared-killed-by-avalanche-in-indian-kashmir-chief-minister-says"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
+        },
+        {
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
+          "lean": "center",
+          "title": "Avalanche in Indian Kashmir kills 28, 60 missing",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3379961/more-60-feared-killed-avalanche-indian-kashmir"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village amid worst winter storm in decades",
+          "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "Around 60 feared killed in avalanche in Indian Kashmir, official says",
+          "url": "https://www.japantimes.co.jp/news/2026/12/31/asia-pacific/india-kashmir-avalanche/"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Deadly Avalanche Smothers Village in Kashmir",
+          "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html"
+        },
+        {
+          "source": "Times of India",
+          "sourceId": "toi",
+          "lean": "center",
+          "title": "What will define India's 2027? Govt calendar puts people, progress & development in focus",
+          "url": "https://timesofindia.indiatimes.com/india/what-will-define-indias-2027-govt-calendar-puts-people-progress-and-development-in-focus/articleshow/137195190.cms"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "2026-12-31-p2ib7e",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+      "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+      "headlineSource": "NPR",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-31T11:51:23.000Z",
+      "sourceCount": 14,
+      "leanCount": 3,
+      "leanSpread": 0.5,
+      "wireCount": 7,
+      "score": 21.27,
+      "scoreComponents": {
+        "breadth": 11.72,
+        "diversity": 3.9,
+        "wire": 3.2,
+        "freshness": 2.45,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "ABC News",
+          "sourceId": "abc",
+          "lean": "center-left",
+          "title": "Trump says he has 'strong feeling' Putin wants peace as Russia and Ukraine swap POWs",
+          "url": "https://abcnews.com/Politics/trump-touts-us-brokered-russia-ukraine-prisoner-swap/story?id=139236391"
+        },
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "Ukraine, Russia swap prisoners as New Year's ceasefire takes hold",
+          "url": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Behind the lights: Moscow's lavish New Year displays try to mask fifth year of war with Ukraine",
+          "url": "https://www.euronews.com/2026/12/30/behind-the-lights-moscows-lavish-new-year-displays-try-to-mask-fifth-year-of-war-with-ukra"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "Russia-Ukraine New Year's truce appears to hold",
+          "url": "https://www.france24.com/en/video/20261231-russia-ukraine-new-year-s-truce-appears-to-hold"
+        },
+        {
+          "source": "NBC News",
+          "sourceId": "nbc",
+          "lean": "center-left",
+          "title": "Massive prisoner swap begins as Russia batters Ukraine ahead of holiday truce",
+          "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-miners-trapped-us-christmas-ceasefire-prisoner-swap-rcna617019"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+          "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire"
+        },
+        {
+          "source": "Sky News",
+          "sourceId": "skynews",
+          "lean": "center",
+          "title": "New Year ceasefire between Russia and Ukraine takes effect",
+          "url": "https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+          "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Ukraine-Russia war latest: New Year ceasefire begins after deadly strikes and prisoner swap",
+          "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-putin-zelensky-ceasefire-strikes-pow-b3110467.html"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "New Year ceasefire between Russia and Ukraine begins after deadly strikes",
+          "url": "https://www.japantimes.co.jp/news/2026/12/31/world/politics/new-year-ceasefire-russia-ukraine/"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+          "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Russia accuses Ukraine of violating New Year truce as 700 POWs are exchanged",
+          "url": "https://www.straitstimes.com/world/europe/russia-accuses-ukraine-of-violating-new-year-truce-as-700-pows-are-exchanged"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "2026-12-30-7uu7k8",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo",
+      "headlineSource": "BBC News",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-30T22:31:49.000Z",
+      "sourceCount": 8,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 3,
+      "score": 19.78,
+      "scoreComponents": {
+        "breadth": 9.51,
+        "diversity": 6.4,
+        "wire": 2.4,
+        "freshness": 1.47,
         "softPenalty": 0
       },
       "coverage": [
@@ -45,22 +288,333 @@
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo"
-        },
-        {
-          "source": "CBS News",
-          "sourceId": "cbs",
-          "lean": "center-left",
-          "title": "Trump faces backlash for Cuba strikes",
-          "url": "https://www.cbsnews.com/video/trump-faces-backlash-for-cuba-strikes/"
+          "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo"
         },
         {
           "source": "CNBC",
           "sourceId": "cnbc",
           "lean": "center",
-          "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
-          "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html"
+          "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+          "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Snap faces multimillion-dollar payout over youth addiction claims",
+          "url": "https://www.dw.com/en/snap-faces-multimillion-dollar-payout-over-youth-addiction-claims/a-80323137?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Fox Business",
+          "sourceId": "foxbusiness",
+          "lean": "right",
+          "title": "Snapchat parent agrees to pay up to $500M, add youth safety controls in multistate settlement",
+          "url": "https://www.foxbusiness.com/technology/snapchat-parent-agrees-pay-up-500m-add-youth-safety-controls-multistate-settlement"
+        },
+        {
+          "source": "Guardian Business",
+          "sourceId": "guardian_biz",
+          "lean": "left",
+          "title": "Snapchat owner settles child privacy lawsuit for up to $500m and agrees to add safety features",
+          "url": "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement"
+        },
+        {
+          "source": "NYT Technology",
+          "sourceId": "nyt_tech",
+          "lean": "center-left",
+          "title": "Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims",
+          "url": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers",
+          "url": "https://www.pbs.org/newshour/nation/snap-settles-with-dozens-of-states-as-social-media-faces-growing-pushback-from-parents-and-lawmakers"
+        },
+        {
+          "source": "The Verge",
+          "sourceId": "verge",
+          "lean": "center-left",
+          "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+          "url": "https://www.theverge.com/?p=1063552"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "2026-12-31-1ry0082",
+      "topic": "business",
+      "topicLabel": "Business",
+      "topicShort": "BUSINESS",
+      "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+      "summary": "Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations.",
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "headlineSource": "CNBC",
+      "summarySource": "Al Jazeera",
+      "publishedAt": "2026-12-31T12:08:49.000Z",
+      "sourceCount": 9,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 1,
+      "score": 19.65,
+      "scoreComponents": {
+        "breadth": 9.97,
+        "diversity": 6.4,
+        "wire": 0.8,
+        "freshness": 2.48,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Al Jazeera",
+          "sourceId": "aljazeera",
+          "lean": "center-left",
+          "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+          "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss"
+        },
+        {
+          "source": "Bloomberg",
+          "sourceId": "bloomberg",
+          "lean": "center",
+          "title": "Oil Jump Weighs on Stocks and Bonds Into Year-End: Markets Wrap",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates"
+        },
+        {
+          "source": "CNBC",
+          "sourceId": "cnbc",
+          "lean": "center",
+          "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+        },
+        {
+          "source": "Daily Mail",
+          "sourceId": "dailymail",
+          "lean": "right",
+          "title": "Trump rushes Vance, Rubio and Hegseth to Mar-a-Lago for emergency Iran war meeting as president weighs fresh strikes",
+          "url": "https://www.dailymail.com/news/article-16402833/Trump-Vance-Rubio-Hegseth-Mar-Lago.html"
+        },
+        {
+          "source": "Fox News",
+          "sourceId": "foxnews",
+          "lean": "right",
+          "title": "Trump convenes national security meeting at Mar-a-Lago to weigh Iran move",
+          "url": "https://www.foxnews.com/world/trump-convenes-cabinet-level-national-security-meeting-iran-mar-a-lago"
+        },
+        {
+          "source": "Guardian Business",
+          "sourceId": "guardian_biz",
+          "lean": "left",
+          "title": "FTSE 100 heads for 10% gain in 2026; Oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live",
+          "url": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates"
+        },
+        {
+          "source": "NYT Business",
+          "sourceId": "nyt_business",
+          "lean": "center-left",
+          "title": "Oil Prices Jump on Prospect of U.S. Strikes on Iran",
+          "url": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html"
+        },
+        {
+          "source": "The Hill",
+          "sourceId": "thehill",
+          "lean": "center",
+          "title": "Trump weighing resumption of major military strikes on Iran: Report",
+          "url": "https://thehill.com/homenews/administration/6309246-trump-weighing-iran-strikes/"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Trump weighs major strikes on Iran to ‘get them back to the negotiating table’, says report",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-iran-strikes-israel-negotiations-b3110535.html"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "2026-12-31-17sxtkf",
+      "topic": "business",
+      "topicLabel": "Business",
+      "topicShort": "BUSINESS",
+      "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+      "summary": "The measure comes after U.S. lawmakers sounded the alarm on national security and job concerns.",
+      "url": "https://www.straitstimes.com/world/united-states/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042",
+      "headlineSource": "The Straits Times",
+      "summarySource": "The Japan Times",
+      "publishedAt": "2026-12-31T12:01:58.000Z",
+      "sourceCount": 8,
+      "leanCount": 3,
+      "leanSpread": 0.5,
+      "wireCount": 4,
+      "score": 19.08,
+      "scoreComponents": {
+        "breadth": 9.51,
+        "diversity": 3.9,
+        "wire": 3.2,
+        "freshness": 2.47,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Trump signs legislation to ban Chinese cars from US market",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o"
+        },
+        {
+          "source": "Business Insider",
+          "sourceId": "businessinsider",
+          "lean": "center-left",
+          "title": "The winners and losers of Trump’s Chinese car ban",
+          "url": "https://www.businessinsider.com/winners-losers-trump-chinese-car-ban-byd-volvo-mercedes-ford-2026-12"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "US: Trump signs bill banning Chinese cars until 2042",
+          "url": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "NYT Business",
+          "sourceId": "nyt_business",
+          "lean": "center-left",
+          "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
+          "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+          "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Trump signs legislation banning Chinese cars from US until at least 2042",
+          "url": "https://www.independent.co.uk/news/world/americas/donald-trump-chinese-cars-ban-congress-b3110471.html"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+          "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-ban-chinese-cars-2042/"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+          "url": "https://www.straitstimes.com/world/united-states/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "2026-12-31-3iy49q",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Cuba vows never to 'kneel' before US in wake of airstrike",
+      "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+      "url": "https://www.france24.com/en/video/20261231-cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike",
+      "headlineSource": "France 24",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-31T11:56:18.000Z",
+      "sourceCount": 6,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 2,
+      "score": 18.88,
+      "scoreComponents": {
+        "breadth": 8.42,
+        "diversity": 6.4,
+        "wire": 1.6,
+        "freshness": 2.46,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+          "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko"
+        },
+        {
+          "source": "Fox News",
+          "sourceId": "foxnews",
+          "lean": "right",
+          "title": "'Surrender? Never': Defiant Cuban dictator mocks Trump, claims US bombed 'pots and pans'",
+          "url": "https://www.foxnews.com/world/surrender-never-defiant-cuban-dictator-mocks-trump-claims-us-bombed-pots-pans"
+        },
+        {
+          "source": "France 24",
+          "sourceId": "france24",
+          "lean": "center",
+          "title": "Cuba vows never to 'kneel' before US in wake of airstrike",
+          "url": "https://www.france24.com/en/video/20261231-cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike"
+        },
+        {
+          "source": "New York Post",
+          "sourceId": "nypost",
+          "lean": "right",
+          "title": "Cuban president mocks Trump, claims US bombed ‘pots and pans’: ‘Surrender? Never’",
+          "url": "https://nypost.com/2026/12/31/us-news/cuban-president-miguel-diaz-canel-mocks-trump-over-havana-strikes/"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
+          "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "US-Cuba strikes latest: Cuban president says ‘we will not kneel before empire’ and calls drone threat ‘ridiculous’",
+          "url": "https://www.independent.co.uk/news/world/americas/us-cuba-trump-strikes-attack-havana-live-updates-b3110470.html"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "2026-12-31-1p2kcmn",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
+      "summary": "Washington insisted its attack had been justified and that Cuba posed a military threat to the United States, a claim rejected by Havana and questioned by analysts.",
+      "url": "https://www.pbs.org/newshour/show/global-criticism-grows-after-u-s-strikes-on-cuba-as-trump-doubles-down-on-decision",
+      "headlineSource": "PBS NewsHour",
+      "summarySource": "Euronews",
+      "publishedAt": "2026-12-31T11:00:00.000Z",
+      "sourceCount": 8,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 3,
+      "score": 18.73,
+      "scoreComponents": {
+        "breadth": 9.51,
+        "diversity": 4.45,
+        "wire": 2.4,
+        "freshness": 2.37,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
+          "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
         },
         {
           "source": "Euronews",
@@ -77,675 +631,239 @@
           "url": "https://www.foxnews.com/world/trumps-warning-shot-will-cubas-military-turn-against-communist-regime"
         },
         {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "US strikes on Havana: What prompted the attack and why now?",
-          "url": "https://www.france24.com/en/video/20261229-us-strikes-on-havana-what-prompted-the-attack-and-why-now"
-        },
-        {
           "source": "New York Post",
           "sourceId": "nypost",
           "lean": "right",
-          "title": "Cuban American slams socialists at NYC protest over Trump’s strikes on Havana: ‘They would kill you’ over there",
-          "url": "https://nypost.com/2026/12/30/us-news/cuban-american-slams-socialists-at-nyc-protest-over-havana-strikes-they-would-kill-you-over-there/"
-        },
-        {
-          "source": "Politico",
-          "sourceId": "politico",
-          "lean": "center-left",
-          "title": "Potential 2028 Democrats seize on Trump’s Cuba strikes",
-          "url": "https://www.politico.com/news/2026/12/28/2028-democrats-seize-trump-cuba-strikes-01228993"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
-          "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike"
-        },
-        {
-          "source": "The Hill",
-          "sourceId": "thehill",
-          "lean": "center",
-          "title": "Haley criticizes President Trump for military strikes against Cuba",
-          "url": "https://thehill.com/homenews/administration/6307217-nikki-haley-criticizes-trump-cuba-strike/"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "UK government refuses to back Trump’s Cuba strikes as international backlash grows",
-          "url": "https://www.independent.co.uk/news/uk/politics/cuba-miliband-burnham-trump-uk-b3109499.html"
-        },
-        {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "Trump hails ‘extremely good’ Cuba talks as world warns against more strikes",
-          "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/trump-cuba-talks-strikes/"
-        },
-        {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
-          "url": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "Trump hails ‘extremely good’ Cuba talks as world warns against more strikes",
-          "url": "https://www.straitstimes.com/world/united-states/trump-hails-extremely-good-cuba-talks-as-world-warns-against-more-strikes"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "id": "2026-12-30-1njbcrw",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "News Wrap: Russia intensifies attacks on Ukraine ahead of 2nd holiday ceasefire",
-      "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-      "url": "https://www.pbs.org/newshour/show/news-wrap-russia-intensifies-attacks-on-ukraine-ahead-of-2nd-holiday-ceasefire",
-      "headlineSource": "PBS NewsHour",
-      "summarySource": "BBC News",
-      "publishedAt": "2026-12-30T11:29:11.000Z",
-      "sourceCount": 10,
-      "leanCount": 3,
-      "leanSpread": 0.75,
-      "wireCount": 7,
-      "score": 20.49,
-      "scoreComponents": {
-        "breadth": 10.38,
-        "diversity": 4.45,
-        "wire": 3.2,
-        "freshness": 2.46,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
-          "lean": "center-left",
-          "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
-          "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss"
-        },
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo"
-        },
-        {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "Russia attacks Kyiv ahead of New Year ceasefire",
-          "url": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "Euronews",
-          "sourceId": "euronews",
-          "lean": "center",
-          "title": "Russia planning massive attack before New Year truce, Zelenskyy warns",
-          "url": "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns"
-        },
-        {
-          "source": "Fox News",
-          "sourceId": "foxnews",
-          "lean": "right",
-          "title": "Russia, Ukraine to swap hundreds of prisoners despite unease before next ceasefire",
-          "url": "https://www.foxnews.com/world/russia-ukraine-swap-hundreds-prisoners-despite-unease-before-next-ceasefire"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "Widespread power cuts as Russia strikes ahead of truce",
-          "url": "https://www.france24.com/en/widespread-power-cuts-as-russia-strikes-ahead-of-truce"
-        },
-        {
-          "source": "NBC News",
-          "sourceId": "nbc",
-          "lean": "center-left",
-          "title": "Massive prisoner swap begins as Russia batters Ukraine ahead of holiday truce",
-          "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-miners-trapped-us-christmas-ceasefire-prisoner-swap-rcna617019"
+          "title": "Trump formally notifies Congress of Cuba strikes, calls attack ‘limited, measured, planned’",
+          "url": "https://nypost.com/2026/12/31/us-news/trump-formally-notifies-congress-of-cuba-strikes-calls-attack-limited-measured-planned/"
         },
         {
           "source": "PBS NewsHour",
           "sourceId": "pbs",
           "lean": "center-left",
-          "title": "News Wrap: Russia intensifies attacks on Ukraine ahead of 2nd holiday ceasefire",
-          "url": "https://www.pbs.org/newshour/show/news-wrap-russia-intensifies-attacks-on-ukraine-ahead-of-2nd-holiday-ceasefire"
+          "title": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
+          "url": "https://www.pbs.org/newshour/show/global-criticism-grows-after-u-s-strikes-on-cuba-as-trump-doubles-down-on-decision"
         },
         {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "Russia Strikes Ukrainian Cities Hours Before a Truce, Again",
-          "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-cease-fire.html"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
+          "source": "The Hill",
+          "sourceId": "thehill",
           "lean": "center",
-          "title": "Russia pounds Ukraine on eve of US-backed New Year truce",
-          "url": "https://www.straitstimes.com/world/europe/russian-air-attack-strikes-buildings-in-kyiv-mayor-says"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "id": "2026-12-30-4gcacc",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Cuba weighs ‘military strike against US’ with Iran backing after Trump attack on Havana",
-      "summary": "Donald Trump has defended the US strike on Cuba, saying he ordered the bombing partly to “drive communism out of our hemisphere”. His comments come after Monday’s attack on a Cuban shipyard sparked international condemnation.",
-      "url": "https://www.foxnews.com/world/cuba-weighs-military-strike-against-us-iran-backing-trump-havana",
-      "headlineSource": "Fox News",
-      "summarySource": "France 24",
-      "publishedAt": "2026-12-30T11:00:00.000Z",
-      "sourceCount": 10,
-      "leanCount": 3,
-      "leanSpread": 0.75,
-      "wireCount": 3,
-      "score": 19.64,
-      "scoreComponents": {
-        "breadth": 10.38,
-        "diversity": 4.45,
-        "wire": 2.4,
-        "freshness": 2.41,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "ABC News",
-          "sourceId": "abc",
-          "lean": "center-left",
-          "title": "US strikes Cuba and Trump suggests 'we may go all the way'",
-          "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
-        },
-        {
-          "source": "Daily Mail",
-          "sourceId": "dailymail",
-          "lean": "right",
-          "title": "Donald Trump says Iran 'could've been' behind Cuba's secret weapons arsenal - as it's revealed Israel warned of potential Mar-a-Lago attack last year",
-          "url": "https://www.dailymail.com/news/article-16400881/donald-trump-cuba-iran-drones-israel.html"
-        },
-        {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "By attacking Cuba, what is Trump trying to achieve?",
-          "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "Fox News",
-          "sourceId": "foxnews",
-          "lean": "right",
-          "title": "Cuba weighs ‘military strike against US’ with Iran backing after Trump attack on Havana",
-          "url": "https://www.foxnews.com/world/cuba-weighs-military-strike-against-us-iran-backing-trump-havana"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "Donald Trump defends Cuba strikes at Summit",
-          "url": "https://www.france24.com/en/donald-trump-defends-cuba-strikes-at-summit"
-        },
-        {
-          "source": "NBC News",
-          "sourceId": "nbc",
-          "lean": "center-left",
-          "title": "Trump says weapons in Cuba could have come from Iran",
-          "url": "https://www.nbcnews.com/video/trump-says-weapons-in-cuba-could-have-come-from-iran-276067909671"
-        },
-        {
-          "source": "New York Post",
-          "sourceId": "nypost",
-          "lean": "right",
-          "title": "Israelis told Trump that Iran sent drones to Cuba — and they could be used to target Mar-a-Lago",
-          "url": "https://nypost.com/2026/12/29/us-news/israelis-told-trump-that-iran-sent-drones-to-cuba-and-they-could-be-used-to-target-mar-a-lago/"
+          "title": "Trump threatened a bigger attack against Cuba: What that might look like",
+          "url": "https://thehill.com/policy/defense/6309067-trump-cuba-airstrikes-next-move/"
         },
         {
           "source": "The Independent",
           "sourceId": "independent",
           "lean": "center-left",
-          "title": "Trump reportedly warned by Israeli intelligence of Iranian drones in Cuba that could attack Mar-a-Lago",
-          "url": "https://www.independent.co.uk/news/world/americas/trump-israeli-intelligence-iran-drones-cuba-attack-b3109842.html"
+          "title": "Trump formally notifies Congress of Havana airstrikes, calling action ‘limited’ and ‘measured’ in letter",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-letter-congress-cuba-airstrikes-b3110569.html"
         },
         {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
           "lean": "center",
-          "title": "Trump saw Israeli intelligence suggesting Cuba threat, sources say",
-          "url": "https://www.straitstimes.com/world/united-states/trump-was-briefed-on-israeli-intelligence-asserting-a-cuba-drone-threat-sources-say1"
-        },
-        {
-          "source": "Washington Examiner",
-          "sourceId": "examiner",
-          "lean": "right",
-          "title": "Trump hit Cuba’s missiles. Now end the dictatorship",
-          "url": "https://www.washingtonexaminer.com/op-eds/4847089/us-strikes-cuba-free-cuba/"
+          "title": "Cuba vows never to ‘kneel’ before U.S. in wake of airstrike",
+          "url": "https://www.japantimes.co.jp/news/2026/12/31/world/cuba-us-airstrike/"
         }
       ]
     },
     {
-      "rank": 4,
-      "id": "2026-12-30-tvpvf2",
+      "rank": 8,
+      "id": "2026-12-31-1af1wu0",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-      "summary": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
-      "headlineSource": "BBC News",
-      "summarySource": "NPR",
-      "publishedAt": "2026-12-30T10:45:00.000Z",
-      "sourceCount": 8,
-      "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 4,
-      "score": 19,
+      "title": "Tour bus plunges off icy highway in Turkey, killing 23",
+      "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+      "url": "https://www.scmp.com/news/world/europe/article/3379923/tour-bus-plunges-icy-highway-turkey-killing-23",
+      "headlineSource": "South China Morning Post",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-31T11:08:35.000Z",
+      "sourceCount": 9,
+      "leanCount": 2,
+      "leanSpread": 0.25,
+      "wireCount": 6,
+      "score": 17.5,
       "scoreComponents": {
-        "breadth": 9.51,
-        "diversity": 3.9,
+        "breadth": 9.97,
+        "diversity": 1.95,
         "wire": 3.2,
         "freshness": 2.39,
         "softPenalty": 0
       },
       "coverage": [
         {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo"
-        },
-        {
-          "source": "CBS News",
-          "sourceId": "cbs",
-          "lean": "center-left",
-          "title": "Timeline of recent U.S.-Cuba relationship leading up to strikes",
-          "url": "https://www.cbsnews.com/video/timeline-of-recent-us-cuba-relationship-leading-up-to-strikes/"
-        },
-        {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
-          "url": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "Live: Trump says Washington is having 'extremely good talks' with Cuba",
-          "url": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba"
-        },
-        {
-          "source": "NPR",
-          "sourceId": "npr",
-          "lean": "center-left",
-          "title": "Five moments that defined the U.S.-Cuba relationship",
-          "url": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "US isolated as UN security council members condemn attack on Cuba",
-          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
-        },
-        {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "Japan urges deescalation on Cuba, but avoids singling out U.S. over strikes",
-          "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/politics/japan-us-cuba-trump-response/"
-        },
-        {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "The U.S. strike on Cuba is roundly criticized at an emergency meeting of the U.N. Security Council.",
-          "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "id": "2026-12-30-cjw44i",
-      "topic": "tech",
-      "topicLabel": "Technology & physical science",
-      "topicShort": "TECH",
-      "title": "Google says hackers stole code from Gemini AI models",
-      "summary": "Tech giant's announcement prompts calls for greater clarity about nature of the breach.",
-      "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
-      "headlineSource": "Al Jazeera",
-      "summarySource": "Al Jazeera",
-      "publishedAt": "2026-12-30T10:47:35.000Z",
-      "sourceCount": 7,
-      "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 4,
-      "score": 18.5,
-      "scoreComponents": {
-        "breadth": 9,
-        "diversity": 3.9,
-        "wire": 3.2,
-        "freshness": 2.4,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
           "source": "Al Jazeera",
           "sourceId": "aljazeera",
           "lean": "center-left",
-          "title": "Google says hackers stole code from Gemini AI models",
-          "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss"
+          "title": "Dozens killed after tour bus plunges down slope in Turkiye",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-tour-bus-plunges-down-slope-in-turkiye?traffic_source=rss"
         },
         {
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "Google says cutting-edge AI code stolen in Christmas hack",
-          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo"
-        },
-        {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-          "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+          "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+          "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o"
         },
         {
           "source": "Deutsche Welle",
           "sourceId": "dw",
           "lean": "center",
-          "title": "Google's Gemini AI code stolen by unknown hacker",
-          "url": "https://www.dw.com/en/google-s-gemini-ai-code-stolen-by-unknown-hacker/a-80318827?maca=en-rss-en-all-1573-rdf"
+          "title": "Turkey bus crash kills more than 20 on New Year's tour to Georgia",
+          "url": "https://www.dw.com/en/turkey-bus-crash-kills-more-than-20-on-new-year-s-tour-to-georgia/a-80324203?maca=en-rss-en-all-1573-rdf"
         },
         {
-          "source": "France 24",
-          "sourceId": "france24",
+          "source": "Euronews",
+          "sourceId": "euronews",
           "lean": "center",
-          "title": "Hacker copied code for two Gemini AI models, Google says",
-          "url": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says"
+          "title": "At least 23 killed as tour bus en route to Tbilisi skids off icy road in eastern Turkey",
+          "url": "https://www.euronews.com/2026/12/31/at-least-23-killed-as-tour-bus-en-route-to-tbilisi-skids-off-icy-road-in-eastern-turkey"
         },
         {
-          "source": "Guardian Tech",
-          "sourceId": "guardian_tech",
-          "lean": "left",
-          "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
-          "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
-        },
-        {
-          "source": "NYT Technology",
-          "sourceId": "nyt_tech",
+          "source": "NBC News",
+          "sourceId": "nbc",
           "lean": "center-left",
-          "title": "Google Says Attacker Stole Code From Two Gemini A.I. Models",
-          "url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "id": "2026-12-30-3pclum",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "US: F-16 fighter jets collide on tarmac of Arizona airport",
-      "summary": "Two F-16 fighter jets collided while taxiing at Tucson International Airport in Arizona.",
-      "url": "https://www.dw.com/en/us-f-16-fighter-jets-collide-on-tarmac-of-arizona-airport/a-80317757?maca=en-rss-en-all-1573-rdf",
-      "headlineSource": "Deutsche Welle",
-      "summarySource": "Al Jazeera",
-      "publishedAt": "2026-12-30T10:53:18.000Z",
-      "sourceCount": 6,
-      "leanCount": 3,
-      "leanSpread": 0.75,
-      "wireCount": 4,
-      "score": 18.48,
-      "scoreComponents": {
-        "breadth": 8.42,
-        "diversity": 4.45,
-        "wire": 3.2,
-        "freshness": 2.4,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
-          "lean": "center-left",
-          "title": "Two US fighter jets collide on airport runway",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/two-fighter-jets-collide-on-airport-runway?traffic_source=rss"
-        },
-        {
-          "source": "Daily Mail",
-          "sourceId": "dailymail",
-          "lean": "right",
-          "title": "Two F-16 fighter jets erupt in flames after collision on tarmac at Arizona airport",
-          "url": "https://www.dailymail.com/news/article-16400667/Two-F-16-fighter-jets-erupt-flames-collision-tarmac-Arizona-airport.html"
-        },
-        {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "US: F-16 fighter jets collide on tarmac of Arizona airport",
-          "url": "https://www.dw.com/en/us-f-16-fighter-jets-collide-on-tarmac-of-arizona-airport/a-80317757?maca=en-rss-en-all-1573-rdf"
+          "title": "At least 23 killed after tourist bus plunges off cliff in Turkey",
+          "url": "https://www.nbcnews.com/world/middle-east/turkey-bus-plunges-cliff-dead-injured-georgia-tbilisi-rcna617200"
         },
         {
           "source": "South China Morning Post",
           "sourceId": "scmp",
           "lean": "center",
-          "title": "Taiwanese F-16 fighters collide during training mission in the US",
-          "url": "https://www.scmp.com/news/china/military/article/3379782/taiwanese-f-16-fighters-collide-during-training-mission-us"
+          "title": "Tour bus plunges off icy highway in Turkey, killing 23",
+          "url": "https://www.scmp.com/news/world/europe/article/3379923/tour-bus-plunges-icy-highway-turkey-killing-23"
         },
         {
           "source": "The Independent",
           "sourceId": "independent",
           "lean": "center-left",
-          "title": "Two Taiwanese F-16 jets catch fire after collision at Arizona airport",
-          "url": "https://www.independent.co.uk/news/world/americas/taiwanese-f16-jets-fire-crash-tucson-airport-arizona-b3109947.html"
+          "title": "At least 23 people die after bus rolls off icy road in Turkey",
+          "url": "https://www.independent.co.uk/news/world/middle-east/turkey-bus-accident-erzurum-deaths-latest-b3110485.html"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Tour Bus Crash in Turkey Kills at Least 23",
+          "url": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html"
         },
         {
           "source": "The Straits Times",
           "sourceId": "straitstimes",
           "lean": "center",
-          "title": "2 Taiwanese military jets catch fire after colliding on the ground at Tucson International Airport",
-          "url": "https://www.straitstimes.com/world/united-states/2-taiwanese-military-jets-catch-fire-after-colliding-on-the-ground-at-tucson-international-airport"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "id": "2026-12-30-f2p9yg",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Taiwan pushes back against Trump's suggestions the island is part of China",
-      "summary": "Taiwan has pushed back against U.S. President Donald Trump's repeated suggestions that the self-ruled island is part of China.",
-      "url": "https://www.pbs.org/newshour/world/taiwan-pushes-back-against-trumps-suggestions-the-island-is-part-of-china",
-      "headlineSource": "PBS NewsHour",
-      "summarySource": "PBS NewsHour",
-      "publishedAt": "2026-12-30T11:21:42.000Z",
-      "sourceCount": 6,
-      "leanCount": 3,
-      "leanSpread": 0.75,
-      "wireCount": 3,
-      "score": 17.72,
-      "scoreComponents": {
-        "breadth": 8.42,
-        "diversity": 4.45,
-        "wire": 2.4,
-        "freshness": 2.45,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "Euronews",
-          "sourceId": "euronews",
-          "lean": "center",
-          "title": "Taiwan says Trump's repeated suggestions the island is part of China hurt chip supply chain efforts",
-          "url": "https://www.euronews.com/2026/12/30/taiwan-says-trumps-repeated-suggestions-the-island-is-part-of-china-hurt-chip-supply-chain"
-        },
-        {
-          "source": "National Review",
-          "sourceId": "nationalreview",
-          "lean": "right",
-          "title": "Taiwan Is Not China",
-          "url": "https://www.nationalreview.com/article/taiwan-is-not-china"
-        },
-        {
-          "source": "NBC News",
-          "sourceId": "nbc",
-          "lean": "center-left",
-          "title": "China hails ‘historic’ year in U.S. ties despite Cuba tensions, as Trump signals possible shift on Taiwan",
-          "url": "https://www.nbcnews.com/world/asia/china-historic-year-us-ties-cuba-attack-trump-taiwan-xi-rcna616874"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "Taiwan pushes back against Trump's suggestions the island is part of China",
-          "url": "https://www.pbs.org/newshour/world/taiwan-pushes-back-against-trumps-suggestions-the-island-is-part-of-china"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Stark Pentagon warning reveals China is actively training to crush Taiwan and keep the US military out",
-          "url": "https://www.independent.co.uk/asia/china/china-military-taiwan-pentagon-report-b3110062.html"
-        },
-        {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "China making strides in options for invading Taiwan, Pentagon report says",
-          "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026-taiwan/"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "id": "2026-12-30-ix1bbd",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-      "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
-      "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o",
-      "headlineSource": "BBC News",
-      "summarySource": "BBC News",
-      "publishedAt": "2026-12-30T11:38:21.000Z",
-      "sourceCount": 7,
-      "leanCount": 3,
-      "leanSpread": 0.75,
-      "wireCount": 2,
-      "score": 17.52,
-      "scoreComponents": {
-        "breadth": 9,
-        "diversity": 4.45,
-        "wire": 1.6,
-        "freshness": 2.47,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "ABC News",
-          "sourceId": "abc",
-          "lean": "center-left",
-          "title": "Pope urges urgent talks between US and Cuba and affirms respect of Cuban sovereignty",
-          "url": "https://abcnews.com/International/wireStory/pope-urges-urgent-talks-us-cuba-affirms-respect-139255588"
-        },
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-          "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o"
-        },
-        {
-          "source": "CBS News",
-          "sourceId": "cbs",
-          "lean": "center-left",
-          "title": "Pope Leo welcomes new puppy Max into his household",
-          "url": "https://www.cbsnews.com/news/pope-leo-new-chow-chow-puppy-max/"
-        },
-        {
-          "source": "Fox News",
-          "sourceId": "foxnews",
-          "lean": "right",
-          "title": "Pope Leo XIV's Vatican household welcomes a 6-month-old Chow Chow puppy named Max",
-          "url": "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max"
-        },
-        {
-          "source": "NBC News",
-          "sourceId": "nbc",
-          "lean": "center-left",
-          "title": "Chowlelujah! Pope Leo welcomes a Chow Chow puppy, Max, to the Vatican",
-          "url": "https://www.nbcnews.com/world/pope-leo-xiv/chowlelujah-pope-leo-welcomes-chow-chow-puppy-max-vatican-household-rcna616879"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Pope Leo XIV breaks silence on US strikes in Cuba with urgent plea",
-          "url": "https://www.independent.co.uk/news/world/americas/pope-leo-cuba-us-strikes-b3110029.html"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "Pope Leo calls for ‘sincere and constructive’ US-Cuba talks after air strikes",
-          "url": "https://www.straitstimes.com/world/pope-leo-calls-for-sincere-and-constructive-us-cuba-talks-after-airstrikes"
+          "title": "23 dead as New Year tour bus plunges off road in north-east Turkey",
+          "url": "https://www.straitstimes.com/world/europe/23-dead-as-new-year-tour-bus-plunges-off-road-in-north-east-turkey"
         }
       ]
     },
     {
       "rank": 9,
-      "id": "2026-12-30-pdn2ke",
-      "topic": "tech",
-      "topicLabel": "Technology & physical science",
-      "topicShort": "TECH",
-      "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
-      "summary": "Alexandr Wang apologised on Dec 29 for using an ableist slur and other “provocative” language.",
-      "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
-      "headlineSource": "NYT Technology",
-      "summarySource": "The Straits Times",
-      "publishedAt": "2026-12-30T10:05:55.000Z",
-      "sourceCount": 8,
+      "id": "2026-12-31-103hhm1",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Iran 'loaded, locked' against any renewed US strikes: foreign minister",
+      "summary": "Iranian Foreign Minister Abbas Araghchi has warned the US against further strikes following reports that President Donald Trump is weighing whether to resume major combat operations against Iran.",
+      "url": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-rdf",
+      "headlineSource": "Deutsche Welle",
+      "summarySource": "Deutsche Welle",
+      "publishedAt": "2026-12-31T11:54:00.000Z",
+      "sourceCount": 6,
       "leanCount": 3,
-      "leanSpread": 0.75,
-      "wireCount": 1,
-      "score": 17.09,
+      "leanSpread": 0.5,
+      "wireCount": 3,
+      "score": 17.18,
       "scoreComponents": {
-        "breadth": 9.51,
-        "diversity": 4.45,
-        "wire": 0.8,
-        "freshness": 2.33,
+        "breadth": 8.42,
+        "diversity": 3.9,
+        "wire": 2.4,
+        "freshness": 2.46,
         "softPenalty": 0
       },
       "coverage": [
         {
-          "source": "Business Insider",
-          "sourceId": "businessinsider",
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Iran 'loaded, locked' against any renewed US strikes: foreign minister",
+          "url": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Trump reportedly considering fresh wave of military strikes on Iran, US media say",
+          "url": "https://www.euronews.com/2026/12/31/trump-reportedly-considering-fresh-wave-of-military-strikes-on-iran-us-media-say"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
           "lean": "center-left",
-          "title": "Alexandr Wang apologizes after report he used a slur to describe humans compared to AI",
-          "url": "https://www.businessinsider.com/alexandr-wang-meta-apology-slur-ai-impact-on-humanity-2026-12"
+          "title": "Iran’s foreign minister says his country is ready for war, and other Mideast news",
+          "url": "https://www.independent.co.uk/news/world/americas/iran-united-states-donald-trump-tehran-israel-b3110587.html"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Iran ‘Ready for War,’ Foreign Minister Says, as U.S. Considers Strikes",
+          "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Iran says ‘loaded, locked’ against threat of renewed US attacks",
+          "url": "https://www.straitstimes.com/world/middle-east/iran-says-loaded-locked-against-threat-of-renewed-us-attacks"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "2026-12-31-50e2t9",
+      "topic": "tech",
+      "topicLabel": "Technology & physical science",
+      "topicShort": "TECH",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
+      "headlineSource": "BBC News",
+      "summarySource": "BBC News",
+      "publishedAt": "2026-12-31T11:56:41.000Z",
+      "sourceCount": 5,
+      "leanCount": 3,
+      "leanSpread": 1,
+      "wireCount": 2,
+      "score": 16.82,
+      "scoreComponents": {
+        "breadth": 7.75,
+        "diversity": 5,
+        "wire": 1.6,
+        "freshness": 2.46,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo"
         },
         {
           "source": "Daily Mail",
           "sourceId": "dailymail",
           "lean": "right",
-          "title": "Meta AI chief told secret gathering humans are 'retards' who will soon be replaced",
-          "url": "https://www.dailymail.com/news/article-16400521/Metas-AI-chief-humans-retards-replaced-tech.html"
+          "title": "Backlash against Meta chief who called humans 'retards' and said they would be eclipsed by technology",
+          "url": "https://www.dailymail.com/sciencetech/article-16402871/Backlash-Meta-chief-humans-retards-eclipsed-technology.html"
         },
         {
           "source": "Fox Business",
@@ -755,87 +873,18 @@
           "url": "https://www.foxbusiness.com/technology/meta-ai-chief-apologizes-dumb-wrong-language-after-leaked-audio-surfaces"
         },
         {
-          "source": "Newsweek",
-          "sourceId": "newsweek",
+          "source": "Guardian Tech",
+          "sourceId": "guardian_tech",
+          "lean": "left",
+          "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+          "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments"
+        },
+        {
+          "source": "Times of India",
+          "sourceId": "toi",
           "lean": "center",
-          "title": "What Alexandr Wang Said at Event as Meta AI Chief Issues Apology",
-          "url": "https://www.newsweek.com/what-alexandr-wang-said-at-event-as-meta-ai-chief-issues-apology-12893839"
-        },
-        {
-          "source": "NYT Technology",
-          "sourceId": "nyt_tech",
-          "lean": "center-left",
-          "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
-          "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html"
-        },
-        {
-          "source": "The Hill",
-          "sourceId": "thehill",
-          "lean": "center",
-          "title": "Meta exec said AI tech will slowly hollow out 'the entirety of human society': Report",
-          "url": "https://thehill.com/policy/technology/6307099-meta-executive-alexandr-wang-ai-comments/"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "Meta AI chief apologises for using dehumanising slur",
-          "url": "https://www.straitstimes.com/world/united-states/meta-ai-chief-apologises-for-using-dehumanising-slur"
-        },
-        {
-          "source": "The Verge",
-          "sourceId": "verge",
-          "lean": "center-left",
-          "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-          "url": "https://www.theverge.com/?p=1063402"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "id": "2026-12-30-ulntep",
-      "topic": "business",
-      "topicLabel": "Business",
-      "topicShort": "BUSINESS",
-      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
-      "summary": "Rising tensions in the waterways around Cuba, which carry a large share of U.S. energy shipments, could increase insurance and freight costs, according to analysts.",
-      "url": "https://www.theverge.com/?p=1063453",
-      "headlineSource": "The Verge",
-      "summarySource": "The New York Times",
-      "publishedAt": "2026-12-30T11:00:00.000Z",
-      "sourceCount": 3,
-      "leanCount": 2,
-      "leanSpread": 0.25,
-      "wireCount": 0,
-      "score": 10.36,
-      "scoreComponents": {
-        "breadth": 6,
-        "diversity": 1.95,
-        "wire": 0,
-        "freshness": 2.41,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "The Hill",
-          "sourceId": "thehill",
-          "lean": "center",
-          "title": "Trump's shipping justification for Cuba strikes draws skepticism from energy experts",
-          "url": "https://thehill.com/policy/energy-environment/6306869-cuba-attack-oil-shipping-gulf-trump-strikes/"
-        },
-        {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
-          "url": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html"
-        },
-        {
-          "source": "The Verge",
-          "sourceId": "verge",
-          "lean": "center-left",
-          "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
-          "url": "https://www.theverge.com/?p=1063453"
+          "title": "Ro Khanna calls for Meta AI chief's removal after leaked ‘humans are so stupid’ remark",
+          "url": "https://timesofindia.indiatimes.com/world/us/ro-khanna-calls-for-meta-ai-chiefs-removal-after-leaked-humans-are-so-stupid-remark/articleshow/137198954.cms"
         }
       ]
     }
