@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "edition": "2027-01-01",
-  "generatedAt": "2027-01-01T12:50:59.514Z",
+  "edition": "2027-01-02",
+  "generatedAt": "2027-01-02T11:30:24.407Z",
   "timezone": "America/Chicago",
   "storyCount": 10,
   "method": {
@@ -12,157 +12,37 @@
   },
   "feeds": {
     "attempted": 63,
-    "succeeded": 63,
-    "failed": []
+    "succeeded": 62,
+    "failed": [
+      {
+        "id": "france24",
+        "error": "HTTP 403"
+      }
+    ]
   },
   "stories": [
     {
       "rank": 1,
-      "id": "2027-01-01-30lum9",
-      "topic": "business",
-      "topicLabel": "Business",
-      "topicShort": "BUSINESS",
-      "title": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
-      "summary": "Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement.",
-      "url": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038",
-      "headlineSource": "Sky News",
-      "summarySource": "Deutsche Welle",
-      "publishedAt": "2027-01-01T10:06:08.000Z",
-      "sourceCount": 14,
-      "leanCount": 5,
-      "leanSpread": 1,
-      "wireCount": 5,
-      "score": 24.97,
-      "scoreComponents": {
-        "breadth": 11.72,
-        "diversity": 7.8,
-        "wire": 3.2,
-        "freshness": 2.25,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "ABC News",
-          "sourceId": "abc",
-          "lean": "center-left",
-          "title": "Trump hits copper with 15% tariff, potentially adding to inflationary pressure",
-          "url": "https://abcnews.com/Business/wireStory/trump-hits-copper-15-tariff-potentially-adding-inflationary-139284211"
-        },
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o"
-        },
-        {
-          "source": "CNBC",
-          "sourceId": "cnbc",
-          "lean": "center",
-          "title": "Trump hikes Canada auto tariffs to 35%",
-          "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
-        },
-        {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "US raises tariffs on Canadian vehicles, auto parts",
-          "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "Fox Business",
-          "sourceId": "foxbusiness",
-          "lean": "right",
-          "title": "Trump hikes tariffs on Canadian cars and auto parts to 35%, and Carney hits back",
-          "url": "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa"
-        },
-        {
-          "source": "NBC News",
-          "sourceId": "nbc",
-          "lean": "center-left",
-          "title": "Trump announces 35% tariff on Canadian cars and auto parts",
-          "url": "https://www.nbcnews.com/video/trump-announces-35-tariff-on-canadian-cars-and-auto-parts-276155461768"
-        },
-        {
-          "source": "NPR",
-          "sourceId": "npr",
-          "lean": "center-left",
-          "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
-          "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent"
-        },
-        {
-          "source": "Reason",
-          "sourceId": "reason",
-          "lean": "center-right",
-          "title": "Despite Trump's Tariffs, America's Trade Deficit Hit a Record High",
-          "url": "https://reason.com/2026/12/31/despite-trumps-tariffs-americas-trade-deficit-hit-a-record-high/"
-        },
-        {
-          "source": "Sky News",
-          "sourceId": "skynews",
-          "lean": "center",
-          "title": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
-          "url": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Trump raises tariffs on cars from Canada to 35% in latest protectionist move",
-          "url": "https://www.independent.co.uk/news/world/americas/trump-canadian-auto-tariff-news-35-b3110994.html"
-        },
-        {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "U.S. raises tariff on Canadian autos, intensifying trade war",
-          "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/us-raises-tariff-canadian-cars/"
-        },
-        {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
-          "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "US raises tariff on Canadian autos to 35% from 25%, intensifying trade war",
-          "url": "https://www.straitstimes.com/world/united-states/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "id": "2027-01-01-r8f5cp",
+      "id": "2027-01-02-ix2o3r",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-      "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-      "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-      "headlineSource": "The Guardian",
+      "title": "The U.S. and Israel have launched new strikes against Iran",
+      "summary": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+      "headlineSource": "NPR",
       "summarySource": "BBC News",
-      "publishedAt": "2027-01-01T12:23:19.000Z",
-      "sourceCount": 13,
+      "publishedAt": "2027-01-02T17:01:14.000Z",
+      "sourceCount": 18,
       "leanCount": 4,
       "leanSpread": 1,
-      "wireCount": 7,
-      "score": 23.48,
+      "wireCount": 8,
+      "score": 24.84,
       "scoreComponents": {
-        "breadth": 11.42,
+        "breadth": 12.74,
         "diversity": 6.4,
         "wire": 3.2,
-        "freshness": 2.46,
+        "freshness": 2.5,
         "softPenalty": 0
       },
       "coverage": [
@@ -170,71 +50,106 @@
           "source": "Al Jazeera",
           "sourceId": "aljazeera",
           "lean": "center-left",
-          "title": "Iran to host foreign ministers of five nations for regional security talks",
-          "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss"
+          "title": "As US, Israel resume strikes on Iran, what happens next?",
+          "url": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss"
         },
         {
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-          "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o"
+          "title": "Why have the US and Israel launched fresh strikes on Iran?",
+          "url": "https://www.bbc.co.uk/news/videos/c699915z3329o"
+        },
+        {
+          "source": "Business Insider",
+          "sourceId": "businessinsider",
+          "lean": "center-left",
+          "title": "US and Israel carry out fresh strikes against Iranian commanders, missile sites, and air defenses",
+          "url": "https://www.businessinsider.com/us-and-israel-strike-iranian-commanders-missile-sites-air-defenses-2027-1"
+        },
+        {
+          "source": "CBS News",
+          "sourceId": "cbs",
+          "lean": "center-left",
+          "title": "U.S., Israel resume major attacks on Iran after 10 months of war",
+          "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
         },
         {
           "source": "CNBC",
           "sourceId": "cnbc",
           "lean": "center",
-          "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+          "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+          "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
+        },
+        {
+          "source": "Daily Mail",
+          "sourceId": "dailymail",
+          "lean": "right",
+          "title": "Trump says there is a '50/50' chance Iran's supreme leader has been killed as US and Israel hit the regime with missile blitz and the 'mother of all bombs'",
+          "url": "https://www.dailymail.com/news/article-16406477/US-Trump-iran-strikes-live-blog.html"
         },
         {
           "source": "Deutsche Welle",
           "sourceId": "dw",
           "lean": "center",
-          "title": "Iran 'loaded, locked' against any renewed US strikes: foreign minister",
-          "url": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-rdf"
+          "title": "US, Israel launch new strikes on Iran as Tehran retaliates",
+          "url": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran-as-tehran-retaliates/live-80333504?maca=en-rss-en-all-1573-rdf"
         },
         {
           "source": "Euronews",
           "sourceId": "euronews",
           "lean": "center",
-          "title": "Trump reportedly considering fresh wave of military strikes on Iran, US media say",
-          "url": "https://www.euronews.com/2026/12/31/trump-reportedly-considering-fresh-wave-of-military-strikes-on-iran-us-media-say"
+          "title": "US and Israel launch strikes against Iran as war resumes across region",
+          "url": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation"
         },
         {
           "source": "Fox News",
           "sourceId": "foxnews",
           "lean": "right",
-          "title": "Iran declares it's 'ready for war' as Trump reportedly weighs renewed military strikes",
-          "url": "https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes"
+          "title": "US launches new strikes against Iran after Trump-Eisenkot talks, escalating pressure on Tehran",
+          "url": "https://www.foxnews.com/world/us-launches-new-strikes-against-iran-after-trump-eisenkot-talks-escalating-pressure-tehran"
         },
         {
-          "source": "Newsweek",
-          "sourceId": "newsweek",
-          "lean": "center",
-          "title": "Trump Says Iran is 'Misbehaving' as US Denies New Year Strikes",
-          "url": "https://www.newsweek.com/trump-says-iran-is-misbehaving-as-us-denies-new-year-strikes-12908190"
+          "source": "NBC News",
+          "sourceId": "nbc",
+          "lean": "center-left",
+          "title": "Special Report: U.S. and Israel launched multiple strikes against Iran per a U.S. official",
+          "url": "https://www.nbcnews.com/video/u-s-and-israel-launched-multiple-strikes-against-iran-per-a-u-s-official-276182085520"
+        },
+        {
+          "source": "New York Post",
+          "sourceId": "nypost",
+          "lean": "right",
+          "title": "Trump says there’s a ‘50-50, maybe 70-30’ chance Khamenei is dead",
+          "url": "https://nypost.com/2027/01/01/world-news/trump-says-theres-a-50-50-maybe-70-30-chance-khamenei-is-dead/"
         },
         {
           "source": "NPR",
           "sourceId": "npr",
           "lean": "center-left",
-          "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
-          "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027"
+          "title": "The U.S. and Israel have launched new strikes against Iran",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
+        },
+        {
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
+          "lean": "center",
+          "title": "What we know so far about US and Israel’s fresh strikes on Iran",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3380110/what-we-know-so-far-about-us-and-israels-fresh-strikes-iran"
         },
         {
           "source": "The Guardian",
           "sourceId": "guardian",
           "lean": "left",
-          "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-          "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
+          "title": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of attacks – live",
+          "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
         },
         {
-          "source": "The Hill",
-          "sourceId": "thehill",
-          "lean": "center",
-          "title": "Trump says 'nothing imminent' planned for Iran, but they're 'misbehaving'",
-          "url": "https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/"
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Trump’s 573-word Iran war statement in full after US and Israel launch new strikes",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-iran-war-israel-strikes-statement-b3111250.html"
         },
         {
           "source": "The Japan Times",
@@ -247,428 +162,144 @@
           "source": "The New York Times",
           "sourceId": "nytimes",
           "lean": "center-left",
-          "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
-          "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html"
+          "title": "What sites have been targeted by the U.S., Israel and Iran?",
+          "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html"
         },
         {
           "source": "The Straits Times",
           "sourceId": "straitstimes",
           "lean": "center",
-          "title": "Iran to host regional summit as US weighs new attacks",
-          "url": "https://www.straitstimes.com/world/middle-east/iran-to-host-regional-summit-as-us-weighs-new-attacks"
+          "title": "Israeli military says Iran fires new missiles at Israel",
+          "url": "https://www.straitstimes.com/world/middle-east/israeli-military-says-iran-fires-new-missiles-at-israel"
         }
       ]
     },
     {
-      "rank": 3,
-      "id": "2027-01-01-152p578",
+      "rank": 2,
+      "id": "2027-01-02-2qxldi",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "China to keep up energy aid to Cuba in aftermath of US air strikes",
-      "summary": "Manuel Cuesta Morúa was one of seven activists and religious leaders who civil society groups said were detained by Cuban authorities following the U.S. strike on a Cuban military base on Monday.",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3380078/china-keep-energy-aid-cuba-aftermath-us-air-strikes",
-      "headlineSource": "South China Morning Post",
-      "summarySource": "PBS NewsHour",
-      "publishedAt": "2027-01-01T11:05:47.000Z",
-      "sourceCount": 10,
-      "leanCount": 4,
-      "leanSpread": 1,
-      "wireCount": 4,
-      "score": 22.32,
+      "title": "Cuba calls drones targeted in US strikes 'purely defensive'",
+      "summary": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program.",
+      "url": "https://www.euronews.com/2027/01/02/cuba-calls-drones-targeted-in-us-strikes-purely-defensive",
+      "headlineSource": "Euronews",
+      "summarySource": "NPR",
+      "publishedAt": "2027-01-02T09:50:02.000Z",
+      "sourceCount": 11,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 6,
+      "score": 20.75,
       "scoreComponents": {
-        "breadth": 10.38,
-        "diversity": 6.4,
+        "breadth": 10.75,
+        "diversity": 4.45,
         "wire": 3.2,
         "freshness": 2.34,
         "softPenalty": 0
       },
       "coverage": [
         {
-          "source": "ABC News",
-          "sourceId": "abc",
-          "lean": "center-left",
-          "title": "Home security footage captures US strike on Cuba",
-          "url": "https://abcnews.com/International/wireStory/home-security-footage-captures-us-strike-cuba-139284825"
-        },
-        {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
-          "lean": "center-left",
-          "title": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
-          "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss"
-        },
-        {
           "source": "BBC News",
           "sourceId": "bbc",
           "lean": "center",
-          "title": "'This is no way to live': Cubans call for change after US strikes",
-          "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo"
+          "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+          "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo"
         },
         {
           "source": "CBS News",
           "sourceId": "cbs",
           "lean": "center-left",
-          "title": "Days after U.S. strikes Havana, Cubans enter 2027 with trepidation",
-          "url": "https://www.cbsnews.com/video/days-after-us-strikes-havana-cubans-enter-2027-trepidation/"
-        },
-        {
-          "source": "Fox News",
-          "sourceId": "foxnews",
-          "lean": "right",
-          "title": "Cuba activates nationwide defense system as regime vows to 'die here if necessary' after US strike",
-          "url": "https://www.foxnews.com/world/cuba-activates-defense-network-regime-vows-die-here-if-necessary-after-us-strike"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "Cuba releases opposition activist detained after U.S. strike, placing him under house arrest",
-          "url": "https://www.pbs.org/newshour/world/cuba-releases-opposition-activist-detained-after-u-s-strike-placing-him-under-house-arrest"
-        },
-        {
-          "source": "South China Morning Post",
-          "sourceId": "scmp",
-          "lean": "center",
-          "title": "China to keep up energy aid to Cuba in aftermath of US air strikes",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3380078/china-keep-energy-aid-cuba-aftermath-us-air-strikes"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
-          "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua"
-        },
-        {
-          "source": "The Independent",
-          "sourceId": "independent",
-          "lean": "center-left",
-          "title": "Cuba releases dissident who was detained after US strikes",
-          "url": "https://www.independent.co.uk/news/world/americas/cuba-dissident-detained-manuel-cuesta-morua-us-strikes-b3110809.html"
-        },
-        {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
-          "url": "https://www.nytimes.com/2027/01/01/world/americas/despite-us-strike-many-cubans-doubt-their-leaders-will-give-in-to-trump.html"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "id": "2027-01-01-19xd7ma",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-      "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
-      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o",
-      "headlineSource": "BBC News",
-      "summarySource": "BBC News",
-      "publishedAt": "2027-01-01T12:01:22.000Z",
-      "sourceCount": 12,
-      "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 8,
-      "score": 20.62,
-      "scoreComponents": {
-        "breadth": 11.1,
-        "diversity": 3.9,
-        "wire": 3.2,
-        "freshness": 2.42,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
-          "lean": "center-left",
-          "title": "Indian-administered Kashmir mourns avalanche victims",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss"
-        },
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o"
-        },
-        {
-          "source": "Bloomberg",
-          "sourceId": "bloomberg",
-          "lean": "center",
-          "title": "India Deploys Rescue Helicopters in Kashmir Avalanche",
-          "url": "https://www.bloomberg.com/news/videos/2027-01-01/india-deploys-rescue-helicopters-in-kashmir-avalanche-video"
-        },
-        {
-          "source": "CBS News",
-          "sourceId": "cbs",
-          "lean": "center-left",
-          "title": "Avalanche kills at least 65 people in India's Kashmir region",
-          "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+          "title": "Cuba says drones at military site bombed by U.S. were defensive",
+          "url": "https://www.cbsnews.com/news/cuba-says-drones-bombed-military-site-defensive/"
         },
         {
           "source": "Deutsche Welle",
           "sourceId": "dw",
           "lean": "center",
-          "title": "India news: Race to find 34 people missing under snow in Kashmir",
-          "url": "https://www.dw.com/en/india-news-race-to-find-34-people-missing-under-snow-in-kashmir/live-80329519?maca=en-rss-en-all-1573-rdf"
+          "title": "Cuba marks revolution anniversary amid questions over US strikes",
+          "url": "https://www.dw.com/en/cuba-marks-revolution-anniversary-amid-questions-over-us-strikes/a-80332345?maca=en-rss-en-all-1573-rdf"
         },
         {
           "source": "Euronews",
           "sourceId": "euronews",
           "lean": "center",
-          "title": "Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll",
-          "url": "https://www.euronews.com/2027/01/01/search-operation-underway-after-avalanche-buries-village-in-kashmir-amid-conflicting-repor"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "Avalache in Indian Kashmir buries Himalaya village",
-          "url": "https://www.france24.com/en/avalache-in-indian-kashmir-buries-himalaya-village"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "Avalanche hits Himalayan village in Kashmir after heavy snowfall, killing at least 65 people",
-          "url": "https://www.pbs.org/newshour/world/avalanche-hits-himalayan-village-in-kashmir-after-heavy-snowfall-killing-at-least-65-people"
-        },
-        {
-          "source": "South China Morning Post",
-          "sourceId": "scmp",
-          "lean": "center",
-          "title": "Rescuers search for avalanche survivors in Kashmir where dozens are feared dead",
-          "url": "https://www.scmp.com/news/asia/south-asia/article/3380034/rescuers-search-avalanche-survivors-kashmir-where-dozens-are-feared-dead"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Deep snow hampers rescue efforts at avalanche-hit Kashmir village",
-          "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir"
-        },
-        {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "Around 60 feared killed in avalanche in Indian Kashmir, official says",
-          "url": "https://www.japantimes.co.jp/news/2026/12/31/asia-pacific/india-kashmir-avalanche/"
-        },
-        {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
-          "lean": "center-left",
-          "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
-          "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "id": "2027-01-01-plmt7s",
-      "topic": "business",
-      "topicLabel": "Business",
-      "topicShort": "BUSINESS",
-      "title": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers",
-      "summary": "The measure comes after U.S. lawmakers sounded the alarm on national security and job concerns.",
-      "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers",
-      "headlineSource": "PBS NewsHour",
-      "summarySource": "The Japan Times",
-      "publishedAt": "2027-01-01T05:44:02.000Z",
-      "sourceCount": 8,
-      "leanCount": 4,
-      "leanSpread": 0.75,
-      "wireCount": 4,
-      "score": 20.46,
-      "scoreComponents": {
-        "breadth": 9.51,
-        "diversity": 5.85,
-        "wire": 3.2,
-        "freshness": 1.9,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "ABC News",
-          "sourceId": "abc",
-          "lean": "center-left",
-          "title": "Trump signs bill banning Chinese autos from US for at least 15 years",
-          "url": "https://abcnews.com/Business/wireStory/trump-signs-bill-banning-chinese-autos-us-15-139280257"
-        },
-        {
-          "source": "BBC News",
-          "sourceId": "bbc",
-          "lean": "center",
-          "title": "Trump signs legislation to ban Chinese cars from US market",
-          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "Beijing vows 'countermeasures' after Trump announces 15-year ban on Chinese car sales",
-          "url": "https://www.france24.com/en/asia-pacific/20270101-beijing-vows-countermeasures-after-trump-announces-15-year-ban-on-chinese-car-sales"
-        },
-        {
-          "source": "NYT Business",
-          "sourceId": "nyt_business",
-          "lean": "center-left",
-          "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
-          "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers",
-          "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers"
-        },
-        {
-          "source": "Reason",
-          "sourceId": "reason",
-          "lean": "center-right",
-          "title": "Trump Signs Bill Banning Death Bets on Prediction Markets. They Were Already Effectively Banned.",
-          "url": "https://reason.com/2026/12/31/trump-signs-bill-banning-death-bets-on-prediction-markets-they-were-already-effectively-banned/"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
-          "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
-        },
-        {
-          "source": "The Japan Times",
-          "sourceId": "japantimes",
-          "lean": "center",
-          "title": "Trump signs legislation to ban Chinese cars through at least 2042",
-          "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-ban-chinese-cars-2042/"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "id": "2027-01-01-1l3phx",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Watch New Year’s 2027 celebrations from around the world in 3 minutes",
-      "summary": "Auckland in New Zealand and Sydney in Australia became the first major cities in the world to welcome 2027, setting the stage for New Year celebrations across the globe.",
-      "url": "https://www.nbcnews.com/video/watch-new-year-s-2027-celebrations-from-around-the-world-in-3-minutes-276160581656",
-      "headlineSource": "NBC News",
-      "summarySource": "PBS NewsHour",
-      "publishedAt": "2027-01-01T11:43:00.000Z",
-      "sourceCount": 10,
-      "leanCount": 3,
-      "leanSpread": 0.75,
-      "wireCount": 5,
-      "score": 20.42,
-      "scoreComponents": {
-        "breadth": 10.38,
-        "diversity": 4.45,
-        "wire": 3.2,
-        "freshness": 2.39,
-        "softPenalty": 0
-      },
-      "coverage": [
-        {
-          "source": "ABC News",
-          "sourceId": "abc",
-          "lean": "center-left",
-          "title": "WATCH: New York rings in the New Year with ball drop and fireworks",
-          "url": "https://abcnews.com/video/139295728/"
-        },
-        {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
-          "lean": "center-left",
-          "title": "Who did New Year best? The world welcomes 2027",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/who-did-new-year-best-the-world-welcomes-2027?traffic_source=rss"
-        },
-        {
-          "source": "CBS News",
-          "sourceId": "cbs",
-          "lean": "center-left",
-          "title": "New Year's celebrations ring in 2027 around the world. See the photos.",
-          "url": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/"
-        },
-        {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "New Year's Eve: How the world ushered in 2027",
-          "url": "https://www.dw.com/en/new-year-s-eve-how-the-world-ushered-in-2027/live-80324032?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "Euronews",
-          "sourceId": "euronews",
-          "lean": "center",
-          "title": "Crowds fill Times Square as New York welcomes 2027 with ball drop",
-          "url": "https://www.euronews.com/video/2027/01/01/crowds-fill-times-square-as-new-york-welcomes-2027-with-ball-drop"
+          "title": "Cuba calls drones targeted in US strikes 'purely defensive'",
+          "url": "https://www.euronews.com/2027/01/02/cuba-calls-drones-targeted-in-us-strikes-purely-defensive"
         },
         {
           "source": "Fox News",
           "sourceId": "foxnews",
           "lean": "right",
-          "title": "World rings in 2027 as celebrations span the globe from the Pacific to Times Square",
-          "url": "https://www.foxnews.com/world/world-rings-2027-celebrations-span-globe-pacific-times-square"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "The world ushers in 2027 with fireworks and festivities",
-          "url": "https://www.france24.com/en/video/20270101-the-world-ushers-in-2027-with-fireworks-and-festivities"
+          "title": "Declassified intelligence reveals Cuba's aerial and maritime drone buildup before US strikes",
+          "url": "https://www.foxnews.com/world/declassified-intelligence-reveals-cubas-aerial-maritime-drone-buildup-us-strikes"
         },
         {
           "source": "NBC News",
           "sourceId": "nbc",
           "lean": "center-left",
-          "title": "Watch New Year’s 2027 celebrations from around the world in 3 minutes",
-          "url": "https://www.nbcnews.com/video/watch-new-year-s-2027-celebrations-from-around-the-world-in-3-minutes-276160581656"
+          "title": "Trump tells NBC News he was briefed that Cuban drones could target Mar-a-Lago",
+          "url": "https://www.nbcnews.com/nightly-news/video/trump-tells-nbc-news-he-was-briefed-that-cuban-drones-could-target-mar-a-lago-276157509920"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+          "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana"
         },
         {
           "source": "PBS NewsHour",
           "sourceId": "pbs",
           "lean": "center-left",
-          "title": "PHOTOS: World greets 2027 with spectacular fireworks and celebrations",
-          "url": "https://www.pbs.org/newshour/world/photos-world-greets-2027-with-spectacular-fireworks-and-celebrations"
+          "title": "News Wrap: Intelligence agencies stop short of calling Cuba threat imminent",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-intelligence-agencies-stop-short-of-calling-cuba-threat-imminent"
         },
         {
-          "source": "The New York Times",
-          "sourceId": "nytimes",
+          "source": "Sky News",
+          "sourceId": "skynews",
+          "lean": "center",
+          "title": "US intelligence did not believe there was imminent threat from Cuban drones before airstrike",
+          "url": "https://news.sky.com/story/us-intelligence-did-not-believe-there-was-imminent-threat-from-cuban-drones-before-havana-airstrike-13629086"
+        },
+        {
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
+          "lean": "center",
+          "title": "Cuba rejects US threat claims over bombed Havana shipyard drones",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3380104/cuba-rejects-us-threat-claims-over-bombed-havana-shipyard-drones"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
           "lean": "center-left",
-          "title": "New Year’s 2027: Celebrations Around the World",
-          "url": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html"
+          "title": "US-Cuba strikes latest: Trump says Castros could leave as officials insist Havana ‘moving forward rapidly’ with hostile drones",
+          "url": "https://www.independent.co.uk/news/world/americas/cuba-trump-strikes-havana-live-updates-b3110941.html"
         }
       ]
     },
     {
-      "rank": 7,
-      "id": "2027-01-01-1jhycr5",
+      "rank": 3,
+      "id": "2027-01-02-123p3ib",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Russia and Ukraine exchange 700 prisoners of war in New Year truce",
-      "summary": "Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities.",
-      "url": "https://www.euronews.com/video/2027/01/01/russia-and-ukraine-exchange-700-prisoners-of-war-in-new-year-truce",
-      "headlineSource": "Euronews",
-      "summarySource": "Al Jazeera",
-      "publishedAt": "2027-01-01T12:26:21.000Z",
-      "sourceCount": 11,
-      "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 8,
-      "score": 20.32,
+      "title": "New wave of US-Iran strikes disrupts air travel across Middle East",
+      "summary": "Airspace was closed, flights cancelled as Iran launched retaliatory strikes in the Middle East.",
+      "url": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
+      "headlineSource": "Al Jazeera",
+      "summarySource": "The Straits Times",
+      "publishedAt": "2027-01-02T10:57:05.000Z",
+      "sourceCount": 7,
+      "leanCount": 4,
+      "leanSpread": 1,
+      "wireCount": 3,
+      "score": 20.25,
       "scoreComponents": {
-        "breadth": 10.75,
-        "diversity": 3.9,
-        "wire": 3.2,
-        "freshness": 2.46,
+        "breadth": 9,
+        "diversity": 6.4,
+        "wire": 2.4,
+        "freshness": 2.45,
         "softPenalty": 0
       },
       "coverage": [
@@ -676,29 +307,84 @@
           "source": "Al Jazeera",
           "sourceId": "aljazeera",
           "lean": "center-left",
-          "title": "Ukraine reports six civilians killed during new year truce with Russia",
-          "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss"
+          "title": "New wave of US-Iran strikes disrupts air travel across Middle East",
+          "url": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss"
         },
         {
-          "source": "BBC News",
-          "sourceId": "bbc",
+          "source": "CNBC",
+          "sourceId": "cnbc",
           "lean": "center",
-          "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+          "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+          "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html"
         },
+        {
+          "source": "Fox News",
+          "sourceId": "foxnews",
+          "lean": "right",
+          "title": "Iran unleashes ballistic missile waves under Khamenei war plan: 'We decide when it ends, not you’",
+          "url": "https://www.foxnews.com/world/iran-fires-us-israeli-targets-khamenei-plan-we-decide-when-it-ends-not-you"
+        },
+        {
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
+          "lean": "center",
+          "title": "China slams fresh strikes on Iran as analysts warn of forever war under ‘reckless’ Trump",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3380117/why-fresh-us-israel-strikes-iran-risk-forever-war-under-unreined-trump"
+        },
+        {
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "lean": "left",
+          "title": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks",
+          "url": "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Iran-US war latest: Tehran retaliates across Middle East after Trump drops ‘mother of all bombs’",
+          "url": "https://www.independent.co.uk/news/world/middle-east/iran-us-war-live-trump-israel-strikes-dubai-qatar-news-b3111245.html"
+        },
+        {
+          "source": "The Straits Times",
+          "sourceId": "straitstimes",
+          "lean": "center",
+          "title": "Air travel disrupted across the Middle East after renewed US-Iran hostilities",
+          "url": "https://www.straitstimes.com/world/middle-east/air-travel-disrupted-across-the-middle-east-after-renewed-us-iran-hostilities"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "2027-01-02-1jhycr5",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Russia and Ukraine exchange 700 prisoners of war in New Year truce",
+      "summary": "Both sides completed a large prisoner-of-war exchange, but many Ukrainians were celebrating amid widespread power cuts linked to Russian strikes.",
+      "url": "https://www.euronews.com/video/2027/01/01/russia-and-ukraine-exchange-700-prisoners-of-war-in-new-year-truce",
+      "headlineSource": "Euronews",
+      "summarySource": "The Japan Times",
+      "publishedAt": "2027-01-02T11:03:28.000Z",
+      "sourceCount": 7,
+      "leanCount": 3,
+      "leanSpread": 0.5,
+      "wireCount": 3,
+      "score": 17.76,
+      "scoreComponents": {
+        "breadth": 9,
+        "diversity": 3.9,
+        "wire": 2.4,
+        "freshness": 2.46,
+        "softPenalty": 0
+      },
+      "coverage": [
         {
           "source": "CBS News",
           "sourceId": "cbs",
           "lean": "center-left",
           "title": "Ukraine accuses Russia of killing 6 people during New Year truce",
           "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/"
-        },
-        {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "lean": "center",
-          "title": "Russia, Ukraine exchange 350 POWs each in latest swap",
-          "url": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-all-1573-rdf"
         },
         {
           "source": "Euronews",
@@ -708,32 +394,32 @@
           "url": "https://www.euronews.com/video/2027/01/01/russia-and-ukraine-exchange-700-prisoners-of-war-in-new-year-truce"
         },
         {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "Six civilians killed in Ukraine truce",
-          "url": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce"
-        },
-        {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners",
-          "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners"
-        },
-        {
           "source": "Sky News",
           "sourceId": "skynews",
           "lean": "center",
-          "title": "New Year ceasefire between Russia and Ukraine takes effect - but violations reported",
-          "url": "https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815"
+          "title": "Ukraine and Russia accuse each other of thousands of New Year truce violations",
+          "url": "https://news.sky.com/story/ukraine-and-russia-accuse-each-other-of-thousands-of-new-year-truce-violations-13629101"
+        },
+        {
+          "source": "South China Morning Post",
+          "sourceId": "scmp",
+          "lean": "center",
+          "title": "Ukraine-Russia New Year truce ends amid fears of renewed missile strikes",
+          "url": "https://www.scmp.com/news/world/europe/article/3380111/ukraine-russia-new-year-truce-ends-amid-fears-renewed-missile-strikes"
         },
         {
           "source": "The Guardian",
           "sourceId": "guardian",
           "lean": "left",
-          "title": "Chinese engines are powering new wave of Russian drones, experts say",
-          "url": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine"
+          "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+          "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Ukraine-Russia war latest: Putin’s forces strike ‘ship carrying military cargo’ in Black Sea after New Year truce ends",
+          "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-putin-zelensky-casualties-truce-b3111286.html"
         },
         {
           "source": "The Japan Times",
@@ -741,38 +427,31 @@
           "lean": "center",
           "title": "Russia and Ukraine mark the New Year after trading accusations of breaking truce",
           "url": "https://www.japantimes.co.jp/news/2027/01/01/world/russia-ukraine-new-year-truce/"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "Russia, Ukraine accuse each other of thousands of New Year truce violations",
-          "url": "https://www.straitstimes.com/world/europe/russia-kills-six-in-violation-of-ceasefire-ukraine-says"
         }
       ]
     },
     {
-      "rank": 8,
-      "id": "2027-01-01-1npelyk",
+      "rank": 5,
+      "id": "2027-01-02-46b049",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Trump revives anti-communist Cold War law",
-      "summary": "The Communist Control Act has rarely been used. Critics fear Trump might use it to target opponents on the left.",
-      "url": "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law/a-80329581?maca=en-rss-en-all-1573-rdf",
-      "headlineSource": "Deutsche Welle",
-      "summarySource": "Al Jazeera",
-      "publishedAt": "2027-01-01T10:31:00.000Z",
-      "sourceCount": 6,
+      "title": "A look at the ‘mother of all bombs’ that the US military says it used against Iran",
+      "summary": "It is designed to explode above ground, destroying everything in the surrounding area.",
+      "url": "https://www.straitstimes.com/world/middle-east/a-look-at-the-mother-of-all-bombs-that-the-us-military-says-it-used-against-iran",
+      "headlineSource": "The Straits Times",
+      "summarySource": "The Straits Times",
+      "publishedAt": "2027-01-02T11:22:35.000Z",
+      "sourceCount": 5,
       "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 4,
-      "score": 17.81,
+      "leanSpread": 0.75,
+      "wireCount": 3,
+      "score": 17.09,
       "scoreComponents": {
-        "breadth": 8.42,
-        "diversity": 3.9,
-        "wire": 3.2,
-        "freshness": 2.29,
+        "breadth": 7.75,
+        "diversity": 4.45,
+        "wire": 2.4,
+        "freshness": 2.49,
         "softPenalty": 0
       },
       "coverage": [
@@ -780,78 +459,126 @@
           "source": "Al Jazeera",
           "sourceId": "aljazeera",
           "lean": "center-left",
-          "title": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
-          "url": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss"
+          "title": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss"
         },
         {
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
+          "source": "Euronews",
+          "sourceId": "euronews",
           "lean": "center",
-          "title": "Trump revives anti-communist Cold War law",
-          "url": "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law/a-80329581?maca=en-rss-en-all-1573-rdf"
+          "title": "US releases footage of 'mother of all bombs' strike on Iranian island",
+          "url": "https://www.euronews.com/2027/01/02/us-releases-footage-of-mother-of-all-bombs-strike-on-iranian-island"
         },
         {
-          "source": "PBS NewsHour",
-          "sourceId": "pbs",
-          "lean": "center-left",
-          "title": "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism",
-          "url": "https://www.pbs.org/newshour/politics/trump-invokes-1950s-anti-communist-law-after-u-s-strikes-on-cuba-draw-criticism"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
-          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
+          "source": "New York Post",
+          "sourceId": "nypost",
+          "lean": "right",
+          "title": "US drops ‘Mother of All Bombs’ on Iran for first time during fresh airstrikes",
+          "url": "https://nypost.com/2027/01/01/us-news/us-drops-mother-of-all-bombs-on-iran-for-first-time/"
         },
         {
           "source": "The Hill",
           "sourceId": "thehill",
           "lean": "center",
-          "title": "Trump directs officials to use anti-communist law against those 'involved' with Cuban regime",
-          "url": "https://thehill.com/homenews/administration/6311182-trump-invokes-communist-control-act-cuba/"
+          "title": "US military drops 'Mother of All Bombs' for first time against Iran",
+          "url": "https://thehill.com/policy/defense/6312471-us-mother-all-bombs-iran-irgc/"
         },
         {
           "source": "The Straits Times",
           "sourceId": "straitstimes",
           "lean": "center",
-          "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
-          "url": "https://www.straitstimes.com/world/united-states/trump-urges-federal-probes-using-cold-war-era-law-that-outlawed-communist-party"
+          "title": "A look at the ‘mother of all bombs’ that the US military says it used against Iran",
+          "url": "https://www.straitstimes.com/world/middle-east/a-look-at-the-mother-of-all-bombs-that-the-us-military-says-it-used-against-iran"
         }
       ]
     },
     {
-      "rank": 9,
-      "id": "2027-01-01-f1z95x",
+      "rank": 6,
+      "id": "2027-01-02-ifr37j",
       "topic": "world",
       "topicLabel": "World",
       "topicShort": "WORLD",
-      "title": "Law creating ‘smoke-free generation’ enters force in Britain",
-      "summary": "It is now illegal to sell tobacco products in the UK to anyone born on or after 1 January 2009.",
-      "url": "https://www.straitstimes.com/world/europe/law-creating-smoke-free-generation-enters-force-in-britain",
-      "headlineSource": "The Straits Times",
-      "summarySource": "Al Jazeera",
-      "publishedAt": "2027-01-01T11:42:04.000Z",
+      "title": "Rose Bowl postponed until Saturday due to Southern California storms and flooding",
+      "summary": "With more storms headed to the area, organizers decided to push the game to Saturday just hours before it was scheduled to kick off.",
+      "url": "https://www.pbs.org/newshour/nation/rose-bowl-postponed-until-saturday-due-to-southern-california-storms-and-flooding",
+      "headlineSource": "PBS NewsHour",
+      "summarySource": "NPR",
+      "publishedAt": "2027-01-02T02:51:57.000Z",
       "sourceCount": 5,
       "leanCount": 3,
       "leanSpread": 0.75,
-      "wireCount": 4,
-      "score": 17.8,
+      "wireCount": 3,
+      "score": 16.4,
       "scoreComponents": {
         "breadth": 7.75,
         "diversity": 4.45,
-        "wire": 3.2,
-        "freshness": 2.39,
+        "wire": 2.4,
+        "freshness": 1.79,
         "softPenalty": 0
       },
       "coverage": [
         {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
-          "lean": "center-left",
-          "title": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
-          "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss"
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Severe storm washes out New Year celebrations across California",
+          "url": "https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176?maca=en-rss-en-all-1573-rdf"
         },
+        {
+          "source": "New York Post",
+          "sourceId": "nypost",
+          "lean": "right",
+          "title": "Tens of thousands left without power as extremely dangerous storm batters California",
+          "url": "https://nypost.com/2027/01/01/us-news/california-storm-wipes-out-power-to-tens-of-thousands-of-sdge-pge-customers/"
+        },
+        {
+          "source": "NPR",
+          "sourceId": "npr",
+          "lean": "center-left",
+          "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Rose Bowl postponed until Saturday due to Southern California storms and flooding",
+          "url": "https://www.pbs.org/newshour/nation/rose-bowl-postponed-until-saturday-due-to-southern-california-storms-and-flooding"
+        },
+        {
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Rose Bowl postponed for first time ever as severe storm batters California",
+          "url": "https://www.independent.co.uk/news/world/americas/rose-bowl-game-postponed-moved-saturday-california-b3111164.html"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "2027-01-01-1xvumtf",
+      "topic": "health",
+      "topicLabel": "Health, life science & climate",
+      "topicShort": "HEALTH",
+      "title": "Lifelong smoking ban for under-18s starts in UK",
+      "summary": "A landmark law bans the sale of tobacco to anyone born after Dec. 31, 2008. That means that anyone who is under 18 on New Year's Day will face a lifetime ban on buying cigarettes — even after they turn 18.",
+      "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo",
+      "headlineSource": "BBC Health",
+      "summarySource": "PBS NewsHour",
+      "publishedAt": "2027-01-01T21:42:50.000Z",
+      "sourceCount": 6,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 2,
+      "score": 15.94,
+      "scoreComponents": {
+        "breadth": 8.42,
+        "diversity": 4.45,
+        "wire": 1.6,
+        "freshness": 1.47,
+        "softPenalty": 0
+      },
+      "coverage": [
         {
           "source": "BBC Health",
           "sourceId": "bbc_health",
@@ -867,80 +594,211 @@
           "url": "https://www.dailymail.com/health/article-16403645/smoking-ban-does-mean-fine.html"
         },
         {
+          "source": "Fox Health",
+          "sourceId": "fox_health",
+          "lean": "right",
+          "title": "Lifetime ban on cigarette sales officially takes hold in nationwide crackdown",
+          "url": "https://www.foxnews.com/health/lifetime-ban-cigarette-sales-officially-takes-hold-nationwide-crackdown"
+        },
+        {
+          "source": "NBC News",
+          "sourceId": "nbc",
+          "lean": "center-left",
+          "title": "Turning 18 today? Britain bans cigarette sales for anyone born after 2008",
+          "url": "https://www.nbcnews.com/world/united-kingdom/uk-smoking-ban-new-law-prohibits-cigarette-sales-rcna617336"
+        },
+        {
+          "source": "NYT Health",
+          "sourceId": "nyt_health",
+          "lean": "center-left",
+          "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
+          "url": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html"
+        },
+        {
+          "source": "PBS NewsHour",
+          "sourceId": "pbs",
+          "lean": "center-left",
+          "title": "Britain enacts groundbreaking law to create a smoke-free generation",
+          "url": "https://www.pbs.org/newshour/world/britain-enacts-groundbreaking-law-to-create-a-smoke-free-generation"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "2027-01-02-98h7bj",
+      "topic": "world",
+      "topicLabel": "World",
+      "topicShort": "WORLD",
+      "title": "Family killed as Israeli strikes on Gaza continue",
+      "summary": "New Year’s Day marked the most deadly day in Gaza since PM Gadi Eisenkot succeeded Benjamin Netanyahu. His coalition, backed by Israel’s Arab-led Joint List party, has vowed to hold officials, who ran on a ticket of ending violence in the enclave, to account.",
+      "url": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf",
+      "headlineSource": "Deutsche Welle",
+      "summarySource": "Euronews",
+      "publishedAt": "2027-01-02T06:33:19.000Z",
+      "sourceCount": 6,
+      "leanCount": 2,
+      "leanSpread": 0.25,
+      "wireCount": 4,
+      "score": 15.64,
+      "scoreComponents": {
+        "breadth": 8.42,
+        "diversity": 1.95,
+        "wire": 3.2,
+        "freshness": 2.07,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "BBC News",
+          "sourceId": "bbc",
+          "lean": "center",
+          "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o"
+        },
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "lean": "center",
+          "title": "Family killed as Israeli strikes on Gaza continue",
+          "url": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Euronews",
+          "sourceId": "euronews",
+          "lean": "center",
+          "title": "Israeli strikes across Gaza kill 18 Palestinians, including child, as attacks continue on New Year's Day",
+          "url": "https://www.euronews.com/2027/01/01/israeli-strikes-across-gaza-kill-18-palestinians-including-child-as-attacks-continue-on-ne"
+        },
+        {
           "source": "South China Morning Post",
           "sourceId": "scmp",
           "lean": "center",
-          "title": "‘Beginning of the end for smoking’: UK’s new cigarette ban takes effect",
-          "url": "https://www.scmp.com/news/world/europe/article/3380019/beginning-end-smoking-uks-new-cigarette-ban-takes-effect"
+          "title": "Gaza deaths under Israel’s new government pass 100 after deadly strikes",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3380114/gaza-deaths-under-israels-new-government-pass-100-after-deadly-strikes"
         },
         {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
+          "source": "The Independent",
+          "sourceId": "independent",
+          "lean": "center-left",
+          "title": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot",
+          "url": "https://www.independent.co.uk/news/world/middle-east/israeli-strikes-gaza-ceasefire-eisenkot-b3111166.html"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
+          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "2027-01-01-30lum9",
+      "topic": "business",
+      "topicLabel": "Business",
+      "topicShort": "BUSINESS",
+      "title": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
+      "summary": "Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement.",
+      "url": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038",
+      "headlineSource": "Sky News",
+      "summarySource": "Deutsche Welle",
+      "publishedAt": "2027-01-01T23:53:00.000Z",
+      "sourceCount": 5,
+      "leanCount": 3,
+      "leanSpread": 0.75,
+      "wireCount": 2,
+      "score": 15.4,
+      "scoreComponents": {
+        "breadth": 7.75,
+        "diversity": 4.45,
+        "wire": 1.6,
+        "freshness": 1.6,
+        "softPenalty": 0
+      },
+      "coverage": [
+        {
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
           "lean": "center",
-          "title": "Law creating ‘smoke-free generation’ enters force in Britain",
-          "url": "https://www.straitstimes.com/world/europe/law-creating-smoke-free-generation-enters-force-in-britain"
+          "title": "US raises tariffs on Canadian vehicles, auto parts",
+          "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Fox Business",
+          "sourceId": "foxbusiness",
+          "lean": "right",
+          "title": "Trump hikes tariffs on Canadian cars and auto parts to 35%, and Carney hits back",
+          "url": "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa"
+        },
+        {
+          "source": "Sky News",
+          "sourceId": "skynews",
+          "lean": "center",
+          "title": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
+          "url": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038"
+        },
+        {
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
+          "lean": "center",
+          "title": "Trump’s higher auto tariffs create new trade dilemma for Canada’s Carney",
+          "url": "https://www.japantimes.co.jp/business/2027/01/02/economy/canada-carney-us-trade/"
+        },
+        {
+          "source": "The New York Times",
+          "sourceId": "nytimes",
+          "lean": "center-left",
+          "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+          "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html"
         }
       ]
     },
     {
       "rank": 10,
-      "id": "2027-01-01-12lgxw9",
-      "topic": "world",
-      "topicLabel": "World",
-      "topicShort": "WORLD",
-      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
-      "headlineSource": "BBC News",
-      "summarySource": "BBC News",
-      "publishedAt": "2027-01-01T11:43:12.000Z",
-      "sourceCount": 5,
-      "leanCount": 3,
-      "leanSpread": 0.5,
-      "wireCount": 4,
-      "score": 17.25,
+      "id": "2027-01-02-yoe10o",
+      "topic": "business",
+      "topicLabel": "Business",
+      "topicShort": "BUSINESS",
+      "title": "Hormuz shipping halts again as attacks on Iran reignite risk",
+      "summary": "The U.S. military has suspended security support for vessels seeking to cross the strait, a key factor in maintaining oil flows in recent months.",
+      "url": "https://www.japantimes.co.jp/business/2027/01/02/economy/hormuz-shipping-halts-iran-us-attacks/",
+      "headlineSource": "The Japan Times",
+      "summarySource": "The Japan Times",
+      "publishedAt": "2027-01-02T10:57:00.000Z",
+      "sourceCount": 3,
+      "leanCount": 2,
+      "leanSpread": 0.25,
+      "wireCount": 1,
+      "score": 11.2,
       "scoreComponents": {
-        "breadth": 7.75,
-        "diversity": 3.9,
-        "wire": 3.2,
-        "freshness": 2.39,
+        "breadth": 6,
+        "diversity": 1.95,
+        "wire": 0.8,
+        "freshness": 2.45,
         "softPenalty": 0
       },
       "coverage": [
         {
-          "source": "Al Jazeera",
-          "sourceId": "aljazeera",
+          "source": "Bloomberg",
+          "sourceId": "bloomberg",
+          "lean": "center",
+          "title": "Hormuz Shipping Halts Again as Attacks on Iran Reignite Risk",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites"
+        },
+        {
+          "source": "NYT Business",
+          "sourceId": "nyt_business",
           "lean": "center-left",
-          "title": "Israeli attacks in Gaza kill 15, including two children",
-          "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss"
+          "title": "Iran Has Upended How Oil Is Shipped With Attacks on Tankers",
+          "url": "https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html"
         },
         {
-          "source": "BBC News",
-          "sourceId": "bbc",
+          "source": "The Japan Times",
+          "sourceId": "japantimes",
           "lean": "center",
-          "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o"
-        },
-        {
-          "source": "France 24",
-          "sourceId": "france24",
-          "lean": "center",
-          "title": "14 killed in Israeli strikes on Gaza",
-          "url": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza"
-        },
-        {
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "lean": "left",
-          "title": "Palestinian-American goes on hunger strike in Israeli detention",
-          "url": "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention"
-        },
-        {
-          "source": "The Straits Times",
-          "sourceId": "straitstimes",
-          "lean": "center",
-          "title": "Israeli strikes kill 12 people in Gaza, Palestinian officials say",
-          "url": "https://www.straitstimes.com/world/middle-east/israeli-strikes-kill-nine-in-gaza-palestinian-health-officials-say"
+          "title": "Hormuz shipping halts again as attacks on Iran reignite risk",
+          "url": "https://www.japantimes.co.jp/business/2027/01/02/economy/hormuz-shipping-halts-iran-us-attacks/"
         }
       ]
     }
